@@ -1,0 +1,400 @@
+[
+  {
+    "id": "flea",
+    "name": "LA Flea Calendar",
+    "kind": "flea",
+    "url": "https://topangavintagemarket.com/pasadena-flea-markets-and-la-flea-markets-monthly-calendar/"
+  },
+  {
+    "id": "row",
+    "name": "ROW DTLA",
+    "kind": "row",
+    "url": "https://www.rowdtla.com/events?archive=upcoming"
+  },
+  {
+    "id": "rose",
+    "name": "Rose Bowl Flea Market",
+    "kind": "market_schedule",
+    "url": "https://rosebowlflea.com/",
+    "schedule": {
+      "venue": "Rose Bowl Stadium",
+      "area": "Pasadena",
+      "address": "1001 Rose Bowl Dr, Pasadena, CA",
+      "days": [
+        6
+      ],
+      "time": "9:00 AM",
+      "proof": [
+        "second Sunday of every month",
+        "General Admission:\\s*9AM"
+      ],
+      "price": null,
+      "nth": 2,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "pcc",
+    "name": "Pasadena City College Flea Market",
+    "kind": "pcc",
+    "url": "https://pasadena.edu/community/flea-market/visiting-the-flea-market.php"
+  },
+  {
+    "id": "losfeliz",
+    "name": "Los Feliz Flea",
+    "kind": "market_schedule",
+    "url": "https://losfelizflea.com/",
+    "schedule": {
+      "venue": "Vintage Land",
+      "area": "Echo Park",
+      "address": "1030 Alpine St, Los Angeles, CA",
+      "days": [
+        5
+      ],
+      "time": "11:00 AM – 5:00 PM",
+      "proof": [
+        "Saturday gathering spot",
+        "MARKET HOURS:\\s*11 AM.5 PM",
+        "Admission and garage parking are free"
+      ],
+      "price": 0,
+      "nth": null,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "silver",
+    "name": "Silverlake Flea",
+    "kind": "market_schedule",
+    "url": "https://www.silverlakeflea.com/",
+    "schedule": {
+      "venue": "Silverlake Flea",
+      "area": "Los Feliz",
+      "address": "1900 N Vermont Ave, Los Angeles, CA",
+      "days": [
+        5,
+        6
+      ],
+      "time": "9:00 AM – 3:30 PM",
+      "proof": [
+        "every Saturday and Sunday",
+        "9am\\s*-\\s*3:30pm",
+        "Free Admission"
+      ],
+      "price": 0,
+      "nth": null,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "laflea",
+    "name": "L.A. Flea",
+    "kind": "market_schedule",
+    "url": "https://www.lafleasunset.com/",
+    "schedule": {
+      "venue": "L.A. Flea",
+      "area": "Silver Lake",
+      "address": "2511 Sunset Blvd, Los Angeles, CA",
+      "days": [
+        5,
+        6
+      ],
+      "time": "10:00 AM – 4:00 PM",
+      "proof": [
+        "every Saturday & Sunday\\s*10am\\s*-\\s*4pm"
+      ],
+      "price": null,
+      "nth": null,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "longbeach",
+    "name": "Long Beach Antique Market",
+    "kind": "market_schedule",
+    "url": "https://www.longbeachantiquemarket.com/index.cfm/schedule/",
+    "schedule": {
+      "venue": "Veterans Stadium",
+      "area": "Long Beach",
+      "address": "5000 E Lew Davis St, Long Beach, CA",
+      "days": [
+        6
+      ],
+      "time": "6:30 AM – 2:00 PM",
+      "proof": [
+        "THIRD SUNDAY MONTHLY",
+        "6:30\\s*AM\\s*-\\s*2:00\\s*PM"
+      ],
+      "price": null,
+      "nth": 3,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "melrose",
+    "name": "Melrose Trading Post",
+    "kind": "market_schedule",
+    "url": "https://melrosetradingpost.org/",
+    "schedule": {
+      "venue": "Fairfax High School",
+      "area": "Fairfax",
+      "address": "544 N Fairfax Ave, Los Angeles, CA",
+      "days": [
+        6
+      ],
+      "time": "10:00 AM – 5:00 PM",
+      "proof": [
+        "Open Every Sunday",
+        "10AM.5PM"
+      ],
+      "price": null,
+      "nth": null,
+      "skipMonths": []
+    }
+  },
+  {
+    "id": "topanga",
+    "name": "Topanga Vintage Market",
+    "kind": "market_schedule",
+    "url": "https://topangavintagemarket.com/visit-to-shop-vintage-from-200-sellers/",
+    "schedule": {
+      "venue": "Pierce College",
+      "area": "Woodland Hills",
+      "address": "Victory Blvd at Mason Ave, Woodland Hills, CA",
+      "days": [
+        6
+      ],
+      "time": "7:00 AM – 2:00 PM",
+      "proof": [
+        "4th Sunday",
+        "7am to 2pm",
+        "except December"
+      ],
+      "price": null,
+      "nth": 4,
+      "skipMonths": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "advance",
+    "name": "Advance Screenings",
+    "kind": "advance",
+    "url": "https://www.advancescreenings.com/city/us/ca/los_angeles"
+  },
+  {
+    "id": "gofobo",
+    "name": "Gofobo",
+    "kind": "manual",
+    "url": "https://gofobo.com/screenings/",
+    "why": "ZIP search requires interactive request; no confirmed public API."
+  },
+  {
+    "id": "1iota",
+    "name": "1iota",
+    "kind": "manual",
+    "url": "https://1iota.com/",
+    "why": "JavaScript fan ticket portal; no public schedule in retrieved HTML."
+  },
+  {
+    "id": "campus",
+    "name": "Campus Circle",
+    "kind": "jsonld",
+    "url": "https://www.campuscircle.com/filmscreenings/"
+  },
+  {
+    "id": "hollywood-alerts",
+    "name": "Hollywood Partnership",
+    "kind": "manual",
+    "url": "https://hollywoodpartnership.com/alerts",
+    "why": "Street closures are not public premiere admission; verify fan access."
+  },
+  {
+    "id": "afi",
+    "name": "AFI FEST",
+    "kind": "manual",
+    "url": "https://fest.afi.com/",
+    "why": "Review seasonal red-carpet schedule and ticket access."
+  },
+  {
+    "id": "wb",
+    "name": "Warner Bros. Screenings",
+    "kind": "manual",
+    "url": "https://wbtickets.com/",
+    "why": "Registration, code or interactive listings; never assume open access."
+  },
+  {
+    "id": "sony",
+    "name": "Sony Screenings",
+    "kind": "manual",
+    "url": "https://events.sonypictures.com/",
+    "why": "Registration, code or interactive listings; never assume open access."
+  },
+  {
+    "id": "lionsgate",
+    "name": "Lionsgate Screenings",
+    "kind": "manual",
+    "url": "https://lionsgatescreenings.com/local_screenings",
+    "why": "Registration, code or interactive listings; never assume open access."
+  },
+  {
+    "id": "screeningsquad",
+    "name": "Screening Squad",
+    "kind": "manual",
+    "url": "https://www.screeningsquad.com/",
+    "why": "Registration, code or interactive listings; never assume open access."
+  },
+  {
+    "id": "ctva",
+    "name": "CTVA 102",
+    "kind": "manual",
+    "url": "https://www.ctva102.com/",
+    "why": "Registration, code or interactive listings; never assume open access."
+  },
+  {
+    "id": "amoeba",
+    "name": "Amoeba Music",
+    "kind": "amoeba",
+    "url": "https://www.amoeba.com/live-shows/upcoming/",
+    "category": "Concerts & live music"
+  },
+  {
+    "id": "licorice",
+    "name": "Licorice Pizza Records",
+    "kind": "linked_ld",
+    "url": "https://licoricepizzarecords.com/events",
+    "category": "Concerts & live music"
+  },
+  {
+    "id": "fingerprints",
+    "name": "Fingerprints Music",
+    "kind": "fingerprints",
+    "url": "https://fingerprintsmusic.com/events"
+  },
+  {
+    "id": "permanent",
+    "name": "Permanent Records Roadhouse",
+    "kind": "jsonld",
+    "url": "https://roadhouse.permanentrecordsla.com/",
+    "category": "Concerts & live music"
+  },
+  {
+    "id": "artform",
+    "name": "The Artform Studio",
+    "kind": "jsonld",
+    "url": "https://www.theartformstudio.com/record-store-1"
+  },
+  {
+    "id": "gallery",
+    "name": "Gallery Platform LA",
+    "kind": "gallery",
+    "url": "https://www.galleryplatform.la/events"
+  },
+  {
+    "id": "arting",
+    "name": "Arting",
+    "kind": "manual",
+    "url": "https://arting.art/los-angeles/openings/",
+    "why": "Exhibition opening date does not establish a reception time; verify organizer."
+  },
+  {
+    "id": "luz",
+    "name": "La Luz de Jesus",
+    "kind": "luz",
+    "url": "https://laluzdejesus.com/"
+  },
+  {
+    "id": "pac",
+    "name": "Photographic Arts Council LA",
+    "kind": "jsonld",
+    "url": "https://paclosangeles.com/calendar-events?category=Public",
+    "category": "Art, galleries, workshops & makerspaces"
+  },
+  {
+    "id": "artrabbit",
+    "name": "ArtRabbit",
+    "kind": "manual",
+    "url": "https://www.artrabbit.com/events",
+    "why": "Verify local organizer, reception versus general exhibition."
+  },
+  {
+    "id": "proper",
+    "name": "DTLA Proper",
+    "kind": "proper",
+    "url": "https://www.properhotel.com/downtown-la/happenings/",
+    "category": "Concerts & live music"
+  },
+  {
+    "id": "barlis",
+    "name": "Bar Lis",
+    "kind": "manual",
+    "url": "https://www.barlisla.com/",
+    "why": "Client-rendered calendar; manually confirm access and cover."
+  },
+  {
+    "id": "desert",
+    "name": "Desert 5 Spot",
+    "kind": "desert",
+    "url": "https://www.desertfivespot.com/la"
+  },
+  {
+    "id": "godfrey",
+    "name": "Godfrey Hotel",
+    "kind": "godfrey",
+    "url": "https://www.godfreyhotelhollywood.com/happenings"
+  },
+  {
+    "id": "mount",
+    "name": "Mount Wilson Observatory",
+    "kind": "jsonld",
+    "url": "https://www.mtwilson.edu/events/",
+    "category": "Sports, outdoors & recreation"
+  },
+  {
+    "id": "mountstars",
+    "name": "Mount Wilson Star Parties",
+    "kind": "jsonld",
+    "url": "https://www.mtwilson.edu/star-parties/",
+    "category": "Sports, outdoors & recreation"
+  },
+  {
+    "id": "aot",
+    "name": "Astronomy on Tap LA",
+    "kind": "jsonld",
+    "url": "https://astronomyontap.org/locations/los-angeles/",
+    "category": "Sports, outdoors & recreation"
+  },
+  {
+    "id": "ucla",
+    "name": "UCLA Planetarium",
+    "kind": "ucla",
+    "url": "https://planetarium.astro.ucla.edu/"
+  },
+  {
+    "id": "smc",
+    "name": "SMC Planetarium",
+    "kind": "smc",
+    "url": "https://www.smc.edu/community/planetarium/"
+  },
+  {
+    "id": "laas",
+    "name": "LA Astronomical Society — additional public events",
+    "kind": "laas",
+    "url": "https://nightsky.jpl.nasa.gov/json/events/"
+  },
+  {
+    "id": "lasa",
+    "name": "LA Sidewalk Astronomers",
+    "kind": "manual",
+    "url": "https://nightsky.jpl.nasa.gov/events/lasa/",
+    "why": "Public calendar currently contains no future dated events; review when populated."
+  },
+  {
+    "id": "darksky",
+    "name": "DarkSky LA County",
+    "kind": "jsonld",
+    "url": "https://www.darkskylacounty.org/events",
+    "category": "Sports, outdoors & recreation"
+  }
+]
