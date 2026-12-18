@@ -15,6 +15,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from adapters import ADAPTERS
 import bar_nights
+from discovery import discover
+from sources import DISCOVERY
 from health import retain, health
 from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
 from sources import SKIP, SPECIFIC
@@ -30,7 +32,10 @@ def run_source(src, ctx):
     try:
         if sid in bar_nights.CFG:
             return bar_nights.run(src, ctx)
-        return ADAPTERS[cfg.pop("adapter")](src, cfg, ctx)
+        adapter = cfg.pop("adapter")
+        if adapter == "jsonld" and sid in DISCOVERY:
+            return discover(src, cfg, ctx)
+        return ADAPTERS[adapter](src, cfg, ctx)
     except Blocked as e:
         return Result([], "inaccessible", f"Skipped: {e}.")
     except Exception as e:  # recorded honestly; never retried aggressively

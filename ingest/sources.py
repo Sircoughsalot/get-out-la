@@ -20,3 +20,6 @@ SKIP = {
     "laas-night-sky-network": "Handled client-side by assets/astronomy.js.",
     "griffithobservatory.org": "Handled client-side by assets/astronomy.js.",
 }
+
+# Pilot: bounded discovery on priority public calendars; existing adapters unchanged.
+DISCOVERY = set("discoverlosangeles.com timeout.com welikela.com laist.com laweekly.com dynastytypewriter.com calendar.dynastytypewriter.com ucbcomedy.com broadwayinhollywood.com centertheatregroup.org pasadenaplayhouse.org zombiejoes.com thenocturnetheatre.com geffenplayhouse.org thecomedystore.com thegroundlings.com troubadour.com hollywoodbowl.com laphil.com theroxy.com lagreektheatre.com dice.fm 19hz.info edmtrain.com insomniac.com secretmovieclub.com americancinematheque.com vidiotsfoundation.org drafthouse.com lacma.org getty.edu thebroad.org hammer.ucla.edu moca.org".split())
