@@ -30,6 +30,8 @@ jobs:
         env:
           INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}   # your email/URL, sent in the bot User-Agent
         run: python ingest/run.py --allow-scan --days 30 --previous previous/events.json --previous-report previous/ingest-report.json
+      - name: Build reviewed food feed
+        run: python ingest/food_deals.py --snapshot
       - name: Validate with the site's own loader
         run: python ingest/validate_with_site.py public/events.json
       - uses: actions/upload-pages-artifact@v3
