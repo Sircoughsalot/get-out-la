@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from adapters import ADAPTERS
+import bar_nights
 from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
 from sources import SKIP, SPECIFIC
 
@@ -26,6 +27,8 @@ def run_source(src, ctx):
     cfg = dict(SPECIFIC.get(sid, {"adapter": "jsonld", "url": src["url"]}))
     cfg.setdefault("url", src["url"])
     try:
+        if sid in bar_nights.CFG:
+            return bar_nights.run(src, ctx)
         return ADAPTERS[cfg.pop("adapter")](src, cfg, ctx)
     except Blocked as e:
         return Result([], "inaccessible", f"Skipped: {e}.")
@@ -60,6 +63,7 @@ def main(argv=None, http=None, now=None):
     end = start + timedelta(days=a.days - 1)
     d = load(ROOT / "assets" / "directory.json")
     cats, sources, mandatory = d["categories"], d["sources"], d["mandatory"]
+    sources = list({s["id"]: s for s in [*sources, *bar_nights.SOURCES]}.values())
     ctx = Ctx(http or Http(), start, end, today, cats)
 
     # ---- audit baseline: carried -> manual -> this run (later layers override) ----
@@ -83,11 +87,12 @@ def main(argv=None, http=None, now=None):
 
     # ---- live adapters ----
     targets = [s for s in sources if (not a.only or s["id"] in a.only) and s["id"] not in SKIP]
-    live, report = [], []
+    live, report, cancellations = [], [], []
     stamp_s = stamp.strftime("%Y-%m-%d %H:%M %Z")
     with ThreadPoolExecutor(max_workers=a.workers) as pool:
         for src, res in zip(targets, pool.map(lambda s: run_source(s, ctx), targets)):
             live.extend(res.events)
+            cancellations.extend(getattr(res, "cancellations", []))
             audit[src["id"]] = {"id": src["id"], "status": res.status if res.status in STATUSES else "partial",
                                 "detail": f"{stamp_s} · window {start}..{end} · {res.detail}"}
             report.append({"id": src["id"], "status": res.status, "events": len(res.events), "detail": res.detail})
@@ -100,6 +105,9 @@ def main(argv=None, http=None, now=None):
 
     # ---- merge by priority, validate, window-filter ----
     out, seen, dropped = [], set(), []
+    bar_seen = set()
+    cancelled_keys = {bar_nights.bar_key(e) for e in cancellations} - {""}
+    live.sort(key=bar_nights.precedence, reverse=True)
     lo, hi = start.isoformat(), end.isoformat()
     for label, evs in [("live", live)] + manual_layers + [base_layer]:
         for e in evs:
@@ -110,8 +118,12 @@ def main(argv=None, http=None, now=None):
                 dropped.append({"layer": label, "title": str(e.get("title"))[:80], "reason": err})
                 continue
             k = event_key(e)
+            bk = bar_nights.bar_key(e)
+            if bk and (bk in cancelled_keys or bk in bar_seen):
+                continue
             if k not in seen:
                 seen.add(k)
+                if bk: bar_seen.add(bk)
                 out.append(e)
     out.sort(key=lambda e: (e["date"], e["time"], e["title"]))
     counts = {s: sum(1 for x in audit.values() if x["status"] == s) for s in sorted(STATUSES)}
@@ -121,7 +133,7 @@ def main(argv=None, http=None, now=None):
                   + ", ".join(f"{k} {v}" for k, v in counts.items())
                   + ". Not exhaustive: sources marked partial or not-checked may have events missing here. "
                     "Event Synoptic and astronomy events load live in the browser."),
-        "events": out, "audit": list(audit.values()), "venueAudit": list(venue_audit.values()),
+        "events": out, "barCancellations": [{k: e.get(k) for k in ("title", "venue", "date", "time", "barKind")} for e in cancellations], "audit": list(audit.values()), "venueAudit": list(venue_audit.values()),
     }
     a.out.mkdir(parents=True, exist_ok=True)
     (a.out / "events.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
