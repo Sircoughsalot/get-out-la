@@ -1,0 +1,13 @@
+import unittest
+from datetime import date
+from lib import Ctx, validate_event
+from adapters import EL
+from nightlife import parse_19hz
+class NightlifeTests(unittest.TestCase):
+    def test_table(self):
+        ctx=Ctx(None,date(2026,12,18),date(2027,1,16),date(2026,12,18),[EL])
+        def row(area,price,day='Dec 18',iso='2026/12/18',title='Example'):
+            return f'<tr><td>Fri: {day}<br>(9pm-2am)</td><td><a href="https://example.org/show">{title}</a> @ Venue ({area})</td><td>house</td><td>{price}</td><td>21+</td><td></td><td></td><td>{iso}</td></tr>'
+        html='<table>'+row('DTLA/Los Angeles','$20')+row('San Diego','free')+row('Irvine','free w/rsvp / $15', 'Jan 2','2027/01/02')+row('Los Angeles','free','Feb 2','2027/02/02')+row('Los Angeles','free',title='Cancelled show')+'</table>'
+        r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
+        self.assertEqual(len(r.events),2); self.assertEqual(r.events[0]['time'],'9:00 PM'); self.assertEqual(r.events[1]['price'],15); self.assertEqual(r.events[1]['date'],'2027-01-02'); self.assertTrue(all(validate_event(e,[EL]) is None for e in r.events))

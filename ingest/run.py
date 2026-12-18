@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from adapters import ADAPTERS
 import bar_nights
+import nightlife
 from discovery import discover
 from sources import DISCOVERY
 from health import retain, health
@@ -33,6 +34,8 @@ def run_source(src, ctx):
         if sid in bar_nights.CFG:
             return bar_nights.run(src, ctx)
         adapter = cfg.pop("adapter")
+        if sid == "19hz.info":
+            return nightlife.run(src, cfg, ctx)
         if adapter == "jsonld" and sid in DISCOVERY:
             return discover(src, cfg, ctx)
         return ADAPTERS[adapter](src, cfg, ctx)
