@@ -20,10 +20,16 @@ jobs:
         with: { python-version: "3.12" }
       - name: Unit tests
         run: python -m unittest discover -s ingest/tests
+      - name: Retrieve previous published feed
+        run: |
+          mkdir -p previous
+          for file in events.json ingest-report.json; do
+            curl --fail --silent --show-error --max-time 30 "https://sircoughsalot.github.io/get-out-la/$file" -o "previous/$file" || rm -f "previous/$file"
+          done
       - name: Build feed
         env:
           INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}   # your email/URL, sent in the bot User-Agent
-        run: python ingest/run.py --allow-scan --days 30
+        run: python ingest/run.py --allow-scan --days 30 --previous previous/events.json --previous-report previous/ingest-report.json
       - name: Validate with the site's own loader
         run: python ingest/validate_with_site.py public/events.json
       - uses: actions/upload-pages-artifact@v3
