@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover what's happening across Los Angeles. Explore events by date, budget and category, and browse a complete directory of places to go.">
+<meta name="theme-color" content="#173b3f"><title>LA To Do — Los Angeles Event Guide</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css?v=dual-events1">
+<script src="assets/launch-data.js" defer></script>
+<script src="assets/sun-loader.js" defer></script>
+<script src="assets/synoptic.js" defer></script>
+<script src="assets/astronomy.js" defer></script>
+<script src="assets/happy-hours-data.js?v=clean2" defer></script>
+<script src="assets/happy-hours.js?v=clean2" defer></script>
+<script src="assets/app.js?v=dual-events1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a href="#events" class="brand" aria-label="LA To Do home"><span class="brand-mark">LA<span>.</span></span><span class="brand-text">TO DO<span>LOS ANGELES</span></span></a>
+  <nav aria-label="Main navigation"><a class="nav active" data-view="events" href="#events" aria-current="page">Events by $$$</a><a class="nav" data-view="all-events" href="#all-events">All Events</a><button class="nav" data-view="happy">Happy Hours <span id="happy-nav-count">—</span></button><button class="nav" data-view="places">Explore LA</button><button class="nav" data-view="saved">Saved <span id="saved-count">0</span></button></nav>
+  <button class="top-update" data-view="settings">Update listings <span aria-hidden="true">↗</span></button>
+</header>
+<main id="main">
+  <section class="hero" aria-label="Los Angeles guide">
+    <div class="hero-content"><div class="eyebrow">LOS ANGELES EVENT GUIDE</div><h1 id="hero-title" class="cutout-title stamp-title" aria-label="Get out, LA!"><span class="stamp-word" aria-hidden="true"><span class="stamp-glyph glyph-g" data-glyph="G"></span><span class="stamp-glyph glyph-e" data-glyph="E"></span><span class="stamp-glyph glyph-t1" data-glyph="T"></span></span><span class="stamp-word" aria-hidden="true"><span class="stamp-glyph glyph-o" data-glyph="O"></span><span class="stamp-glyph glyph-u" data-glyph="U"></span><span class="stamp-glyph glyph-t2" data-glyph="T"></span><span class="stamp-glyph glyph-comma" data-glyph=","></span></span><span class="stamp-word" aria-hidden="true"><span class="stamp-glyph glyph-l" data-glyph="L"></span><span class="stamp-glyph glyph-a" data-glyph="A"></span><span class="stamp-glyph glyph-bang" data-glyph="!"></span></span></h1><div class="hero-date" id="la-date"></div><nav class="hero-event-nav" aria-label="Event views"><a class="hero-event-link active" href="#events" data-view="events" aria-current="page">Events by $$$</a><a class="hero-event-link" href="#all-events" data-view="all-events">All Events</a></nav></div>
+    <div class="hero-art" aria-hidden="true"><i class="punk-star"></i><i class="punk-stripe"></i><i class="punk-paper"></i></div>
+  </section>
+  <section class="hh-home" id="happy-home" aria-labelledby="happy-home-title">
+    <div class="hh-home-head"><div><h2 id="happy-home-title">Happy Hours</h2><p id="happy-home-note">Browse food and drink specials across Los Angeles.</p></div>
+      <div class="hh-home-actions"><div class="hh-home-counter" aria-live="polite" aria-atomic="true"><strong id="happy-home-count">—</strong><span>Active now</span></div><button class="hh-home-browse" data-view="happy">See all Happy Hours ↗</button></div>
+    </div>
+    <div class="hh-home-list" id="happy-home-list"><p>Checking today's schedules…</p></div>
+  </section>
+  <div class="layout">
+    <aside class="sidebar">
+      <section class="control-card" id="filter-panel">
+        <div class="section-tag">PLAN YOUR DAY</div>
+        <h2>Find events</h2>
+        <div class="date-options" role="group" aria-label="Date presets">
+          <button data-period="today" class="period active">Today</button><button data-period="tomorrow" class="period">Tomorrow</button><button data-period="weekend" class="period">Weekend</button><button data-period="week" class="period">Next 7 days</button>
+        </div>
+        <label for="date-start">From</label><input type="date" id="date-start">
+        <label for="date-end">Through</label><input type="date" id="date-end">
+        <label for="event-search">Search</label><input id="event-search" type="search" placeholder="Event, venue, neighborhood…">
+        <label for="category-select">Category</label><select id="category-select"><option value="">All categories</option></select>
+        <label for="price-select">Budget</label><select id="price-select"><option value="">All prices</option><option value="0">Free–$20</option><option value="1">Over $20–$40</option><option value="2">Over $40–$100</option><option value="3">Over $100</option><option value="4">Unknown</option></select>
+        <button class="subtle full" id="reset-filters">Reset filters</button>
+      </section>
+    </aside>
+    <div class="main-content">
+      <section id="events-view" class="view">
+        <div class="section-heading events-heading"><div><div class="section-tag">THE EVENT GUIDE</div><h2 id="range-title">Today in LA</h2><p class="muted" id="results-summary"></p></div><div class="events-heading-actions"><div class="event-sunset" id="event-sunset" data-phase="loading" aria-busy="true"><div class="sun-scene" aria-hidden="true"><i class="sun-orbit"></i><i class="sun-cloud c1"></i><i class="sun-cloud c2"></i><i class="sun-cloud c3"></i><i class="sun-gull"></i><i class="sun-gull g2"></i><i class="sun-traveller" id="sun-traveller"></i><div class="sun-palm"><i class="palm-trunk"></i><i class="palm-frond f1"></i><i class="palm-frond f2"></i><i class="palm-frond f3"></i><i class="palm-frond f4"></i><i class="palm-frond f5"></i><i class="palm-frond f6"></i><i class="palm-frond f7"></i><i class="palm-frond f8"></i></div><i class="sun-horizon"></i><i class="sun-island"></i><i class="sun-greenflash"></i></div><div class="matching-events-counter"><span>Matching Events:</span><strong id="matching-event-count">—</strong></div><span id="sun-loader-label" class="sun-loader-label" role="status" aria-live="polite" aria-atomic="true">Loading events…</span></div><button class="outline" id="map-toggle" aria-expanded="false">Map links</button></div></div>
+        <div id="map-panel" hidden class="map-panel"></div>
+        <div class="list-toolbar"><strong id="event-grouping-title">Events by $$$</strong><div><button class="text-btn" id="events-expand">Expand all</button><span class="sep">/</span><button class="text-btn" id="events-collapse">Hide all</button></div></div>
+        <div id="events-list" aria-live="polite"></div>
+        <div class="section-heading directory-heading"><div><div class="section-tag">ANY DAY IN LA</div><h2>Ongoing &amp; permanent attractions</h2><p class="muted">Your standing LA directory. Check venue sites for current hours and admission.</p></div><button class="outline" data-view="places">Explore all</button></div>
+        <div class="list-toolbar"><strong id="places-inline-count"></strong><div><button class="text-btn" id="inline-expand">Expand all</button><span class="sep">/</span><button class="text-btn" id="inline-collapse">Hide all</button></div></div>
+        <div id="inline-places"></div>
+      </section>
+      <section id="happy-view" class="view" hidden>
+        <div class="section-heading hh-heading"><div><h2>Happy Hours</h2><p class="muted" id="happy-clock"></p></div><div class="hh-counter" aria-live="polite" aria-atomic="true"><strong id="happy-active-count">—</strong><span>Happy Hours Active Now</span></div></div>
+        <p class="hh-scope" id="happy-scope"></p>
+        <div class="hh-controls">
+          <div class="hh-modes" role="group" aria-label="Happy hour schedule"><button type="button" class="hh-mode active" data-hh-mode="active" aria-pressed="true">Active Now</button><button type="button" class="hh-mode" data-hh-mode="today" aria-pressed="false">Today</button><button type="button" class="hh-mode" data-hh-mode="all" aria-pressed="false">All Schedules</button></div>
+          <div class="search-row hh-search"><input type="search" id="happy-search" placeholder="Search venues or specials…" aria-label="Search happy hour venues"><select id="happy-area" aria-label="Happy hour neighborhood"><option value="">All neighborhoods</option></select></div>
+        </div>
+        <div class="list-toolbar"><strong id="happy-matches"></strong></div>
+        <div class="hh-list" id="happy-list"></div>
+      </section>
+      <section id="places-view" class="view" hidden>
+        <div class="section-heading"><div><div class="section-tag">ANY DAY IN LA</div><h2>Explore Los Angeles</h2><p class="muted">131 original attractions across 11 categories.</p></div></div>
+        <div class="search-row"><input type="search" id="place-search" placeholder="Search places and activities…" aria-label="Search places"><select id="place-category" aria-label="Attraction category"><option value="">All categories</option></select></div>
+        <div class="list-toolbar"><strong id="places-count"></strong><div><button class="text-btn" id="places-expand">Expand all</button><span class="sep">/</span><button class="text-btn" id="places-collapse">Hide all</button></div></div><div id="places-list"></div>
+      </section>
+      <section id="saved-view" class="view" hidden>
+        <div class="section-heading"><div><div class="section-tag">YOUR SHORTLIST</div><h2>Saved for later</h2><p class="muted">Your saved items stay on this browser.</p></div></div><div id="saved-list"></div>
+      </section>
+      <section id="settings-view" class="view" hidden>
+        <div class="section-heading"><div><div class="section-tag">DATA &amp; UPDATES</div><h2>Update the event guide</h2><p class="muted">Choose how the website receives fresh date-specific events.</p></div></div>
+        <div class="live-panel" id="synoptic-panel">
+          <div class="live-head"><div><div class="live-title"><span class="live-dot"></span> Event Synoptic · live listings</div><div id="synoptic-status" role="status" aria-live="polite">Preparing live connection…</div></div><div class="live-actions"><button class="outline" id="synoptic-refresh">Refresh live</button><button class="text-btn" id="synoptic-stop" hidden>Stop</button></div></div>
+          <progress id="synoptic-progress" max="100" value="0" hidden aria-label="Event Synoptic loading progress"></progress>
+          <div class="live-foot"><a href="https://eventsynoptic.com" target="_blank" rel="noopener">Data by Event Synoptic ↗</a> · Ticket links may be affiliate redirects. Prices and schedules can change.</div>
+        </div>
+        <div class="block-panel"><h3>Event Synoptic live integration</h3><p>Automatically retrieves every API page for the selected dates, subject to API availability and rate limits. Longer date ranges can take a few minutes. <a href="https://eventsynoptic.com/developers" target="_blank" rel="noopener">API documentation ↗</a></p><label><input type="checkbox" id="synoptic-enabled" checked> Enable automatic Event Synoptic refresh</label><p class="muted">No account or API key needed for anonymous access.</p></div><div class="block-panel"><h3>Import an event feed</h3><p>Load a JSON file researched from your approved websites. It replaces the current event snapshot in this browser, without changing the published files.</p><label class="file-button">Choose JSON file<input type="file" id="feed-file" accept=".json,application/json"></label><button id="download-feed" class="outline">Download current feed</button><div id="import-result" role="status"></div></div>
+        <div class="block-panel"><h3>Connect a hosted JSON feed</h3><p>Use a public HTTPS JSON URL that allows cross-origin requests. The website checks it when you open the page and refreshes while the tab is open. The source service needs to generate the feed separately.</p><label for="remote-url">Feed URL</label><input type="url" id="remote-url" placeholder="https://example.com/events.json"><div class="actions"><button id="connect-feed" class="primary">Connect &amp; refresh</button><button id="disconnect-feed" class="outline">Disconnect</button></div><p class="muted" id="remote-status"></p></div>
+        <div class="block-panel"><h3>Fresh research prompt</h3><p>Copy your full research instructions and the currently selected dates into ChatGPT. Ask for an import-ready JSON file. It includes the source list, mandatory theaters, and expected data format.</p><button id="copy-prompt" class="primary">Copy research prompt</button><p class="muted" id="copy-status" role="status"></p></div>
+        <div class="block-panel"><h3>Publish updates for everyone</h3><p>Replace the file <code>assets/events.json</code> in the extracted website folder with a new validated feed, then drag the folder onto your existing Netlify project's deploy area. Browser-only imports do not update the public site.</p><a href="README.txt" target="_blank" rel="noopener">Setup &amp; update instructions ↗</a><br><button id="restore-feed" class="outline" style="margin-top:14px">Restore included launch feed</button></div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div><span class="footer-logo">LA<span>.</span> TO DO</span><p>Los Angeles Event Guide · Your local source directory · <a href="https://eventsynoptic.com" target="_blank" rel="noopener">Data by Event Synoptic</a></p></div><div><button class="text-btn" data-view="settings">Start Fresh / update</button><a href="https://app.netlify.com/drop" target="_blank" rel="noopener">Netlify Drop ↗</a></div></footer>
+<noscript><div class="empty">Enable JavaScript to filter the event guide.</div></noscript>
+</body>
+</html>

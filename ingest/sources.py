@@ -1,0 +1,22 @@
+"""Per-source configuration. Anything not listed here uses the generic JSON-LD adapter."""
+SPECIFIC = {
+    "thenewbev.com": dict(adapter="newbev", url="https://thenewbev.com/schedule/",
+                          venue="New Beverly Cinema", area="Los Angeles"),
+    "vistatheaterhollywood.com": dict(adapter="vista", url="https://www.vistatheaterhollywood.com/",
+                          venue="Vista Theatre", area="Los Feliz",
+                          address="4473 Sunset Drive, Los Angeles, CA 90027"),
+    "largo-la.com": dict(adapter="largo", url="https://largo-la.com/", venue="Largo at the Coronet",
+                          area="Los Angeles", address="366 N La Cienega Blvd, Los Angeles, CA"),
+    # ICS candidates go here once a real .ics URL is verified, e.g.:
+    # "example.com": dict(adapter="ics", url="https://example.com/events.ics", venue="...", area="...",
+    #                     category="Concerts & live music"),
+}
+SKIP = {
+    "eventsynoptic.com": "Loaded live in the browser by assets/synoptic.js; excluded here to avoid duplicate rows.",
+    "griffith-planetarium": "Permanent planetarium schedule lives in directory.json (astronomy); not a dated event feed.",
+    "griffith-star-parties": "Handled client-side by assets/astronomy.js.",
+    "starpartysl.com": "Handled client-side by assets/astronomy.js.",
+    "starpartysl-news": "Handled client-side by assets/astronomy.js.",
+    "laas-night-sky-network": "Handled client-side by assets/astronomy.js.",
+    "griffithobservatory.org": "Handled client-side by assets/astronomy.js.",
+}

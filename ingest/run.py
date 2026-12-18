@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""GET OUT, LA! feed builder. Python 3.11+, stdlib only.
+
+  python ingest/run.py --allow-scan                 # rolling window: today .. today+30
+  python ingest/run.py --allow-scan --only thenewbev.com --days 14
+Writes public/events.json (the feed the site loads via publicFeedUrl) and
+public/ingest-report.json. Layer priority when the same performance appears twice:
+live adapters > manual research files (ingest/manual) > previously published snapshot.
+"""
+import argparse, json, sys
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from adapters import ADAPTERS
+from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
+from sources import SKIP, SPECIFIC
+
+ROOT = Path(__file__).resolve().parents[1]
+STATUSES = {"checked", "partial", "inaccessible", "not-checked"}
+
+
+def run_source(src, ctx):
+    sid = src["id"]
+    cfg = dict(SPECIFIC.get(sid, {"adapter": "jsonld", "url": src["url"]}))
+    cfg.setdefault("url", src["url"])
+    try:
+        return ADAPTERS[cfg.pop("adapter")](src, cfg, ctx)
+    except Blocked as e:
+        return Result([], "inaccessible", f"Skipped: {e}.")
+    except Exception as e:  # recorded honestly; never retried aggressively
+        return Result([], "inaccessible", f"Attempt failed: {type(e).__name__}: {str(e)[:160]}")
+
+
+def load(path):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def main(argv=None, http=None, now=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--days", type=int, default=30, help="window length starting today (LA time)")
+    ap.add_argument("--start", type=date.fromisoformat)
+    ap.add_argument("--only", action="append", help="limit to source ID(s); other sources keep carried audit")
+    ap.add_argument("--out", type=Path, default=ROOT / "public")
+    ap.add_argument("--base", type=Path, default=ROOT / "assets" / "events.json")
+    ap.add_argument("--manual", type=Path, default=Path(__file__).parent / "manual")
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--allow-scan", action="store_true",
+                    help="confirm you reviewed each source's terms and robots permissions")
+    a = ap.parse_args(argv)
+    if not a.allow_scan:
+        ap.error("Review source terms first, then pass --allow-scan.")
+    stamp = now or datetime.now(TZ)
+    today = stamp.date()
+    start = a.start or today
+    end = start + timedelta(days=a.days - 1)
+    d = load(ROOT / "assets" / "directory.json")
+    cats, sources, mandatory = d["categories"], d["sources"], d["mandatory"]
+    ctx = Ctx(http or Http(), start, end, today, cats)
+
+    # ---- audit baseline: carried -> manual -> this run (later layers override) ----
+    audit = {s["id"]: {"id": s["id"], "status": "not-checked", "detail": "No automated or manual check recorded."}
+             for s in sources}
+    venue_audit = {m["name"]: {"name": m["name"], "status": "not-checked",
+                               "detail": "No venue-level check recorded."} for m in mandatory}
+    layers = []  # (label, events)
+    base = load(a.base)
+    manual_files = sorted(a.manual.glob("*.json")) if a.manual.exists() else []
+    for label, doc in [("base", base)] + [(f.name, load(f)) for f in manual_files]:
+        for x in doc.get("audit", []):
+            if x.get("id") in audit and x.get("status") in STATUSES:
+                audit[x["id"]] = {"id": x["id"], "status": x["status"], "detail": str(x.get("detail", ""))}
+        for x in doc.get("venueAudit", []):
+            if x.get("name") in venue_audit and x.get("status") in STATUSES:
+                venue_audit[x["name"]] = {"name": x["name"], "status": x["status"], "detail": str(x.get("detail", ""))}
+        layers.append((label, doc.get("events", [])))
+    manual_layers = layers[1:][::-1]  # later manual files win
+    base_layer = layers[0]
+
+    # ---- live adapters ----
+    targets = [s for s in sources if (not a.only or s["id"] in a.only) and s["id"] not in SKIP]
+    live, report = [], []
+    stamp_s = stamp.strftime("%Y-%m-%d %H:%M %Z")
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        for src, res in zip(targets, pool.map(lambda s: run_source(s, ctx), targets)):
+            live.extend(res.events)
+            audit[src["id"]] = {"id": src["id"], "status": res.status if res.status in STATUSES else "partial",
+                                "detail": f"{stamp_s} · window {start}..{end} · {res.detail}"}
+            report.append({"id": src["id"], "status": res.status, "events": len(res.events), "detail": res.detail})
+            print(f"{src['id']:<34}{res.status:<13}{len(res.events):>4}", flush=True)
+    for m in mandatory:  # a source-level run is never promoted to a venue-level "checked"
+        s = audit.get(m["id"], {})
+        if m["id"] in {t["id"] for t in targets}:
+            venue_audit[m["name"]] = {"name": m["name"], "status": "inaccessible" if s["status"] == "inaccessible" else "partial",
+                                      "detail": "Source-level run only; venue calendar not separately verified. " + s["detail"]}
+
+    # ---- merge by priority, validate, window-filter ----
+    out, seen, dropped = [], set(), []
+    lo, hi = start.isoformat(), end.isoformat()
+    for label, evs in [("live", live)] + manual_layers + [base_layer]:
+        for e in evs:
+            if not (lo <= str(e.get("date", "")) <= hi):
+                continue
+            err = validate_event(e, cats)
+            if err:
+                dropped.append({"layer": label, "title": str(e.get("title"))[:80], "reason": err})
+                continue
+            k = event_key(e)
+            if k not in seen:
+                seen.add(k)
+                out.append(e)
+    out.sort(key=lambda e: (e["date"], e["time"], e["title"]))
+    counts = {s: sum(1 for x in audit.values() if x["status"] == s) for s in sorted(STATUSES)}
+    feed = {
+        "updated": today.isoformat(), "coverageStart": lo, "coverageEnd": hi,
+        "scope": (f"Automated ingest {stamp_s}: {len(targets)} sources attempted this run. Status counts — "
+                  + ", ".join(f"{k} {v}" for k, v in counts.items())
+                  + ". Not exhaustive: sources marked partial or not-checked may have events missing here. "
+                    "Event Synoptic and astronomy events load live in the browser."),
+        "events": out, "audit": list(audit.values()), "venueAudit": list(venue_audit.values()),
+    }
+    a.out.mkdir(parents=True, exist_ok=True)
+    (a.out / "events.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+    (a.out / "ingest-report.json").write_text(json.dumps(
+        {"run": stamp.isoformat(timespec="minutes"), "window": [lo, hi], "sources": report,
+         "dropped": dropped, "counts": counts, "events": len(out)}, indent=1), encoding="utf-8")
+    print(f"Wrote {len(out)} events ({len(dropped)} invalid dropped). Status counts: {counts}")
+    return 0 if out else 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
