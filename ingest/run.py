@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from adapters import ADAPTERS
 import bar_nights
+from health import retain, health
 from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
 from sources import SKIP, SPECIFIC
 
@@ -49,6 +50,8 @@ def main(argv=None, http=None, now=None):
     ap.add_argument("--start", type=date.fromisoformat)
     ap.add_argument("--only", action="append", help="limit to source ID(s); other sources keep carried audit")
     ap.add_argument("--out", type=Path, default=ROOT / "public")
+    ap.add_argument("--previous", type=Path)
+    ap.add_argument("--previous-report", type=Path)
     ap.add_argument("--base", type=Path, default=ROOT / "assets" / "events.json")
     ap.add_argument("--manual", type=Path, default=Path(__file__).parent / "manual")
     ap.add_argument("--workers", type=int, default=4)
@@ -91,6 +94,8 @@ def main(argv=None, http=None, now=None):
     stamp_s = stamp.strftime("%Y-%m-%d %H:%M %Z")
     with ThreadPoolExecutor(max_workers=a.workers) as pool:
         for src, res in zip(targets, pool.map(lambda s: run_source(s, ctx), targets)):
+            for e in res.events:
+                e.update(ingestSource=src["id"], lastVerified=stamp.isoformat(), retained=False)
             live.extend(res.events)
             cancellations.extend(getattr(res, "cancellations", []))
             audit[src["id"]] = {"id": src["id"], "status": res.status if res.status in STATUSES else "partial",
@@ -109,7 +114,9 @@ def main(argv=None, http=None, now=None):
     cancelled_keys = {bar_nights.bar_key(e) for e in cancellations} - {""}
     live.sort(key=bar_nights.precedence, reverse=True)
     lo, hi = start.isoformat(), end.isoformat()
-    for label, evs in [("live", live)] + manual_layers + [base_layer]:
+    previous = load(a.previous) if a.previous else {}
+    retained = retain(previous, live, report, sources, stamp, lo, hi)
+    for label, evs in [("live", live)] + manual_layers + [("retained", retained), base_layer]:
         for e in evs:
             if not (lo <= str(e.get("date", "")) <= hi):
                 continue
@@ -135,6 +142,9 @@ def main(argv=None, http=None, now=None):
                     "Event Synoptic and astronomy events load live in the browser."),
         "events": out, "barCancellations": [{k: e.get(k) for k in ("title", "venue", "date", "time", "barKind")} for e in cancellations], "audit": list(audit.values()), "venueAudit": list(venue_audit.values()),
     }
+    health(report, load(a.previous_report) if a.previous_report else {}, out)
+    for r in report:
+        print(f"{r['id']}: {r['detail']} | published={r['publishedEvents']} retained={r['retainedEvents']} {r['warning']}", flush=True)
     a.out.mkdir(parents=True, exist_ok=True)
     (a.out / "events.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     (a.out / "ingest-report.json").write_text(json.dumps(
