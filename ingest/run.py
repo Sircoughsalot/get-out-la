@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from adapters import ADAPTERS
+from adapters import ADAPTERS, EL
 import bar_nights
 import nightlife
 from discovery import discover
@@ -25,6 +25,13 @@ from sources import SKIP, SPECIFIC
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = {"checked", "partial", "inaccessible", "not-checked"}
 
+
+DJ_IDS = {"19hz.info", "edmtrain.com", "insomniac.com", "ra.co"}
+DJ_NAMES = {"19hz", "edm train", "edmtrain", "insomniac", "resident advisor"}
+
+def force_dj(e):
+    return (e.get("ingestSource") in DJ_IDS or str(e.get("id", "")).split(":", 1)[0] in DJ_IDS
+            or str(e.get("source", "")).strip().lower() in DJ_NAMES or e.get("djSourceOverride") is True)
 
 def run_source(src, ctx):
     sid = src["id"]
@@ -117,7 +124,7 @@ def main(argv=None, http=None, now=None):
                                       "detail": "Source-level run only; venue calendar not separately verified. " + s["detail"]}
 
     # ---- merge by priority, validate, window-filter ----
-    out, seen, dropped = [], set(), []
+    out, seen, dropped = [], {}, []
     bar_seen = set()
     cancelled_keys = {bar_nights.bar_key(e) for e in cancellations} - {""}
     live.sort(key=bar_nights.precedence, reverse=True)
@@ -128,6 +135,8 @@ def main(argv=None, http=None, now=None):
         for e in evs:
             if not (lo <= str(e.get("date", "")) <= hi):
                 continue
+            if force_dj(e):
+                e = dict(e, category=EL, djSourceOverride=True)
             err = validate_event(e, cats)
             if err:
                 dropped.append({"layer": label, "title": str(e.get("title"))[:80], "reason": err})
@@ -137,9 +146,11 @@ def main(argv=None, http=None, now=None):
             if bk and (bk in cancelled_keys or bk in bar_seen):
                 continue
             if k not in seen:
-                seen.add(k)
+                seen[k] = e
                 if bk: bar_seen.add(bk)
                 out.append(e)
+            elif force_dj(e):
+                seen[k].update(category=EL, djSourceOverride=True)
     out.sort(key=lambda e: (e["date"], e["time"], e["title"]))
     counts = {s: sum(1 for x in audit.values() if x["status"] == s) for s in sorted(STATUSES)}
     feed = {
