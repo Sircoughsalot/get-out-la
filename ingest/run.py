@@ -19,6 +19,7 @@ import nightlife
 from discovery import discover
 from sources import DISCOVERY
 from health import retain, health
+import feeds
 from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
 from sources import SKIP, SPECIFIC
 
@@ -35,12 +36,14 @@ def force_dj(e):
 
 def run_source(src, ctx):
     sid = src["id"]
-    cfg = dict(SPECIFIC.get(sid, {"adapter": "jsonld", "url": src["url"]}))
+    cfg = dict(feeds.CONFIG.get(sid) or SPECIFIC.get(sid, {"adapter": "jsonld", "url": src["url"]}))
     cfg.setdefault("url", src["url"])
     try:
         if sid in bar_nights.CFG:
             return bar_nights.run(src, ctx)
         adapter = cfg.pop("adapter")
+        if adapter in feeds.ADAPTERS:
+            return feeds.ADAPTERS[adapter](src, cfg, ctx)
         if sid == "19hz.info":
             return nightlife.run(src, cfg, ctx)
         if adapter == "jsonld" and sid in DISCOVERY:
