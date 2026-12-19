@@ -91,3 +91,11 @@ class Reclassify(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SharedCases(unittest.TestCase):
+    def test_shared_classification_cases(self):
+        import json
+        cases = json.loads((Path(__file__).parent / "classify_cases.json").read_text())
+        for title, frm, want in cases:
+            self.assertEqual(lib.reclassify(frm, title), want, title)

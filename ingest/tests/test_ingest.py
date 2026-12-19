@@ -139,7 +139,9 @@ class EndToEnd(unittest.TestCase):
             keys = [(e["title"], e["date"], e["time"], e["venue"].lower()) for e in feed["events"]]
             self.assertEqual(len(keys), len(set(keys)))
             self.assertTrue(all(e["date"] <= "2026-12-20" for e in feed["events"]))
-            self.assertTrue(all(e["category"] in CAT for e in feed["events"]))
+            all_cats = run.load(run.ROOT / "assets" / "directory.json")["categories"]
+            self.assertTrue(all(e["category"] in all_cats for e in feed["events"]))
+            self.assertIn("categories", json.loads((Path(td) / "ingest-report.json").read_text()))
             # live (Vista adapter) and manual duplicates collapse to one Dec 17 7:30 PM Cliff Booth at Vista
             vista_730 = [e for e in feed["events"] if e["venue"] == "Vista Theatre" and e["date"] == "2026-12-17" and e["time"] == "7:30 PM"]
             self.assertEqual(len(vista_730), 1)

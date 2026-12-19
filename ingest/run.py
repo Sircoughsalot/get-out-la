@@ -20,7 +20,7 @@ from discovery import discover
 from sources import DISCOVERY
 from health import retain, health
 import feeds
-from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event
+from lib import TZ, Blocked, Ctx, Http, Result, event_key, validate_event, reclassify, MARKET_CAT
 from sources import SKIP, SPECIFIC
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -154,8 +154,20 @@ def main(argv=None, http=None, now=None):
                 out.append(e)
             elif force_dj(e):
                 seen[k].update(category=EL, djSourceOverride=True)
+    # Retained, manual and base events skip make_event: sort them with the same rules (existing categories only).
+    for e in out:
+        if e.get("category") in cats:
+            new_cat = reclassify(e["category"], e.get("title", ""), e.get("description", ""))
+            if new_cat in cats: e["category"] = new_cat
     out.sort(key=lambda e: (e["date"], e["time"], e["title"]))
     counts = {s: sum(1 for x in audit.values() if x["status"] == s) for s in sorted(STATUSES)}
+    # How much still sits in the catch-all, and from which sources: the quickest way to spot a source needing a better rule.
+    category_counts = {}
+    for e in out: category_counts[e["category"]] = category_counts.get(e["category"], 0) + 1
+    market_sources = {}
+    for e in out:
+        if e["category"] == MARKET_CAT: market_sources[e.get("source", "?")] = market_sources.get(e.get("source", "?"), 0) + 1
+    market_top = dict(sorted(market_sources.items(), key=lambda kv: -kv[1])[:15])
     feed = {
         "updated": today.isoformat(), "coverageStart": lo, "coverageEnd": hi,
         "scope": (f"Automated ingest {stamp_s}: {len(targets)} sources attempted this run. Status counts — "
@@ -171,7 +183,10 @@ def main(argv=None, http=None, now=None):
     (a.out / "events.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     (a.out / "ingest-report.json").write_text(json.dumps(
         {"run": stamp.isoformat(timespec="minutes"), "window": [lo, hi], "sources": report,
-         "dropped": dropped, "counts": counts, "events": len(out)}, indent=1), encoding="utf-8")
+         "dropped": dropped, "counts": counts, "events": len(out),
+         "categories": category_counts, "marketsBySource": market_top}, indent=1), encoding="utf-8")
+    print(f"Categories: {category_counts}")
+    print(f"Still in the catch-all ({MARKET_CAT}): {sum(market_sources.values())}; top sources: {market_top}")
     print(f"Wrote {len(out)} events ({len(dropped)} invalid dropped). Status counts: {counts}")
     return 0 if out else 2
 

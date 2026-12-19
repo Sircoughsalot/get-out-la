@@ -19,24 +19,53 @@ MONTHS = {m: i for i, m in enumerate(
 ART_LEGACY = "Art, galleries, workshops & makerspaces"
 ART_EXHIBIT = "Art exhibitions, galleries & shows"
 WORKSHOP = "Workshops & pop-ups"
-_WORKSHOP_RX = re.compile(r"\b(workshops?|pop[- ]?ups?|classes|class|open studio|craft night|maker night)\b", re.I)
-_POPUP_RX = re.compile(r"\b(workshops?|pop[- ]?ups?)\b", re.I)
 MARKET_CAT = "Markets, festivals, food & social events"
 THEATER_CAT = "Theater, musicals & independent performance"
 COMEDY_CAT = "Comedy, improv & magic"
-# Instruction, not performance: workshops, classes, intensives, camps, "open mic night class" etc.
-_CLASS_RX = re.compile(r"\b(workshops?|classes|class|intensives?|masterclass|bootcamp|camp|auditions?|training|lessons?)\b", re.I)
+EL_CAT = "Electronic music, DJs & underground"
+MUSIC_CAT = "Concerts & live music"
+CINEMA_CAT = "Independent cinema & screenings"
+SPORT_CAT = "Sports, outdoors & recreation"
+# Mirrors assets/category-rules.js; ingest/tests/classify_cases.json is run by both so they cannot drift.
+_I = re.I
+_POPUP_RX = re.compile(r"\b(workshops?|pop[- ]?ups?)\b", _I)
+_CLASSY_RX = re.compile(r"\b(workshops?|pop[- ]?ups?|classes|class|open studio|craft night|maker night)\b", _I)
+_CLASS_RX = re.compile(r"\b(workshops?|classes|class|intensives?|masterclass|bootcamp|camp|auditions?|training|lessons?)\b", _I)
+# A title that says it is a market, fair, tasting etc. stays in the catch-all, whatever else it mentions.
+_KEEP_RX = re.compile(r"\b(markets?|festivals?|fair|faire|bazaar|swap meet|flea|food trucks?|brunch|tastings?|expo|convention|parade|block party|street party|farmers?)\b", _I)
+_RULES = [
+    (WORKSHOP, re.compile(r"\b(workshops?|classes|class|intensives?|masterclass|make your own|paint (?:and|&) sip|lessons?)\b", _I)),
+    (COMEDY_CAT, re.compile(r"\b(comedy|stand-?up|improv|sketch (?:show|night)|magic show|magician|open mic comedy)\b", _I)),
+    (CINEMA_CAT, re.compile(r"\b(screenings?|films?|movies?|cinema|documentary|double feature)\b", _I)),
+    (THEATER_CAT, re.compile(r"\b(musical|theat(?:er|re)|opera|ballet|nutcracker|cabaret|burlesque|one-(?:man|woman) show|drag (?:show|queens?))\b", _I)),
+    (EL_CAT, re.compile(r"\b(dj|techno|rave|edm|dance party|house music)\b", _I)),
+    (MUSIC_CAT, re.compile(r"\b(concert|live music|orchestra|symphony|philharmonic|choir|chorus|jazz|quartet|quintet|acoustic|tribute (?:band|to)|band|recital|gospel)\b", _I)),
+    (SPORT_CAT, re.compile(r"\b(yoga|pilates|run club|5k|10k|marathon|hik(?:e|es|ing)|cycling|bike ride|fitness|workout|pickleball|soccer|basketball|football|baseball|hockey|tennis|golf|kayak|paddle ?boarding|surf(?:ing)?|skate|walking tour|nature walk|lakers|clippers|dodgers|lafc|la galaxy|sparks|rams|chargers)\b", _I)),
+    (ART_EXHIBIT, re.compile(r"\b(exhibitions?|exhibit|gallery|art walk|opening reception|art show|mural|artist talk)\b", _I)),
+]
+
+
+def refine_market(title):
+    title = title or ""
+    if _KEEP_RX.search(title):
+        return MARKET_CAT
+    for cat, rx in _RULES:
+        if rx.search(title):
+            return cat
+    return MARKET_CAT
 
 
 def reclassify(category, title="", description=""):
-    """Old art/workshop category -> the two new ones. Workshops and pop-ups are recognised from the title
-    (or a pop-up/workshop word in the description of an art listing); markets are only moved on a clear title match."""
-    text = f"{title}"
+    """Sort what landed in a catch-all into the existing categories (no new ones).
+    - old combined art/workshop category -> exhibitions, or workshops when the title says workshop/class/pop-up
+    - Markets (the default fallback) -> the best-matching category from the title; markets, fairs, tastings stay
+    - classes/camps listed under theater or comedy -> workshops; live shows stay where they are"""
+    title, description = title or "", description or ""
     if category == ART_LEGACY:
-        return WORKSHOP if _WORKSHOP_RX.search(text) or _POPUP_RX.search(description or "") else ART_EXHIBIT
-    if category == MARKET_CAT and _POPUP_RX.search(text):
-        return WORKSHOP
-    if category in (THEATER_CAT, COMEDY_CAT) and _CLASS_RX.search(text):   # live shows stay where they are
+        return WORKSHOP if _CLASSY_RX.search(title) or _POPUP_RX.search(description) else ART_EXHIBIT
+    if category == MARKET_CAT:
+        return WORKSHOP if _POPUP_RX.search(title) else refine_market(title)
+    if category in (THEATER_CAT, COMEDY_CAT) and _CLASS_RX.search(title):
         return WORKSHOP
     return category
 
