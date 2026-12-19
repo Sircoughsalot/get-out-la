@@ -83,13 +83,14 @@ class IcsAdapterTests(unittest.TestCase):
         return feeds.run_ics(self.SRC, c, ctx(FakeHttp({'https://venue.com/cal.ics': body})))
     def test_events_built_and_checked(self):
         r = self.run_ics(cal('UID:1\r\nSUMMARY:Stand-up Night\r\nDTSTART:20261219T040000Z\r\nURL:https://venue.com/e/1\r\nLOCATION:123 Main St, Los Angeles'))
+        self.assertTrue(r.events, r.detail)
         e = r.events[0]
         self.assertEqual((e['title'], e['date'], e['time'], e['venue'], e['category'], e['url']),
                          ('Stand-up Night', '2026-12-18', '8:00 PM', 'The Venue', 'Comedy, improv & magic', 'https://venue.com/e/1'))
         self.assertEqual(e['address'], '123 Main St, Los Angeles'); self.assertEqual(r.status, 'checked')
     def test_venue_from_location_and_page_fallback_link(self):
         r = self.run_ics(cal('UID:1\r\nSUMMARY:Show\r\nDTSTART:20261220T200000\r\nLOCATION:The Echo, 1822 Sunset Blvd'), venue_from='event')
-        self.assertEqual(r.events[0]['venue'], 'The Echo'); self.assertEqual(r.events[0]['url'], 'https://venue.com/cal.ics')
+        self.assertTrue(r.events, r.detail); self.assertEqual(r.events[0]['venue'], 'The Echo'); self.assertEqual(r.events[0]['url'], 'https://venue.com/cal.ics')
     def test_unsupported_series_downgrades_to_partial(self):
         r = self.run_ics(cal('UID:x\r\nSUMMARY:Odd\r\nDTSTART:20261220T200000\r\nRRULE:FREQ=YEARLY'))
         self.assertEqual(r.status, 'partial'); self.assertIn('NOT expanded', r.detail)
@@ -100,7 +101,7 @@ class IcsAdapterTests(unittest.TestCase):
         with self.assertRaises(ValueError): self.run_ics(cal('UID:1\r\nSUMMARY:S\r\nDTSTART:20261220T200000'), category='Nonsense')
     def test_default_category_is_markets(self):
         r = feeds.run_ics(self.SRC, {'url': 'https://venue.com/cal.ics'}, ctx(FakeHttp({'https://venue.com/cal.ics': cal('UID:1\r\nSUMMARY:S\r\nDTSTART:20261220T200000')})))
-        self.assertTrue(r.events[0]['category'].startswith('Markets'))
+        self.assertTrue(r.events, r.detail); self.assertTrue(r.events[0]['category'].startswith('Markets'))
 
 def tribe_page(events, total, nxt=None):
     return json.dumps({'events': events, 'total': total, 'next_rest_url': nxt})
@@ -116,7 +117,7 @@ class TribeTests(unittest.TestCase):
         nxt = self.BASE + '?page=2'
         http = FakeHttp({self.BASE + '?start_date': tribe_page([tribe_event(1)], 2, nxt), self.BASE + '?page=2': tribe_page([tribe_event(2, venue=[])], 2)})
         r = feeds.run_tribe(self.SRC, {'url': self.SRC['url'], 'category': 'Concerts & live music', 'venue': 'Fallback Venue'}, ctx(http))
-        self.assertEqual(len(r.events), 2); self.assertEqual(r.status, 'checked')
+        self.assertEqual(len(r.events), 2, r.detail); self.assertEqual(r.status, 'checked', r.detail)
         a, b = sorted(r.events, key=lambda e: e['date'])
         self.assertEqual((a['title'], a['venue'], a['price'], a['time'], a['description']), ('Show & Tell 1', 'Wp Hall', 15.0, '8:00 PM', 'Fun & games'))
         self.assertEqual(b['venue'], 'Fallback Venue')   # venue came back as [] -> config fallback
@@ -124,11 +125,11 @@ class TribeTests(unittest.TestCase):
     def test_second_page_failure_is_partial_not_fatal(self):
         http = FakeHttp({self.BASE + '?start_date': tribe_page([tribe_event(1)], 3, self.BASE + '?page=2'), self.BASE + '?page=2': RuntimeError('boom')})
         r = feeds.run_tribe(self.SRC, {'url': self.SRC['url']}, ctx(http))
-        self.assertEqual(len(r.events), 1); self.assertEqual(r.status, 'partial')
+        self.assertEqual(len(r.events), 1, r.detail); self.assertEqual(r.status, 'partial')
     def test_cancelled_skipped_and_next_url_on_other_host_ignored(self):
         http = FakeHttp({self.BASE + '?start_date': tribe_page([tribe_event(1, status='canceled'), tribe_event(2)], 2, 'https://evil.example/x')})
         r = feeds.run_tribe(self.SRC, {'url': self.SRC['url']}, ctx(http))
-        self.assertEqual([e['title'] for e in r.events], ['Show & Tell 2']); self.assertEqual(len(http.calls), 1)
+        self.assertEqual([e['title'] for e in r.events], ['Show & Tell 2'], r.detail); self.assertEqual(len(http.calls), 1)
     def test_first_page_failure_propagates_for_inaccessible_status(self):
         with self.assertRaises(RuntimeError): feeds.run_tribe(self.SRC, {'url': self.SRC['url']}, ctx(FakeHttp({self.BASE: RuntimeError('403')})))
 
@@ -141,10 +142,13 @@ class SquarespaceTests(unittest.TestCase):
                                          {'title': 'No date'}]})
         r = feeds.run_squarespace({'id': 'sq', 'name': 'SQ'}, {'url': 'https://sq.example/events', 'category': 'Art, galleries, workshops & makerspaces'},
                                   ctx(FakeHttp({'https://sq.example/events?format=json': body})))
+        self.assertTrue(r.events, r.detail)
         e = r.events[0]
         self.assertEqual((e['title'], e['date'], e['time'], e['venue'], e['url']), ('Poetry & Jazz', '2026-12-18', '8:00 PM', 'Cafe X', 'https://sq.example/events/poetry'))
 
 class ConfigTests(unittest.TestCase):
+    def test_categories_are_found_on_the_ctx_in_use(self):
+        self.assertEqual(feeds._categories(ctx()), CATS)
     def test_shipped_feeds_json_is_valid(self):
         feeds.load_config()
     def test_bad_config_rejected(self):

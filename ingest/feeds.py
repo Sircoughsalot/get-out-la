@@ -266,13 +266,37 @@ def ics_occurrences(text, lo, hi):
 
 
 # ---------------------------------------------------------------- shared event builder
+def _categories(ctx):
+    """The site's category list. The attribute name on Ctx is not assumed: look for a few likely names, then for any
+    public attribute that is a non-empty list/tuple of strings (Ctx's only such attribute is the category list)."""
+    def usable(v):
+        return isinstance(v, (list, tuple)) and v and all(isinstance(x, str) for x in v)
+    for name in ('cats', 'categories', 'category_names', 'cat'):
+        v = getattr(ctx, name, None)
+        if usable(v):
+            return list(v)
+    for name in dir(ctx):
+        if name.startswith('_'):
+            continue
+        try:
+            v = getattr(ctx, name)
+        except Exception:
+            continue
+        if usable(v):
+            return list(v)
+    return []
+
+
 def _category(cfg, ctx):
-    want = cfg.get('category')
+    cats, want = _categories(ctx), cfg.get('category')
     if want:
-        if want not in ctx.cats:
+        if cats and want not in cats:
             raise ValueError(f'category {want!r} is not one of the site categories')
-        return want
-    return next((c for c in ctx.cats if c.startswith(DEFAULT_CATEGORY_PREFIX)), ctx.cats[-1])
+        return want   # if the list could not be found, validate_event() in run.py still checks it later
+    pick = next((c for c in cats if c.startswith(DEFAULT_CATEGORY_PREFIX)), cats[-1] if cats else None)
+    if not pick:
+        raise ValueError("set a 'category' for this source in feeds.json")
+    return pick
 
 
 def _http_url(u, base):
@@ -285,7 +309,7 @@ class Builder:
         self.src, self.cfg, self.ctx = src, cfg, ctx
         self.category = _category(cfg, ctx)
         self.page = cfg.get('page_url') or cfg.get('url') or src.get('url') or ''
-        self.events, self.skipped = {}, 0
+        self.events, self.skipped, self.last_error = {}, 0, ''
 
     def add(self, title, d, at, venue, address='', price_text='', url='', description='', area=None):
         when = parse_time(clock(*at)) if at else None
@@ -295,8 +319,9 @@ class Builder:
             e = make_event(self.src, title, d, when, venue or self.src.get('name', ''), area if area is not None else self.cfg.get('area', ''),
                            category=self.category, price=price, price_label=label, url=link or self.page,
                            link_type='event' if link else 'calendar', description=description)
-        except Exception:
+        except Exception as err:
             self.skipped += 1  # e.g. an all-day event the pipeline cannot represent; counted and reported
+            self.last_error = f'{type(err).__name__}: {str(err)[:80]}'
             return
         if address:
             e['address'] = address
@@ -306,7 +331,7 @@ class Builder:
 def _result(b, label, found, extra, complete):
     detail = f"{label}: {found} in-window listings parsed; {len(b.events)} published"
     if b.skipped:
-        detail += f"; {b.skipped} could not be represented (e.g. no start time)"
+        detail += f"; {b.skipped} could not be built (last error: {b.last_error})"
     if extra:
         detail += '; ' + extra
     status = 'checked' if complete and found and not b.skipped else 'partial'
