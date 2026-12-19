@@ -3,7 +3,7 @@ import re
 from urllib.parse import urljoin, urlsplit, urldefrag
 from collections import Counter
 from lib import Result, parse_html, event_key
-from adapters import _walk, _ld_check, tally_text, loc_sample
+from adapters import _walk, _ld_check, _ld_run, tally_text, loc_sample
 
 CAL = re.compile(r'\b(events?|calendar|schedule|shows?|performances?|what.s on|upcoming|next|programs?|screenings?)\b', re.I)
 DETAIL = re.compile(r'/(events?|shows?|performances?|programs?|screenings?|concerts?)/[^/?]+', re.I)
@@ -34,6 +34,11 @@ def discover(src, cfg, ctx, budget=None):
         for doc in parsed.jsonld:
             for raw in _walk(doc):
                 event, why = _ld_check(raw, src, final, ctx, cfg)
+                if not event and why.startswith('run began before window'):
+                    run, why = _ld_run(raw, src, final, ctx, cfg)
+                    if run:
+                        for item in run: events.setdefault(event_key(item), item)
+                        continue
                 if event: events.setdefault(event_key(event), event)
                 else:
                     rejected[why] += 1

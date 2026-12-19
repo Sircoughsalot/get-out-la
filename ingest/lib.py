@@ -16,6 +16,31 @@ MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
+ART_LEGACY = "Art, galleries, workshops & makerspaces"
+ART_EXHIBIT = "Art exhibitions, galleries & shows"
+WORKSHOP = "Workshops & pop-ups"
+_WORKSHOP_RX = re.compile(r"\b(workshops?|pop[- ]?ups?|classes|class|open studio|craft night|maker night)\b", re.I)
+_POPUP_RX = re.compile(r"\b(workshops?|pop[- ]?ups?)\b", re.I)
+MARKET_CAT = "Markets, festivals, food & social events"
+THEATER_CAT = "Theater, musicals & independent performance"
+COMEDY_CAT = "Comedy, improv & magic"
+# Instruction, not performance: workshops, classes, intensives, camps, "open mic night class" etc.
+_CLASS_RX = re.compile(r"\b(workshops?|classes|class|intensives?|masterclass|bootcamp|camp|auditions?|training|lessons?)\b", re.I)
+
+
+def reclassify(category, title="", description=""):
+    """Old art/workshop category -> the two new ones. Workshops and pop-ups are recognised from the title
+    (or a pop-up/workshop word in the description of an art listing); markets are only moved on a clear title match."""
+    text = f"{title}"
+    if category == ART_LEGACY:
+        return WORKSHOP if _WORKSHOP_RX.search(text) or _POPUP_RX.search(description or "") else ART_EXHIBIT
+    if category == MARKET_CAT and _POPUP_RX.search(text):
+        return WORKSHOP
+    if category in (THEATER_CAT, COMEDY_CAT) and _CLASS_RX.search(text):   # live shows stay where they are
+        return WORKSHOP
+    return category
+
+
 class Blocked(Exception):
     """robots.txt (or an HTTP denial) says not to fetch. Never worked around."""
 
@@ -196,6 +221,7 @@ def event_key(e):
 
 def make_event(src, title, d, time_, venue, area, address="", category="", price=None,
                price_label=None, url="", link_type="event", description="", note="", status=""):
+    category = reclassify(category, title, description)
     p, label = price_fields(price)
     stable = hashlib.sha1(f"{title}|{d}|{time_}|{venue}".encode()).hexdigest()[:12]
     return {

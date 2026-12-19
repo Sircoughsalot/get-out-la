@@ -13,7 +13,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 from html import unescape
 from urllib.parse import urljoin, urlparse
-from lib import (TZ, Result, make_event, parse_html, parse_time, infer_date, month_num)
+from lib import (TZ, WORKSHOP, Result, make_event, parse_html, parse_time, infer_date, month_num)
 
 CAT = ["Electronic music, DJs & underground", "Concerts & live music",
        "Independent cinema & screenings", "Comedy, improv & magic",
@@ -83,7 +83,7 @@ def _ld_category(ev, src):
     if "sportsevent" in t: return SPORT
     if "exhibitionevent" in t or "visualartsevent" in t: return ART
     return {"Cinema": CINEMA, "Comedy": COMEDY, "Live music": MUSIC, "Electronic & underground": EL,
-            "Art & galleries": ART, "Theater & dance": THEATER}.get(g, MARKET)
+            "Art & galleries": ART, "Theater & dance": THEATER, "Classes & workshops": WORKSHOP}.get(g, MARKET)
 
 
 _ADDR_TAIL = re.compile(r"(?:^|,)\s*([A-Za-z .'-]+?)\s*,\s*(CA|California)\b\.?(?:\s*\d{5}(?:-\d{4})?)?\s*(?:,\s*(?:USA|US|United States))?\s*$", re.I)
@@ -177,6 +177,35 @@ def _ld_event(ev, src, base, ctx):
     return _ld_check(ev, src, base, ctx)[0]
 
 
+MAX_RUN_DAYS = 62
+
+
+def _ld_run(ev, src, base, ctx, defaults=None):
+    """An art exhibition that began before the window and has a real end date: one listing per day it is on view
+    inside the window. Needs a real startDate and endDate; nothing is guessed. Other long runs stay skipped.
+    -> (list of events, reason). reason is '' when events were produced."""
+    if _ld_category(ev, src) != ART:
+        return [], "run began before window (no per-show dates)"
+    try:
+        end = datetime.fromisoformat(str(ev.get("endDate")).replace("Z", "+00:00")).date()
+    except ValueError:
+        return [], "run began before window (no per-show dates)"
+    first, last = max(ctx.start, ctx.today), min(end, ctx.end)
+    if last < first or (last - first).days >= MAX_RUN_DAYS:
+        return [], "run began before window (no per-show dates)"
+    out, day = [], first
+    while day <= last:
+        one = dict(ev, startDate=day.isoformat())     # date only: no clock time, and inside the window by construction
+        e, why = _ld_check(one, src, base, ctx, defaults)
+        if e is None:
+            return [], why
+        e["time"] = "On view through " + end.strftime("%b %-d")
+        e["note"] = "Exhibition on view through " + end.isoformat() + ". Check the venue for opening hours and closed days."
+        out.append(e)
+        day += timedelta(days=1)
+    return out, ""
+
+
 def loc_sample(ev):
     """Short look at a record's raw location, shown once per source when records are skipped for lacking a city."""
     loc = ev.get("location")
@@ -200,6 +229,10 @@ def jsonld(src, cfg, ctx):
         for ev in _walk(doc):
             seen += 1
             e, why = _ld_check(ev, src, final, ctx, cfg)
+            if not e and why.startswith("run began before window"):
+                run, why = _ld_run(ev, src, final, ctx, cfg)
+                if run:
+                    events.extend(run); continue
             if e: events.append(e)
             else:
                 rejected[why] += 1
