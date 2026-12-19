@@ -19,4 +19,10 @@ class NightlifeDiagnosticsTests(unittest.TestCase):
               '<tr><td>Fri: Dec 18</td><td>No venue marker</td><td>x</td><td>$5</td><td>21+</td><td>2026/12/18</td></tr></table>')
         r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
         self.assertEqual(r.events,[])
-        self.assertIn('area not in LA list',r.detail); self.assertIn('Atlantis (1)',r.detail); self.assertIn('Example row not parsed',r.detail)
+        self.assertIn('area not in LA list',r.detail); self.assertIn('Atlantis (1)',r.detail); self.assertIn('Example rows not parsed',r.detail)
+
+    def test_extra_column_before_title_is_tolerated(self):
+        ctx=Ctx(None,date(2026,12,18),date(2027,1,16),date(2026,12,18),[EL])
+        html='<table><tr><td>Fri: Dec 18<br>(9pm-2am)</td><td>Tag</td><td><a href="https://example.org/s">Night</a> @ Venue (Los Angeles)</td><td>house</td><td>$10</td><td>21+</td><td>2026/12/18</td></tr></table>'
+        r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
+        self.assertEqual(len(r.events),1); self.assertEqual(r.events[0]['title'],'Night'); self.assertEqual(r.events[0]['price'],10)

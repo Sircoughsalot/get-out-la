@@ -12,7 +12,9 @@ SPECIFIC = {
     "fountaintheatre.com": dict(adapter="jsonld", url="https://www.fountaintheatre.com", venue="Fountain Theatre", area="Los Angeles"),
     "thewallis.org": dict(adapter="jsonld", url="https://thewallis.org", venue="The Wallis", area="Beverly Hills"),
     # restlessnites.com redirects to restless.net
-    "restlessnites.com": dict(adapter="jsonld", url="https://restless.net/"),
+    "restlessnites.com": dict(adapter="jsonld", url="https://restless.net/", budget=20),
+    # thegroundlings.com redirects to groundlings.com
+    "thegroundlings.com": dict(adapter="jsonld", url="https://groundlings.com/"),
     # ICS candidates go here once a real .ics URL is verified, e.g.:
     # "example.com": dict(adapter="ics", url="https://example.com/events.ics", venue="...", area="...",
     #                     category="Concerts & live music"),
