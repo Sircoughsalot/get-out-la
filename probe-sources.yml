@@ -1,0 +1,42 @@
+name: Probe zero-event sources
+# Manual only. Checks every source that returned zero events in the last published run and reports which structured
+# data (calendar feed, WordPress events API, ...) each one offers. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Maximum number of sources to probe"
+        default: "40"
+      extra_urls:
+        description: "Optional: extra page URLs to probe, separated by spaces"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download the latest published ingest report
+        run: curl --fail --silent --show-error --max-time 30 --retry 4 --retry-all-errors -o ingest-report.json "https://sircoughsalot.github.io/get-out-la/ingest-report.json"
+      - name: Probe sources
+        env:
+          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}
+          LIMIT: ${{ inputs.limit }}
+          EXTRA_URLS: ${{ inputs.extra_urls }}
+        run: python ingest/probe.py --allow-scan --report ingest-report.json --limit "$LIMIT" --out probe-report.md $EXTRA_URLS
+      - name: Show the result on the run page
+        if: always()
+        run: |
+          if [ -f probe-report.md ]; then cat probe-report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-report
+          path: probe-report.md
+          if-no-files-found: ignore
+          retention-days: 30
