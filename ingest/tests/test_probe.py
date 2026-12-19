@@ -14,6 +14,45 @@ class Http:
 ICS = 'BEGIN:VCALENDAR\nBEGIN:VEVENT\nSUMMARY:A\nDTSTART:20261220T200000\nEND:VEVENT\nBEGIN:VEVENT\nSUMMARY:B\nDTSTART:20261221T200000\nEND:VEVENT\nEND:VCALENDAR'
 def page(body, scripts=0): return '<html><body>' + body + '<p>' + 'word ' * 400 + '</p>' + '<script>x</script>' * scripts + '</body></html>'
 
+class FollowTests(unittest.TestCase):
+    def test_follows_events_link_and_finds_feed(self):
+        http = Http({'https://v.example/': page('<a href="/about">About</a><a href="/events/">Events</a><a href="https://other.example/events">x</a>'),
+                     'https://v.example/events/': page('<a href="/x.ics">ics</a>'), 'https://v.example/x.ics': ICS})
+        r = probe.probe('https://v.example/', http)
+        self.assertEqual(r['recommend'][0]['adapter'], 'ics'); self.assertIn('found on https://v.example/events/', r['recommend'][0]['note'])
+    def test_off_site_and_non_event_links_ignored_and_cap_respected(self):
+        html = '<a href="https://other.example/events">e</a><a href="/about">About</a>' + ''.join(f'<a href="/events/{i}">Event {i}</a>' for i in range(5))
+        self.assertEqual(len(probe.event_links(html, 'https://v.example/', 2)), 2)
+        self.assertEqual(probe.event_links('<a href="https://other.example/events">e</a>', 'https://v.example/'), [])
+    def test_path_match_outranks_label_match(self):
+        links = probe.event_links('<a href="/home">Our Events</a><a href="/calendar">Go</a>', 'https://v.example/', 2)
+        self.assertEqual(links, ['https://v.example/calendar', 'https://v.example/home'])
+    def test_followed_pages_with_nothing_are_reported_and_errors_tolerated(self):
+        http = Http({'https://v.example/': page('<a href="/events">Events</a><a href="/shows">Shows</a>'), 'https://v.example/events': page('nothing here')})
+        r = probe.probe('https://v.example/', http)
+        self.assertTrue(any('also looked at' in s and '/shows (could not be fetched)' in s for s in r['signals'])); self.assertEqual(r['recommend'], [])
+    def test_follow_zero_disables(self):
+        http = Http({'https://v.example/': page('<a href="/events">Events</a>')})
+        r = probe.probe('https://v.example/', http, follow=0)
+        self.assertEqual(r['signals'], ['no structured event data found in the page HTML'])
+    def test_tribe_with_zero_upcoming_is_not_recommended(self):
+        api = 'https://wp.example/wp-json/tribe/events/v1/events?per_page=1'
+        r = probe.probe('https://wp.example/', Http({'https://wp.example/': page('<div class="tribe-events"></div>'), api: json.dumps({'events': [], 'total': 0})}))
+        self.assertIsNone(r['recommend'][0]['adapter']); self.assertTrue(any('0 upcoming' in s for s in r['signals']))
+    def test_empty_ics_is_not_recommended(self):
+        r = probe.probe('https://a.example/', Http({'https://a.example/': page('<a href="/e.ics">c</a>'), 'https://a.example/e.ics': 'BEGIN:VCALENDAR\nEND:VCALENDAR'}))
+        self.assertIsNone(r['recommend'][0]['adapter'])
+    def test_report_written_after_each_source(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d); seen = []
+            class Spy(Http):
+                def get(self, url):
+                    if (d / 'out.md').exists(): seen.append(url)
+                    return super().get(url)
+            http = Spy({'https://a.example/': page('x'), 'https://b.example/': page('y')})
+            probe.main(['--allow-scan', '--pause', '0', '--follow', '0', '--out', str(d / 'out.md'), 'https://a.example/', 'https://b.example/'], http=http)
+        self.assertEqual(seen, ['https://b.example/'])   # the file already existed when the second source was fetched
+
 class ProbeTests(unittest.TestCase):
     def test_jsonld_graph_and_type_list(self):
         ld = json.dumps({'@graph': [{'@type': ['Thing', 'MusicEvent'], 'name': 'x'}, {'@type': 'Organization'}, {'@type': 'ComedyEvent'}]})

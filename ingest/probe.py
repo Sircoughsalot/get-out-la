@@ -66,80 +66,135 @@ def visible_text_len(html):
 
 
 def check(url, http):
-    """Fetch a candidate and return a short confirmation string, or None."""
+    """Fetch a candidate and return its text, or None."""
     try:
         text, _ = http.get(url)
-    except Exception as e:
+    except Exception:
         return None
     return text
 
 
-def probe(url, http, pause=0.0):
-    out = {'url': url, 'error': None, 'signals': [], 'recommend': []}
-    try:
-        html, final = http.get(url)
-    except Exception as e:
-        out['error'] = f'{type(e).__name__}: {str(e)[:160]}'
-        return out
+EVENT_WORDS = re.compile(r'(?:^|[/\-_.?=\s])(events?|calendar|shows?|schedule|tickets|lineup|whats-on|happenings|performances?|programs?)(?:$|[/\-_.?=\s])', re.I)
+
+
+def event_links(html, base, limit=2):
+    """Same-site links that look like an events/calendar page (path matches rank above link text)."""
+    host = urlsplit(base).netloc.lower().removeprefix('www.')
+    scored = {}
+    for m in re.finditer(r'<a\b[^>]*?href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html, re.S | re.I):
+        href = m[1].replace('&amp;', '&').strip()
+        if href.startswith(('#', 'mailto:', 'tel:', 'javascript:')):
+            continue
+        full = urljoin(base, href)
+        p = urlsplit(full)
+        if p.scheme not in ('http', 'https') or p.netloc.lower().removeprefix('www.') != host:
+            continue
+        if re.search(r'\.(jpe?g|png|gif|webp|svg|pdf|css|js|ics)$', p.path, re.I) or full.rstrip('/') == base.rstrip('/'):
+            continue
+        label = ' '.join(re.sub(r'<[^>]+>', ' ', m[2]).split())[:60]
+        rank = 0 if EVENT_WORDS.search(p.path) else 1 if EVENT_WORDS.search(label) else None
+        if rank is not None and full not in scored:
+            scored[full] = rank
+    return [u for u, _ in sorted(scored.items(), key=lambda kv: kv[1])][:limit]
+
+
+def analyze(html, final, http, pause=0.0):
+    """Look for structured event data in one page. -> (signals, recommendations)."""
+    signals, recommend = [], []
     low = html.lower()
-    host = f"{urlsplit(final).scheme}://{urlsplit(final).netloc}"
 
     n = jsonld_events(html)
     if n:
-        out['signals'].append(f'{n} schema.org Event record(s) in the page (JSON-LD)')
-        out['recommend'].append({'adapter': 'jsonld', 'note': 'Already supported by the existing jsonld adapter. If this source still returns zero, the problem is in its sources.py/discovery configuration, not the page.'})
+        signals.append(f'{n} schema.org Event record(s) in the page (JSON-LD)')
+        recommend.append({'adapter': 'jsonld', 'note': 'Already supported by the existing jsonld adapter. If this source still returns zero, the problem is in its sources.py/discovery configuration, not the page.'})
 
     for ics in find_ics_links(html, final):
         time.sleep(pause)
         body = check(ics, http)
         if body and 'BEGIN:VCALENDAR' in body[:3000].upper():
             n = body.upper().count('BEGIN:VEVENT')
-            out['signals'].append(f'iCalendar feed works: {ics} ({n} events)')
-            out['recommend'].append({'adapter': 'ics', 'url': ics, 'note': f'{n} events in the feed.'})
+            if n:
+                signals.append(f'iCalendar feed works: {ics} ({n} events)')
+                recommend.append({'adapter': 'ics', 'url': ics, 'note': f'{n} events in the feed.'})
+                break
+            signals.append(f'iCalendar feed works but is empty right now: {ics}')
+            recommend.append({'adapter': None, 'note': 'A calendar feed exists but has no events at the moment; check again later.'})
             break
-        out['signals'].append(f'calendar link found but did not return an iCalendar file: {ics}')
+        signals.append(f'calendar link found but did not return an iCalendar file: {ics}')
 
     if 'tribe-events' in low or '/wp-json/tribe/' in low or 'the-events-calendar' in low:
-        api = urljoin(final, '/wp-json/tribe/events/v1/events?per_page=1')
         time.sleep(pause)
-        body = check(api, http)
+        body = check(urljoin(final, '/wp-json/tribe/events/v1/events?per_page=1'), http)
         try:
             j = json.loads(body) if body else {}
         except ValueError:
             j = {}
         if 'events' in j:
-            out['signals'].append(f"The Events Calendar (WordPress) REST API works ({j.get('total', '?')} upcoming)")
-            out['recommend'].append({'adapter': 'tribe', 'url': final, 'note': f"{j.get('total', '?')} upcoming events reported by the API."})
+            total = j.get('total', len(j.get('events') or []))
+            if total in (0, '0'):
+                signals.append('The Events Calendar (WordPress) REST API works but reports 0 upcoming events')
+                recommend.append({'adapter': None, 'note': 'The events API is installed but lists nothing upcoming right now. Not worth adding yet; check again later.'})
+            else:
+                signals.append(f'The Events Calendar (WordPress) REST API works ({total} upcoming)')
+                recommend.append({'adapter': 'tribe', 'url': final, 'note': f'{total} upcoming events reported by the API.'})
         else:
-            out['signals'].append('The Events Calendar plugin detected but its REST API did not answer')
+            signals.append('The Events Calendar plugin detected but its REST API did not answer')
 
     if 'squarespace' in low:
-        api = final + ('&' if '?' in final else '?') + 'format=json'
         time.sleep(pause)
-        body = check(api, http)
+        body = check(final + ('&' if '?' in final else '?') + 'format=json', http)
         try:
             j = json.loads(body) if body else {}
         except ValueError:
             j = {}
         rows = j.get('upcoming') or j.get('items') or []
         if rows and isinstance(rows[0], dict) and 'startDate' in rows[0]:
-            out['signals'].append(f'Squarespace events JSON works ({len(rows)} items)')
-            out['recommend'].append({'adapter': 'squarespace', 'url': final, 'note': f'{len(rows)} upcoming items.'})
+            signals.append(f'Squarespace events JSON works ({len(rows)} items)')
+            recommend.append({'adapter': 'squarespace', 'url': final, 'note': f'{len(rows)} upcoming items.'})
         else:
-            out['signals'].append('Squarespace site, but this page has no events JSON (it may not be the events collection page)')
+            signals.append('Squarespace site, but this page has no events JSON (it may not be the events page)')
 
-    for name, marks in (('Wix', ('wixstatic.com', 'static.parastorage.com')), ('Eventbrite embed', ('eventbrite.com/static/widgets', 'eventbrite.com/e/')),
-                        ('Google Calendar embed (not public?)', ())):
+    for name, marks in (('Wix', ('wixstatic.com', 'static.parastorage.com')), ('Eventbrite embed', ('eventbrite.com/static/widgets', 'eventbrite.com/e/'))):
         if any(m in low for m in marks):
-            out['signals'].append(f'{name} detected')
+            signals.append(f'{name} detected')
     sellers = sorted({t for t in TICKETING if t in low})
     if sellers:
-        out['signals'].append('links to ticketing/listing sites: ' + ', '.join(sellers) + ' (each has its own terms; check before using)')
+        signals.append('links to ticketing/listing sites: ' + ', '.join(sellers) + ' (each has its own terms; check before using)')
 
     text_len, scripts = visible_text_len(html), low.count('<script')
-    if text_len < 1500 and scripts > 6 and not out['recommend']:
-        out['signals'].append(f'page looks JavaScript-rendered (only {text_len} characters of visible text, {scripts} scripts)')
-        out['recommend'].append({'adapter': None, 'note': 'No structured data in the HTML. Look in the browser Network tab for a JSON/ICS request behind the calendar, or leave this source manual.'})
+    if text_len < 1500 and scripts > 6 and not recommend:
+        signals.append(f'page looks JavaScript-rendered (only {text_len} characters of visible text, {scripts} scripts)')
+        recommend.append({'adapter': None, 'note': 'No structured data in the HTML. Look in the browser Network tab for a JSON/ICS request behind the calendar, or leave this source manual.'})
+    return signals, recommend
+
+
+def probe(url, http, pause=0.0, follow=2):
+    out = {'url': url, 'error': None, 'signals': [], 'recommend': []}
+    try:
+        html, final = http.get(url)
+    except Exception as e:
+        out['error'] = f'{type(e).__name__}: {str(e)[:160]}'
+        return out
+    out['signals'], out['recommend'] = analyze(html, final, http, pause)
+    if follow and not any(x.get('adapter') for x in out['recommend']):
+        looked = []
+        for link in event_links(html, final, follow):
+            time.sleep(pause)
+            try:
+                page, page_final = http.get(link)
+            except Exception:
+                looked.append(link + ' (could not be fetched)')
+                continue
+            sig, rec = analyze(page, page_final, http, pause)
+            real = [dict(x, note=f'found on {link}. ' + x.get('note', '')) for x in rec if x.get('adapter')]
+            if real:
+                out['signals'] += [f'on {link}: {x}' for x in sig]
+                out['recommend'] = real + out['recommend']
+                looked = []
+                break
+            looked.append(link)
+        if looked:
+            out['signals'].append('also looked at: ' + ', '.join(looked) + ' (nothing usable there either)')
     if not out['signals']:
         out['signals'].append('no structured event data found in the page HTML')
     return out
@@ -186,7 +241,8 @@ def main(argv=None, http=None):
     ap.add_argument('--directory', type=Path, default=Path(__file__).resolve().parents[1] / 'assets' / 'directory.json')
     ap.add_argument('--limit', type=int, default=40)
     ap.add_argument('--out', type=Path)
-    ap.add_argument('--pause', type=float, default=1.5, help='seconds between requests')
+    ap.add_argument('--pause', type=float, default=1.0, help='seconds between requests')
+    ap.add_argument('--follow', type=int, default=2, help='events/calendar links to follow from a page that has nothing (0 = off)')
     ap.add_argument('--allow-scan', action='store_true', help='confirm you reviewed each source\'s terms and robots permissions')
     a = ap.parse_args(argv)
     if not a.allow_scan:
@@ -201,16 +257,15 @@ def main(argv=None, http=None):
         http = Http()
     results = []
     for t in targets[:a.limit]:
-        r = probe(t['url'], http, a.pause)
+        r = probe(t['url'], http, a.pause, a.follow)
         r.update(id=t['id'], name=t['name'])
         results.append(r)
         print(f"{(t['id'] or t['url'])[:50]:<52}{'ERROR' if r['error'] else ', '.join(x['adapter'] or 'none' for x in r['recommend']) or '-'}", flush=True)
+        if a.out:
+            a.out.write_text(render(results), encoding='utf-8')   # rewritten after every source so a time-out keeps partial results
         time.sleep(a.pause)
-    text = render(results)
-    if a.out:
-        a.out.write_text(text, encoding='utf-8')
-    else:
-        print(text)
+    if not a.out:
+        print(render(results))
     return 0
 
 
