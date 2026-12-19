@@ -86,3 +86,23 @@ class ReportTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SampleTests(unittest.TestCase):
+    def test_no_city_shows_example_location(self):
+        html = page(ld(location={"name": "Somewhere", "address": {"streetAddress": "1 A St"}}))
+        r = jsonld(SRC("x"), {"url": "https://x"}, CTX(Fake({"https://x": html})))
+        self.assertIn("1 no city in location", r.detail)
+        self.assertIn("Example location with no city", r.detail)
+        self.assertIn("Somewhere", r.detail)
+
+    def test_discovery_names_the_host_of_an_off_site_redirect(self):
+        class Redir:
+            def get(self, url, accept=""):
+                return "<html></html>", "https://elsewhere.example/"
+        class First(Fake):
+            def get(self, url, accept=""):
+                if url == "https://x": return '<a href="/events">Events</a>', url
+                return "<html></html>", "https://elsewhere.example/events"
+        r = discover(SRC("x"), {}, CTX(First({})))
+        self.assertIn("off-site redirect to elsewhere.example", r.detail)

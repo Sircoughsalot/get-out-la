@@ -7,6 +7,12 @@ SPECIFIC = {
                           address="4473 Sunset Drive, Los Angeles, CA 90027"),
     "largo-la.com": dict(adapter="largo", url="https://largo-la.com/", venue="Largo at the Coronet",
                           area="Los Angeles", address="366 N La Cienega Blvd, Los Angeles, CA"),
+    # Single-venue sites whose structured data omits the city: the configured area fills ONLY a missing city.
+    "vidiotsfoundation.org": dict(adapter="jsonld", url="https://vidiotsfoundation.org", venue="Vidiots", area="Los Angeles"),
+    "fountaintheatre.com": dict(adapter="jsonld", url="https://www.fountaintheatre.com", venue="Fountain Theatre", area="Los Angeles"),
+    "thewallis.org": dict(adapter="jsonld", url="https://thewallis.org", venue="The Wallis", area="Beverly Hills"),
+    # restlessnites.com redirects to restless.net
+    "restlessnites.com": dict(adapter="jsonld", url="https://restless.net/"),
     # ICS candidates go here once a real .ics URL is verified, e.g.:
     # "example.com": dict(adapter="ics", url="https://example.com/events.ics", venue="...", area="...",
     #                     category="Concerts & live music"),

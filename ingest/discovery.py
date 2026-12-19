@@ -3,7 +3,7 @@ import re
 from urllib.parse import urljoin, urlsplit, urldefrag
 from collections import Counter
 from lib import Result, parse_html, event_key
-from adapters import _walk, _ld_check, tally_text
+from adapters import _walk, _ld_check, tally_text, loc_sample
 
 CAL = re.compile(r'\b(events?|calendar|schedule|shows?|performances?|what.s on|upcoming|next|programs?|screenings?)\b', re.I)
 DETAIL = re.compile(r'/(events?|shows?|performances?|programs?|screenings?|concerts?)/[^/?]+', re.I)
@@ -14,7 +14,7 @@ def discover(src, cfg, ctx, budget=None):
     start = cfg.get('url', src['url'])
     host = lambda u: (urlsplit(u).hostname or '').removeprefix('www.')
     queue = [(0, start, 0)]
-    seen, events, errors, rejected = set(), {}, [], Counter()
+    seen, events, errors, rejected, sample = set(), {}, [], Counter(), ''
     pages = 0
     while queue and len(seen) < budget:
         queue.sort(key=lambda x: x[0])
@@ -29,13 +29,15 @@ def discover(src, cfg, ctx, budget=None):
             continue
         pages += 1
         if host(final) != host(start):
-            errors.append('off-site redirect'); continue
+            errors.append(f'off-site redirect to {host(final)}'); continue
         parsed = parse_html(html)
         for doc in parsed.jsonld:
             for raw in _walk(doc):
                 event, why = _ld_check(raw, src, final, ctx, cfg)
                 if event: events.setdefault(event_key(event), event)
-                else: rejected[why] += 1
+                else:
+                    rejected[why] += 1
+                    if why == 'no city in location' and not sample: sample = loc_sample(raw)
         if depth >= 2: continue
         for token in parsed.tokens:
             if token[0] != 'a': continue
@@ -49,4 +51,4 @@ def discover(src, cfg, ctx, budget=None):
             elif re.search(r'(?:^|[?&])page=\d+', p.query) or re.search(r'^next\b', label, re.I): priority = 3
             else: continue
             if not any(x[1] == target for x in queue): queue.append((priority, target, depth+1))
-    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}); bounded discovery, coverage unverified.' + (f' Records not used: {tally_text(rejected)}.' if rejected else ''))
+    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}); bounded discovery, coverage unverified.' + (f' Records not used: {tally_text(rejected)}.' if rejected else '') + (f' Example location with no city: {sample}' if sample else ''))

@@ -11,3 +11,12 @@ class NightlifeTests(unittest.TestCase):
         html='<table>'+row('DTLA/Los Angeles','$20')+row('San Diego','free')+row('Irvine','free w/rsvp / $15', 'Jan 2','2027/01/02')+row('Los Angeles','free','Feb 2','2027/02/02')+row('Los Angeles','free',title='Cancelled show')+'</table>'
         r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
         self.assertEqual(len(r.events),2); self.assertEqual(r.events[0]['time'],'9:00 PM'); self.assertEqual(r.events[1]['price'],15); self.assertEqual(r.events[1]['date'],'2027-01-02'); self.assertTrue(all(validate_event(e,[EL]) is None for e in r.events))
+
+class NightlifeDiagnosticsTests(unittest.TestCase):
+    def test_reports_why_rows_were_skipped(self):
+        ctx=Ctx(None,date(2026,12,18),date(2027,1,16),date(2026,12,18),[EL])
+        html=('<table><tr><td>Fri: Dec 18<br>(9pm-2am)</td><td>Show @ Venue (Atlantis)</td><td>x</td><td>$5</td><td>21+</td><td>2026/12/18</td></tr>'
+              '<tr><td>Fri: Dec 18</td><td>No venue marker</td><td>x</td><td>$5</td><td>21+</td><td>2026/12/18</td></tr></table>')
+        r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
+        self.assertEqual(r.events,[])
+        self.assertIn('area not in LA list',r.detail); self.assertIn('Atlantis (1)',r.detail); self.assertIn('Example row not parsed',r.detail)

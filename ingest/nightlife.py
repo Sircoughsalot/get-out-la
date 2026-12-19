@@ -2,6 +2,7 @@
 import re
 from datetime import date
 from html.parser import HTMLParser
+from collections import Counter
 from urllib.parse import urljoin, urlsplit
 from adapters import AREAS, EL
 from lib import Result, make_event, parse_time, infer_date, month_num, event_key
@@ -23,30 +24,34 @@ class Rows(HTMLParser):
             self.rows.append(self.row); self.row=None; self.cell=None
 
 def parse_19hz(html, src, ctx, base):
-    parser=Rows(); parser.feed(html); events={}; candidates=0
+    parser=Rows(); parser.feed(html); events={}; candidates=0; skipped=Counter(); areas=Counter(); sample=''
     for row in parser.rows:
-        if len(row)<5: continue
+        if len(row)<5: skipped['row has fewer than 5 columns']+=1; continue
         text=[c[0] for c in row]
         m=re.search(r'\b([A-Za-z]{3,9})\s+(\d{1,2})\b',text[0])
         if not m or not month_num(m[1]): continue
         candidates+=1
         explicit=re.search(r'\b(20\d\d)/(\d{1,2})/(\d{1,2})\b', ' '.join(text[5:]))
         try: d=date(*map(int,explicit.groups())) if explicit else infer_date(month_num(m[1]),int(m[2]),ctx.today)
-        except ValueError: continue
-        if not d or not ctx.start<=d<=ctx.end or (d.month,d.day)!=(month_num(m[1]),int(m[2])): continue
-        if re.search(r'\bcancell?ed\b|\bpostponed\b', ' '.join(text[:2]),re.I): continue
+        except ValueError: skipped['bad date']+=1; continue
+        if not d or not ctx.start<=d<=ctx.end or (d.month,d.day)!=(month_num(m[1]),int(m[2])): skipped['outside date window']+=1; continue
+        if re.search(r'\bcancell?ed\b|\bpostponed\b', ' '.join(text[:2]),re.I): skipped['cancelled']+=1; continue
         when=parse_time(text[0]); title,sep,venue=text[1].partition(' @ ')
         loc=re.search(r'\(([^()]*)\)\s*$',venue)
-        if not sep or not loc or not when or not title.strip(): continue
+        if not sep or not loc or not when or not title.strip():
+            skipped['no \' @ \', (City) or time']+=1
+            if not sample: sample=' | '.join(text[:2])[:160]
+            continue
         area=loc[1].strip(); venue=venue[:loc.start()].strip()
-        if not venue or not any(x.strip().lower() in AREAS for x in area.split('/')): continue
+        if not venue or not any(x.strip().lower() in AREAS for x in area.split('/')):
+            skipped['area not in LA list']+=1; areas[area]+=1; continue
         price=text[3]; amounts=re.findall(r'\$\s*(\d+(?:\.\d+)?)',price)
         # Conditional free admission is not an unconditional zero-price event.
         amount=0 if price.lower().strip()=='free' else min(map(float,amounts)) if amounts else None
         links=[urljoin(base,h) for h in row[1][1] if h and urlsplit(urljoin(base,h)).scheme in ('http','https')]
         e=make_event(src,title,d,when,venue,area,category=EL,price=amount,price_label=price or None,url=links[0] if links else base,link_type='event' if links else 'calendar',description=text[2]); e['age']=text[4]
         events.setdefault(event_key(e),e)
-    return Result(list(events.values()),'partial',f'19hz public table: {candidates} dated rows examined; {len(events)} LA-area in-window events; coverage unverified.')
+    return Result(list(events.values()),'partial',f'19hz public table: {candidates} dated rows examined; {len(events)} LA-area in-window events; coverage unverified.'+(' Skipped: '+', '.join(f'{n} {k}' for k,n in skipped.most_common(4))+'.' if skipped else '')+(' Most common unrecognised areas: '+', '.join(f'{a} ({n})' for a,n in areas.most_common(5))+'.' if areas else '')+(f' Example row not parsed: {sample}' if sample else ''))
 
 def run(src,cfg,ctx):
     html,final=ctx.http.get(cfg['url']); return parse_19hz(html,src,ctx,final)

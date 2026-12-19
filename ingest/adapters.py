@@ -7,6 +7,7 @@ Status rules (never inflated):
                the generic structured-data adapter; zero events is NOT proof of no events)
   inaccessible robots.txt/HTTP denial/network failure (recorded, never bypassed)
 """
+import json
 import re
 from collections import Counter
 from datetime import date, datetime, timedelta
@@ -176,6 +177,16 @@ def _ld_event(ev, src, base, ctx):
     return _ld_check(ev, src, base, ctx)[0]
 
 
+def loc_sample(ev):
+    """Short look at a record's raw location, shown once per source when records are skipped for lacking a city."""
+    loc = ev.get("location")
+    try:
+        text = json.dumps(loc, ensure_ascii=False, separators=(",", ":"))
+    except (TypeError, ValueError):
+        text = str(loc)
+    return text[:160]
+
+
 def tally_text(rejected):
     """'3 outside date window, 2 no city in location' (most common first); '' when nothing was rejected."""
     return ", ".join(f"{n} {k}" for k, n in rejected.most_common(4))
@@ -184,14 +195,17 @@ def tally_text(rejected):
 def jsonld(src, cfg, ctx):
     html, final = ctx.http.get(cfg.get("url", src["url"]))
     s = parse_html(html)
-    events, rejected, seen = [], Counter(), 0
+    events, rejected, seen, sample = [], Counter(), 0, ""
     for doc in s.jsonld:
         for ev in _walk(doc):
             seen += 1
             e, why = _ld_check(ev, src, final, ctx, cfg)
             if e: events.append(e)
-            else: rejected[why] += 1
+            else:
+                rejected[why] += 1
+                if why == "no city in location" and not sample: sample = loc_sample(ev)
     why_text = f" Not used: {tally_text(rejected)}." if rejected else ""
+    if sample: why_text += f" Example location with no city: {sample}"
     detail = (f"Fetched {final}; {seen} event records in public JSON-LD, {len(events)} usable in-window LA-area events."
               f"{why_text} Interactive calendars, linked pages and pagination were not followed." if s.jsonld else
               f"Fetched {final}; no public structured event data found. A site-specific adapter or "
