@@ -12,6 +12,7 @@ SPECIFIC = {
     #                     category="Concerts & live music"),
 }
 SKIP = {
+    "eventticketscenter.com": "National ticket reseller (resale prices, events nationwide); not a primary LA listing source.",
     "eventsynoptic.com": "Loaded live in the browser by assets/synoptic.js; excluded here to avoid duplicate rows.",
     "griffith-planetarium": "Permanent planetarium schedule lives in directory.json (astronomy); not a dated event feed.",
     "griffith-star-parties": "Handled client-side by assets/astronomy.js.",
@@ -22,4 +23,4 @@ SKIP = {
 }
 
 # Pilot: bounded discovery on priority public calendars; existing adapters unchanged.
-DISCOVERY = set("discoverlosangeles.com timeout.com welikela.com laist.com laweekly.com dynastytypewriter.com calendar.dynastytypewriter.com ucbcomedy.com broadwayinhollywood.com centertheatregroup.org pasadenaplayhouse.org zombiejoes.com thenocturnetheatre.com geffenplayhouse.org thecomedystore.com thegroundlings.com troubadour.com hollywoodbowl.com laphil.com theroxy.com lagreektheatre.com dice.fm 19hz.info edmtrain.com insomniac.com secretmovieclub.com americancinematheque.com vidiotsfoundation.org drafthouse.com lacma.org getty.edu thebroad.org hammer.ucla.edu moca.org".split())
+DISCOVERY = set("discoverlosangeles.com timeout.com welikela.com laist.com laweekly.com dynastytypewriter.com calendar.dynastytypewriter.com ucbcomedy.com broadwayinhollywood.com centertheatregroup.org pasadenaplayhouse.org zombiejoes.com thenocturnetheatre.com geffenplayhouse.org thecomedystore.com thegroundlings.com troubadour.com hollywoodbowl.com laphil.com theroxy.com lagreektheatre.com dice.fm 19hz.info edmtrain.com insomniac.com secretmovieclub.com americancinematheque.com vidiotsfoundation.org itk.la restlessnites.com antaeus.org fountaintheatre.com scr.org packtheater.com thewallis.org traveltodayla.com todaytix.com drafthouse.com lacma.org getty.edu thebroad.org hammer.ucla.edu moca.org".split())

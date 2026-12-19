@@ -1,18 +1,20 @@
 """Bounded same-site calendar discovery; no access-control bypass."""
 import re
 from urllib.parse import urljoin, urlsplit, urldefrag
+from collections import Counter
 from lib import Result, parse_html, event_key
-from adapters import _walk, _ld_event
+from adapters import _walk, _ld_check, tally_text
 
 CAL = re.compile(r'\b(events?|calendar|schedule|shows?|performances?|what.s on|upcoming|next|programs?|screenings?)\b', re.I)
 DETAIL = re.compile(r'/(events?|shows?|performances?|programs?|screenings?|concerts?)/[^/?]+', re.I)
 SKIP = re.compile(r'\.(pdf|jpg|png|zip|ics|mp4|jpeg|webp)$|/(login|cart|checkout|account|privacy|terms|search)(/|$)', re.I)
 
-def discover(src, cfg, ctx, budget=10):
+def discover(src, cfg, ctx, budget=None):
+    budget = min(int(budget or cfg.get('budget') or 10), 25)
     start = cfg.get('url', src['url'])
     host = lambda u: (urlsplit(u).hostname or '').removeprefix('www.')
     queue = [(0, start, 0)]
-    seen, events, errors = set(), {}, []
+    seen, events, errors, rejected = set(), {}, [], Counter()
     pages = 0
     while queue and len(seen) < budget:
         queue.sort(key=lambda x: x[0])
@@ -31,8 +33,9 @@ def discover(src, cfg, ctx, budget=10):
         parsed = parse_html(html)
         for doc in parsed.jsonld:
             for raw in _walk(doc):
-                event = _ld_event(raw, src, final, ctx)
+                event, why = _ld_check(raw, src, final, ctx, cfg)
                 if event: events.setdefault(event_key(event), event)
+                else: rejected[why] += 1
         if depth >= 2: continue
         for token in parsed.tokens:
             if token[0] != 'a': continue
@@ -46,4 +49,4 @@ def discover(src, cfg, ctx, budget=10):
             elif re.search(r'(?:^|[?&])page=\d+', p.query) or re.search(r'^next\b', label, re.I): priority = 3
             else: continue
             if not any(x[1] == target for x in queue): queue.append((priority, target, depth+1))
-    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}); bounded discovery, coverage unverified.')
+    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}); bounded discovery, coverage unverified.' + (f' Records not used: {tally_text(rejected)}.' if rejected else ''))

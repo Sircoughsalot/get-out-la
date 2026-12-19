@@ -8,6 +8,7 @@ Status rules (never inflated):
   inaccessible robots.txt/HTTP denial/network failure (recorded, never bypassed)
 """
 import re
+from collections import Counter
 from datetime import date, datetime, timedelta
 from html import unescape
 from urllib.parse import urljoin, urlparse
@@ -84,32 +85,69 @@ def _ld_category(ev, src):
             "Art & galleries": ART, "Theater & dance": THEATER}.get(g, MARKET)
 
 
-def _ld_event(ev, src, base, ctx):
+_ADDR_TAIL = re.compile(r"(?:^|,)\s*([A-Za-z .'-]+?)\s*,\s*(CA|California)\b\.?(?:\s*\d{5}(?:-\d{4})?)?\s*(?:,\s*(?:USA|US|United States))?\s*$", re.I)
+
+
+def _addr_parts(addr):
+    """Return (street, city, region, postal) from a PostalAddress dict or a plain 'street, City, CA 90000' string.
+    A string is only trusted when it ends in 'City, CA'; nothing is guessed."""
+    if isinstance(addr, dict):
+        return (clean(addr.get("streetAddress")), clean(addr.get("addressLocality")),
+                clean(addr.get("addressRegion")), clean(addr.get("postalCode")))
+    if isinstance(addr, str) and addr.strip():
+        text = clean(addr)
+        m = _ADDR_TAIL.search(text)
+        if m:
+            street = text[:m.start(1)].rstrip(" ,")
+            zipm = re.search(r"\b(\d{5})(?:-\d{4})?\b", text[m.end(1):])
+            return street, m.group(1).strip(), "CA", zipm.group(1) if zipm else ""
+    return "", "", "", ""
+
+
+def _ld_check(ev, src, base, ctx, defaults=None):
+    """-> (event or None, reason). reason is a short stable key used for per-source tallies."""
     if any(x in str(ev.get("eventStatus", "")).lower() for x in ("cancel", "postpone", "reschedul")):
-        return None
+        return None, "cancelled or postponed"
     when = ev.get("startDate")
     if not isinstance(when, str):
-        return None
+        return None, "no startDate"
     try:
         d = datetime.fromisoformat(when.replace("Z", "+00:00"))
         d = d.replace(tzinfo=TZ) if d.tzinfo is None else d.astimezone(TZ)
     except ValueError:
-        return None
+        return None, "unreadable startDate"
     if not _in_window(d.date(), ctx):
-        return None
+        end = ev.get("endDate")
+        try:
+            e = datetime.fromisoformat(str(end).replace("Z", "+00:00")).date() if end else None
+        except ValueError:
+            e = None
+        if e and d.date() < ctx.start <= e:
+            return None, "run began before window (no per-show dates)"
+        return None, "outside date window"
     loc = ev.get("location", {})
     loc = next((x for x in loc if isinstance(x, dict)), {}) if isinstance(loc, list) else loc
-    addr = loc.get("address", {}) if isinstance(loc, dict) else {}
-    if not isinstance(addr, dict):
-        return None
-    city, region = clean(addr.get("addressLocality")), clean(addr.get("addressRegion"))
+    if isinstance(loc, str):
+        loc = {"name": loc}
+    if not isinstance(loc, dict):
+        loc = {}
+    if "virtuallocation" in str(loc.get("@type", "")).lower():
+        return None, "online event"
+    street, city, region, postal = _addr_parts(loc.get("address"))
+    defaults = defaults or {}
+    if not city and defaults.get("area"):   # single-venue site that omits the locality: use the configured one
+        city, region = defaults["area"], region or "CA"
+    if not city:
+        return None, "no city in location"
     if city.lower() not in AREAS or region.lower() not in ("ca", "california"):
-        return None  # outside scope or unverifiable location -> skipped, never guessed
-    title, venue = clean(ev.get("name")), clean(loc.get("name")) or clean(addr.get("streetAddress"))
-    if not title or not venue:
-        return None
-    street = clean(addr.get("streetAddress"))
-    address = ", ".join(x for x in [street, city, region, clean(addr.get("postalCode"))] if x)
+        return None, "outside LA area or not California"
+    title = clean(ev.get("name"))
+    venue = clean(loc.get("name")) or street or defaults.get("venue", "")
+    if not title:
+        return None, "no title"
+    if not venue:
+        return None, "no venue name"
+    address = ", ".join(x for x in [street, city, region, postal] if x)
     offers = ev.get("offers", [])
     offers = [offers] if isinstance(offers, dict) else offers
     prices, ticket = [], ""
@@ -131,15 +169,31 @@ def _ld_event(ev, src, base, ctx):
                       venue, city, address, _ld_category(ev, src), price, url=url if ok else base,
                       link_type="event" if ok and url != base else "calendar",
                       description=clean(ev.get("description"))[:400],
-                      note="Public structured metadata; verify date, price and availability on the event page.")
+                      note="Public structured metadata; verify date, price and availability on the event page."), ""
+
+
+def _ld_event(ev, src, base, ctx):
+    return _ld_check(ev, src, base, ctx)[0]
+
+
+def tally_text(rejected):
+    """'3 outside date window, 2 no city in location' (most common first); '' when nothing was rejected."""
+    return ", ".join(f"{n} {k}" for k, n in rejected.most_common(4))
 
 
 def jsonld(src, cfg, ctx):
     html, final = ctx.http.get(cfg.get("url", src["url"]))
     s = parse_html(html)
-    events = [e for doc in s.jsonld for ev in _walk(doc) if (e := _ld_event(ev, src, final, ctx))]
-    detail = (f"Fetched {final}; {len(events)} in-window LA-area events from public JSON-LD. "
-              "Interactive calendars, linked pages and pagination were not followed." if s.jsonld else
+    events, rejected, seen = [], Counter(), 0
+    for doc in s.jsonld:
+        for ev in _walk(doc):
+            seen += 1
+            e, why = _ld_check(ev, src, final, ctx, cfg)
+            if e: events.append(e)
+            else: rejected[why] += 1
+    why_text = f" Not used: {tally_text(rejected)}." if rejected else ""
+    detail = (f"Fetched {final}; {seen} event records in public JSON-LD, {len(events)} usable in-window LA-area events."
+              f"{why_text} Interactive calendars, linked pages and pagination were not followed." if s.jsonld else
               f"Fetched {final}; no public structured event data found. A site-specific adapter or "
               "manual review is needed; this is not evidence of no events.")
     return Result(events, "partial", detail)
