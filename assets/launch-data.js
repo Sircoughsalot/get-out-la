@@ -137,10 +137,28 @@ window.LA_DIRECTORY={
       "group": "Aggregators & tickets"
     },
     {
-      "id": "dola.com",
+      "id": "dolosangeles.com",
       "name": "Dola",
-      "url": "https://dola.com",
+      "url": "https://dolosangeles.com/events/next-month",
       "group": "Aggregators & tickets"
+    },
+    {
+      "id": "fowler.ucla.edu",
+      "name": "Fowler Museum at UCLA",
+      "url": "https://www.fowler.ucla.edu/events/",
+      "group": "Art & galleries"
+    },
+    {
+      "id": "descansogardens.org",
+      "name": "Descanso Gardens",
+      "url": "https://www.descansogardens.org/events/",
+      "group": "Festivals & community"
+    },
+    {
+      "id": "lazoo.org",
+      "name": "Los Angeles Zoo",
+      "url": "https://www.lazoo.org/events/",
+      "group": "Festivals & community"
     },
     {
       "id": "timeout.com",
