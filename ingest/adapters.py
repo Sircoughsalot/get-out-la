@@ -34,7 +34,7 @@ AREAS = {"los angeles", "hollywood", "west hollywood", "santa monica", "pasadena
     "santa clarita", "san pedro", "whittier", "alhambra", "san gabriel", "monterey park",
     "arcadia", "south pasadena", "altadena", "lakewood", "carson", "compton", "gardena",
     "huntington beach", "irvine", "agoura hills", "claremont", "pomona", "west covina",
-    "santa fe springs", "commerce", "bellflower", "cerritos", "universal city", "rowland heights"}
+    "santa fe springs", "la cañada flintridge", "la canada flintridge", "commerce", "bellflower", "cerritos", "universal city", "rowland heights"}
 
 
 def clean(x):
