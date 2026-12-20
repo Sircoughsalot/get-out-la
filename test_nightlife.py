@@ -26,3 +26,15 @@ class NightlifeDiagnosticsTests(unittest.TestCase):
         html='<table><tr><td>Fri: Dec 18<br>(9pm-2am)</td><td>Tag</td><td><a href="https://example.org/s">Night</a> @ Venue (Los Angeles)</td><td>house</td><td>$10</td><td>21+</td><td>2026/12/18</td></tr></table>'
         r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
         self.assertEqual(len(r.events),1); self.assertEqual(r.events[0]['title'],'Night'); self.assertEqual(r.events[0]['price'],10)
+
+    def test_cells_without_closing_tags_are_kept(self):
+        ctx=Ctx(None,date(2026,12,18),date(2027,1,16),date(2026,12,18),[EL])
+        html='<table><tr><td>Fri: Dec 18<br>(9pm-2am)<td><a href="https://example.org/s">Night</a> @ Venue (Los Angeles)<td>house<td>$10<td>21+<td>x<td>2026/12/18</table>'
+        r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
+        self.assertEqual(len(r.events),1); self.assertEqual(r.events[0]['title'],'Night')
+
+    def test_raw_html_of_unparsed_row_is_reported(self):
+        ctx=Ctx(None,date(2026,12,18),date(2027,1,16),date(2026,12,18),[EL])
+        html='<table>\n<tr><td>Fri: Dec 18</td><td>house</td><td>$5</td><td>21+</td><td>org</td><td>link</td><td>2026/12/18</td></tr>\n</table>'
+        r=parse_19hz(html,{'id':'19hz.info','name':'19hz'},ctx,'https://19hz.info/')
+        self.assertIn('RAW HTML of first such row: <tr><td>Fri: Dec 18</td><td>house</td>',r.detail)

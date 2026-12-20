@@ -1,0 +1,47 @@
+name: Refresh events feed
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours (UTC)
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: feed
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Unit tests
+        run: python -m unittest discover -s ingest/tests
+      - name: Retrieve previous published feed
+        run: |
+          mkdir -p previous
+          for file in events.json ingest-report.json; do
+            curl --fail --silent --show-error --max-time 30 "https://sircoughsalot.github.io/get-out-la/$file" -o "previous/$file" || rm -f "previous/$file"
+          done
+      - name: Build feed
+        env:
+          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}   # your email/URL, sent in the bot User-Agent
+        run: python ingest/run.py --allow-scan --days 30 --previous previous/events.json --previous-report previous/ingest-report.json
+      - name: Build reviewed food feed
+        run: python ingest/food_deals.py --snapshot
+      - name: Validate with the site's own loader
+        run: python ingest/validate_with_site.py public/events.json
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
