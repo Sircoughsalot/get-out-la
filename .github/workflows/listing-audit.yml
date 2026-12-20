@@ -1,0 +1,44 @@
+name: Listing health audit
+# Read-only. Nothing from this job is published to the website or GitHub Pages.
+# Results: the run's Summary tab, plus a downloadable "listing-audit" file (kept 30 days).
+on:
+  schedule:
+    - cron: "41 11 * * 1"   # weekly, Mondays (UTC)
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: listing-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Unit tests
+        run: python -m unittest tests.test_listing_audit
+      - name: Restore audit memory
+        uses: actions/cache/restore@v4
+        with:
+          path: audit-state.json
+          key: audit-state-${{ github.run_id }}
+          restore-keys: audit-state-
+      - name: Run audit
+        env:
+          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}
+        run: python tools/listing_audit.py --assets assets --out audit-out --state audit-state.json --contact "$INGEST_CONTACT" > /dev/null
+      - name: Show report in the run summary
+        run: cat audit-out/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save audit memory
+        uses: actions/cache/save@v4
+        with:
+          path: audit-state.json
+          key: audit-state-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: listing-audit
+          path: audit-out
+          retention-days: 30
