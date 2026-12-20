@@ -29,4 +29,26 @@ jobs:
       - name: Build feed
         env:
           INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}
-        run: python
+        run: python ingest/run.py --allow-scan --days 30 --previous previous/events.json --previous-report previous/ingest-report.json
+      - name: Build reviewed food feed
+        run: python ingest/food_deals.py --snapshot
+      - name: Build movies list
+        continue-on-error: true
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}
+        run: python ingest/movies.py --previous previous/movies.json --out public/movies.json
+      - name: Validate with the site's own loader
+        run: python ingest/validate_with_site.py public/events.json
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
