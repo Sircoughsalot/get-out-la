@@ -1,0 +1,32 @@
+name: One-time repo cleanup
+# Manual, one-time. Removes the duplicate copies created by a flattened upload: loose files at the top level
+# (everything except index.html, README.txt and _redirects) and the nested ingest/ingest and assets/assets folders.
+# Every removed file already exists, identical or newer, in its proper folder.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove stray copies
+        run: |
+          set -e
+          # The top-level feeds.json is the merged version (it keeps the 18th Street entry): move it into place first.
+          if [ -f feeds.json ]; then cp feeds.json ingest/feeds.json; fi
+          keep=" index.html README.txt _redirects "
+          for f in $(git ls-files | grep -v / | grep -v '^\.'); do
+            case "$keep" in *" $f "*) ;; *) git rm -q -- "$f" ;; esac
+          done
+          if [ -d ingest/ingest ]; then git rm -rq ingest/ingest; fi
+          if [ -d assets/assets ]; then git rm -rq assets/assets; fi
+          git status --short | head -100
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "Nothing to clean" && exit 0
+          git commit -m "Remove duplicate and stray files"
+          git push
