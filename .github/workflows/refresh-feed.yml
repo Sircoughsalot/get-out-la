@@ -23,25 +23,10 @@ jobs:
       - name: Retrieve previous published feed
         run: |
           mkdir -p previous
-          for file in events.json ingest-report.json; do
+          for file in events.json ingest-report.json movies.json; do
             curl --fail --silent --show-error --max-time 30 "https://sircoughsalot.github.io/get-out-la/$file" -o "previous/$file" || rm -f "previous/$file"
           done
       - name: Build feed
         env:
-          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}   # your email/URL, sent in the bot User-Agent
-        run: python ingest/run.py --allow-scan --days 30 --previous previous/events.json --previous-report previous/ingest-report.json
-      - name: Build reviewed food feed
-        run: python ingest/food_deals.py --snapshot
-      - name: Validate with the site's own loader
-        run: python ingest/validate_with_site.py public/events.json
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: public }
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.d.outputs.page_url }}
-    steps:
-      - id: d
-        uses: actions/deploy-pages@v4
+          INGEST_CONTACT: ${{ vars.INGEST_CONTACT }}
+        run: python
