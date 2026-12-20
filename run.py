@@ -16,7 +16,6 @@ sys.path.insert(0, str(Path(__file__).parent))
 from adapters import ADAPTERS, EL
 import bar_nights
 import nightlife
-import foraging
 from discovery import discover
 from sources import DISCOVERY
 from health import retain, health
@@ -40,8 +39,6 @@ def run_source(src, ctx):
     cfg = dict(feeds.CONFIG.get(sid) or SPECIFIC.get(sid, {"adapter": "jsonld", "url": src["url"]}))
     cfg.setdefault("url", src["url"])
     try:
-        if sid in foraging.BY_ID:
-            return foraging.run(src, ctx)
         if sid in bar_nights.CFG:
             return bar_nights.run(src, ctx)
         adapter = cfg.pop("adapter")
@@ -87,7 +84,7 @@ def main(argv=None, http=None, now=None):
     end = start + timedelta(days=a.days - 1)
     d = load(ROOT / "assets" / "directory.json")
     cats, sources, mandatory = d["categories"], d["sources"], d["mandatory"]
-    sources = list({s["id"]: s for s in [*sources, *bar_nights.SOURCES, *foraging.SOURCES]}.values())
+    sources = list({s["id"]: s for s in [*sources, *bar_nights.SOURCES]}.values())
     ctx = Ctx(http or Http(), start, end, today, cats)
 
     # ---- audit baseline: carried -> manual -> this run (later layers override) ----

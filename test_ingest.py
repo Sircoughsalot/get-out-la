@@ -129,7 +129,7 @@ class EndToEnd(unittest.TestCase):
             feed = json.loads((Path(td) / "events.json").read_text())
             ids = [a["id"] for a in feed["audit"]]
             self.assertEqual(code, 0)
-            expected = {s["id"] for s in run.load(run.ROOT / "assets" / "directory.json")["sources"]} | {s["id"] for s in run.bar_nights.SOURCES} | {s["id"] for s in run.foraging.SOURCES}
+            expected = {s["id"] for s in run.load(run.ROOT / "assets" / "directory.json")["sources"]} | {s["id"] for s in run.bar_nights.SOURCES}
             self.assertEqual(set(ids), expected); self.assertEqual(len(ids), len(expected))
             self.assertEqual(len(feed["venueAudit"]), 20)
             st = {a["id"]: a["status"] for a in feed["audit"]}
