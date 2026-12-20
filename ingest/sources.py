@@ -25,6 +25,8 @@ SPECIFIC = {
     "santamonicaplayhouse.com": dict(adapter="jsonld", url="https://www.santamonicaplayhouse.com", venue="Santa Monica Playhouse", area="Santa Monica"),
     "thebroadwaterla.com": dict(adapter="jsonld", url="https://thebroadwaterla.com", venue="The Broadwater", area="Los Angeles"),
     "thegroundlings.com": dict(adapter="jsonld", url="https://groundlings.com/"),
+    # Probe (Dec 2026) found ~150 JSON-LD events on /events but the home-page crawl reached none: start on the listing itself.
+    "discoverlosangeles.com": dict(adapter="jsonld", url="https://www.discoverlosangeles.com/events", budget=12),
     # ICS candidates go here once a real .ics URL is verified, e.g.:
     # "example.com": dict(adapter="ics", url="https://example.com/events.ics", venue="...", area="...",
     #                     category="Concerts & live music"),

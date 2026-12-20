@@ -13,9 +13,10 @@ def discover(src, cfg, ctx, budget=None):
     budget = min(int(budget or cfg.get('budget') or 10), 25)
     start = cfg.get('url', src['url'])
     host = lambda u: (urlsplit(u).hostname or '').removeprefix('www.')
-    queue = [(0, start, 0)]
+    # cfg['seeds']: extra same-site listing URLs known to carry events (e.g. a /events page); read first.
+    queue = [(0, start, 0)] + [(0, u, 0) for u in (cfg.get('seeds') or []) if isinstance(u, str) and u.startswith('https://')]
     seen, events, errors, rejected, sample = set(), {}, [], Counter(), ''
-    pages = 0
+    pages, failed = 0, ''
     while queue and len(seen) < budget:
         queue.sort(key=lambda x: x[0])
         _, url, depth = queue.pop(0)
@@ -26,6 +27,7 @@ def discover(src, cfg, ctx, budget=None):
         except Exception as exc:
             if not pages: raise
             errors.append(type(exc).__name__)
+            if not failed: failed = f'{urlsplit(url).path or "/"} ({str(exc)[:60]})'
             continue
         pages += 1
         if host(final) != host(start):
@@ -56,4 +58,4 @@ def discover(src, cfg, ctx, budget=None):
             elif re.search(r'(?:^|[?&])page=\d+', p.query) or re.search(r'^next\b', label, re.I): priority = 3
             else: continue
             if not any(x[1] == target for x in queue): queue.append((priority, target, depth+1))
-    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}); bounded discovery, coverage unverified.' + (f' Records not used: {tally_text(rejected)}.' if rejected else '') + (f' Example location with no city: {sample}' if sample else ''))
+    return Result(list(events.values()), 'partial', f'Calendar discovery: {pages} pages read, {len(seen)} attempted, {len(events)} valid events, {len(errors)} page failures ({", ".join(sorted(set(errors))) or "none"}{', first failure ' + failed if failed else ''}); bounded discovery, coverage unverified.' + (f' Records not used: {tally_text(rejected)}.' if rejected else '') + (f' Example location with no city: {sample}' if sample else ''))
