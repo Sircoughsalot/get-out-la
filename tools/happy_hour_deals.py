@@ -34,7 +34,7 @@ DRINK=r"\b(?:drinks?|beverages?|mocktails?|sodas?|zero proof|flights?)\b"
 QUALIFIER=re.compile(r"\b(?:only|except|excludes?|excluding|with purchase|when you|add(?:-on)?|upgrade|substitute|minimum|starting|from|up to|limited|special event|game day|holiday|per person|market price|regular price|after|before|select dates|mon(?:day)?s?|tue(?:sday)?s?|wed(?:nesday)?s?|thu(?:rsday)?s?|fri(?:day)?s?|sat(?:urday)?s?|sun(?:day)?s?)\b",re.I)
 BAD_NAME=re.compile(r"\b(?:menu|hours?|tax|gratuity|service charge|reservations?|parking|delivery|gift cards?|order online|sign up|join|rewards?|allergies|allergens?|calories|copyright|address|contact|click|website|happy hour|special event|off|save|buy|each|per person|for two)\b",re.I)
 END=re.compile(r"^(?:lunch|dinner|brunch|breakfast|desserts?|kids(?: menu)?|regular(?: menu)?|full menu|taco tuesday|late night|our menu|regular prices|restaurant hours|hours(?: of operation)?|where|when|locations?|contact(?: us)?|reservations?|order online|gift cards?|newsletter|our location|new items|holiday hours|footer)(?:\s+menu)?\s*[:.]?$",re.I)
-HH_HEADING=re.compile(r"^(?:our\s+)?(?:happy\s*hour|golden hour|social hour|aperitivo hour|aperitif hour|reverse happy hour|late[- ]night happy hour|samba hour|hora feliz)(?:\s+(?:menu|specials|food|drinks|hours))?\s*[:.]?$",re.I)
+HH_HEADING=re.compile(r"^(?:our\s+)?(?:happy\s*hour|golden hour|social hour|aperitivo hour|aperitif hour|reverse happy hour|late[- ]night happy hour|samba hour|power hour|hora feliz|hoppy hour|sunset hour|oyster hour|bar specials|late[- ]night specials)(?:\s+(?:menu|specials|food|drinks|hours))?\s*[:.]?$",re.I)
 KINDS=("food","beer","wine","cocktail","drink","other")
 def cents(n):return int(Decimal(n)*100)
 def kind(name,context=""):

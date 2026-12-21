@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GET OUT LA Happy Hours V2. Conservative, multi-source, recurring schedule ingester.
+"""GET OUT LA Happy Hours V3. Conservative, multi-source, recurring schedule ingester.
 
 Requires Python 3.12; Poppler and Tesseract expand menu coverage. No paid
 API is required. Optional web search only runs with explicit budget + key.
@@ -26,14 +26,16 @@ from urllib.request import Request
 from urllib.error import HTTPError
 from urllib.robotparser import RobotFileParser
 import refresh_happy_hours as h
+import happy_hour_discovery_v3 as d3
 
 HERE=Path(__file__).resolve().parent
 TODAY=h.TODAY
 NORMAL=h.normalized
-ALIAS=re.compile(r"\b(?:reverse happy hours?|late[- ]night happy hours?|happy hours?|golden hours?|social hours?|aperitivo hours?|aperitif hours?|oyster hours?|wine hours?|bar specials|food and drink specials|late[- ]night specials)\b",re.I)
+ALIAS=re.compile(r"\b(?:reverse happy hours?|late[- ]night happy hours?|happy hours?|golden hours?|social hours?|aperitivo hours?|aperitif hours?|oyster hours?|wine hours?|hoppy[\"”]? hours?|hora feliz|sunset hours?|power hours?|late[- ]night (?:hours?|specials)|samba hours?|bar specials|food and drink specials|late[- ]night specials)\b",re.I)
 OFFER=re.compile(r"\b(?:specials?|discounts?|deals?|prices?|cocktails?|drinks?|wine|oysters?|beer|bites?|menu|appetizers?)\b|\$\s*\d",re.I)
 STREET_MAP=dict(street="st",avenue="ave",boulevard="blvd",drive="dr",road="rd",place="pl",highway="hwy",parkway="pkwy",north="n",south="s",west="w",east="e",suite="ste",court="ct",lane="ln")
 SKIP_DOMAINS={"facebook.com","instagram.com","yelp.com","tripadvisor.com","doordash.com","ubereats.com","grubhub.com","toasttab.com","opentable.com","maps.google.com","google.com","linktr.ee","tiktok.com","twitter.com","x.com","youtube.com","linkedin.com","pinterest.com","everyhappyhour.com","hourhound.app","goldenbuzz.social","eventbrite.com","resy.com","tock.com","visitlongbeach.com","downtownla.com","santamonica.com","downtownsm.com","netlify.com","apple.com","play.google.com","abc.ca.gov"}
+SKIP_DOMAINS.update({"discoverlosangeles.com","oldpasadena.org","visitburbank.com","downtownculvercity.com","visitwesthollywood.com"})
 MEDIA_EXT=re.compile(r"\.(pdf|png|jpe?g|webp)(?:$|[?#])",re.I)
 LIMITS={"pdf":12_000_000,"image":6_000_000}
 MAX_QUEUE=65000
@@ -68,7 +70,7 @@ def zip_of(v):
     return z[1] if z else ""
 
 def name_key(v):
-    name=NORMAL(v.get("name",""))
+    name=NORMAL(v.get("brandName") or v.get("name",""))
     # Seed lists append a neighborhood to common brand names.
     area=NORMAL(v.get("area",""))
     if area and name.endswith(" "+area):name=name[:-(len(area)+1)]
@@ -129,6 +131,7 @@ class Registry:
             old["sources"]=sorted(set(old.get("sources",[])+v["sources"]))
             if not old.get("url") and v.get("url"):old["url"]=v["url"]
             if v.get("osm"):old["osm"]=v["osm"]
+            if v.get("brandName"):old["brandName"]=v["brandName"]
             old["priority"]=max(old.get("priority",0),v.get("priority",0))
             if v.get("area") and NORMAL(v["area"])!=NORMAL(city_of(v)):old["area"]=v["area"]
             return old
@@ -138,7 +141,7 @@ class Registry:
 
 class ExtendedHTML(h.HTML):
     def __init__(self,raw,url):
-        self.images=[];super().__init__(raw,url)
+        self.raw_html=raw;self.images=[];super().__init__(raw,url)
     def handle_starttag(self,tag,attrs):
         if tag=="img":
             a=dict(attrs);src=a.get("data-src") or a.get("src");alt=a.get("alt") or ""
@@ -303,8 +306,10 @@ def osm_source(web,registry=None):
 def matches_page(v,p,require_city=True):
     # Page must name the venue at the street address; ZIP or city prevents
     # cross-city address collisions. No guessing based on a search snippet.
-    b=name_key(v)
+    b=NORMAL(v.get("brandName")) if v.get("brandName") else name_key(v)
     body=NORMAL(p.text)
+    if d3.host(p.url if hasattr(p,"url") else "")=="granville.com":
+        body=body.replace("11136 magnolia blv d","11136 magnolia blvd").replace("2 70 south lake","270 south lake")
     if not b or not re.search(r"\b"+re.escape(b)+r"\b",body):return False
     norm=" ".join(STREET_MAP.get(x,x) for x in body.split())
     street=building_key(v)
@@ -312,7 +317,7 @@ def matches_page(v,p,require_city=True):
     z=zip_of(v);city=NORMAL(city_of(v))
     return not require_city or bool((z and re.search(r"\b"+z+r"\b",body)) or (city and re.search(r"\b"+re.escape(city)+r"\b",body)))
 
-def directory_urls(registry,web,config,cursor=0):
+def directory_urls(registry,web,config,cursor=0,deadline=None):
     """Bounded official district website crawl, not a third-party directory
     mirror. Match location identity before attaching outbound official URLs."""
     root=web.fetch(config["url"]);host=urlsplit(root.url).hostname.removeprefix("www.")
@@ -321,9 +326,13 @@ def directory_urls(registry,web,config,cursor=0):
         if not u or u==h.canonical(root.url):continue
         if urlsplit(u).hostname.removeprefix("www.")==host and any(urlsplit(u).path.startswith(x) and urlsplit(u).path!=x for x in config["paths"]):
             if u not in links:links.append(u)
-    selected=(links[cursor%len(links):]+links[:cursor%len(links)])[:14] if links else []
+    start=cursor if cursor<len(links) else 0
+    selected=links[start:][:8]
+    attempted=0
     pages=[root]
     for u in selected:
+        if deadline and time.monotonic()>deadline:break
+        attempted+=1
         try:pages.append(web.fetch(u))
         except h.PageError:continue
     linked=0
@@ -332,6 +341,7 @@ def directory_urls(registry,web,config,cursor=0):
         number=building_key(v).split()[0] if building_key(v) else ""
         if number:numbers[number].append(v)
     for p in pages:
+        if d3.host(p.url)!=host:continue
         # External site labels and candidate names; do not collect social,
         # booking, advertising, affiliate links or event tickets.
         externals=[]
@@ -341,14 +351,21 @@ def directory_urls(registry,web,config,cursor=0):
                 externals.append((u,clean(label)))
         if not externals:continue
         poss={v["id"]:v for number in set(re.findall(r"\b\d{1,6}\b",p.text)) for v in numbers.get(number,[]) if not v.get("url")}
-        for v in poss.values():
-            if not matches_page(v,p):continue
+        matched=[v for v in poss.values() if matches_page(v,p)]
+        for v in matched:
             named=[u for u,l in externals if name_key(v) in NORMAL(l) or name_key(v).replace(" ","") in NORMAL(urlsplit(u).hostname).replace(" ","")]
             generic=[u for u,l in externals if re.fullmatch(r"(?:visit\s+)?(?:official\s+)?website[\s↗→]*",l,re.I)]
-            choices=list(dict.fromkeys(named or (generic if len(poss)==1 else [])))
+            choices=list(dict.fromkeys(named or (generic if len(matched)==1 and p is not root else [])))
             if len(choices)==1:
                 v["url"]=choices[0];v["sources"]=sorted(set(v.get("sources",[])+["district"]));v["priority"]=max(v.get("priority",0),4);linked+=1
-    return {"pages":len(pages),"linked":linked,"cursor":cursor+len(selected),"totalLinks":len(links)}
+            # Directory structured restaurant objects are leads only. The linked
+        # website still has to verify name, address and recurring schedule.
+        for c in d3.page_entities(p, __import__("sys").modules[__name__]):
+            if not c.get("url") or d3.host(c["url"])==host:continue
+            if not matches_page(c,p):continue
+            c["sources"]=["district"];c["priority"]=5
+            if registry.add(c):linked+=1
+    return {"pages":len(pages),"linked":linked,"cursor":start+attempted if start+attempted<len(links) else 0,"totalLinks":len(links),"more":start+attempted<len(links)}
 
 def search_candidates(c,web,key):
     """Opt-in provider; URLs are leads only. No result descriptions stored."""
@@ -364,12 +381,15 @@ def search_candidates(c,web,key):
 
 def normalized_schedule_text(text):
     # Alias headings need a menu/offer clue (golden hour may describe sunset).
+    text=re.sub(r"(?im)^\s*happy\s*\n\s*hour\b","Happy Hour",text)
     lines=text.splitlines();out=[]
     for i,line in enumerate(lines):
         if ALIAS.search(line):
             context=" ".join(lines[max(0,i-1):i+5])
-            if re.search(r"\bhappy hours?\b",line,re.I) or OFFER.search(context):
+            if re.search(r"\b(?:happy hours?|hora feliz)\b",line,re.I) or OFFER.search(context):
                 line=ALIAS.sub("Happy Hour",line)
+        line=re.sub(r"\bweekday\b","weekdays",line,flags=re.I)
+        line=re.sub(r"\b7 days a week\b","Daily",line,flags=re.I)
         out.append(line)
     return "\n".join(out)
 
@@ -462,6 +482,10 @@ def verification(c,web,shared=False):
     except h.PageError as e:return None,str(e),{}
     if not matches_page(c,p):return None,"website/address not corroborated",{}
     if h.CLOSURE.search(p.text):return None,"explicitly suspended",{"source":p.url}
+    special=d3.chain_schedule(c,p,__import__("sys").modules[__name__])
+    if special is not None:
+        w,why=special
+        return (w,"schedule confirmed",{"source":p.url,"method":"official branch-specific HTML"}) if w else (None,why,{"source":p.url})
     w,why=extract_schedule(p.text)
     evidence=[]
     menu_absent=bool(re.search(r"\bmenus?\b",urlsplit(p.url).path,re.I) and not ALIAS.search(p.text))
@@ -502,8 +526,10 @@ def verification(c,web,shared=False):
 
 def to_row(c,w,e):
     v={k:c[k] for k in ("id","name","area","address","url")}
-    v.update(windows=w,menuUrl=e["source"],sourceUrl=e["source"],sourceType="official-v2",checked=TODAY,closedDates=[],deal="Happy-hour specials.",note="Confirm holiday and location-specific changes with the venue.",verificationMethod=e["method"])
+    v.update(windows=w,menuUrl=e["source"],sourceUrl=e["source"],sourceType="official-v3",checked=TODAY,closedDates=[],deal="Happy-hour specials.",note="Confirm holiday and location-specific changes with the venue.",verificationMethod=e["method"])
     if c.get("osm"):v["osm"]=c["osm"]
+    if c.get("brandName"):v["brandName"]=c["brandName"]
+    if c.get("city"):v["city"]=c["city"]
     return v
 
 def recheck(v,web,shared=False,lead=None):
@@ -524,7 +550,7 @@ def recheck(v,web,shared=False,lead=None):
     if w:
         sig,old=h.signature(w),h.signature(v["windows"])
         if sig==old:
-            v["checked"]=TODAY;v.pop("activeEligible",None);v["url"]=c["url"];v["menuUrl"]=e["source"];v["sourceUrl"]=e["source"];v["verificationMethod"]=e["method"];v["sourceType"]="official-v2"
+            v["checked"]=TODAY;v.pop("activeEligible",None);v["url"]=c["url"];v["menuUrl"]=e["source"];v["sourceUrl"]=e["source"];v["verificationMethod"]=e["method"];v["sourceType"]="official-v3"
             return v,"schedule reconfirmed",e
         if not sig.issubset(old):
             v["activeEligible"]=False;return v,"possible schedule change; review",e
@@ -592,7 +618,7 @@ def balanced(items,coverage,last,limit):
     queues={a:deque(g) for a,g in groups.items()}
     out=[]
     while queues and len(out)<limit:
-        for area in sorted(queues,key=lambda a:(coverage.get(a,0),a)):
+        for area in sorted(queues,key=lambda a:(not d3.priority_area(a,__import__("sys").modules[__name__]),coverage.get(a,0),a)):
             out.append(queues[area].popleft())
             if not queues[area]:del queues[area]
             if len(out)>=limit:break
@@ -630,7 +656,7 @@ def main():
     ap.add_argument("--seed",type=Path,default=HERE/"happy_hours_seed.json")
     ap.add_argument("--config",type=Path,default=HERE/"happy_hours_sources_v2.json")
     ap.add_argument("--approved",type=Path,default=HERE/"happy_hours_approved.json")
-    ap.add_argument("--max-leads",type=int,default=100)
+    ap.add_argument("--max-leads",type=int,default=200)
     ap.add_argument("--max-rechecks",type=int,default=250)
     ap.add_argument("--search-budget",type=int,default=0)
     ap.add_argument("--force-discovery",action="store_true")
@@ -642,7 +668,7 @@ def main():
     start=time.monotonic();deadline=start+max(1,a.minutes)*60
     seed=h.read(a.seed,{});config=h.read(a.config,{})
     if not seed.get("venues") or not all(h.valid(v) for v in seed["venues"]):raise SystemExit("Invalid seed")
-    if config.get("schema")!=2:raise SystemExit("Invalid V2 source configuration")
+    if config.get("schema")!=2:raise SystemExit("Invalid source configuration")
     folder=a.output.parent;queue_file=folder/"happy-hours-candidates.json";audit_file=folder/"happy-hours-audit.json"
     old=h.read(a.output,{})
     exclusions=seed.get("excludedLocations",[])
@@ -657,6 +683,7 @@ def main():
             # Deal verification dates are independent from schedule dates.
             options=[x.get("specials") for x in (v,prior) if isinstance(x.get("specials"),dict)]
             if options:chosen["specials"]=max(options,key=lambda x:(x.get("checked",""),x.get("status")=="review"))
+            if prior.get("brandName") and not chosen.get("brandName"):chosen["brandName"]=prior["brandName"]
             chosen=merge_schedule_review(merge_schedule_review(chosen,prior),v)
             venues[prior["id"]]=chosen
     previous=h.read(audit_file,{})
@@ -669,29 +696,51 @@ def main():
         for c in legacy.get("leads",[]):registry.add({**c,"sources":["osm"],"city":city_of(c),"priority":4})
     sources=state.get("sources",{})
     web=Web();run_sources={}
+    # Curated leads are independently checked by the same verifier. The
+    # seed contains only schedules actually verified on official sites.
+    import sys
+    for raw in config.get("curatedLeads",[]):
+        c=candidate(raw["name"],raw["street"],raw["city"],raw.get("zip",""),raw["url"],"official-chain",raw.get("area",""),priority=9)
+        if c:
+            c["brandName"]=raw.get("brandName",raw["name"]);registry.add(c)
     if not a.offline:
+        # Reserve most of the runtime for venue checks; rotate discoveries
+        # by last attempt so a slow government source cannot starve all others.
+        discovery_deadline=start+min(12*60,max(1,a.minutes)*60*.4)
+        jobs=[]
         for key,fn in (("abc",lambda:abc_source(web,config["abc"])),("county",lambda:county_source(web,config["county"])),("osm",lambda:osm_source(web,registry))):
-            oldsource=sources.get(key,{})
-            if not a.force_discovery and age(oldsource.get("updated"))<config[key]["days"]:
-                run_sources[key]={"status":"cached",**oldsource};continue
-            if time.monotonic()>deadline:break
-            try:
-                candidates,stats=fn()
-                if not candidates:raise ValueError("empty discovery result; existing queue retained")
-                for c in candidates:registry.add(c)
-                sources[key]={"updated":TODAY,**stats,"leads":len(candidates)}
-                run_sources[key]={"status":"refreshed",**sources[key]}
-            except (h.PageError,ValueError,KeyError,TypeError,zipfile.BadZipFile) as e:run_sources[key]={"status":"unavailable","detail":str(e)[:200],**oldsource}
-            # Persist each successful source separately and retain old links.
-            h.write(queue_file,{"schema":2,"sources":sources,"candidates":list(registry.items.values()),"attribution":"© OpenStreetMap contributors (ODbL); California ABC public license export; County of Los Angeles restaurant inventory."})
+            jobs.append((key,config[key]["days"],"inventory",fn))
         for d in config.get("directories",[]):
-            key=d["name"];oldsource=sources.get(key,{})
-            if time.monotonic()>deadline:break
-            if not a.force_discovery and age(oldsource.get("updated"))<d["days"]:run_sources[key]={"status":"cached",**oldsource};continue
+            jobs.append((d["name"],d["days"],"directory",lambda cursor,d=d:directory_urls(registry,web,d,cursor,discovery_deadline)))
+        for d in config.get("chains",[]):
+            jobs.append(("Chain: "+d["name"],d["days"],"chain",lambda cursor,d=d:d3.chain_source(registry,web,d,sys.modules[__name__],cursor,discovery_deadline)))
+        jobs.sort(key=lambda x:sources.get(x[0],{}).get("lastAttempt",sources.get(x[0],{}).get("updated","")))
+        for key,days,kind,fn in jobs:
+            oldsource=sources.get(key,{})
+            if not a.force_discovery and not oldsource.get("more") and age(oldsource.get("updated"))<days:
+                run_sources[key]={**oldsource,"status":"cached"};continue
+            if not a.force_discovery and oldsource.get("lastFailure")==TODAY:
+                run_sources[key]={**oldsource,"status":"retry tomorrow"};continue
+            if time.monotonic()>discovery_deadline:
+                run_sources[key]={**oldsource,"status":"deferred (next run)"};continue
+            stamp=dt.datetime.now(dt.timezone.utc).isoformat()
             try:
-                stats=directory_urls(registry,web,d,oldsource.get("cursor",0))
-                sources[key]={"updated":TODAY,**stats};run_sources[key]={"status":"refreshed",**sources[key]}
-            except h.PageError as e:run_sources[key]={"status":"unavailable","detail":str(e),**oldsource}
+                if kind=="inventory":
+                    candidates,stats=fn()
+                    if not candidates:raise ValueError("empty discovery result; existing queue retained")
+                    for c in candidates:registry.add(c)
+                    stats["leads"]=len(candidates)
+                else:
+                    stats=fn(oldsource.get("cursor",0))
+                    if not stats.get("pages"):raise ValueError("no readable locator/directory pages")
+                sources[key]={"updated":TODAY,"lastAttempt":stamp,**stats}
+                run_sources[key]={**sources[key],"status":"partial; more next run" if stats.get("more") else "refreshed"}
+            except Exception as e:
+                sources[key]={**oldsource,"lastAttempt":stamp,"lastFailure":TODAY}
+                run_sources[key]={**sources[key],"status":"unavailable","detail":(type(e).__name__+": "+str(e))[:200]}
+            h.write(queue_file,{"schema":2,"sources":sources,"candidates":list(registry.items.values()),"attribution":"© OpenStreetMap contributors (ODbL); California ABC public license export; County of Los Angeles restaurant inventory."})
+    for c in registry.items.values():
+        c["area"]=d3.geographic_area(c,sys.modules[__name__])
     accepted,overrides=approved_data(a.approved,registry,venues)
     coverage=Counter(v["area"] for v in venues.values() if v.get("activeEligible") is not False)
     existing=Registry([dict(v) for v in venues.values()])
@@ -700,9 +749,9 @@ def main():
         host=urlsplit(v.get("url","")).hostname
         if host:domain_places[host.removeprefix("www.")].add((building_key(v),NORMAL(city_of(v))))
     for v in list(venues.values())+list(registry.items.values()):count_domain(v)
-    known=sorted([v for v in venues.values() if age(last.get(v["id"],{}).get("attempted"))>=7 and not (v.get("sourceType")=="moderated" and age(v.get("checked"))<7)],key=lambda v:(last.get(v["id"],{}).get("attempted",""),v["id"]))[:max(0,a.max_rechecks)]
+    known=sorted([v for v in venues.values() if age(last.get(v["id"],{}).get("attempted"))>=7 and age(v.get("checked"))>=7],key=lambda v:(last.get(v["id"],{}).get("attempted",""),v["id"]))[:max(0,a.max_rechecks)]
     def eligible(v):
-        return not excluded_location(v,exclusions) and not existing.find(v) and v["id"] not in venues and age(last.get(v["id"],{}).get("attempted"))>=45
+        return not excluded_location(v,exclusions) and not existing.find(v) and v["id"] not in venues and d3.due_candidate(v,last,age)
     available=[v for v in registry.items.values() if v.get("url") and eligible(v)]
     missing=[v for v in registry.items.values() if not v.get("url") and eligible(v)]
     search_key=os.getenv("BRAVE_SEARCH_API_KEY","");search_count=0
@@ -725,10 +774,10 @@ def main():
                 break
     selected_ids={v["id"] for v in selected}
     selected+=balanced([v for v in available if v["id"] not in selected_ids],coverage,last,max(0,a.max_leads-len(selected)))
-    results=Counter();known_count=0;candidate_count=0;added=0
+    results=Counter();known_count=0;candidate_count=0;added=0;targeted_count=0
     def record(v,status,e,lead=False):
         results[status]+=1
-        last[v["id"]]={"id":v["id"],"name":v["name"],"area":v["area"],"url":v.get("url",""),"attempted":TODAY,"status":status,"candidate":lead,**{k:e[k] for k in ("source","method") if k in e}}
+        last[v["id"]]={"id":v["id"],"name":v["name"],"area":v["area"],"url":v.get("url",""),"attempted":TODAY,"status":status,"candidate":lead,"retryDays":d3.retry_days(status) if lead else 7,**{k:e[k] for k in ("source","method") if k in e}}
     def shared(v):
         host=urlsplit(v.get("url","")).hostname
         return bool(host and len(domain_places[host.removeprefix("www.")])>=2)
@@ -748,7 +797,7 @@ def main():
                     venues[v["id"]]=v;record(v,status,e);known_count+=1
                 if time.monotonic()>deadline:break
                 for c,v,status,e in pool.map(check_new,selected[offset:offset+6]):
-                    record(c,status,e,True);candidate_count+=1
+                    record(c,status,e,True);candidate_count+=1;targeted_count+=int(d3.priority_area(c["area"],sys.modules[__name__]))
                     if v and h.valid(v) and not existing.find(v) and v["id"] not in venues:
                         venues[v["id"]]=v;existing.add(v);added+=1
     for v in venues.values():
@@ -765,7 +814,7 @@ def main():
     for v in venues.values():
         r=neighborhood.setdefault(v["area"],{"candidates":0,"hasWebsite":0,"tracked":0,"eligible":0,"awaitingWebsite":0,"candidateChecked":0,"review":0})
         r["tracked"]+=1;r["eligible"]+=v.get("activeEligible") is not False;r["review"]+=v.get("activeEligible") is False
-    audit={"schema":2,"generatedAt":TODAY,"trackedLocations":len(venues),"eligibleLocations":sum(v.get("activeEligible") is not False for v in venues.values()),"newLocations":added,"rechecked":known_count,"candidateChecks":candidate_count,"candidatePool":len(registry.items),"withoutWebsite":sum(not c.get("url") for c in registry.items.values()),"withWebsite":sum(bool(c.get("url")) for c in registry.items.values()),"searchRequests":search_count,"moderatedLeads":accepted,"moderatedOverrides":overrides,"knownClosedLocations":len(exclusions),"results":dict(results),"sourceRuns":run_sources,"neighborhoods":dict(sorted(neighborhood.items())),"checks":list(last.values()),"candidateCheckTotal":sum(bool(v.get("candidate")) for v in last.values()),"osmAttribution":"© OpenStreetMap contributors; https://www.openstreetmap.org/copyright"}
+    audit={"schema":2,"ingesterVersion":3,"targetedCandidateChecks":targeted_count,"generatedAt":TODAY,"trackedLocations":len(venues),"eligibleLocations":sum(v.get("activeEligible") is not False for v in venues.values()),"newLocations":added,"rechecked":known_count,"candidateChecks":candidate_count,"candidatePool":len(registry.items),"withoutWebsite":sum(not c.get("url") for c in registry.items.values()),"withWebsite":sum(bool(c.get("url")) for c in registry.items.values()),"searchRequests":search_count,"moderatedLeads":accepted,"moderatedOverrides":overrides,"knownClosedLocations":len(exclusions),"results":dict(results),"sourceRuns":run_sources,"neighborhoods":dict(sorted(neighborhood.items())),"checks":list(last.values()),"candidateCheckTotal":sum(bool(v.get("candidate")) for v in last.values()),"osmAttribution":"© OpenStreetMap contributors; https://www.openstreetmap.org/copyright"}
     h.write(audit_file,audit)
     h.write(folder/"happy-hours-osm-derived.json",{"license":"ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/","attribution":"© OpenStreetMap contributors https://www.openstreetmap.org/copyright","venues":[v for v in venues.values() if v.get("osm")],"leads":[c for c in registry.items.values() if c.get("osm")]})
     print(json.dumps({k:v for k,v in audit.items() if k not in ("checks","neighborhoods")},indent=2))

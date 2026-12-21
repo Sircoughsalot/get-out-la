@@ -57,6 +57,69 @@
         "/blog/"
       ],
       "days": 7
+    },
+    {
+      "name": "Dine LA",
+      "url": "https://www.discoverlosangeles.com/dinela",
+      "paths": [
+        "/dinela/",
+        "/dineLA/",
+        "/eat-drink/",
+        "/restaurants/",
+        "/things-to-do/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Old Pasadena",
+      "url": "https://www.oldpasadena.org/visit/directory/",
+      "paths": [
+        "/visit/directory/",
+        "/business-listing/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Visit Burbank",
+      "url": "https://visitburbank.com/dining-and-nightlife/restaurants/",
+      "paths": [
+        "/restaurant/",
+        "/restaurants/",
+        "/dining-and-nightlife/",
+        "/where-to-eat/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Downtown Culver City",
+      "url": "https://downtownculvercity.com/downtown-culver-city-business-listing/?_member_categories=dine_drink",
+      "paths": [
+        "/business/",
+        "/member/",
+        "/downtown-culver-city-business-listing/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Visit West Hollywood",
+      "url": "https://www.visitwesthollywood.com/restaurants/",
+      "paths": [
+        "/restaurants/",
+        "/restaurant/",
+        "/food-drink/",
+        "/eat-drink/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Discover Los Angeles dining",
+      "url": "https://www.discoverlosangeles.com/eat-drink",
+      "paths": [
+        "/eat-drink/",
+        "/restaurants/",
+        "/things-to-do/"
+      ],
+      "days": 7
     }
   ],
   "manualDiscovery": [
@@ -75,6 +138,194 @@
       "url": "https://losangeles.goldenbuzz.social/",
       "mode": "Individual discovery only, independently verify first-party venue sources. No automated access or bulk reuse unless explicitly authorized by GoldenBuzz.",
       "terms": "https://losangeles.goldenbuzz.social/terms-and-conditions"
+    }
+  ],
+  "chains": [
+    {
+      "name": "Granville",
+      "url": "https://www.granville.com/",
+      "paths": [
+        "/locations/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.granville.com/"
+      ]
+    },
+    {
+      "name": "Barney’s Beanery",
+      "url": "https://barneysbeanery.com/locations/",
+      "paths": [
+        "/locations/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "Eureka!",
+      "url": "https://eurekarestaurantgroup.com/locations",
+      "paths": [
+        "/locations/",
+        "/location/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://eurekarestaurantgroup.com/locations/hawthorne-tasting-kitchen",
+        "https://eurekarestaurantgroup.com/locations/cerritos",
+        "https://eurekarestaurantgroup.com/locations/woodland-hills",
+        "https://eurekarestaurantgroup.com/locations/claremont"
+      ]
+    },
+    {
+      "name": "Yard House",
+      "url": "https://www.yardhouse.com/locations/location-search",
+      "paths": [
+        "/locations/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "Bacari",
+      "url": "https://www.eatwithbacari.com/",
+      "paths": [
+        "/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.eatwithbacari.com/west-adams",
+        "https://www.eatwithbacari.com/glendale",
+        "https://www.eatwithbacari.com/west-3rd",
+        "https://www.eatwithbacari.com/culver-city",
+        "https://www.eatwithbacari.com/silverlake",
+        "https://www.eatwithbacari.com/playa-del-rey",
+        "https://www.eatwithbacari.com/sherman-oaks"
+      ]
+    },
+    {
+      "name": "California Pizza Kitchen",
+      "url": "https://www.cpk.com/locations",
+      "paths": [
+        "/locations/",
+        "/location/",
+        "/restaurant/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "Black Angus",
+      "url": "https://www.blackangus.com/locations",
+      "paths": [
+        "/locations/",
+        "/location/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "P.F. Chang’s",
+      "url": "https://locations.pfchangs.com/ca/",
+      "paths": [
+        "/ca/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "Morton’s The Steakhouse",
+      "url": "https://www.mortons.com/locations/",
+      "paths": [
+        "/location/",
+        "/locations/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.mortons.com/location/mortons-the-steakhouse-woodland-hills-ca/"
+      ]
+    },
+    {
+      "name": "Fleming’s Prime Steakhouse",
+      "url": "https://www.flemingssteakhouse.com/locations/ca",
+      "paths": [
+        "/locations/ca/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.flemingssteakhouse.com/locations/ca/los-angeles/prime-steakhouse",
+        "https://www.flemingssteakhouse.com/locations/ca/woodland-hills/prime-steakhouse",
+        "https://www.flemingssteakhouse.com/locations/ca/el-segundo/prime-steakhouse"
+      ]
+    },
+    {
+      "name": "Sushi Roku",
+      "url": "https://www.sushiroku.com/locations/",
+      "paths": [
+        "/location/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.sushiroku.com/location/santa-monica/",
+        "https://www.sushiroku.com/location/manhattan-beach/",
+        "https://www.sushiroku.com/location/pasadena/"
+      ]
+    },
+    {
+      "name": "Fogo de Chão",
+      "url": "https://fogodechao.com/locations/",
+      "paths": [
+        "/location/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://fogodechao.com/location/los-angeles/",
+        "https://fogodechao.com/location/santa-monica/",
+        "https://fogodechao.com/location/el-segundo/",
+        "https://fogodechao.com/location/beverly-hills/"
+      ]
+    },
+    {
+      "name": "Katsuya",
+      "url": "https://www.katsuyarestaurant.com/locations/",
+      "paths": [
+        "/locations/",
+        "/location/"
+      ],
+      "days": 7,
+      "branchPages": []
+    },
+    {
+      "name": "Wood Ranch",
+      "url": "https://www.woodranch.com/restaurants/",
+      "paths": [
+        "/restaurants/"
+      ],
+      "days": 7,
+      "branchPages": [
+        "https://www.woodranch.com/restaurants/brentwood/",
+        "https://www.woodranch.com/restaurants/burbank/",
+        "https://www.woodranch.com/restaurants/agourahills/",
+        "https://www.woodranch.com/restaurants/Northridge/",
+        "https://www.woodranch.com/restaurants/manhattan-beach/"
+      ]
+    }
+  ],
+  "curatedLeads": [
+    {
+      "name": "Barney’s Beanery",
+      "brandName": "Barney’s Beanery",
+      "street": "8447 Santa Monica Blvd",
+      "city": "West Hollywood",
+      "zip": "90069",
+      "url": "https://barneysbeanery.com/locations/"
+    },
+    {
+      "name": "Barney’s Beanery",
+      "brandName": "Barney’s Beanery",
+      "street": "250 N 1st St",
+      "city": "Burbank",
+      "zip": "91502",
+      "url": "https://barneysbeanery.com/locations/"
     }
   ]
 }
