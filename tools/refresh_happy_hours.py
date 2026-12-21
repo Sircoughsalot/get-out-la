@@ -42,8 +42,10 @@ OVERPASS = "https://overpass-api.de/api/interpreter"
 OSM_QUERY = '''[out:json][timeout:90];
 area["boundary"="administrative"]["admin_level"="6"]["name"="Los Angeles County"]->.a;
 (
- nwr(area.a)["amenity"~"^(bar|pub|restaurant|biergarten)$"]["name"]["website"];
- nwr(area.a)["amenity"~"^(bar|pub|restaurant|biergarten)$"]["name"]["contact:website"];
+ nwr(area.a)["amenity"~"^(bar|pub|restaurant|biergarten|fast_food|cafe|food_court|ice_cream)$"]["name"]["website"];
+ nwr(area.a)["amenity"~"^(bar|pub|restaurant|biergarten|fast_food|cafe|food_court|ice_cream)$"]["name"]["contact:website"];
+ nwr(area.a)["shop"~"^(bakery|supermarket|deli|convenience)$"]["name"]["website"];
+ nwr(area.a)["shop"~"^(bakery|supermarket|deli|convenience)$"]["name"]["contact:website"];
 );
 out tags;'''
 # Source pages are cached per run so chains and shared directories are not

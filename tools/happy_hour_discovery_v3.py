@@ -143,6 +143,7 @@ def attach_chain_page(registry,page,config,v2):
     A multi-branch /locator page cannot be treated as a single branch."""
     brand=config["name"];hosts=set(config.get("hosts") or [host(config["url"])])
     if host(page.url) not in hosts or not v2.NORMAL(brand) in v2.NORMAL(page.text):return 0
+    if re.search(r"\b(?:reopening soon|currently closed|permanently closed)\b",page.text,re.I):return 0
     # Match registry only for addresses present in the branch page.
     matches={}
     numbers=set(re.findall(r"\b\d{1,6}\b",page.text))
@@ -185,7 +186,9 @@ def chain_source(registry,web,config,v2,cursor=0,deadline=None):
             if host(p.url) not in hosts:continue
             pages+=1
             links+= [x for x in local_chain_links(p,config,v2) if x not in links]
-        except v2.h.PageError:failed+=1
+        except v2.h.PageError as e:
+            failed+=1
+            if any(x in str(e) for x in ("HTTP 403","HTTP 401","HTTP 429","robots","crawl delay")):break
     if not pages and not links:raise v2.h.PageError("official locator unavailable")
     links=list(dict.fromkeys(links))
     links=[u for u in links if u not in roots or u in config.get("branchPages",[])]
