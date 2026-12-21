@@ -1,0 +1,97 @@
+name: Refresh LA happy hours
+# Independent from the event feed, sports feed and Pages deployments.
+on:
+  schedule:
+    - cron: "41 12 * * *" # daily, 4:41/5:41 AM Pacific
+  workflow_dispatch:
+    inputs:
+      force_discovery:
+        description: Refresh the government and directory candidate sources now
+        type: boolean
+        default: false
+      search_budget:
+        description: Optional Brave Search requests (0–50; requires key; default free)
+        type: number
+        default: 0
+permissions:
+  contents: write
+concurrency:
+  group: la-happy-hours
+  cancel-in-progress: false
+jobs:
+  happy-hours:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install menu-reading tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng
+      - name: Validate checker and bundled seed
+        run: |
+          python tools/refresh_happy_hours.py --self-test
+          python tools/refresh_happy_hours_v2.py --self-test
+      - name: Open independent happy-hours-data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          data_dir="$RUNNER_TEMP/happy-hours"
+          branch="happy-hours-data"
+          status=0
+          git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null || status=$?
+          if [ "$status" = 0 ]; then
+            git fetch --no-tags origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git worktree add --detach "$data_dir" "origin/$branch"
+          elif [ "$status" = 2 ]; then
+            git worktree add --detach "$data_dir" HEAD
+            git -C "$data_dir" switch --orphan "$branch"
+          else
+            exit "$status"
+          fi
+          echo "HAPPY_DATA_DIR=$data_dir" >> "$GITHUB_ENV"
+      - name: Check known schedules and discover new venues
+        shell: bash
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          SEARCH_BUDGET: ${{ inputs.search_budget || 0 }}
+          FORCE_DISCOVERY: ${{ inputs.force_discovery || false }}
+        run: |
+          set -euo pipefail
+          [[ "$SEARCH_BUDGET" =~ ^([0-9]|[1-4][0-9]|50)$ ]] || { echo "Search budget must be 0–50"; exit 1; }
+          args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 100 --max-rechecks 250 --minutes 32 --search-budget "$SEARCH_BUDGET")
+          if [[ "$FORCE_DISCOVERY" == "true" ]]; then args+=(--force-discovery); fi
+          python tools/refresh_happy_hours_v2.py "${args[@]}"
+      - name: Summarize directory coverage
+        run: |
+          python - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
+          import os,json
+          from pathlib import Path
+          a=json.loads((Path(os.environ["HAPPY_DATA_DIR"])/"happy-hours-audit.json").read_text())
+          print("## Happy-hour directory refresh")
+          for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","candidatePool","withWebsite","withoutWebsite","searchRequests"):
+              print(f"- {key}: {a[key]}")
+          print("### Discovery sources")
+          for name, info in a["sourceRuns"].items():
+              print(f"- {name}: {info.get('status','unknown')}")
+          PYTHON
+      - name: Publish only happy-hour data
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$HAPPY_DATA_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add happy-hours.json happy-hours-audit.json happy-hours-candidates.json happy-hours-osm-derived.json
+          if [ -f happy-hours-osm-leads.json ]; then git add happy-hours-osm-leads.json; fi
+          if git diff --cached --quiet; then
+            echo "Happy-hour data unchanged."
+          else
+            git commit -m "Refresh LA happy hours"
+            git push origin HEAD:refs/heads/happy-hours-data
+          fi
