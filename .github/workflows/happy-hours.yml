@@ -25,7 +25,7 @@ concurrency:
 jobs:
   happy-hours:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v6
         with:
@@ -37,12 +37,14 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng
+          python -m pip install "lxml>=5,<7"
       - name: Validate checker and bundled seed
         run: |
           python tools/refresh_happy_hours.py --self-test
           python tools/refresh_happy_hours_v2.py --self-test
           python tools/test_happy_hour_deals.py
           python tools/test_happy_hour_discovery_v3.py
+          python tools/test_happy_hour_discovery_v4.py
       - name: Open independent happy-hours-data branch
         shell: bash
         run: |
@@ -70,7 +72,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$SEARCH_BUDGET" =~ ^([0-9]|[1-4][0-9]|50)$ ]] || { echo "Search budget must be 0–50"; exit 1; }
-          args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 200 --max-rechecks 250 --minutes 32 --search-budget "$SEARCH_BUDGET")
+          args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 500 --website-checks 180 --max-rechecks 250 --minutes 50 --search-budget "$SEARCH_BUDGET")
           if [[ "$FORCE_DISCOVERY" == "true" ]]; then args+=(--force-discovery); fi
           python tools/refresh_happy_hours_v2.py "${args[@]}"
       - name: Enrich happy-hour menu details
@@ -78,7 +80,7 @@ jobs:
           BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
           MENU_SEARCH_BUDGET: ${{ inputs.menu_search_budget || 0 }}
         run: |
-          python tools/happy_hour_deals.py --output "$HAPPY_DATA_DIR/happy-hours.json" --max-checks 120 --minutes 8 --search-budget "$MENU_SEARCH_BUDGET"
+          python tools/happy_hour_deals.py --output "$HAPPY_DATA_DIR/happy-hours.json" --max-checks 160 --minutes 12 --search-budget "$MENU_SEARCH_BUDGET"
       - name: Summarize directory coverage
         run: |
           python - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
@@ -86,8 +88,8 @@ jobs:
           from pathlib import Path
           a=json.loads((Path(os.environ["HAPPY_DATA_DIR"])/"happy-hours-audit.json").read_text())
           print("## Happy-hour directory refresh")
-          for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","targetedCandidateChecks","candidatePool","withWebsite","withoutWebsite","searchRequests"):
-              print(f"- {key}: {a[key]}")
+          for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","targetedCandidateChecks","candidatePool","websiteResolutionChecks","websitesResolved","websiteResolutionTotal","withWebsite","withoutWebsite","searchRequests"):
+              print(f"- {key}: {a.get(key,0)}")
           print("### Menu coverage")
           for key in ("locationsWithDeals","locationsWithPrices","locationsWithUnpricedItemsOnly","verifiedDealItems","verifiedPricedItems","menuChecks","menuChecksTotal","menuSearchRequests"):
               print(f"- {key}: {a.get(key,0)}")
