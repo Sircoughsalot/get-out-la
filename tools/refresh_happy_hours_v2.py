@@ -578,7 +578,12 @@ def main():
         if not h.valid(v) or excluded_location(v,exclusions):continue
         prior=venues.get(v["id"]) or next((x for x in venues.values() if same_place(x,v)),None)
         if prior is None:venues[v["id"]]=v
-        elif v.get("checked","")>=prior.get("checked",""):venues[prior["id"]]={**v,"id":prior["id"]}
+        else:
+            chosen={**v,"id":prior["id"]} if v.get("checked","")>=prior.get("checked","") else dict(prior)
+            # Deal verification dates are independent from schedule dates.
+            options=[x.get("specials") for x in (v,prior) if isinstance(x.get("specials"),dict)]
+            if options:chosen["specials"]=max(options,key=lambda x:x.get("checked",""))
+            venues[prior["id"]]=chosen
     previous=h.read(audit_file,{})
     last={r["id"]:r for r in previous.get("checks",[]) if isinstance(r,dict) and "id" in r}
     state=h.read(queue_file,{"sources":{},"candidates":[]})
