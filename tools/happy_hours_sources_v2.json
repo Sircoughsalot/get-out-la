@@ -4,7 +4,21 @@
     "url": "https://www.abc.ca.gov/wp-content/uploads/DailyExport.zip",
     "documentation": "https://www.abc.ca.gov/licensing/licensing-reports/weekly-data-export-fixed-width-layout-definition/",
     "days": 7,
-    "licenseTypes": ["02", "23", "40", "41", "42", "47", "48", "49", "57", "61", "70", "75", "90"]
+    "licenseTypes": [
+      "02",
+      "23",
+      "40",
+      "41",
+      "42",
+      "47",
+      "48",
+      "49",
+      "57",
+      "61",
+      "70",
+      "75",
+      "90"
+    ]
   },
   "county": {
     "url": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/LA_County_Restaurants_Dec2025_Geocoded/FeatureServer/267/query",
@@ -12,14 +26,55 @@
     "inventoryVintage": "December 2025 geocoded inventory; supplemental to the ABC export",
     "days": 30
   },
-  "osm": {"days": 30},
+  "osm": {
+    "days": 30
+  },
   "directories": [
-    {"name": "Downtown LA Happy Hour Finder", "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder", "paths": ["/go/", "/explore/dining-and-drinks/"], "days": 7},
-    {"name": "Visit Santa Monica business specials", "url": "https://www.santamonica.com/business-specials/", "paths": ["/restaurants/", "/stakeholder/", "/hotels/"], "days": 7},
-    {"name": "Visit Long Beach dining", "url": "https://www.visitlongbeach.com/food-drink/", "paths": ["/directory/", "/blog/"], "days": 7}
+    {
+      "name": "Downtown LA Happy Hour Finder",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "paths": [
+        "/go/",
+        "/explore/dining-and-drinks/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Visit Santa Monica business specials",
+      "url": "https://www.santamonica.com/business-specials/",
+      "paths": [
+        "/restaurants/",
+        "/stakeholder/",
+        "/hotels/"
+      ],
+      "days": 7
+    },
+    {
+      "name": "Visit Long Beach dining",
+      "url": "https://www.visitlongbeach.com/food-drink/",
+      "paths": [
+        "/directory/",
+        "/blog/"
+      ],
+      "days": 7
+    }
   ],
   "manualDiscovery": [
-    {"name": "Every Happy Hour", "url": "https://everyhappyhour.com/city/los-angeles-ca", "mode": "review individual leads; no automated bulk copying"},
-    {"name": "HourHound", "url": "https://hourhound.app/losangeles/", "mode": "review individual leads; no automated bulk copying"}
+    {
+      "name": "Every Happy Hour",
+      "url": "https://everyhappyhour.com/city/los-angeles-ca",
+      "mode": "review individual leads; no automated bulk copying"
+    },
+    {
+      "name": "HourHound",
+      "url": "https://hourhound.app/losangeles/",
+      "mode": "review individual leads; no automated bulk copying"
+    },
+    {
+      "name": "GoldenBuzz Los Angeles",
+      "url": "https://losangeles.goldenbuzz.social/",
+      "mode": "Individual discovery only, independently verify first-party venue sources. No automated access or bulk reuse unless explicitly authorized by GoldenBuzz.",
+      "terms": "https://losangeles.goldenbuzz.social/terms-and-conditions"
+    }
   ]
 }

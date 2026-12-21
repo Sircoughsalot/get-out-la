@@ -33,7 +33,7 @@ NORMAL=h.normalized
 ALIAS=re.compile(r"\b(?:reverse happy hours?|late[- ]night happy hours?|happy hours?|golden hours?|social hours?|aperitivo hours?|aperitif hours?|oyster hours?|wine hours?|bar specials|food and drink specials|late[- ]night specials)\b",re.I)
 OFFER=re.compile(r"\b(?:specials?|discounts?|deals?|prices?|cocktails?|drinks?|wine|oysters?|beer|bites?|menu|appetizers?)\b|\$\s*\d",re.I)
 STREET_MAP=dict(street="st",avenue="ave",boulevard="blvd",drive="dr",road="rd",place="pl",highway="hwy",parkway="pkwy",north="n",south="s",west="w",east="e",suite="ste",court="ct",lane="ln")
-SKIP_DOMAINS={"facebook.com","instagram.com","yelp.com","tripadvisor.com","doordash.com","ubereats.com","grubhub.com","toasttab.com","opentable.com","maps.google.com","google.com","linktr.ee","tiktok.com","twitter.com","x.com","youtube.com","linkedin.com","pinterest.com","everyhappyhour.com","hourhound.app","eventbrite.com","resy.com","tock.com","visitlongbeach.com","downtownla.com","santamonica.com","downtownsm.com","netlify.com","apple.com","play.google.com","abc.ca.gov"}
+SKIP_DOMAINS={"facebook.com","instagram.com","yelp.com","tripadvisor.com","doordash.com","ubereats.com","grubhub.com","toasttab.com","opentable.com","maps.google.com","google.com","linktr.ee","tiktok.com","twitter.com","x.com","youtube.com","linkedin.com","pinterest.com","everyhappyhour.com","hourhound.app","goldenbuzz.social","eventbrite.com","resy.com","tock.com","visitlongbeach.com","downtownla.com","santamonica.com","downtownsm.com","netlify.com","apple.com","play.google.com","abc.ca.gov"}
 MEDIA_EXT=re.compile(r"\.(pdf|png|jpe?g|webp)(?:$|[?#])",re.I)
 LIMITS={"pdf":12_000_000,"image":6_000_000}
 MAX_QUEUE=65000
@@ -59,7 +59,8 @@ def street_key(s):
     return " ".join(STREET_MAP.get(x,x) for x in s.split())
 
 def building_key(v):
-    s=street_key(v.get("address",""))
+    address=re.split(r"\s*#\s*\w+",v.get("address","").split(",")[0],1)[0]
+    s=street_key(address)
     return re.split(r"\b(?:ste|suite|unit|apt|floor|fl)\b",s,1)[0].strip()
 
 def zip_of(v):
@@ -76,7 +77,7 @@ def name_key(v):
 def same_name(a,b):
     x,y=name_key(a),name_key(b)
     if not x or not y:return False
-    if x==y:return True
+    if x==y or x.replace(" ","")==y.replace(" ",""):return True
     # Permit a short, unmistakable brand + venue descriptor; no fuzzy
     # geographic joins and no one-word generic brand matching.
     short,long=sorted([x,y],key=len)
@@ -87,6 +88,22 @@ def same_place(a,b):
     za,zb=zip_of(a),zip_of(b)
     if za and zb:return za==zb
     return NORMAL(city_of(a))==NORMAL(city_of(b))
+
+
+def excluded_location(v, exclusions):
+    """A verified closure is scoped to its business AND physical address.
+    An old menu or a third-party listing cannot reopen that business."""
+    for x in exclusions:
+        if not building_key(v) or building_key(v)!=building_key(x):continue
+        za,zb=zip_of(v),zip_of(x)
+        if (za and zb and za!=zb) or (not (za and zb) and NORMAL(city_of(v))!=NORMAL(city_of(x))):continue
+        a=urlsplit(v.get("url","")).hostname
+        b=urlsplit(x.get("url","")).hostname
+        exact_host=bool(a and b and a.removeprefix("www.")==b.removeprefix("www."))
+        # Allow an added generic descriptor on the same named business.
+        n,m=name_key(v),name_key(x)
+        if same_name(v,x) or exact_host or (len(m.split())>=2 and n.startswith(m+" ")):return True
+    return False
 
 def candidate(name,street,city,zip="",url="",source="",area="",osm=None,priority=0):
     name,street,city=map(clean,(name,street,city))
@@ -554,9 +571,11 @@ def main():
     if config.get("schema")!=2:raise SystemExit("Invalid V2 source configuration")
     folder=a.output.parent;queue_file=folder/"happy-hours-candidates.json";audit_file=folder/"happy-hours-audit.json"
     old=h.read(a.output,{})
-    venues={v["id"]:v for v in seed["venues"]}
+    exclusions=seed.get("excludedLocations",[])
+    if not isinstance(exclusions,list) or not all(isinstance(x,dict) and x.get("name") and x.get("address") and h.canonical(x.get("sourceUrl","")) for x in exclusions):raise SystemExit("Invalid closure exclusions")
+    venues={v["id"]:v for v in seed["venues"] if not excluded_location(v,exclusions)}
     for v in old.get("venues",[]):
-        if not h.valid(v):continue
+        if not h.valid(v) or excluded_location(v,exclusions):continue
         prior=venues.get(v["id"]) or next((x for x in venues.values() if same_place(x,v)),None)
         if prior is None:venues[v["id"]]=v
         elif v.get("checked","")>=prior.get("checked",""):venues[prior["id"]]={**v,"id":prior["id"]}
@@ -603,7 +622,7 @@ def main():
     for v in list(venues.values())+list(registry.items.values()):count_domain(v)
     known=sorted([v for v in venues.values() if age(last.get(v["id"],{}).get("attempted"))>=7 and not (v.get("sourceType")=="moderated" and age(v.get("checked"))<7)],key=lambda v:(last.get(v["id"],{}).get("attempted",""),v["id"]))[:max(0,a.max_rechecks)]
     def eligible(v):
-        return not existing.find(v) and v["id"] not in venues and age(last.get(v["id"],{}).get("attempted"))>=45
+        return not excluded_location(v,exclusions) and not existing.find(v) and v["id"] not in venues and age(last.get(v["id"],{}).get("attempted"))>=45
     available=[v for v in registry.items.values() if v.get("url") and eligible(v)]
     missing=[v for v in registry.items.values() if not v.get("url") and eligible(v)]
     search_key=os.getenv("BRAVE_SEARCH_API_KEY","");search_count=0
@@ -655,7 +674,7 @@ def main():
                         venues[v["id"]]=v;existing.add(v);added+=1
     for v in venues.values():
         if h.stale(v):v["activeEligible"]=False
-    data={"timezone":"America/Los_Angeles","verified":max(v.get("checked","") for v in venues.values()),"generatedAt":TODAY,"venues":list(venues.values()),"discoveryAttribution":"Venue leads from © OpenStreetMap contributors (ODbL), California ABC and County of Los Angeles; schedules from linked sources."}
+    data={"timezone":"America/Los_Angeles","verified":max(v.get("checked","") for v in venues.values()),"generatedAt":TODAY,"venues":list(venues.values()),"excludedLocations":exclusions,"discoveryAttribution":"Venue leads from © OpenStreetMap contributors (ODbL), California ABC and County of Los Angeles; schedules from linked sources."}
     h.write(a.output,data)
     h.write(queue_file,{"schema":2,"sources":sources,"candidates":list(registry.items.values()),"attribution":"© OpenStreetMap contributors (ODbL); California ABC public license export; County of Los Angeles restaurant inventory."})
     neighborhood={}
@@ -667,7 +686,7 @@ def main():
     for v in venues.values():
         r=neighborhood.setdefault(v["area"],{"candidates":0,"hasWebsite":0,"tracked":0,"eligible":0,"awaitingWebsite":0,"candidateChecked":0,"review":0})
         r["tracked"]+=1;r["eligible"]+=v.get("activeEligible") is not False;r["review"]+=v.get("activeEligible") is False
-    audit={"schema":2,"generatedAt":TODAY,"trackedLocations":len(venues),"eligibleLocations":sum(v.get("activeEligible") is not False for v in venues.values()),"newLocations":added,"rechecked":known_count,"candidateChecks":candidate_count,"candidatePool":len(registry.items),"withoutWebsite":sum(not c.get("url") for c in registry.items.values()),"withWebsite":sum(bool(c.get("url")) for c in registry.items.values()),"searchRequests":search_count,"moderatedLeads":accepted,"moderatedOverrides":overrides,"results":dict(results),"sourceRuns":run_sources,"neighborhoods":dict(sorted(neighborhood.items())),"checks":list(last.values()),"candidateCheckTotal":sum(bool(v.get("candidate")) for v in last.values()),"osmAttribution":"© OpenStreetMap contributors; https://www.openstreetmap.org/copyright"}
+    audit={"schema":2,"generatedAt":TODAY,"trackedLocations":len(venues),"eligibleLocations":sum(v.get("activeEligible") is not False for v in venues.values()),"newLocations":added,"rechecked":known_count,"candidateChecks":candidate_count,"candidatePool":len(registry.items),"withoutWebsite":sum(not c.get("url") for c in registry.items.values()),"withWebsite":sum(bool(c.get("url")) for c in registry.items.values()),"searchRequests":search_count,"moderatedLeads":accepted,"moderatedOverrides":overrides,"knownClosedLocations":len(exclusions),"results":dict(results),"sourceRuns":run_sources,"neighborhoods":dict(sorted(neighborhood.items())),"checks":list(last.values()),"candidateCheckTotal":sum(bool(v.get("candidate")) for v in last.values()),"osmAttribution":"© OpenStreetMap contributors; https://www.openstreetmap.org/copyright"}
     h.write(audit_file,audit)
     h.write(folder/"happy-hours-osm-derived.json",{"license":"ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/","attribution":"© OpenStreetMap contributors https://www.openstreetmap.org/copyright","venues":[v for v in venues.values() if v.get("osm")],"leads":[c for c in registry.items.values() if c.get("osm")]})
     print(json.dumps({k:v for k,v in audit.items() if k not in ("checks","neighborhoods")},indent=2))
@@ -713,8 +732,17 @@ def self_test():
         def test_balanced(self):
             a={"id":"a","area":"A","priority":1};b={"id":"b","area":"B","priority":1};c={"id":"c","area":"A","priority":5}
             self.assertEqual([x["id"] for x in balanced([a,b,c],{"A":10,"B":0},{},2)],["b","c"])
+        def test_exclusions(self):
+            data=h.read(HERE/"happy_hours_seed.json",{})
+            excluded=data["excludedLocations"]
+            a=candidate("Employees Only Cocktail Bar and Restaurant","7953 Santa Monica Boulevard","West Hollywood","90046","https://employeesonlyla.com/menu/","abc")
+            b=candidate("Different Bar","7953 Santa Monica Boulevard","West Hollywood","90046","https://example.com/","abc")
+            c=candidate("Employees Only","7955 Santa Monica Boulevard","West Hollywood","90046","https://employeesonlyla.com/","abc")
+            self.assertTrue(excluded_location(a,excluded))
+            self.assertFalse(excluded_location(b,excluded))
+            self.assertFalse(excluded_location(c,excluded))
         def test_unsafe(self):
-            for u in ("http://localhost","https://127.0.0.1","https://facebook.com/foo","https://hourhound.app/foo","https://abc.com:99"):self.assertFalse(website(u))
+            for u in ("http://localhost","https://127.0.0.1","https://facebook.com/foo","https://hourhound.app/foo","https://losangeles.goldenbuzz.social/happy-hour/","https://abc.com:99"):self.assertFalse(website(u))
         def test_pdf(self):
             # Generate a minimal valid one-page PDF in memory without extra
             # dependencies; exercise actual pdftotext if installed.
