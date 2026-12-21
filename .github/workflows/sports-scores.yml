@@ -1,0 +1,58 @@
+name: Refresh LA sports scores
+# Independent of the events workflow and GitHub Pages.
+on:
+  schedule:
+    - cron: "2-59/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: la-sports-scores
+  cancel-in-progress: false
+jobs:
+  scores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test score normalization
+        run: python -m unittest discover -s tests -p test_sports_scores.py
+      - name: Open isolated score-data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          data_dir="$RUNNER_TEMP/sports-scores"
+          branch="sports-scores-data"
+          status=0
+          git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null || status=$?
+          if [ "$status" = 0 ]; then
+            git fetch --no-tags origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git worktree add --detach "$data_dir" "origin/$branch"
+          elif [ "$status" = 2 ]; then
+            git worktree add --detach "$data_dir" HEAD
+            git -C "$data_dir" switch --orphan "$branch"
+          else
+            exit "$status"
+          fi
+          echo "SCORE_DATA_DIR=$data_dir" >> "$GITHUB_ENV"
+      - name: Fetch scores (private key, public results)
+        env:
+          BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
+        run: python tools/refresh_sports_scores.py --output "$SCORE_DATA_DIR/sports-scores.json"
+      - name: Publish only the score snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$SCORE_DATA_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sports-scores.json
+          if git diff --cached --quiet; then
+            echo "Scores unchanged."
+          else
+            git commit -m "Refresh LA sports scores"
+            git push origin HEAD:refs/heads/sports-scores-data
+          fi
