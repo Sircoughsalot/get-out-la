@@ -1,0 +1,134 @@
+{
+  "countyLayer": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/LACounty_Health_Restaurants_Dec2025_Geocoded/FeatureServer/98/query",
+  "happyFeed": "https://raw.githubusercontent.com/sircoughsalot/get-out-la/happy-hours-data/happy-hours.json",
+  "directories": [
+    {
+      "name": "Meal Steals",
+      "url": "https://mealsteals.co/deals/taco-tuesday/",
+      "paths": [
+        "/deals/"
+      ],
+      "batch": 4
+    },
+    {
+      "name": "Eater LA",
+      "url": "https://la.eater.com/maps/best-los-angeles-cheap-eats-affordable-restaurants",
+      "paths": [
+        "/maps/"
+      ],
+      "batch": 3
+    },
+    {
+      "name": "The Infatuation",
+      "url": "https://www.theinfatuation.com/los-angeles/perfect-for/cheap-eats",
+      "paths": [
+        "/los-angeles/reviews/",
+        "/los-angeles/guides/"
+      ],
+      "batch": 5
+    },
+    {
+      "name": "Dine LA",
+      "url": "https://www.discoverlosangeles.com/dinela",
+      "paths": [
+        "/dinela/",
+        "/eat-drink/",
+        "/restaurants/"
+      ],
+      "batch": 6
+    },
+    {
+      "name": "Visit Pasadena",
+      "url": "https://www.visitpasadena.com/food-drink/",
+      "paths": [
+        "/directory/"
+      ],
+      "batch": 6,
+      "area": "Pasadena"
+    },
+    {
+      "name": "Visit Long Beach",
+      "url": "https://www.visitlongbeach.com/food-drink/",
+      "paths": [
+        "/directory/"
+      ],
+      "batch": 6,
+      "area": "Long Beach"
+    },
+    {
+      "name": "Downtown LA",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "paths": [
+        "/go/"
+      ],
+      "batch": 5
+    },
+    {
+      "name": "Visit Burbank",
+      "url": "https://visitburbank.com/dining-and-nightlife/restaurants/",
+      "paths": [
+        "/restaurant/",
+        "/restaurants/"
+      ],
+      "batch": 5
+    },
+    {
+      "name": "Visit Santa Monica",
+      "url": "https://www.santamonica.com/business-specials/",
+      "paths": [
+        "/restaurants/",
+        "/stakeholder/"
+      ],
+      "batch": 5
+    }
+  ],
+  "chainSources": [
+    {
+      "brand": "Sonoratown",
+      "url": "https://www.sonoratown.com/"
+    },
+    {
+      "brand": "Shakey\u2019s Pizza Parlor",
+      "url": "https://www.shakeys.com/locations/"
+    },
+    {
+      "brand": "Del Taco",
+      "url": "https://deltaco.com/locations"
+    },
+    {
+      "brand": "Panda Express",
+      "url": "https://www.pandaexpress.com/locations"
+    },
+    {
+      "brand": "The Great White Hut",
+      "url": "https://greatwhitehut.com/"
+    },
+    {
+      "brand": "Flavor of India",
+      "url": "https://flavorofindia.com/deals/"
+    },
+    {
+      "brand": "King Taco",
+      "url": "https://kingtaco.com/locations/"
+    }
+  ],
+  "searchTopics": [
+    "lunch specials",
+    "breakfast deals",
+    "taco Tuesday",
+    "burger Monday",
+    "wing Wednesday",
+    "lunch buffet",
+    "pizza lunch specials",
+    "early bird dinner",
+    "late night food specials",
+    "student discount restaurant",
+    "kids eat free",
+    "prepared food market",
+    "meal under $10",
+    "sandwich menu",
+    "sports food promotion",
+    "limited time restaurant special"
+  ],
+  "marketLayer": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/MarketsMar2026_Final_FoodMarketsGeocoded/FeatureServer/0/query"
+}
