@@ -4,32 +4,17 @@
   "trackedLocations": 144,
   "eligibleLocations": 128,
   "newLocations": 0,
-  "rechecked": 144,
-  "candidateChecks": 7,
+  "rechecked": 0,
+  "candidateChecks": 2,
   "candidatePool": 34536,
-  "withoutWebsite": 34529,
-  "withWebsite": 7,
+  "withoutWebsite": 34527,
+  "withWebsite": 9,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "results": {
-    "schedule reconfirmed": 52,
-    "website/address not corroborated": 13,
-    "official website missing; review": 20,
-    "PDF schedule not unambiguously extracted": 2,
-    "robots unavailable or restricted": 13,
-    "cross-site redirect; review manually": 1,
-    "no explicit recurring happy-hour schedule": 8,
-    "HTTP 521": 1,
-    "possible schedule change; review": 7,
-    "empty or unsupported page": 12,
-    "conflicting or multiple schedules": 8,
-    "OCR ambiguous; manual review": 1,
-    "conflicting linked schedules; review": 1,
-    "HTTP 403": 4,
-    "partial schedule match; review": 5,
-    "response too large": 2,
-    "HTTP 404": 1
+    "website/address not corroborated": 1,
+    "no explicit recurring happy-hour schedule": 1
   },
   "sourceRuns": {
     "abc": {
@@ -48,30 +33,30 @@
     },
     "osm": {
       "status": "unavailable",
-      "detail": "request unavailable"
+      "detail": "HTTP 502"
     },
     "Downtown LA Happy Hour Finder": {
       "status": "refreshed",
       "updated": "2026-12-20",
       "pages": 3,
       "linked": 0,
-      "cursor": 2,
+      "cursor": 4,
       "totalLinks": 2
     },
     "Visit Santa Monica business specials": {
       "status": "refreshed",
       "updated": "2026-12-20",
       "pages": 15,
-      "linked": 1,
-      "cursor": 14,
+      "linked": 2,
+      "cursor": 28,
       "totalLinks": 29
     },
     "Visit Long Beach dining": {
       "status": "refreshed",
       "updated": "2026-12-20",
       "pages": 15,
-      "linked": 6,
-      "cursor": 14,
+      "linked": 0,
+      "cursor": 28,
       "totalLinks": 14
     }
   },
@@ -1896,11 +1881,11 @@
     },
     "Santa Monica": {
       "candidates": 685,
-      "hasWebsite": 1,
+      "hasWebsite": 3,
       "tracked": 10,
       "eligible": 8,
-      "awaitingWebsite": 684,
-      "candidateChecked": 1,
+      "awaitingWebsite": 682,
+      "candidateChecked": 3,
       "review": 2
     },
     "Saugus": {
@@ -3932,8 +3917,27 @@
       "attempted": "2026-12-20",
       "status": "official website missing; review",
       "candidate": false
+    },
+    {
+      "id": "hh-v2-75392946ce1ca0e0aea0",
+      "name": "Red O Restaurant",
+      "area": "Santa Monica",
+      "url": "https://www.redorestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-163a9aa66d40c739a0d5",
+      "name": "Papille Gustative",
+      "area": "Santa Monica",
+      "url": "https://papillegustativela.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://papillegustativela.com/"
     }
   ],
-  "candidateCheckTotal": 7,
+  "candidateCheckTotal": 9,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright"
 }
