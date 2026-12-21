@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "generatedAt": "2026-12-20",
-  "trackedLocations": 165,
+  "trackedLocations": 166,
   "eligibleLocations": 148,
   "newLocations": 1,
   "rechecked": 0,
@@ -14,18 +14,19 @@
   "moderatedOverrides": 0,
   "knownClosedLocations": 1,
   "results": {
-    "no explicit recurring happy-hour schedule": 25,
-    "website/address not corroborated": 39,
-    "robots unavailable or restricted": 10,
-    "cross-site redirect; review manually": 3,
-    "DNS unavailable": 4,
-    "HTTP 404": 5,
-    "robots disallows": 4,
-    "OCR ambiguous; manual review": 4,
-    "empty or unsupported page": 1,
-    "HTTP 403": 3,
-    "schedule confirmed": 1,
-    "conflicting linked schedules; review": 1
+    "no explicit recurring happy-hour schedule": 27,
+    "website/address not corroborated": 29,
+    "conflicting or multiple schedules": 4,
+    "robots unavailable or restricted": 12,
+    "cross-site redirect; review manually": 6,
+    "HTTP 403": 4,
+    "HTTP 307": 1,
+    "OCR ambiguous; manual review": 7,
+    "HTTP 404": 3,
+    "empty or unsupported page": 3,
+    "HTTP 500": 1,
+    "DNS unavailable": 2,
+    "schedule confirmed": 1
   },
   "sourceRuns": {
     "abc": {
@@ -90,7 +91,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 77,
-      "candidateChecked": 3,
+      "candidateChecked": 5,
       "review": 0
     },
     "Agua Dulce": {
@@ -108,7 +109,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 247,
-      "candidateChecked": 3,
+      "candidateChecked": 5,
       "review": 0
     },
     "Altadena": {
@@ -126,7 +127,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 305,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Arleta": {
@@ -144,7 +145,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 193,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Arts District": {
@@ -171,7 +172,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 81,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Azusa": {
@@ -234,7 +235,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 200,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Beverly Hills": {
@@ -243,7 +244,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 299,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Big Pines": {
@@ -288,7 +289,7 @@
       "tracked": 3,
       "eligible": 3,
       "awaitingWebsite": 538,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Burkbank": {
@@ -306,7 +307,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 88,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Canoga Park": {
@@ -315,7 +316,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 258,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Canyon Country": {
@@ -324,7 +325,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 66,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Carson": {
@@ -333,7 +334,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 299,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Castaic": {
@@ -342,7 +343,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 43,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Castellammare": {
@@ -396,7 +397,7 @@
       "tracked": 4,
       "eligible": 4,
       "awaitingWebsite": 243,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Charter Oak": {
@@ -414,7 +415,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 140,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Cheviot Hills": {
@@ -459,7 +460,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 182,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Clarkdale": {
@@ -522,7 +523,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 241,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Crenshaw": {
@@ -549,7 +550,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 367,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Delthome": {
@@ -567,7 +568,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 158,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Downey": {
@@ -576,7 +577,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 395,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Downtown": {
@@ -684,7 +685,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 80,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Eagle Rock": {
@@ -700,10 +701,10 @@
       "candidates": 0,
       "hasWebsite": 0,
       "tracked": 1,
-      "eligible": 0,
+      "eligible": 1,
       "awaitingWebsite": 0,
       "candidateChecked": 0,
-      "review": 1
+      "review": 0
     },
     "East Los Angeles": {
       "candidates": 9,
@@ -738,7 +739,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 272,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "El Segundo": {
@@ -747,7 +748,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 236,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "El Sereno": {
@@ -765,7 +766,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 171,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Fairfax": {
@@ -792,7 +793,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 419,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Glassell Park": {
@@ -810,7 +811,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 667,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Glendora": {
@@ -837,7 +838,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 126,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Green Valley": {
@@ -909,7 +910,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 206,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Hermosa Beach": {
@@ -918,7 +919,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 136,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Highland Park": {
@@ -945,7 +946,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 23,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Huntington Park": {
@@ -954,7 +955,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 244,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Hyde Park": {
@@ -981,7 +982,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 336,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Irwindale": {
@@ -1125,7 +1126,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 249,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Lancaster": {
@@ -1134,7 +1135,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 457,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Lawndale": {
@@ -1143,7 +1144,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 87,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Lebec": {
@@ -1215,7 +1216,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 103,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Long Beach": {
@@ -1224,7 +1225,7 @@
       "tracked": 7,
       "eligible": 6,
       "awaitingWebsite": 505,
-      "candidateChecked": 7,
+      "candidateChecked": 8,
       "review": 1
     },
     "Long Beqch": {
@@ -1242,7 +1243,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 8562,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Los Feliz": {
@@ -1269,7 +1270,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 97,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Manhattan Beach": {
@@ -1278,7 +1279,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 202,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Mar Vista": {
@@ -1293,10 +1294,10 @@
     "Marina Del Rey": {
       "candidates": 153,
       "hasWebsite": 10,
-      "tracked": 0,
-      "eligible": 0,
+      "tracked": 1,
+      "eligible": 1,
       "awaitingWebsite": 143,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Marina del Rey": {
@@ -1386,7 +1387,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 45,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Monrovia": {
@@ -1395,7 +1396,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 165,
-      "candidateChecked": 2,
+      "candidateChecked": 4,
       "review": 0
     },
     "Montebello": {
@@ -1404,7 +1405,7 @@
       "tracked": 1,
       "eligible": 0,
       "awaitingWebsite": 230,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 1
     },
     "Monterey Park": {
@@ -1413,7 +1414,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 225,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Montrose": {
@@ -1422,7 +1423,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 58,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Mount Olympus": {
@@ -1458,7 +1459,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 81,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "North Hollywood": {
@@ -1467,7 +1468,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 503,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "NorthTorrance": {
@@ -1503,7 +1504,7 @@
       "tracked": 2,
       "eligible": 1,
       "awaitingWebsite": 377,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 1
     },
     "Northridge East": {
@@ -1602,7 +1603,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 425,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Palms": {
@@ -1629,7 +1630,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 168,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Paramount": {
@@ -1654,10 +1655,10 @@
       "candidates": 438,
       "hasWebsite": 195,
       "tracked": 14,
-      "eligible": 13,
+      "eligible": 12,
       "awaitingWebsite": 243,
-      "candidateChecked": 1,
-      "review": 1
+      "candidateChecked": 2,
+      "review": 2
     },
     "Pearblossom": {
       "candidates": 2,
@@ -1692,7 +1693,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 32,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Playa Vista": {
@@ -1710,7 +1711,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 351,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Porter Ranch": {
@@ -1719,7 +1720,7 @@
       "tracked": 3,
       "eligible": 3,
       "awaitingWebsite": 43,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Quartz Hill": {
@@ -1764,7 +1765,7 @@
       "tracked": 5,
       "eligible": 4,
       "awaitingWebsite": 382,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 1
     },
     "Reseda": {
@@ -1773,7 +1774,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 142,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Riviera": {
@@ -1809,7 +1810,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 184,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Rossmoyne Mountain": {
@@ -1827,7 +1828,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 256,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Royal Canyon": {
@@ -1854,7 +1855,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 144,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "San Gabriel": {
@@ -1863,7 +1864,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 243,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "San Marino": {
@@ -1881,7 +1882,7 @@
       "tracked": 1,
       "eligible": 0,
       "awaitingWebsite": 201,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 1
     },
     "Santa Clarita": {
@@ -1890,7 +1891,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 481,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Santa Fe Springs": {
@@ -1908,7 +1909,7 @@
       "tracked": 10,
       "eligible": 8,
       "awaitingWebsite": 641,
-      "candidateChecked": 4,
+      "candidateChecked": 5,
       "review": 2
     },
     "Saugus": {
@@ -1944,7 +1945,7 @@
       "tracked": 4,
       "eligible": 4,
       "awaitingWebsite": 308,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Shermans Oaks": {
@@ -2025,7 +2026,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 85,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Southeast Los Angeles": {
@@ -2061,7 +2062,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 46,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Studio City": {
@@ -2070,7 +2071,7 @@
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 257,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Sun Valley": {
@@ -2124,7 +2125,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 106,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Terminal Island": {
@@ -2151,7 +2152,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 24,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Topanga": {
@@ -2160,7 +2161,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 10,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Torrance": {
@@ -2169,7 +2170,7 @@
       "tracked": 5,
       "eligible": 5,
       "awaitingWebsite": 771,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Torrance Beach": {
@@ -2196,7 +2197,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 47,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Valencia": {
@@ -2205,7 +2206,7 @@
       "tracked": 4,
       "eligible": 4,
       "awaitingWebsite": 176,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Valley Village": {
@@ -2232,7 +2233,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 397,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Venice": {
@@ -2241,7 +2242,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 207,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Venice Beach": {
@@ -2286,7 +2287,7 @@
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 109,
-      "candidateChecked": 2,
+      "candidateChecked": 3,
       "review": 0
     },
     "Walteria": {
@@ -2322,7 +2323,7 @@
       "tracked": 3,
       "eligible": 3,
       "awaitingWebsite": 386,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "West Hills": {
@@ -2338,10 +2339,10 @@
       "candidates": 456,
       "hasWebsite": 74,
       "tracked": 11,
-      "eligible": 10,
+      "eligible": 9,
       "awaitingWebsite": 382,
-      "candidateChecked": 1,
-      "review": 1
+      "candidateChecked": 2,
+      "review": 2
     },
     "West LA": {
       "candidates": 0,
@@ -2457,7 +2458,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 301,
-      "candidateChecked": 1,
+      "candidateChecked": 2,
       "review": 0
     },
     "Wrightwood": {
@@ -6038,17 +6039,962 @@
       "attempted": "2026-12-20",
       "status": "website/address not corroborated",
       "candidate": true
+    },
+    {
+      "id": "hh-v2-ab30b0aef340ebc63cde",
+      "name": "Pizza Nosh",
+      "area": "Agoura Hills",
+      "url": "https://www.pizzanosh.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.pizzanosh.com/"
+    },
+    {
+      "id": "hh-v2-9ce5a5f36715504f8b14",
+      "name": "Chonitos Mexican Restaurant",
+      "area": "Alhambra",
+      "url": "https://www.chonitosrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7b513415bb81e2b53d7b",
+      "name": "Tastea Smoothies and Teas",
+      "area": "Artesia",
+      "url": "https://gotastea.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-ec34e62964ca427beda5",
+      "name": "Bluewater Avalon",
+      "area": "Avalon",
+      "url": "https://www.bluewatergrill.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-29e3debef644e5a481e9",
+      "name": "Norms",
+      "area": "Bellflower",
+      "url": "https://norms.com/locations/?location=bellflower-bellflower-california",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-c668be54c7b924c8ec41",
+      "name": "Mediterranean Pita Grill",
+      "area": "Calabasas",
+      "url": "https://www.mediterraneanpitagrill.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.mediterraneanpitagrill.com/"
+    },
+    {
+      "id": "hh-v2-9ba157e72d028237b3fb",
+      "name": "Golden Wok",
+      "area": "Canyon Country",
+      "url": "https://www.goldenwokcanyonca.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.goldenwokcanyonca.com/"
+    },
+    {
+      "id": "hh-v2-4a481cbd1227e58f9079",
+      "name": "Domino's Pizza Carson",
+      "area": "Carson",
+      "url": "https://pizza.dominos.com/california/carson/23565-avalon-blvd/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-97835c6d106276d43919",
+      "name": "Takuma Ramen & Sushi",
+      "area": "Castaic",
+      "url": "https://www.takumaramensushi.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.takumaramensushi.com/"
+    },
+    {
+      "id": "hh-v2-4ba1a3ba165c9e0a9004",
+      "name": "Sharky'S Woodfired Mexican Grill",
+      "area": "Chatsworth",
+      "url": "https://www.sharkys.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-e48769c3c0331b861091",
+      "name": "Campsite Brewing Company",
+      "area": "Covina",
+      "url": "https://www.campsitebrewingco.com/",
+      "attempted": "2026-12-20",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "source": "https://www.campsitebrewingco.com/food"
+    },
+    {
+      "id": "hh-v2-305a93bf036cfbb1e912",
+      "name": "Delicious Food Corner",
+      "area": "Diamond Bar",
+      "url": "https://www.deliciousfoodcorner.us/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-81de223bc20f663b088c",
+      "name": "Denny'S #6986",
+      "area": "Duarte",
+      "url": "https://locations.dennys.com/CA/DUARTE/246986",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-e20ff02863ef959a3bcd",
+      "name": "Daikokuya",
+      "area": "El Monte",
+      "url": "https://group.bishamon-ten.com/daikokuya/elmonte/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://group.bishamon-ten.com/daikokuya/elmonte/"
+    },
+    {
+      "id": "hh-v2-02442d71ff58401ba309",
+      "name": "Tel Aviv Grill",
+      "area": "Encino",
+      "url": "https://www.telavivkoshergrill.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.telavivkoshergrill.com/"
+    },
+    {
+      "id": "hh-v2-267f8ef783313003a910",
+      "name": "Cm Chicken",
+      "area": "Gardena",
+      "url": "https://www.cmchickengardenaca.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.cmchickengardenaca.com/"
+    },
+    {
+      "id": "hh-v2-37992149326cd9b1bdf1",
+      "name": "The Odyssey",
+      "area": "Granada Hills",
+      "url": "https://www.theodysseyrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-6bf468d9c5334694e354",
+      "name": "B&R's Old Fashioned Burgers",
+      "area": "Hawthorne",
+      "url": "https://bandrburgers.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-ba4eee42fba888091d2c",
+      "name": "Lalis Pizza",
+      "area": "Huntington Park",
+      "url": "https://lalispizzas.com/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7cfa8f4cf3d6d62635c1",
+      "name": "Brolly Hut",
+      "area": "Inglewood",
+      "url": "https://brollyhut.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7c79f1ce7bc17f1e3277",
+      "name": "Crazy Otto's",
+      "area": "Lancaster",
+      "url": "https://crazyottosdiners.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 403",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-b3d4e87b069c6a4dd986",
+      "name": "Spires",
+      "area": "Lawndale",
+      "url": "https://spiresrestaurants.com/locations/lawndale/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-adf2044ecc8ee359d8ee",
+      "name": "Suki Time Thai",
+      "area": "Lomita",
+      "url": "https://sukitime.com/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-08741994fba06c903b13",
+      "name": "Firstborn",
+      "area": "Los Angeles",
+      "url": "https://firstborn.la/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://firstborn.la/"
+    },
+    {
+      "id": "hh-v2-864168f251f903712017",
+      "name": "The Sunset Restaurant",
+      "area": "Malibu",
+      "url": "https://www.thesunsetrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 307",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-0555878c716addc9adf0",
+      "name": "Venice Ramen",
+      "area": "Marina Del Rey",
+      "url": "https://www.veniceramen.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-ba2a5784d4867a4714cc",
+      "name": "The Bear Pit",
+      "area": "Mission Hills",
+      "url": "https://bearpitbbq.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://bearpitbbq.com/"
+    },
+    {
+      "id": "hh-v2-01d078274c980a2ad887",
+      "name": "Merengue Bakery and Cafe",
+      "area": "Monrovia",
+      "url": "https://www.merenguebakery.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 403",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-67827d3cf8118fb2981b",
+      "name": "Paradise Buffet",
+      "area": "Montebello",
+      "url": "https://paradisebuffetmontebello.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://paradisebuffetmontebello.com/"
+    },
+    {
+      "id": "hh-v2-03b6773d3539e806ba58",
+      "name": "Duck House Restaurant",
+      "area": "Monterey Park",
+      "url": "https://www.duckshouse.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.duckshouse.com/"
+    },
+    {
+      "id": "hh-v2-f59a47ec6607a615c97c",
+      "name": "Pizza Hut #26212",
+      "area": "North Hills",
+      "url": "https://locations.pizzahut.com/ca/north-hills/15650-nordhoff-st",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-28ac9eb23ff57520d291",
+      "name": "Kahuna Tiki",
+      "area": "North Hollywood",
+      "url": "https://www.kahunatiki.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.kahunatiki.com/"
+    },
+    {
+      "id": "hh-v2-2cd6ae3dc3df804d189d",
+      "name": "Malhis Indian Cuisine",
+      "area": "Palmdale",
+      "url": "https://malhiindiancuisine.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 404",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-4f22b86fc569d9500d10",
+      "name": "El Rinconcito Centro Americano",
+      "area": "Panorama City",
+      "url": "https://www.elrinoncentroamericano.com/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7741e1bfa195bc5dd249",
+      "name": "Cantalini's Salerno Beach Restaurant",
+      "area": "Playa Del Rey",
+      "url": "https://salernobeach.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://salernobeach.com/"
+    },
+    {
+      "id": "hh-v2-44889f9472b1339d7cfd",
+      "name": "Fresh Escape",
+      "area": "Pomona",
+      "url": "https://foundation.cpp.edu/dining/restaurants-fresh-escapes.aspx",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-c87a97c47ec9fb92bac5",
+      "name": "Wow Tamales",
+      "area": "Reseda",
+      "url": "https://www.wowtamales.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://www.wowtamales.com/"
+    },
+    {
+      "id": "hh-v2-1f8bc152f5113f5ea988",
+      "name": "Medan Kitchen",
+      "area": "Rosemead",
+      "url": "https://medan-kitchen.eatat.us/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://medan-kitchen.eatat.us/"
+    },
+    {
+      "id": "hh-v2-9d77c2916b8302d364c1",
+      "name": "Bunsik 88",
+      "area": "Rowland Heights",
+      "url": "https://bunsik88.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://bunsik88.com/"
+    },
+    {
+      "id": "hh-v2-b1ae82036371c59ca3be",
+      "name": "Ihop",
+      "area": "San Fernando",
+      "url": "https://ihop.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-9db59c6666483e0bca43",
+      "name": "Clearmans Galley",
+      "area": "San Gabriel",
+      "url": "https://clearmansrestaurants.com/restaurants/clearmans-galley/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-0b124d2b351734f0d8d9",
+      "name": "San Pedro Fish Market -Kitchen And Storage",
+      "area": "San Pedro",
+      "url": "https://www.sanpedrofish.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-9ac2918b4c446ede08c9",
+      "name": "Rattlers Bar B Que",
+      "area": "Santa Clarita",
+      "url": "https://www.rattlersbbq.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7f66fc98b07f37ac136c",
+      "name": "Griffins Of Kinsale",
+      "area": "South Pasadena",
+      "url": "https://griffinsofkinsale.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.griffinsofkinsale.com/"
+    },
+    {
+      "id": "hh-v2-62199941403fb3ba06cd",
+      "name": "Happy Buddha Kitchen, Inc",
+      "area": "Temple City",
+      "url": "https://www.happybuddhakitchen.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.happybuddhakitchen.com/"
+    },
+    {
+      "id": "hh-v2-9bf80ccb76d085a87338",
+      "name": "Malbec Argentinian Cuisine",
+      "area": "Toluca Lake",
+      "url": "https://www.malbeccuisine.com/toluca-lake",
+      "attempted": "2026-12-20",
+      "status": "HTTP 403",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-af73c715567af440bae6",
+      "name": "Topanga Living Cafe",
+      "area": "Topanga",
+      "url": "https://www.topangalivingcafe.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-67b925ea8a8cda8e6cc1",
+      "name": "Bubba Gump Shrimp Company",
+      "area": "Universal City",
+      "url": "https://www.universalstudioshollywood.com/web/en/us/things-to-do/dining/citywalk/bubba-gump",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-20222714c6c624d2ef02",
+      "name": "Ay Papa Que Rico",
+      "area": "Van Nuys",
+      "url": "https://www.aypapaquerico.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-7333e2f34f44caa6acb5",
+      "name": "Hey Chicken",
+      "area": "Walnut",
+      "url": "https://www.heychicken.us/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-ab8841c5694a91d1e78e",
+      "name": "Haidilao Hot Pot",
+      "area": "Arcadia",
+      "url": "https://www.haidilao-inc.com/us/",
+      "attempted": "2026-12-20",
+      "status": "empty or unsupported page",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-281485f59468a3a14887",
+      "name": "La Popular",
+      "area": "Claremont",
+      "url": "https://www.lapopularcdmx.com/locations/claremont",
+      "attempted": "2026-12-20",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "source": "https://www.lapopularcdmx.com/locations/claremont"
+    },
+    {
+      "id": "hh-v2-453872ded52527ba2c2c",
+      "name": "The Brothers Sushi",
+      "area": "Culver City",
+      "url": "https://thebrotherssushicc.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://thebrotherssushicc.com/"
+    },
+    {
+      "id": "hh-v2-a0605d2a0ed9bda74f3e",
+      "name": "Underground Pub & Grill",
+      "area": "Hermosa Beach",
+      "url": "https://undergroundpubandgrill.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://undergroundpubandgrill.com/"
+    },
+    {
+      "id": "hh-v2-2dbc8c1b6095c6e1bbea",
+      "name": "Raffallo'S Pizza",
+      "area": "Hollywood",
+      "url": "https://raffallospizzaonline.com/",
+      "attempted": "2026-12-20",
+      "status": "empty or unsupported page",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-306cc44b109265272928",
+      "name": "Basil Mexican Food",
+      "area": "Lakewood",
+      "url": "https://basilmexicanfood.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-47003ed11bfddd5a0567",
+      "name": "Auignone's cocktails",
+      "area": "Montrose",
+      "url": "https://www.avignones.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-07c95366c58c296b829d",
+      "name": "King's Burgers / Got Sushi",
+      "area": "Northridge",
+      "url": "https://www.kingsgotsushi.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-71dde3091cc50c8c128a",
+      "name": "Spumoni Italian Cafe & Pizzeria",
+      "area": "Stevenson Ranch",
+      "url": "https://spumonistevensonranch.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://spumonistevensonranch.com/"
+    },
+    {
+      "id": "hh-v2-e06a942c7685df084851",
+      "name": "La Cabana Restaurant",
+      "area": "Venice",
+      "url": "https://www.lacabanavenice.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-02406888fce911303553",
+      "name": "Morton's The Steakhouse",
+      "area": "Woodland Hills",
+      "url": "https://www.mortons.com/location/mortons-the-steakhouse-woodland-hills-ca/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.mortons.com/location/mortons-the-steakhouse-woodland-hills-ca/"
+    },
+    {
+      "id": "hh-v2-2b01d637c1b86b18e884",
+      "name": "Mastros Steakhouse",
+      "area": "Beverly Hills",
+      "url": "https://www.mastrosrestaurants.com/location/mastros-steakhouse-beverly-hills",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-60c3d0f77a4c01181d1a",
+      "name": "The Rabbit Hole",
+      "area": "Canoga Park",
+      "url": "https://therabbitholebar.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-024a77680191524201be",
+      "name": "Gloria's Cocina Mexicana",
+      "area": "Downey",
+      "url": "https://gloriascocinamx.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 500",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-e110550037fcad87142a",
+      "name": "Jame Enoteca",
+      "area": "El Segundo",
+      "url": "https://www.eatjame.com/",
+      "attempted": "2026-12-20",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "source": "https://eatjame.com/"
+    },
+    {
+      "id": "hh-v2-50eb7c4dd4380e322be0",
+      "name": "All India Cafe",
+      "area": "Glendale",
+      "url": "https://www.allindia.cafe/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-9e002241db5bcfb37a5e",
+      "name": "Tin Roof Bistro",
+      "area": "Manhattan Beach",
+      "url": "https://www.tinroofbistro.com/",
+      "attempted": "2026-12-20",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "source": "https://www.tinroofbistro.com/"
+    },
+    {
+      "id": "hh-v2-f85c5a7c588cdbd9e729",
+      "name": "Firefly",
+      "area": "Studio City",
+      "url": "https://www.fireflystudiocity.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-50c0dee1c2c9936c302c",
+      "name": "Story Tavern",
+      "area": "Burbank",
+      "url": "https://www.storytavernburbank.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://storytavernburbank.com/"
+    },
+    {
+      "id": "hh-v2-9f0a47d7270d55af6e81",
+      "name": "Gus'S Bbq",
+      "area": "Porter Ranch",
+      "url": "https://www.gussbbq.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-59cf9236c96f2a74535b",
+      "name": "Denny's",
+      "area": "West Covina",
+      "url": "https://locations.dennys.com/CA/WEST-COVINA/247806",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://locations.dennys.com/ca/west-covina/247806"
+    },
+    {
+      "id": "hh-v2-3ad64bc77a71292c9efe",
+      "name": "Siam Station",
+      "area": "Cerritos",
+      "url": "https://www.siamstationthaistfood.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://siamstationthaistfood.com/"
+    },
+    {
+      "id": "hh-v2-f5a33c3e5a3bed87e051",
+      "name": "Georgia'S Lounge",
+      "area": "Redondo Beach",
+      "url": "https://www.georgiaslounge.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.georgiaslounge.com/"
+    },
+    {
+      "id": "hh-v2-4c97e6c02270a54b95d0",
+      "name": "Bamboo Cuisine Restaurant & Bar",
+      "area": "Sherman Oaks",
+      "url": "https://bamboocuisine.com/",
+      "attempted": "2026-12-20",
+      "status": "DNS unavailable",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-a170c92526b8f00f3f3b",
+      "name": "Chop Stop Valencia",
+      "area": "Valencia",
+      "url": "https://chopstop.com/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 403",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-75adb0c281df6fd4c1cf",
+      "name": "Madre",
+      "area": "Torrance",
+      "url": "https://www.madrerestaurants.com/madre-torrance",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.madrerestaurants.com/"
+    },
+    {
+      "id": "hh-v2-04b476ed1faa95e1251b",
+      "name": "Wood & Salt Tavern",
+      "area": "Long Beach",
+      "url": "https://woodsalt.com/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-56d5695e7941ec3f2c16",
+      "name": "Elephante",
+      "area": "Santa Monica",
+      "url": "https://www.elephantela.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-16886129a83e0e4e294f",
+      "name": "Mattie'S West Hollywood",
+      "area": "West Hollywood",
+      "url": "https://www.mattiesweho.com/",
+      "attempted": "2026-12-20",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "source": "https://www.mattiesweho.com/"
+    },
+    {
+      "id": "hh-v2-0154317eca8da542f285",
+      "name": "Yard House Pasadena #8307",
+      "area": "Pasadena",
+      "url": "https://www.yardhouse.com/locations/ca/pasadena/pasadena-paseo-colorado/8307",
+      "attempted": "2026-12-20",
+      "status": "empty or unsupported page",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-b2e605867a51855d463a",
+      "name": "Ihop",
+      "area": "Agoura Hills",
+      "url": "https://www.ihop.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-bfacacaf0beee4d49cb5",
+      "name": "Mikomi Sushi",
+      "area": "Alhambra",
+      "url": "https://www.alhambramikomisushi.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.alhambramikomisushi.com/"
+    },
+    {
+      "id": "hh-v2-c6935953a6e9b77122d2",
+      "name": "Bhookhe",
+      "area": "Artesia",
+      "url": "https://bhookhe.business.site/",
+      "attempted": "2026-12-20",
+      "status": "HTTP 404",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-54cd02e52c6031a59e2a",
+      "name": "The Lobster Trap",
+      "area": "Avalon",
+      "url": "https://www.catalinalobstertrap.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.catalinalobstertrap.com/"
+    },
+    {
+      "id": "hh-v2-cc24f2e7649aefbff60f",
+      "name": "Sharkey's Woodfire Mexican Grill",
+      "area": "Calabasas",
+      "url": "https://www.sharkys.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-efb1396e528f73b46f40",
+      "name": "Chinollo",
+      "area": "Carson",
+      "url": "https://www.chinollo.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-9b50963ef0e056e7070d",
+      "name": "Las Rocas Bar & Grill",
+      "area": "Castaic",
+      "url": "https://www.lasrocasrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "cross-site redirect; review manually",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-4dfa55d786bd1763d2ed",
+      "name": "Thai Valley Restaurant",
+      "area": "Chatsworth",
+      "url": "https://thaivalleychatsworthca.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.thaivalleychatsworthca.com/"
+    },
+    {
+      "id": "hh-v2-3cc70a63be1553fd7ed1",
+      "name": "Barros Pizza",
+      "area": "Diamond Bar",
+      "url": "https://barrospizza909.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://www.barrospizza909.com/"
+    },
+    {
+      "id": "hh-v2-034623f4cdc017313259",
+      "name": "Jersey Mikes Subs",
+      "area": "Encino",
+      "url": "https://www.jerseymikes.com/20116/encino-ca",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-41c1382387afe465dc45",
+      "name": "Izakaya Akatsuki",
+      "area": "Gardena",
+      "url": "https://www.izakayaakatsuki.com/",
+      "attempted": "2026-12-20",
+      "status": "DNS unavailable",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-6cfe033bc76a568d5f8d",
+      "name": "CF Food Kitchen",
+      "area": "Granada Hills",
+      "url": "https://cffoodkitchen.com/",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://cffoodkitchen.com/"
+    },
+    {
+      "id": "hh-v2-cbf18e961c8ba654bda2",
+      "name": "Denny'S #6370",
+      "area": "Hawthorne",
+      "url": "https://locations.dennys.com/CA/HAWTHORNE/246370",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-c8e503cdc3d7f3b114af",
+      "name": "Pizza Hut",
+      "area": "Huntington Park",
+      "url": "https://locations.pizzahut.com/ca/huntington-park/3176-florence-blvd",
+      "attempted": "2026-12-20",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "source": "https://locations.pizzahut.com/ca/huntington-park/3176-florence-blvd"
+    },
+    {
+      "id": "hh-v2-9b24afa12b243d8b43df",
+      "name": "Pizza Hut",
+      "area": "Inglewood",
+      "url": "https://locations.pizzahut.com/ca/inglewood/11115-crenshaw-blvd",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-8178f4a8bb250a451f83",
+      "name": "The Morning Griddle Cafe",
+      "area": "Lancaster",
+      "url": "https://pattys-cafe.cafes-usa.com/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-091412a571fe18e44701",
+      "name": "Saddle Ranch Chop House",
+      "area": "Los Angeles",
+      "url": "https://www.thesaddleranch.com/sunset.html",
+      "attempted": "2026-12-20",
+      "status": "HTTP 404",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-c5c8c1fca315e80d64e8",
+      "name": "Nobu",
+      "area": "Malibu",
+      "url": "https://www.noburestaurants.com/malibu/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": true
+    },
+    {
+      "id": "hh-v2-5bf31d1544729228766e",
+      "name": "Planta Cocina",
+      "area": "Marina Del Rey",
+      "url": "https://www.plantarestaurants.com/location/planta-cocina-marina-del-rey/",
+      "attempted": "2026-12-20",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "source": "https://www.plantarestaurants.com/los-angeles-location/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-0452fe51ef7c13156f1d",
+      "name": "Peach Cafe The",
+      "area": "Monrovia",
+      "url": "https://www.thepeachcafe.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": true
     }
   ],
-  "candidateCheckTotal": 209,
+  "candidateCheckTotal": 309,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
-  "menuChecks": 105,
-  "menuChecksTotal": 105,
-  "locationsWithDeals": 42,
-  "verifiedDealItems": 328,
+  "menuSearchRequests": 0,
+  "locationsWithPrices": 47,
+  "locationsWithUnpricedItemsOnly": 13,
+  "verifiedPricedItems": 464,
+  "menuChecks": 45,
+  "menuChecksTotal": 150,
+  "locationsWithDeals": 60,
+  "verifiedDealItems": 763,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 84,
-    "official website unavailable": 15,
-    "confirmed": 6
+    "menu missing, ambiguous, or inaccessible": 19,
+    "confirmed": 20,
+    "official website unavailable": 5,
+    "conflicting menus; review": 1
   }
 }

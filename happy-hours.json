@@ -65,7 +65,7 @@
       "area": "Silver Lake",
       "address": "1710 Silver Lake Blvd, Los Angeles, CA",
       "url": "https://barbesito.com/about",
-      "menuUrl": "https://barbesito.com/about",
+      "menuUrl": "https://barbesito.com/menu",
       "windows": [
         {
           "days": [
@@ -79,7 +79,7 @@
           "end": "17:00"
         }
       ],
-      "deal": "Spanish tapas and drinks; check daily menu.",
+      "deal": "Happy hour confirmed; a separate happy-hour menu was not found.",
       "note": "Holiday closure 12/24–12/26; dinner-only reopening 12/27.",
       "closedDates": [
         "2026-12-24",
@@ -87,7 +87,11 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "no verified item-level happy-hour prices"
+      }
     },
     {
       "id": "hh-04",
@@ -172,6 +176,10 @@
             "priceCents": 1000
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "official website unavailable"
       }
     },
     {
@@ -375,6 +383,10 @@
             "discountCents": 200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -405,16 +417,35 @@
       "checked": "2026-12-17",
       "specials": {
         "status": "verified",
-        "checked": "2026-12-17",
+        "checked": "2026-12-20",
         "sourceUrl": "https://www.thefable.la/happy-hour",
-        "method": "existing verified listing summary",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Classic cocktails",
+            "name": "ALL GLASSES OF WINE",
+            "kind": "wine",
+            "discountCents": 300
+          },
+          {
+            "name": "WELL DRINKS or SHOTS",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "CLASSIC COCKTAILS",
             "kind": "cocktail",
             "priceCents": 900
+          },
+          {
+            "name": "SHIT SHOTS",
+            "kind": "cocktail",
+            "priceCents": 800
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -423,7 +454,7 @@
       "area": "East Hollywood",
       "address": "5125 Hollywood Blvd, Los Angeles, CA 90027",
       "url": "https://www.tabularasabar.com/",
-      "menuUrl": "https://www.tabularasabar.com/",
+      "menuUrl": "https://www.tabularasabar.com/welcome",
       "windows": [
         {
           "days": [
@@ -442,8 +473,29 @@
       "deal": "Wine bar happy hour; current selection varies.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17",
-      "activeEligible": false
+      "checked": "2026-12-20",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.tabularasabar.com/welcome",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "house wines",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "draft beers",
+            "kind": "beer",
+            "priceCents": 600
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-13",
@@ -558,6 +610,10 @@
             "priceCents": 1600
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -783,6 +839,10 @@
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -866,6 +926,10 @@
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -949,6 +1013,10 @@
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -1032,6 +1100,10 @@
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -1067,27 +1139,13 @@
       "closedDates": [],
       "checked": "2026-12-17",
       "specials": {
-        "status": "verified",
-        "checked": "2026-12-17",
-        "sourceUrl": "https://www.elbowroomla.com/",
-        "method": "existing verified listing summary",
-        "items": [
-          {
-            "name": "Select beers",
-            "kind": "beer",
-            "priceCents": 400
-          },
-          {
-            "name": "Beer and pizza slice combo",
-            "kind": "food",
-            "priceCents": 800
-          },
-          {
-            "name": "Well drinks",
-            "kind": "cocktail",
-            "priceCents": 700
-          }
-        ]
+        "status": "review",
+        "checked": "2026-12-20",
+        "items": []
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "conflicting menus; review"
       }
     },
     {
@@ -1115,7 +1173,34 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.thehenryrestaurant.com/menus/?location=the-henry-west-hollywood&menu=happy-hour-menu",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Specialty cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Bottles of wine",
+            "kind": "wine",
+            "discountPercent": 50
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-26",
@@ -1244,26 +1329,25 @@
       "sourceType": "official-v2",
       "specials": {
         "status": "verified",
-        "checked": "2026-12-17",
+        "checked": "2026-12-20",
         "sourceUrl": "https://lezinque.com/century-city",
-        "method": "existing verified listing summary",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Cocktails",
+            "name": "craft cocktails",
             "kind": "cocktail",
             "priceCents": 1300
           },
           {
-            "name": "Wine by the glass",
+            "name": "wines by the glass",
             "kind": "wine",
             "priceCents": 1300
-          },
-          {
-            "name": "Three tapas",
-            "kind": "food",
-            "priceCents": 2600
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -1295,26 +1379,25 @@
       "sourceType": "official-v2",
       "specials": {
         "status": "verified",
-        "checked": "2026-12-17",
+        "checked": "2026-12-20",
         "sourceUrl": "https://lezinque.com/west-hollywood",
-        "method": "existing verified listing summary",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Cocktails",
+            "name": "craft cocktails",
             "kind": "cocktail",
             "priceCents": 1300
           },
           {
-            "name": "Wine by the glass",
+            "name": "wines by the glass",
             "kind": "wine",
             "priceCents": 1300
-          },
-          {
-            "name": "Three tapas",
-            "kind": "food",
-            "priceCents": 2600
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -1444,6 +1527,10 @@
             "discountCents": 200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -1492,6 +1579,10 @@
             "discountCents": 200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -1609,7 +1700,17 @@
       "deal": "Counter-service menu with cheese boards, snacks and seasonal specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "scheduleReview": {
+        "checked": "2026-12-20",
+        "reason": "The current menu no longer lists happy-hour hours; confirm with venue.",
+        "sourceUrl": "https://www.agnesla.com/menu"
+      },
+      "activeEligible": false,
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu needs reconfirmation"
+      }
     },
     {
       "id": "hh-39",
@@ -1709,6 +1810,10 @@
             "note": "Check menu for eligible items"
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -1740,31 +1845,40 @@
       "sourceType": "official-v2",
       "specials": {
         "status": "verified",
-        "checked": "2026-12-17",
-        "sourceUrl": "https://www.laureltavern.com/",
-        "method": "existing verified listing summary",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.laureltavern.com/happy-hour",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Fish taco or chicken slider",
-            "kind": "food",
-            "priceCents": 300
-          },
-          {
-            "name": "Beer",
+            "name": "BEER",
             "kind": "beer",
             "priceCents": 700
           },
           {
-            "name": "Wine",
+            "name": "WINE",
             "kind": "wine",
             "priceCents": 900
           },
           {
-            "name": "Cocktails",
+            "name": "COCKTAILS",
             "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "Cheese Board",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Tavern Nachos",
+            "kind": "food",
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -1792,7 +1906,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-cerritos",
@@ -1819,7 +2060,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-glendale",
@@ -1846,7 +2214,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-long-beach",
@@ -1873,7 +2368,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-manhattan-beach",
@@ -1900,7 +2522,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-pasadena",
@@ -1927,7 +2676,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-porter-ranch",
@@ -1954,7 +2830,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-redondo-beach",
@@ -1981,7 +2984,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-sherman-oaks",
@@ -2008,7 +3138,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-torrance",
@@ -2035,7 +3292,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-valencia",
@@ -2062,7 +3446,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-west-covina",
@@ -2089,7 +3600,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-westchester",
@@ -2116,7 +3754,134 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-el-torito-lakewood",
@@ -2148,40 +3913,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2191,32 +3956,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2226,11 +4001,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2263,40 +4042,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2306,32 +4085,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2341,11 +4130,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2378,40 +4171,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2421,32 +4214,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2456,11 +4259,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2493,40 +4300,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2536,32 +4343,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2571,11 +4388,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2608,40 +4429,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2651,32 +4472,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2686,11 +4517,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2723,40 +4558,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2766,32 +4601,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2801,11 +4646,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2838,40 +4687,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2881,32 +4730,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -2916,11 +4775,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -2953,40 +4816,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -2996,32 +4859,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -3031,11 +4904,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -3068,40 +4945,40 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-        "method": "official shared menu; participating local branches previously confirmed",
+        "method": "official regional menu",
         "items": [
           {
-            "name": "Street tacos",
+            "name": "Street Tacos",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Queso dip",
+            "name": "Queso Dip",
             "kind": "food",
             "priceCents": 400
           },
           {
-            "name": "Signature margarita",
+            "name": "Signature Margarita",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Pueblo Viejo shot",
+            "name": "Pueblo Viejo Shot",
             "kind": "cocktail",
             "priceCents": 400
           },
           {
-            "name": "Draft beer",
+            "name": "Draft Beer",
             "kind": "beer",
             "priceCents": 600
           },
           {
-            "name": "House wine",
+            "name": "House Wine",
             "kind": "wine",
             "priceCents": 600
           },
           {
-            "name": "Jalapeño poppers",
+            "name": "Jalapeño Poppers",
             "kind": "food",
             "priceCents": 800
           },
@@ -3111,32 +4988,42 @@
             "priceCents": 800
           },
           {
-            "name": "BBQ chicken quesadilla",
+            "name": "BBQ Chicken Quesadilla",
             "kind": "food",
             "priceCents": 800
           },
           {
-            "name": "Watermelon hibiscus margarita",
+            "name": "Caramel Apple Shot",
             "kind": "cocktail",
             "priceCents": 800
           },
           {
-            "name": "Crispy flautas",
+            "name": "Watermelon Candy Shot",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Flautas",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Guacamole and chicharrón",
+            "name": "Guacamole & Chicharron",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Jalapeño cucumber margarita",
+            "name": "Jalapeño Cucumber Margarita",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Margarita flight",
+            "name": "Margarita Flight",
             "kind": "cocktail",
             "priceCents": 1000
           },
@@ -3146,11 +5033,15 @@
             "priceCents": 1200
           },
           {
-            "name": "Beef birria tacos (2)",
+            "name": "Beef Birria Tacos (2)",
             "kind": "food",
             "priceCents": 1200
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -4276,6 +6167,10 @@
             "priceCents": 1500
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -4346,6 +6241,10 @@
             "priceCents": 1500
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -4416,6 +6315,10 @@
             "priceCents": 1500
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -5064,7 +6967,11 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
-      "sourceType": "local-directory"
+      "sourceType": "local-directory",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "official website unavailable"
+      }
     },
     {
       "id": "hh-wokcano",
@@ -5093,7 +7000,11 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
-      "sourceType": "local-directory"
+      "sourceType": "local-directory",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "official website unavailable"
+      }
     },
     {
       "id": "hh-wolf-crane-bar",
@@ -5120,7 +7031,11 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
-      "sourceType": "local-directory"
+      "sourceType": "local-directory",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "official website unavailable"
+      }
     },
     {
       "id": "hh-yuko-kitchen",
@@ -5148,7 +7063,11 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
-      "sourceType": "local-directory"
+      "sourceType": "local-directory",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "official website unavailable"
+      }
     },
     {
       "id": "hh-joyce",
@@ -5524,19 +7443,18 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.ajavineyards.com/visit",
-        "method": "existing verified listing summary",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Flights",
-            "kind": "wine",
-            "discountCents": 500
-          },
-          {
-            "name": "Select wines",
-            "kind": "wine",
+            "name": "flights & select glasses",
+            "kind": "drink",
             "discountCents": 500
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -5684,69 +7602,138 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
-        "method": "official menu review",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Zucca chips",
+            "name": "Zucca Chips",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Garlic knot sliders",
+            "name": "Cacio e Pepe Arancini",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Sicilian meatballs",
+            "name": "Garlic Knot Sliders",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Margherita flatbread",
+            "name": "Sicilian Meatballs",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "White truffle garlic bread",
+            "name": "Grilled Mortadella Skewers",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Double Pepperoni Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White Truffle Garlic Bread",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Fried seafood",
+            "name": "Smoked Salmon Avocado Toast",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Burrata",
+            "name": "Fritto Misto",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Select wines by the glass",
-            "kind": "wine",
-            "priceCents": 1000
+            "name": "Prosciutto di Parma",
+            "kind": "food",
+            "priceCents": 1200
           },
           {
-            "name": "Select craft cocktails",
+            "name": "Baked Burrata alla Diavola",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sicilian Margarita",
             "kind": "cocktail",
             "priceCents": 1200
           },
           {
-            "name": "Select spritzes",
+            "name": "Pomegranate Mule",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Diavolo",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Turino Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "New Italian",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Zero-proof drinks",
+            "name": "Meet Me in Capri",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hugo",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Pink Slip",
             "kind": "drink",
             "priceCents": 800
           },
           {
-            "name": "All beers",
+            "name": "Faux Me Twice",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "Phony Negroni",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "NA Sparkling Wine",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All Beers",
             "kind": "beer",
             "priceCents": 650
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -5781,69 +7768,138 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
-        "method": "official menu review",
+        "method": "combined official menus",
         "items": [
           {
-            "name": "Zucca chips",
+            "name": "Zucca Chips",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Garlic knot sliders",
+            "name": "Cacio e Pepe Arancini",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Sicilian meatballs",
+            "name": "Garlic Knot Sliders",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Margherita flatbread",
+            "name": "Sicilian Meatballs",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "White truffle garlic bread",
+            "name": "Grilled Mortadella Skewers",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Double Pepperoni Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White Truffle Garlic Bread",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Fried seafood",
+            "name": "Smoked Salmon Avocado Toast",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Burrata",
+            "name": "Fritto Misto",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Select wines by the glass",
-            "kind": "wine",
-            "priceCents": 1000
+            "name": "Prosciutto di Parma",
+            "kind": "food",
+            "priceCents": 1200
           },
           {
-            "name": "Select craft cocktails",
+            "name": "Baked Burrata alla Diavola",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sicilian Margarita",
             "kind": "cocktail",
             "priceCents": 1200
           },
           {
-            "name": "Select spritzes",
+            "name": "Pomegranate Mule",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Diavolo",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Turino Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "New Italian",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Zero-proof drinks",
+            "name": "Meet Me in Capri",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hugo",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Pink Slip",
             "kind": "drink",
             "priceCents": 800
           },
           {
-            "name": "All beers",
+            "name": "Faux Me Twice",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "Phony Negroni",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "NA Sparkling Wine",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All Beers",
             "kind": "beer",
             "priceCents": 550
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -5878,69 +7934,138 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
-        "method": "official menu review",
+        "method": "official HTML",
         "items": [
           {
-            "name": "Zucca chips",
+            "name": "Zucca Chips",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Garlic knot sliders",
+            "name": "Cacio e Pepe Arancini",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Sicilian meatballs",
+            "name": "Garlic Knot Sliders",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Margherita flatbread",
+            "name": "Sicilian Meatballs",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "White truffle garlic bread",
+            "name": "Grilled Mortadella Skewers",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Double Pepperoni Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White Truffle Garlic Bread",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Fried seafood",
+            "name": "Smoked Salmon Avocado Toast",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Burrata",
+            "name": "Fritto Misto",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Select wines by the glass",
-            "kind": "wine",
-            "priceCents": 1000
+            "name": "Prosciutto di Parma",
+            "kind": "food",
+            "priceCents": 1200
           },
           {
-            "name": "Select craft cocktails",
+            "name": "Baked Burrata alla Diavola",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sicilian Margarita",
             "kind": "cocktail",
             "priceCents": 1200
           },
           {
-            "name": "Select spritzes",
+            "name": "Pomegranate Mule",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Diavolo",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Turino Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "New Italian",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Zero-proof drinks",
+            "name": "Meet Me in Capri",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hugo",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Pink Slip",
             "kind": "drink",
             "priceCents": 800
           },
           {
-            "name": "All beers",
+            "name": "Faux Me Twice",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "Phony Negroni",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "NA Sparkling Wine",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All Beers",
             "kind": "beer",
             "priceCents": 550
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -5975,69 +8100,138 @@
         "status": "verified",
         "checked": "2026-12-20",
         "sourceUrl": "https://www.northitalia.com/locations/topanga-ca/",
-        "method": "official menu review",
+        "method": "combined official menus",
         "items": [
           {
-            "name": "Zucca chips",
+            "name": "Zucca Chips",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Garlic knot sliders",
+            "name": "Cacio e Pepe Arancini",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Sicilian meatballs",
+            "name": "Garlic Knot Sliders",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "Margherita flatbread",
+            "name": "Sicilian Meatballs",
             "kind": "food",
             "priceCents": 1000
           },
           {
-            "name": "White truffle garlic bread",
+            "name": "Grilled Mortadella Skewers",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Double Pepperoni Flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White Truffle Garlic Bread",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Fried seafood",
+            "name": "Smoked Salmon Avocado Toast",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Burrata",
+            "name": "Fritto Misto",
             "kind": "food",
             "priceCents": 1200
           },
           {
-            "name": "Select wines by the glass",
-            "kind": "wine",
-            "priceCents": 1000
+            "name": "Prosciutto di Parma",
+            "kind": "food",
+            "priceCents": 1200
           },
           {
-            "name": "Select craft cocktails",
+            "name": "Baked Burrata alla Diavola",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sicilian Margarita",
             "kind": "cocktail",
             "priceCents": 1200
           },
           {
-            "name": "Select spritzes",
+            "name": "Pomegranate Mule",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Diavolo",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Turino Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "New Italian",
             "kind": "cocktail",
             "priceCents": 1000
           },
           {
-            "name": "Zero-proof drinks",
+            "name": "Meet Me in Capri",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hugo",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Pink Slip",
             "kind": "drink",
             "priceCents": 800
           },
           {
-            "name": "All beers",
+            "name": "Faux Me Twice",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "Phony Negroni",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "NA Sparkling Wine",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All Beers",
             "kind": "beer",
             "priceCents": 550
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
       }
     },
     {
@@ -6092,7 +8286,44 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Classic cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wines",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "House draft beers",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Rotating draft beers",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Pabst Blue Ribbon (16 oz)",
+            "kind": "beer",
+            "priceCents": 400
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-seed-samba",
@@ -6119,7 +8350,95 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Aperol spritz",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Espresso martini",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Moscow mule",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Agua Verde mocktail",
+            "kind": "drink",
+            "priceCents": 700
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Sake by the glass",
+            "kind": "drink",
+            "priceCents": 900
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Edamame",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Green bean tempura",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Plantain chips",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Wagyu slider",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Salmon avocado sushi",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Spicy tuna sushi",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Shrimp tempura",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-20",
+        "reason": "The official event and location pages disagree on the start time (4 PM vs. 5 PM); confirm before visiting.",
+        "sourceUrl": "https://www.sushisamba.com/locations/los-angeles"
+      },
+      "activeEligible": false,
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-seed-ruth",
@@ -6265,7 +8584,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://finneyscrafthouse.com/locations/porter-ranch/",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-finneys-stevenson-ranch",
@@ -6293,7 +8616,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://finneyscrafthouse.com/locations/stevenson-ranch/",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-finneys-claremont",
@@ -6351,7 +8678,184 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://ginrummybar.com/venice-gin-rummy-happy-hours-specials",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://ginrummybar.com/venice-gin-rummy-drink-menu",
+        "method": "combined official menus",
+        "items": [
+          {
+            "name": "Daiquiri",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Hemingway Daiquiri",
+            "kind": "cocktail",
+            "priceCents": 1400
+          },
+          {
+            "name": "Guava Daiquiri",
+            "kind": "cocktail",
+            "priceCents": 1400
+          },
+          {
+            "name": "Highballs",
+            "kind": "cocktail",
+            "priceCents": 1400
+          },
+          {
+            "name": "Super Paloma",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "Ginger Mojito",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "MSG Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "Rocket Man Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1800
+          },
+          {
+            "name": "Fish Bowl",
+            "kind": "food",
+            "priceCents": 6000
+          },
+          {
+            "name": "Tequila Punch",
+            "kind": "cocktail",
+            "priceCents": 6500
+          },
+          {
+            "name": "Jamaican Rum & Red Stripe",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Tequila & Carta Blanca",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Philippines Rum & San Miguel Red Horse Lager",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "Passionfruit Picante Spritz",
+            "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "Virgin Mint Margarita",
+            "kind": "cocktail",
+            "priceCents": 1400
+          },
+          {
+            "name": "Not Gin & Tonic",
+            "kind": "cocktail",
+            "priceCents": 1400
+          },
+          {
+            "name": "San Miguel Red Horse Lager",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "West Peak Sparkling Spirit",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Draft",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Harland Hazy IPA",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Topa Topa Chief Peak IPA",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "New Belgium House Golden Pilsner",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Kona Big Wave Golden Ale",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Big Noise Lager",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Rose",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Frozen margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "carta blanca beer",
+            "kind": "beer",
+            "priceCents": 1000
+          },
+          {
+            "name": "Tequila Soda",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Frozen Daiquiri",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Well DRINKS",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "SHOT & BEER",
+            "kind": "drink",
+            "priceCents": 1000
+          },
+          {
+            "name": "TWO TACOS",
+            "kind": "food",
+            "priceCents": 700
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-source-bamboo",
@@ -6494,7 +8998,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://zarapecocinacantina.com/",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-zarape-lb",
@@ -6524,7 +9032,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://zarapecocinacantina.com/",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-zanes",
@@ -6562,7 +9074,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.zanesrestaurant.com/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-derwolf",
@@ -6677,6 +9193,10 @@
             "priceCents": 900
           }
         ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     },
     {
@@ -6729,7 +9249,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://plate38.com/happy-hour/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-1894",
@@ -6818,7 +9342,74 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.cincola.com/menu/happy-hour/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.cincola.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Street tacos (4)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrito",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "House wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Tommy's margarita",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Paloma",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sporting Life",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Army | Navy",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Blue Jay Way",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Aperol spritz",
+            "kind": "cocktail",
+            "priceCents": 1200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-source-engine28",
@@ -6957,7 +9548,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.redliontavern.net/menu",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-source-la-boheme",
@@ -6999,7 +9594,11 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.labohemeweho.com/menu/happy-hour/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-57004ccda63d89c84fce",
@@ -7125,6 +9724,39 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "way/1264391993"
+    },
+    {
+      "id": "hh-v2-5bf31d1544729228766e",
+      "name": "Planta Cocina",
+      "area": "Marina Del Rey",
+      "address": "4625 ADMIRALTY WAY, MARINA DEL REY, CA 90292",
+      "url": "https://www.plantarestaurants.com/location/planta-cocina-marina-del-rey/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.plantarestaurants.com/los-angeles-location/",
+      "sourceUrl": "https://www.plantarestaurants.com/los-angeles-location/",
+      "sourceType": "official-v2",
+      "checked": "2026-12-20",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/11671344249",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "excludedLocations": [
