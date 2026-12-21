@@ -3,6 +3,13 @@
   "happyFeed": "https://raw.githubusercontent.com/sircoughsalot/get-out-la/happy-hours-data/happy-hours.json",
   "directories": [
     {
+      "name": "Downtown Long Beach lunch leads",
+      "url": "https://downtownlongbeach.org/good-taste-good-timing-long-beach-lunch-specials-worth-leaving-your-desk-for/",
+      "paths": [],
+      "batch": 2,
+      "area": "Long Beach"
+    },
+    {
       "name": "Meal Steals",
       "url": "https://mealsteals.co/deals/taco-tuesday/",
       "paths": [
@@ -88,7 +95,7 @@
       "url": "https://www.sonoratown.com/"
     },
     {
-      "brand": "Shakey\u2019s Pizza Parlor",
+      "brand": "Shakey’s Pizza Parlor",
       "url": "https://www.shakeys.com/locations/"
     },
     {
@@ -110,6 +117,30 @@
     {
       "brand": "King Taco",
       "url": "https://kingtaco.com/locations/"
+    },
+    {
+      "brand": "Prime Pizza",
+      "url": "https://primepizza.com/locations"
+    },
+    {
+      "brand": "Baja Cali Fish & Tacos",
+      "url": "https://www.bajacali.com/ordernow"
+    },
+    {
+      "brand": "Cactus Taqueria",
+      "url": "https://cactustaqueriainc.com/contact/"
+    },
+    {
+      "brand": "Pablito's Tacos",
+      "url": "https://pablitostacos.com/"
+    },
+    {
+      "brand": "Daniel's Tacos",
+      "url": "https://danielstacos.com/locations"
+    },
+    {
+      "brand": "Trejo's Tacos",
+      "url": "https://www.trejostacos.com/"
     }
   ],
   "searchTopics": [
@@ -128,7 +159,12 @@
     "meal under $10",
     "sandwich menu",
     "sports food promotion",
-    "limited time restaurant special"
+    "limited time restaurant special",
+    "weekday lunch menu",
+    "cheap combo menu",
+    "taco shop menu",
+    "daily food specials",
+    "lunch plate menu"
   ],
   "marketLayer": "https://services1.arcgis.com/ZIL9uO234SBBPGL7/ArcGIS/rest/services/MarketsMar2026_Final_FoodMarketsGeocoded/FeatureServer/0/query"
 }
