@@ -12285,6 +12285,1052 @@
         "attempted": "2026-12-21",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-ca0dc0eced8fd085f183",
+      "name": "Cascabel",
+      "area": "Toluca Lake",
+      "address": "10717 RIVERSIDE DR, TOLUCA LAKE, CA 91602",
+      "url": "https://cascabelrestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://cascabelrestaurant.com/happy-hour-menu",
+      "sourceUrl": "https://cascabelrestaurant.com/happy-hour-menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Toluca Lake",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://cascabelrestaurant.com/happy-hour-menu",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Kale & Shiitake Flautas",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Short Rib Taquitos",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Cascabel Nachos",
+            "kind": "food",
+            "priceCents": 1100
+          },
+          {
+            "name": "Cascabel Margarita",
+            "kind": "cocktail",
+            "priceCents": 1100
+          },
+          {
+            "name": "Tecate",
+            "kind": "drink",
+            "priceCents": 500
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-26acebef41ecb2579073",
+      "name": "Brent'S Deli",
+      "area": "Northridge",
+      "address": "19565 PARTHENIA ST, NORTHRIDGE, CA 91324",
+      "url": "https://brentsdeli.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://brentsdeli.com/",
+      "sourceUrl": "https://brentsdeli.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Northridge",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-989140b43b087f8cc095",
+      "name": "Alexander'S Steakhouse",
+      "area": "Pasadena",
+      "address": "111 N LOS ROBLES AVE, PASADENA, CA 91101",
+      "url": "https://alexanderssteakhouse.com/pasadena/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://alexanderssteakhouse.com/pasadena/events-offerings/",
+      "sourceUrl": "https://alexanderssteakhouse.com/pasadena/events-offerings/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-3cba0b1bd83bbf6d33ca",
+      "name": "The Manchester",
+      "area": "Westchester",
+      "address": "8522 LINCOLN BLVD, LOS ANGELES, CA 90045",
+      "url": "https://www.themanchester.la/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.themanchester.la/menus/",
+      "sourceUrl": "https://www.themanchester.la/menus/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "osm": "node/10064726203",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-9d0ec45d5ce7fd2d4d35",
+      "name": "The Great Greek",
+      "area": "Sherman Oaks",
+      "address": "13362 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "https://greatgreek.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://greatgreek.com/",
+      "sourceUrl": "https://greatgreek.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13965472471",
+      "city": "Sherman Oaks",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-e02ceaf7c08ca57b76f4",
+      "name": "Inkwell Tavern",
+      "area": "Burbank",
+      "address": "924 S SAN FERNANDO BLVD, BURBANK, CA 91502",
+      "url": "https://inkwelltavern.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://inkwelltavern.com/",
+      "sourceUrl": "https://inkwelltavern.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/11929675610",
+      "city": "Burbank",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://inkwelltavern.com/drinks/",
+        "method": "official structured menu",
+        "items": [
+          {
+            "name": "appetizers",
+            "kind": "food",
+            "discountCents": 200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-59dc3872937398e9e83c",
+      "name": "Kc Branaghans",
+      "area": "Long Beach",
+      "address": "5734 E 2ND ST, LONG BEACH, CA 90803",
+      "url": "https://www.kcbranaghans.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.kcbranaghans.com/",
+      "sourceUrl": "https://www.kcbranaghans.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/1544318075",
+      "city": "Long Beach",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.kcbranaghans.com/specials/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "French Fries",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Curry Chips",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Single Slider",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Cheese Quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Well & Call Cocktails",
+            "kind": "cocktail",
+            "discountCents": 200
+          },
+          {
+            "name": "Draft Beer",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "House Wine",
+            "kind": "wine",
+            "discountCents": 200
+          },
+          {
+            "name": "Coors Light",
+            "kind": "drink",
+            "priceCents": 500
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-4066edd96d5679b97e5f",
+      "name": "Kung Pao Bistro",
+      "area": "West Hollywood",
+      "address": "7853 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
+      "url": "https://www.kungpaobistro.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:30",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.kungpaobistro.com/",
+      "sourceUrl": "https://www.kungpaobistro.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-89767f8f07889f8cfee7",
+      "name": "Casa Martin",
+      "area": "Santa Monica",
+      "address": "1654 OCEAN AVE UNIT B&C, SANTA MONICA, CA 90401",
+      "url": "https://www.casamartinsm.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.casamartinsm.com/",
+      "sourceUrl": "https://www.casamartinsm.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6622856060",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-288d040f3f75d8dbd7b8",
+      "name": "Tokyo Wako",
+      "area": "Arcadia",
+      "address": "401 East Huntington Drive, Arcadia, CA 91006",
+      "url": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "sourceUrl": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13440871581",
+      "city": "Arcadia",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Garlic Edamame",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Spicy Garlic Edamame",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "ShrimpTempura Roll",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Salmon Skin Roll",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Red Dragon Roll",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Rainbow Roll",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Hot Sake (sm)",
+            "kind": "cocktail",
+            "priceCents": 500
+          },
+          {
+            "name": "Sapporo Draft",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Well Drinks",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "House Wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Edamame sautéed with Garlic butter and fresh Garlic",
+            "kind": "food",
+            "priceCents": 925
+          },
+          {
+            "name": "Beef Sashimi",
+            "kind": "food",
+            "priceCents": 950
+          },
+          {
+            "name": "Pocky Ball",
+            "kind": "food",
+            "priceCents": 1575
+          },
+          {
+            "name": "Shrimp Tempura",
+            "kind": "food",
+            "priceCents": 1825
+          },
+          {
+            "name": "Shrimp and vegetables lightly battered and deep-fried",
+            "kind": "food",
+            "priceCents": 1550
+          },
+          {
+            "name": "Assorted vegetables lightly battered and deep-fried",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Calamari rings lightly battered and deep-fried",
+            "kind": "food",
+            "priceCents": 1450
+          },
+          {
+            "name": "Spicy Tuna Tartare",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "Dynamite",
+            "kind": "food",
+            "priceCents": 1725
+          },
+          {
+            "name": "Baked Bay Scallops and Mushrooms with a rich creamy dynamite mayo topping",
+            "kind": "food",
+            "priceCents": 1475
+          },
+          {
+            "name": "Baked to perfection!",
+            "kind": "food",
+            "priceCents": 2150
+          },
+          {
+            "name": "Gyoza",
+            "kind": "food",
+            "priceCents": 950
+          },
+          {
+            "name": "Fried pork and vegetable dumplings",
+            "kind": "food",
+            "priceCents": 1050
+          },
+          {
+            "name": "Miso Soup",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Japanese Mushroom Onion Soup",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Served with our homemade Wako signature ginger dressing",
+            "kind": "food",
+            "priceCents": 550
+          },
+          {
+            "name": "Tuna Tataki Salad",
+            "kind": "food",
+            "priceCents": 1500
+          },
+          {
+            "name": "Mixed Seaweed & Cucumber Salad",
+            "kind": "food",
+            "priceCents": 2175
+          },
+          {
+            "name": "Served with miso dressing",
+            "kind": "food",
+            "priceCents": 1025
+          },
+          {
+            "name": "Sushi & Sashimi",
+            "kind": "food",
+            "priceCents": 2195
+          },
+          {
+            "name": "Assorted Sashimi B",
+            "kind": "food",
+            "priceCents": 2900
+          },
+          {
+            "name": "Assorted Nigiri Sushi",
+            "kind": "food",
+            "priceCents": 3700
+          },
+          {
+            "name": "Yellowtail Carpaccio",
+            "kind": "food",
+            "priceCents": 2700
+          },
+          {
+            "name": "Four Star Sashimi",
+            "kind": "food",
+            "priceCents": 2100
+          },
+          {
+            "name": "Albacore Crispy Onion",
+            "kind": "food",
+            "priceCents": 2600
+          },
+          {
+            "name": "Spicy Tuna Crispy Rice",
+            "kind": "food",
+            "priceCents": 2150
+          },
+          {
+            "name": "Baked Lobster Roll",
+            "kind": "food",
+            "priceCents": 2150
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-a4de57cf5a94607023ad",
+      "name": "Forma Restaurant",
+      "area": "Santa Monica",
+      "address": "1610 MONTANA AVE, SANTA MONICA, CA 90403",
+      "url": "https://www.formarestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://formarestaurant.com/santa-monica-forma-restaurant-santa-monica-food-26225",
+      "sourceUrl": "https://formarestaurant.com/santa-monica-forma-restaurant-santa-monica-food-26225",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6835921793",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-5e24a38b73b4c9028415",
+      "name": "Big Way Hot Pot",
+      "area": "Monterey Park",
+      "address": "500 N ATLANTIC BLVD # 116, MONTEREY PARK, CA 91754",
+      "url": "https://www.bigwayhotpot.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00"
+        }
+      ],
+      "menuUrl": "https://www.bigwayhotpot.com/",
+      "sourceUrl": "https://www.bigwayhotpot.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13341842066",
+      "city": "Monterey Park",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-8c06d9dea4cd552a32b3",
+      "name": "Gaucho Beach",
+      "area": "Long Beach",
+      "address": "780 E SHORELINE DR, LONG BEACH, CA 90802",
+      "url": "https://www.gauchobeach.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.gauchobeach.com/",
+      "sourceUrl": "https://www.gauchobeach.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13897094774",
+      "city": "Long Beach",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-db2ff92ea2ff359d91f2",
+      "name": "Fox & Farrow",
+      "area": "Hermosa Beach",
+      "address": "1332 Hermosa Avenue, Hermosa Beach, CA 90254",
+      "url": "https://www.foxandfarrow.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.foxandfarrow.com/menu/",
+      "sourceUrl": "https://www.foxandfarrow.com/menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13248928581",
+      "city": "Hermosa Beach",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.foxandfarrow.com/menu/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Project Barley Neverland IPA",
+            "kind": "beer",
+            "priceCents": 1000
+          },
+          {
+            "name": "Mayberry IPA",
+            "kind": "beer",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-869c1fdb84f67a333d33",
+      "name": "The Waterfront",
+      "area": "Venice",
+      "address": "205 Ocean Front Walk, Los Angeles, CA 90291",
+      "url": "https://thewaterfrontvenice.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.thewaterfrontvenice.com/",
+      "sourceUrl": "https://www.thewaterfrontvenice.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5002080274",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.thewaterfrontvenice.com/menus",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Small Bites",
+            "kind": "food",
+            "priceCents": 1100
+          },
+          {
+            "name": "Tortilla chips. Served with pico de gallo",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "Waterfront Chicken Dippers",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "Organic chicken tenders served with sweet chili & honey mustard dipping sauces",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "Taco Stand",
+            "kind": "food",
+            "priceCents": 1800
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-2d35f1d87530a1a05de0",
+      "name": "The Normandie Club",
+      "area": "Koreatown",
+      "address": "3612 West 6th Street, Los Angeles, CA 90020",
+      "url": "https://www.thenormandieclub.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "18:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.thenormandieclub.com/",
+      "sourceUrl": "https://www.thenormandieclub.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5960175000",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.thenormandieclub.com/menu",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Boilermaker",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Roll the Dice",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Daisy",
+            "kind": "cocktail",
+            "priceCents": 1600
+          },
+          {
+            "name": "Americano",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "Swizzle",
+            "kind": "cocktail",
+            "priceCents": 1700
+          },
+          {
+            "name": "Gimlet",
+            "kind": "cocktail",
+            "priceCents": 1600
+          },
+          {
+            "name": "Espresso Martini",
+            "kind": "cocktail",
+            "priceCents": 1700
+          },
+          {
+            "name": "Piña Colada",
+            "kind": "cocktail",
+            "priceCents": 1700
+          },
+          {
+            "name": "Gibson",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Dirty or Dry",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Make It Mini",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Highball",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "Italian Pils",
+            "kind": "beer",
+            "priceCents": 900
+          },
+          {
+            "name": "West Coast IPA",
+            "kind": "beer",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hazy IPA",
+            "kind": "beer",
+            "priceCents": 1000
+          },
+          {
+            "name": "Amber Ale",
+            "kind": "beer",
+            "priceCents": 1000
+          },
+          {
+            "name": "High Life",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "Modelo",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Red: Gamay",
+            "kind": "wine",
+            "priceCents": 1300
+          },
+          {
+            "name": "White: Chenin Blanc",
+            "kind": "wine",
+            "priceCents": 1500
+          },
+          {
+            "name": "Sparkling: Rosé Brut",
+            "kind": "wine",
+            "priceCents": 1200
+          },
+          {
+            "name": "Pilsner · Skyduster · on draft",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "MadeWest · on draft",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Modern Times Brewing · on draft",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Valkyrie · Enegren Brewing · on draft",
+            "kind": "beer",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
     }
   ],
   "excludedLocations": [

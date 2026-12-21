@@ -188,7 +188,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5231582613",
-      "city": "Montrose"
+      "city": "Montrose",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-cebeb7403c359b29f8c1",
@@ -218,7 +222,11 @@
       "verificationMethod": "official branch-specific HTML",
       "osm": "node/4588406491",
       "brandName": "Fogo de Chão",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-bec5fd4ed9491e90dfd1",
@@ -250,7 +258,59 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5821909194",
-      "city": "South Pasadena"
+      "city": "South Pasadena",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.twoheys.com/bar-and-happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "WINES",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "CLASSIC COCKTAILS",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Stone IPA",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Liquid Candy Hazy IPA",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Fremont Golden Pilsner",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Stone Buenaveza Lager",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "MadeWest Pale Ale Light",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "CRAFT BOTTLES & CANS",
+            "kind": "beer",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-1bccf4f5721f04e14b10",
@@ -280,7 +340,79 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6622905760",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://takamisushi.com/los-angeles-rooftop-dtla-takami-sushi-rooftop-restaurant-happy-hour-menu",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Takami Sunset",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "The Remy V-TA",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "My Mai Tai",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Kentucky Luau",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "House Wine",
+            "kind": "wine",
+            "priceCents": 1100
+          },
+          {
+            "name": "Japanese Nori Fries",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Spicy Tuna Roll",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "California Roll",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Veggie Roll",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chicken Karaage",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Shishito Poppers",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Creamy Rock Shrimp",
+            "kind": "food",
+            "priceCents": 1500
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-82ca35cb834985a5aa8e",
@@ -310,7 +442,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6329581293",
-      "city": "Culver City"
+      "city": "Culver City",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-76eb62ade2cf74ce7603",
@@ -342,7 +478,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/7574352426",
-      "city": "El Segundo"
+      "city": "El Segundo",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-114faa6faba813867250",
@@ -372,7 +512,392 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "way/412295052",
-      "city": "Torrance"
+      "city": "Torrance",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-3cba0b1bd83bbf6d33ca",
+      "name": "The Manchester",
+      "area": "Westchester",
+      "address": "8522 LINCOLN BLVD, LOS ANGELES, CA 90045",
+      "url": "https://www.themanchester.la/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.themanchester.la/menus/",
+      "sourceUrl": "https://www.themanchester.la/menus/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "osm": "node/10064726203",
+      "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-9d0ec45d5ce7fd2d4d35",
+      "name": "The Great Greek",
+      "area": "Sherman Oaks",
+      "address": "13362 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "https://greatgreek.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://greatgreek.com/",
+      "sourceUrl": "https://greatgreek.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13965472471",
+      "city": "Sherman Oaks"
+    },
+    {
+      "id": "hh-v2-e02ceaf7c08ca57b76f4",
+      "name": "Inkwell Tavern",
+      "area": "Burbank",
+      "address": "924 S SAN FERNANDO BLVD, BURBANK, CA 91502",
+      "url": "https://inkwelltavern.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://inkwelltavern.com/",
+      "sourceUrl": "https://inkwelltavern.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/11929675610",
+      "city": "Burbank"
+    },
+    {
+      "id": "hh-v2-59dc3872937398e9e83c",
+      "name": "Kc Branaghans",
+      "area": "Long Beach",
+      "address": "5734 E 2ND ST, LONG BEACH, CA 90803",
+      "url": "https://www.kcbranaghans.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.kcbranaghans.com/",
+      "sourceUrl": "https://www.kcbranaghans.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/1544318075",
+      "city": "Long Beach"
+    },
+    {
+      "id": "hh-v2-89767f8f07889f8cfee7",
+      "name": "Casa Martin",
+      "area": "Santa Monica",
+      "address": "1654 OCEAN AVE UNIT B&C, SANTA MONICA, CA 90401",
+      "url": "https://www.casamartinsm.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.casamartinsm.com/",
+      "sourceUrl": "https://www.casamartinsm.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6622856060",
+      "city": "Santa Monica"
+    },
+    {
+      "id": "hh-v2-288d040f3f75d8dbd7b8",
+      "name": "Tokyo Wako",
+      "area": "Arcadia",
+      "address": "401 East Huntington Drive, Arcadia, CA 91006",
+      "url": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "sourceUrl": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13440871581",
+      "city": "Arcadia"
+    },
+    {
+      "id": "hh-v2-a4de57cf5a94607023ad",
+      "name": "Forma Restaurant",
+      "area": "Santa Monica",
+      "address": "1610 MONTANA AVE, SANTA MONICA, CA 90403",
+      "url": "https://www.formarestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://formarestaurant.com/santa-monica-forma-restaurant-santa-monica-food-26225",
+      "sourceUrl": "https://formarestaurant.com/santa-monica-forma-restaurant-santa-monica-food-26225",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6835921793",
+      "city": "Santa Monica"
+    },
+    {
+      "id": "hh-v2-5e24a38b73b4c9028415",
+      "name": "Big Way Hot Pot",
+      "area": "Monterey Park",
+      "address": "500 N ATLANTIC BLVD # 116, MONTEREY PARK, CA 91754",
+      "url": "https://www.bigwayhotpot.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "16:00"
+        }
+      ],
+      "menuUrl": "https://www.bigwayhotpot.com/",
+      "sourceUrl": "https://www.bigwayhotpot.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13341842066",
+      "city": "Monterey Park"
+    },
+    {
+      "id": "hh-v2-8c06d9dea4cd552a32b3",
+      "name": "Gaucho Beach",
+      "area": "Long Beach",
+      "address": "780 E SHORELINE DR, LONG BEACH, CA 90802",
+      "url": "https://www.gauchobeach.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.gauchobeach.com/",
+      "sourceUrl": "https://www.gauchobeach.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13897094774",
+      "city": "Long Beach"
+    },
+    {
+      "id": "hh-v2-db2ff92ea2ff359d91f2",
+      "name": "Fox & Farrow",
+      "area": "Hermosa Beach",
+      "address": "1332 Hermosa Avenue, Hermosa Beach, CA 90254",
+      "url": "https://www.foxandfarrow.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.foxandfarrow.com/menu/",
+      "sourceUrl": "https://www.foxandfarrow.com/menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13248928581",
+      "city": "Hermosa Beach"
+    },
+    {
+      "id": "hh-v2-869c1fdb84f67a333d33",
+      "name": "The Waterfront",
+      "area": "Venice",
+      "address": "205 Ocean Front Walk, Los Angeles, CA 90291",
+      "url": "https://thewaterfrontvenice.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "19:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.thewaterfrontvenice.com/",
+      "sourceUrl": "https://www.thewaterfrontvenice.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5002080274",
+      "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-2d35f1d87530a1a05de0",
+      "name": "The Normandie Club",
+      "area": "Koreatown",
+      "address": "3612 West 6th Street, Los Angeles, CA 90020",
+      "url": "https://www.thenormandieclub.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "18:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.thenormandieclub.com/",
+      "sourceUrl": "https://www.thenormandieclub.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5960175000",
+      "city": "Los Angeles"
     }
   ],
   "leads": [
@@ -589,11 +1114,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-08c23823f24ac4454bbb",
-      "osm": "node/5473240828"
+      "osm": "node/5473240828",
+      "websiteHints": [
+        "https://graciasmadreweho.com/"
+      ]
     },
     {
       "name": "Thai Dishes",
@@ -827,11 +1356,15 @@
       "url": "https://www.originkbbq.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f18518beae872628a942",
-      "osm": "node/10933394797"
+      "osm": "node/10933394797",
+      "websiteHints": [
+        "https://www.originkbbq.com/"
+      ]
     },
     {
       "name": "Scarantinos Italian Inn",
@@ -1191,11 +1724,15 @@
       "url": "https://shamshiri.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-991fd737f5747ad7411a",
-      "osm": "node/2490559041"
+      "osm": "node/2490559041",
+      "websiteHints": [
+        "https://www.shamshiri.com/"
+      ]
     },
     {
       "name": "Stonefire Grill",
@@ -1470,11 +2007,15 @@
       "url": "https://www.allindia.cafe/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-50eb7c4dd4380e322be0",
-      "osm": "node/6254896535"
+      "osm": "node/6254896535",
+      "websiteHints": [
+        "https://www.allindia.cafe/"
+      ]
     },
     {
       "name": "Organico",
@@ -1529,11 +2070,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a9785727f757931c0caf",
-      "osm": "node/4140126361"
+      "osm": "node/4140126361",
+      "websiteHints": [
+        "https://hailmarypizzala.com/"
+      ]
     },
     {
       "name": "Chuck E. Cheese'S",
@@ -1861,11 +2406,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-f806afaad01099538c64",
-      "osm": "node/12121014097"
+      "osm": "node/12121014097",
+      "websiteHints": [
+        "https://www.mirate.la/"
+      ]
     },
     {
       "name": "Sushi Hon",
@@ -2262,11 +2811,15 @@
       "url": "https://www.allindiacafe.com/all-india-cafe-pasadena",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-68417d7f3948a1def4a8",
-      "osm": "node/13477910061"
+      "osm": "node/13477910061",
+      "websiteHints": [
+        "https://www.allindia.cafe/"
+      ]
     },
     {
       "name": "Young Dong Tofu",
@@ -2484,11 +3037,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-928bd68ca0b8c15d91bf",
-      "osm": "node/5455392260"
+      "osm": "node/5455392260",
+      "websiteHints": [
+        "https://www.sichuanimpressions.com/"
+      ]
     },
     {
       "name": "Thai Patio Restaurant By Jb",
@@ -3656,11 +4213,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-4aa53341483e61c03730",
-      "osm": "node/13406889141"
+      "osm": "node/13406889141",
+      "websiteHints": [
+        "https://www.goldendragonla.com/"
+      ]
     },
     {
       "name": "Barros Pizza",
@@ -4182,6 +4743,7 @@
       "url": "https://theboilingcrab.com/locations/koreatown/",
       "sources": [
         "abc",
+        "county",
         "osm"
       ],
       "priority": 4,
@@ -5246,11 +5808,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-a00407d4612ddd272666",
-      "osm": "way/428612827"
+      "osm": "way/428612827",
+      "websiteHints": [
+        "https://cacaodeli.com/"
+      ]
     },
     {
       "name": "Pasadena Noodle & Grill",
@@ -5393,11 +5959,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-348025258c3cfa41b079",
-      "osm": "node/1957149368"
+      "osm": "node/1957149368",
+      "websiteHints": [
+        "https://www.carouselrestaurant.com/"
+      ]
     },
     {
       "name": "Mo-Mo Paradise",
@@ -6504,11 +7074,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-9953bdecb9df44b213e8",
-      "osm": "node/13115718810"
+      "osm": "node/13115718810",
+      "websiteHints": [
+        "https://www.cicadaclub.com/"
+      ]
     },
     {
       "name": "Bamboo Bistro",
@@ -6592,11 +7166,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-ad037478c486843b08b8",
-      "osm": "node/13253138005"
+      "osm": "node/13253138005",
+      "websiteHints": [
+        "https://www.vin-folk.com/"
+      ]
     },
     {
       "name": "Pie N Burger",
@@ -7184,11 +7762,15 @@
       "url": "https://myhomestate.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-9732cdce83a710e8043c",
-      "osm": "node/4318961849"
+      "osm": "node/4318961849",
+      "websiteHints": [
+        "https://www.myhomestate.com/"
+      ]
     },
     {
       "name": "Casa Vega",
@@ -8730,11 +9312,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-3429b3cdb826083109ca",
-      "osm": "node/5707486714"
+      "osm": "node/5707486714",
+      "websiteHints": [
+        "https://www.triplebeampizza.com/"
+      ]
     },
     {
       "name": "Ichima Sushi",
@@ -8831,11 +9417,15 @@
       "url": "https://www.philippes.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-41eba06243c78707e4c0",
-      "osm": "node/470872073"
+      "osm": "node/470872073",
+      "websiteHints": [
+        "https://www.philippes.com/"
+      ]
     },
     {
       "name": "Little Mexico Seafood Inc",
@@ -9355,9 +9945,12 @@
         "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a76ed2c5659f92abca31",
-      "osm": "node/11967880247"
+      "osm": "node/11967880247",
+      "websiteHints": [
+        "https://www.ammatoli.com/"
+      ]
     },
     {
       "name": "La Traviata Restaurant Bar Lounge",
@@ -9425,11 +10018,16 @@
       "url": "https://www.parksbbq.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-eaadce50a604662cdeee",
-      "osm": "node/9854569195"
+      "osm": "node/9854569195",
+      "websiteHints": [
+        "https://parksbbq.com/new/",
+        "https://parksbbq.com/"
+      ]
     },
     {
       "name": "La Cabana Restaurant",
@@ -10955,11 +11553,15 @@
       "url": "https://providencela.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-008396d03335193dcb42",
-      "osm": "node/5032166523"
+      "osm": "node/5032166523",
+      "websiteHints": [
+        "https://www.providencela.com/"
+      ]
     },
     {
       "name": "Porto'S Bakery",
@@ -11375,11 +11977,15 @@
       "url": "https://www.alejosrestaurant.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-9067c001acb4f76e4400",
-      "osm": "node/13353721062"
+      "osm": "node/13353721062",
+      "websiteHints": [
+        "https://www.alejosrestaurant.com/"
+      ]
     },
     {
       "name": "Blaze Pizza #1005",
@@ -13573,11 +14179,15 @@
       "url": "https://yamashirohollywood.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-5e2d25065a729f675500",
-      "osm": "relation/12378891"
+      "osm": "relation/12378891",
+      "websiteHints": [
+        "https://www.yamashirohollywood.com/"
+      ]
     },
     {
       "name": "Noodle World",
@@ -13853,11 +14463,15 @@
       "url": "https://www.71above.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-3e91f18825ceb1502713",
-      "osm": "node/4465168798"
+      "osm": "node/4465168798",
+      "websiteHints": [
+        "https://www.71above.com/"
+      ]
     },
     {
       "name": "Ysabel",
@@ -13940,9 +14554,12 @@
         "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-0f099986b20481e5b7c2",
-      "osm": "way/440858057"
+      "osm": "way/440858057",
+      "websiteHints": [
+        "https://www.thelobster.com/"
+      ]
     },
     {
       "name": "Oo Kook Korean Bbq Storage",
@@ -16052,11 +16669,15 @@
       "url": "https://www.woonkitchen.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-7cf382436d4dac3457ac",
-      "osm": "node/13889958401"
+      "osm": "node/13889958401",
+      "websiteHints": [
+        "https://www.woonkitchen.com/"
+      ]
     },
     {
       "name": "Chili Johns Of California",
@@ -16220,11 +16841,15 @@
       "url": "https://www.holboxla.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f8996d17ee0ea08915ed",
-      "osm": "node/6655857589"
+      "osm": "node/6655857589",
+      "websiteHints": [
+        "https://www.holboxla.com/"
+      ]
     },
     {
       "name": "Cemitas Poblanas Juquilita",
@@ -18209,11 +18834,15 @@
       "address": "5115 Wilshire Boulevard, Los Angeles, CA 90036",
       "url": "https://locu.com/places/genwa-los-angeles-us/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-e0f9cb6f22df2bbe3563",
-      "osm": "node/3243783312"
+      "osm": "node/3243783312",
+      "websiteHints": [
+        "https://genwakoreanbbq.com/"
+      ]
     },
     {
       "name": "The Blind Donkey",
@@ -18287,11 +18916,15 @@
       "address": "500 West Main Street, Alhambra, CA 91801",
       "url": "https://lunasiadimsum.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-88b38545571007561838",
-      "osm": "node/3445784788"
+      "osm": "node/3445784788",
+      "websiteHints": [
+        "https://www.lunasiachinesecuisine.com/"
+      ]
     },
     {
       "name": "Phoenix Food Boutique",
@@ -18729,11 +19362,15 @@
       "address": "2980 Los Feliz Boulevard, Los Angeles, CA 90039",
       "url": "https://www.lawrysonline.com/tam-oshanter/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f238844c658f08308971",
-      "osm": "node/4140126364"
+      "osm": "node/4140126364",
+      "websiteHints": [
+        "https://www.lawrysonline.com/tam-o-shanter/"
+      ]
     },
     {
       "name": "Velevt Margareta",
@@ -19524,11 +20161,15 @@
       "address": "8164 West 3rd Street, Los Angeles, CA 90048",
       "url": "https://thelittledoor.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-73b61fda365e53da07e5",
-      "osm": "node/5142134732"
+      "osm": "node/5142134732",
+      "websiteHints": [
+        "https://thelittledoor.com/"
+      ]
     },
     {
       "name": "Burger Lounge",
@@ -22423,11 +23064,15 @@
       "address": "314 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://kouraku.square.site/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-9055b90f06e0f2500e30",
-      "osm": "node/10301708322"
+      "osm": "node/10301708322",
+      "websiteHints": [
+        "https://kourakula.com/"
+      ]
     },
     {
       "name": "Korea BBQ House",
@@ -23983,11 +24628,15 @@
       "address": "6067 Wilshire Boulevard, Los Angeles, CA 90036",
       "url": "https://fannysla.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-85009c98c40a3e2257d0",
-      "osm": "node/12596707802"
+      "osm": "node/12596707802",
+      "websiteHints": [
+        "https://www.fannysla.com/"
+      ]
     },
     {
       "name": "Bo Daddy's BBQ",

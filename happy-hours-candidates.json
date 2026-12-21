@@ -2,47 +2,74 @@
   "schema": 2,
   "sources": {
     "abc": {
-      "updated": "2026-12-20",
-      "records": 129541,
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:45:52.595225+00:00",
+      "version": 4,
+      "records": 129542,
       "malformedLines": 1,
       "leads": 10743
     },
     "county": {
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:45:55.121106+00:00",
+      "version": 4,
       "records": 30354,
       "lastObjectId": 30354,
       "leads": 30354
     },
     "Downtown LA Happy Hour Finder": {
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:46:14.778862+00:00",
+      "version": 4,
       "pages": 3,
       "linked": 0,
-      "cursor": 6,
-      "totalLinks": 2
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 2,
+      "more": false
     },
     "Visit Santa Monica business specials": {
-      "updated": "2026-12-20",
-      "pages": 15,
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:46:21.938849+00:00",
+      "version": 4,
+      "pages": 17,
       "linked": 1,
-      "cursor": 42,
-      "totalLinks": 29
+      "websiteHints": 1,
+      "cursor": 16,
+      "totalLinks": 29,
+      "more": true
     },
     "Visit Long Beach dining": {
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:46:56.788667+00:00",
+      "version": 4,
       "pages": 15,
       "linked": 0,
-      "cursor": 42,
-      "totalLinks": 14
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 14,
+      "more": false
     },
     "osm": {
       "updated": "2026-12-20",
       "records": 2590,
       "unresolvedCity": 347,
-      "leads": 1995
+      "leads": 1995,
+      "lastAttempt": "2026-12-21T19:46:14.004748+00:00",
+      "lastFailure": "2026-12-21",
+      "version": 4,
+      "detail": "PageError: HTTP 502"
     },
     "Dine LA": {
-      "lastAttempt": "2026-12-21T09:28:25.424515+00:00",
-      "lastFailure": "2026-12-21"
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:47:24.854575+00:00",
+      "version": 4,
+      "pages": 29,
+      "linked": 38,
+      "websiteHints": 38,
+      "cursor": 28,
+      "totalLinks": 522,
+      "more": true
     },
     "Old Pasadena": {
       "lastAttempt": "2026-12-21T09:28:41.239257+00:00",
@@ -50,33 +77,52 @@
     },
     "Visit Burbank": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:28:42.756937+00:00",
-      "pages": 9,
-      "linked": 7,
-      "cursor": 8,
+      "lastAttempt": "2026-12-21T19:48:13.796307+00:00",
+      "version": 4,
+      "pages": 17,
+      "linked": 8,
+      "websiteHints": 8,
+      "cursor": 24,
       "totalLinks": 228,
       "more": true
     },
     "Downtown Culver City": {
-      "lastAttempt": "2026-12-21T09:29:05.047480+00:00",
-      "lastFailure": "2026-12-21"
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:48:55.826306+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
     },
     "Visit West Hollywood": {
-      "lastAttempt": "2026-12-21T09:29:06.857666+00:00",
-      "lastFailure": "2026-12-21"
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:48:58.430351+00:00",
+      "version": 4,
+      "pages": 17,
+      "linked": 52,
+      "websiteHints": 52,
+      "cursor": 16,
+      "totalLinks": 27,
+      "more": true
     },
     "Discover Los Angeles dining": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:29:08.909747+00:00",
-      "pages": 9,
-      "linked": 0,
-      "cursor": 8,
+      "lastAttempt": "2026-12-21T19:49:33.263988+00:00",
+      "version": 4,
+      "pages": 17,
+      "linked": 230,
+      "websiteHints": 230,
+      "cursor": 24,
       "totalLinks": 25,
       "more": true
     },
     "Chain: Granville": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:29:32.504568+00:00",
+      "lastAttempt": "2026-12-21T19:51:59.741446+00:00",
+      "version": 4,
       "pages": 2,
       "linked": 0,
       "totalLinks": 1,
@@ -86,7 +132,8 @@
     },
     "Chain: Barney’s Beanery": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:29:34.806215+00:00",
+      "lastAttempt": "2026-12-21T19:52:02.019512+00:00",
+      "version": 4,
       "pages": 1,
       "linked": 0,
       "totalLinks": 0,
@@ -96,7 +143,8 @@
     },
     "Chain: Eureka!": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:29:36.681531+00:00",
+      "lastAttempt": "2026-12-21T19:52:07.621810+00:00",
+      "version": 4,
       "pages": 5,
       "linked": 4,
       "totalLinks": 4,
@@ -105,26 +153,37 @@
       "failed": 0
     },
     "Chain: Yard House": {
-      "lastAttempt": "2026-12-21T09:29:43.863994+00:00",
-      "lastFailure": "2026-12-21"
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:52:14.721381+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 8,
+      "cursor": 0,
+      "more": false,
+      "failed": 8
     },
     "Chain: Bacari": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:01.014012+00:00",
+      "lastAttempt": "2026-12-21T19:53:56.021114+00:00",
+      "version": 4,
       "pages": 25,
-      "linked": 24,
+      "linked": 17,
       "totalLinks": 25,
-      "cursor": 8,
+      "cursor": 16,
       "more": true,
       "failed": 0
     },
     "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-21T09:30:22.205346+00:00",
-      "lastFailure": "2026-12-21"
+      "lastAttempt": "2026-12-21T19:54:16.294909+00:00",
+      "lastFailure": "2026-12-21",
+      "version": 4,
+      "detail": "PageError: official locator unavailable"
     },
     "Chain: Black Angus": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:23.131477+00:00",
+      "lastAttempt": "2026-12-21T19:54:16.930810+00:00",
+      "version": 4,
       "pages": 1,
       "linked": 0,
       "totalLinks": 0,
@@ -134,7 +193,8 @@
     },
     "Chain: P.F. Chang’s": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:25.085923+00:00",
+      "lastAttempt": "2026-12-21T19:54:18.801042+00:00",
+      "version": 4,
       "pages": 11,
       "linked": 4,
       "totalLinks": 5,
@@ -144,7 +204,8 @@
     },
     "Chain: Morton’s The Steakhouse": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:39.648179+00:00",
+      "lastAttempt": "2026-12-21T19:54:33.204932+00:00",
+      "version": 4,
       "pages": 1,
       "linked": 1,
       "totalLinks": 1,
@@ -154,7 +215,8 @@
     },
     "Chain: Fleming’s Prime Steakhouse": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:43.526074+00:00",
+      "lastAttempt": "2026-12-21T19:54:37.033033+00:00",
+      "version": 4,
       "pages": 4,
       "linked": 3,
       "totalLinks": 3,
@@ -164,7 +226,8 @@
     },
     "Chain: Sushi Roku": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:49.665996+00:00",
+      "lastAttempt": "2026-12-21T19:54:43.186985+00:00",
+      "version": 4,
       "pages": 9,
       "linked": 9,
       "totalLinks": 3,
@@ -174,12 +237,13 @@
     },
     "Chain: Fogo de Chão": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T09:30:59.673483+00:00",
-      "pages": 8,
-      "linked": 7,
+      "lastAttempt": "2026-12-21T19:54:53.860974+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
       "totalLinks": 7,
       "cursor": 0,
-      "more": false,
+      "more": true,
       "failed": 0
     },
     "Chain: Katsuya": {
@@ -195,6 +259,28 @@
       "cursor": 0,
       "more": false,
       "failed": 0
+    },
+    "Visit Pasadena (Old Pasadena replacement)": {
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:44:58.302707+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
+    },
+    "Hollywood Partnership dining": {
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T19:45:01.341827+00:00",
+      "version": 4,
+      "pages": 29,
+      "linked": 11,
+      "websiteHints": 11,
+      "cursor": 28,
+      "totalLinks": 224,
+      "more": true
     }
   },
   "candidates": [
@@ -896,13 +982,27 @@
       "area": "Canoga Park",
       "city": "Canoga Park",
       "address": "21825 SHERMAN WAY, CANOGA PARK, CA 91303",
-      "url": "",
+      "url": "https://www.theheartmarketcafe.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-6514c04a7c240b7f1cea"
+      "priority": 7,
+      "id": "hh-v2-6514c04a7c240b7f1cea",
+      "websiteHints": [
+        "https://followyourheart.com/market-cafe/",
+        "https://www.theheartmarketcafe.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://followyourheart.com/market-cafe/",
+          "https://www.theheartmarketcafe.com/"
+        ]
+      }
     },
     {
       "name": "Common Corners Brewing",
@@ -4130,11 +4230,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-08c23823f24ac4454bbb",
-      "osm": "node/5473240828"
+      "osm": "node/5473240828",
+      "websiteHints": [
+        "https://graciasmadreweho.com/"
+      ]
     },
     {
       "name": "La Bamba Restaurant",
@@ -4218,8 +4322,18 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-50c64aec18f4a8585953"
+      "priority": 6,
+      "id": "hh-v2-50c64aec18f4a8585953",
+      "websiteHints": [
+        "https://bollywoodgrill.biz/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://bollywoodgrill.biz/"
+        ]
+      }
     },
     {
       "name": "Thai Dishes",
@@ -5573,8 +5687,11 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-fc59f55c806cf2263d0a"
+      "priority": 6,
+      "id": "hh-v2-fc59f55c806cf2263d0a",
+      "websiteHints": [
+        "https://theformosacafe.com/"
+      ]
     },
     {
       "name": "Bj'S Restaurant & Brewhouse",
@@ -5845,12 +5962,24 @@
       "area": "Pasadena",
       "city": "Pasadena",
       "address": "111 N LOS ROBLES AVE, PASADENA, CA 91101",
-      "url": "",
+      "url": "https://alexanderssteakhouse.com/pasadena/",
       "sources": [
-        "abc"
+        "abc",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-989140b43b087f8cc095"
+      "priority": 7,
+      "id": "hh-v2-989140b43b087f8cc095",
+      "websiteHints": [
+        "https://alexanderssteakhouse.com/pasadena/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://alexanderssteakhouse.com/pasadena/"
+        ]
+      }
     },
     {
       "name": "Speranza",
@@ -6398,8 +6527,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-0ee9e4c6bfe5ad0ffc8f"
+      "priority": 6,
+      "id": "hh-v2-0ee9e4c6bfe5ad0ffc8f",
+      "websiteHints": [
+        "https://www.anju-la.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.anju-la.com/"
+        ]
+      }
     },
     {
       "name": "Sumi Sushi",
@@ -6905,11 +7044,15 @@
       "url": "https://www.originkbbq.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f18518beae872628a942",
-      "osm": "node/10933394797"
+      "osm": "node/10933394797",
+      "websiteHints": [
+        "https://www.originkbbq.com/"
+      ]
     },
     {
       "name": "Scarantinos Italian Inn",
@@ -7159,12 +7302,15 @@
       "area": "Woodland Hills",
       "city": "Woodland Hills",
       "address": "21821 OXNARD ST, WOODLAND HILLS, CA 91367",
-      "url": "",
+      "url": "https://locations.pfchangs.com/ca/woodlandhills/",
       "sources": [
-        "abc"
+        "abc",
+        "county",
+        "official-chain"
       ],
-      "priority": 5,
-      "id": "hh-v2-97da9fb716c4d93a376a"
+      "priority": 8,
+      "id": "hh-v2-97da9fb716c4d93a376a",
+      "brandName": "P.F. Chang’s"
     },
     {
       "name": "Las Lomas Restaurant",
@@ -7682,8 +7828,11 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-ec8af8cfa79b71efc5e9"
+      "priority": 6,
+      "id": "hh-v2-ec8af8cfa79b71efc5e9",
+      "websiteHints": [
+        "https://sahsandwiches.com/"
+      ]
     },
     {
       "name": "Interlude Cocktails",
@@ -11556,11 +11705,15 @@
       "url": "https://shamshiri.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-991fd737f5747ad7411a",
-      "osm": "node/2490559041"
+      "osm": "node/2490559041",
+      "websiteHints": [
+        "https://www.shamshiri.com/"
+      ]
     },
     {
       "name": "Ocean Blue Restaurant",
@@ -11919,13 +12072,25 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "1212 3RD STREET PROMENADE, SANTA MONICA, CA 90401",
-      "url": "",
+      "url": "https://www.1212santamonica.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-29680e0585a4c4207713"
+      "priority": 7,
+      "id": "hh-v2-29680e0585a4c4207713",
+      "websiteHints": [
+        "https://www.1212santamonica.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.1212santamonica.com/"
+        ]
+      }
     },
     {
       "name": "Saltie Girl",
@@ -15037,8 +15202,18 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-8a5031bee2f97a5c28bf"
+      "priority": 6,
+      "id": "hh-v2-8a5031bee2f97a5c28bf",
+      "websiteHints": [
+        "https://www.wehobistro.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.wehobistro.com/"
+        ]
+      }
     },
     {
       "name": "El Asadero Prime Taqueria",
@@ -15736,11 +15911,15 @@
       "url": "https://www.allindia.cafe/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-50eb7c4dd4380e322be0",
-      "osm": "node/6254896535"
+      "osm": "node/6254896535",
+      "websiteHints": [
+        "https://www.allindia.cafe/"
+      ]
     },
     {
       "name": "Clark'S Oyster Bar",
@@ -16278,11 +16457,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a9785727f757931c0caf",
-      "osm": "node/4140126361"
+      "osm": "node/4140126361",
+      "websiteHints": [
+        "https://hailmarypizzala.com/"
+      ]
     },
     {
       "name": "Toyo",
@@ -18238,10 +18421,23 @@
       "url": "",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-cf3aae884992b4e32abf"
+      "priority": 6,
+      "id": "hh-v2-cf3aae884992b4e32abf",
+      "websiteHints": [
+        "https://www.mendocinofarms.com/",
+        "https://www.mendocinofarms.com/menus/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.mendocinofarms.com/",
+          "https://www.mendocinofarms.com/menus/"
+        ]
+      }
     },
     {
       "name": "Locanda Veneta",
@@ -18488,10 +18684,21 @@
       "address": "1001 E GREEN ST, PASADENA, CA 91106",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
-      "priority": 5,
-      "id": "hh-v2-f38d8ff3f7f91c8147b1"
+      "priority": 6,
+      "id": "hh-v2-f38d8ff3f7f91c8147b1",
+      "websiteHints": [
+        "https://www.malbeccuisine.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.malbeccuisine.com/"
+        ]
+      }
     },
     {
       "name": "Mi Burrito Mexican Grill",
@@ -18735,12 +18942,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "531 N FAIRFAX AVE, LOS ANGELES, CA 90036",
-      "url": "",
+      "url": "https://www.adktla.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-3bf3f2570178ea367a04"
+      "priority": 7,
+      "id": "hh-v2-3bf3f2570178ea367a04",
+      "websiteHints": [
+        "https://adktla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://adktla.com/"
+        ]
+      }
     },
     {
       "name": "John'S Incredible Pizza Company",
@@ -20624,10 +20842,21 @@
       "address": "3465 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
       "priority": 5,
-      "id": "hh-v2-44c752185a7cf37206dc"
+      "id": "hh-v2-44c752185a7cf37206dc",
+      "websiteHints": [
+        "https://quarterskbbq.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://quarterskbbq.com/"
+        ]
+      }
     },
     {
       "name": "Nenas Bakery And Restaurant",
@@ -21549,11 +21778,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-f806afaad01099538c64",
-      "osm": "node/12121014097"
+      "osm": "node/12121014097",
+      "websiteHints": [
+        "https://www.mirate.la/"
+      ]
     },
     {
       "name": "Derby Restaurant",
@@ -22485,12 +22718,23 @@
       "area": "Koreatown",
       "city": "Los Angeles",
       "address": "4001 W 6TH ST, LOS ANGELES, CA 90020",
-      "url": "",
+      "url": "https://daedosikdang.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-8ed37cffa1c4dcec040d"
+      "priority": 7,
+      "id": "hh-v2-8ed37cffa1c4dcec040d",
+      "websiteHints": [
+        "https://www.daedosikdang.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.daedosikdang.com/"
+        ]
+      }
     },
     {
       "name": "Lakewood Ice Rinks The",
@@ -23577,8 +23821,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-0be2f13f7112c2b60c20"
+      "priority": 6,
+      "id": "hh-v2-0be2f13f7112c2b60c20",
+      "websiteHints": [
+        "https://www.queenvioletweho.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.queenvioletweho.com/"
+        ]
+      }
     },
     {
       "name": "Applebees Neighborhood Bar & Grill",
@@ -25864,11 +26118,15 @@
       "url": "https://www.allindiacafe.com/all-india-cafe-pasadena",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-68417d7f3948a1def4a8",
-      "osm": "node/13477910061"
+      "osm": "node/13477910061",
+      "websiteHints": [
+        "https://www.allindia.cafe/"
+      ]
     },
     {
       "name": "Olive Garden Italian Restaurant The 1303",
@@ -27870,10 +28128,14 @@
       "url": "",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district"
       ],
       "priority": 5,
-      "id": "hh-v2-9a722bc155de7c03357d"
+      "id": "hh-v2-9a722bc155de7c03357d",
+      "websiteHints": [
+        "https://rasarumah.com/"
+      ]
     },
     {
       "name": "Kushiyu",
@@ -28353,11 +28615,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-928bd68ca0b8c15d91bf",
-      "osm": "node/5455392260"
+      "osm": "node/5455392260",
+      "websiteHints": [
+        "https://www.sichuanimpressions.com/"
+      ]
     },
     {
       "name": "Paramount The",
@@ -29547,12 +29813,23 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "1740 OCEAN AVE, SANTA MONICA, CA 90401",
-      "url": "",
+      "url": "https://www.sandbournesantamonica.com/offers/parking-package/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-c4e1def7816def8da8a1"
+      "priority": 7,
+      "id": "hh-v2-c4e1def7816def8da8a1",
+      "websiteHints": [
+        "https://www.sandbournesantamonica.com/offers/parking-breakfast-package/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.sandbournesantamonica.com/offers/parking-breakfast-package/"
+        ]
+      }
     },
     {
       "name": "Venice Steakhouse",
@@ -30023,7 +30300,8 @@
       "address": "5535 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "county"
       ],
       "priority": 3,
       "id": "hh-v2-41e93f13c0dacf0781f0"
@@ -31325,13 +31603,25 @@
       "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2510 W TEMPLE ST UNIT 101, LOS ANGELES, CA 90026",
-      "url": "",
+      "url": "https://doubtingthomas.la/contact",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-d404a7a5caa612188b9b"
+      "priority": 7,
+      "id": "hh-v2-d404a7a5caa612188b9b",
+      "websiteHints": [
+        "https://doubtingthomas.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://doubtingthomas.la/"
+        ]
+      }
     },
     {
       "name": "Bodega Wine Bar",
@@ -32160,13 +32450,24 @@
       "area": "Beverly Hills",
       "city": "Beverly Hills",
       "address": "176 N CANON DR, BEVERLY HILLS, CA 90210",
-      "url": "",
+      "url": "https://wolfgangpuck.com/restaurants/spago-beverly-hills/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-dab263149825d0fe9237"
+      "priority": 7,
+      "id": "hh-v2-dab263149825d0fe9237",
+      "websiteHints": [
+        "https://wolfgangpuck.com/restaurants/spago-beverly-hills/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://wolfgangpuck.com/restaurants/spago-beverly-hills/"
+        ]
+      }
     },
     {
       "name": "Cali Chilli",
@@ -32959,8 +33260,18 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-1eb499a6163d04ffac22"
+      "priority": 6,
+      "id": "hh-v2-1eb499a6163d04ffac22",
+      "websiteHints": [
+        "https://basecamp-and-high-horse-dinette.business.site/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://basecamp-and-high-horse-dinette.business.site/"
+        ]
+      }
     },
     {
       "name": "Saigon Avenue",
@@ -36172,13 +36483,24 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "11901 SANTA MONICA BLVD #111, LOS ANGELES, CA 90025",
-      "url": "",
+      "url": "https://asakura.la/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-e0dc112c9f0a047127b2"
+      "priority": 7,
+      "id": "hh-v2-e0dc112c9f0a047127b2",
+      "websiteHints": [
+        "https://asakura.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://asakura.la/"
+        ]
+      }
     },
     {
       "name": "Herradura",
@@ -36726,8 +37048,11 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-cb891756359292e3e27e"
+      "priority": 6,
+      "id": "hh-v2-cb891756359292e3e27e",
+      "websiteHints": [
+        "https://granvillerestaurants.com/"
+      ]
     },
     {
       "name": "Kushi Shabu",
@@ -37171,13 +37496,15 @@
       "area": "Sherman Oaks",
       "city": "Sherman Oaks",
       "address": "14106 VENTURA BLVD, SHERMAN OAKS, CA 91423",
-      "url": "",
+      "url": "https://www.eatwithbacari.com/sherman-oaks",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-chain"
       ],
-      "priority": 5,
-      "id": "hh-v2-23cf8e6470d81ea0630d"
+      "priority": 8,
+      "id": "hh-v2-23cf8e6470d81ea0630d",
+      "brandName": "Bacari"
     },
     {
       "name": "Bb.Q Chicken Alhambra",
@@ -37387,13 +37714,27 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "2106 COLORADO BLVD, LOS ANGELES, CA 90041",
-      "url": "",
+      "url": "https://milkfarmla.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-509bf4eb0798512e99c0"
+      "priority": 7,
+      "id": "hh-v2-509bf4eb0798512e99c0",
+      "websiteHints": [
+        "https://milkfarmla.com/",
+        "https://milkfarmla.com/picnic-board-catering/picnic/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://milkfarmla.com/",
+          "https://milkfarmla.com/picnic-board-catering/picnic/"
+        ]
+      }
     },
     {
       "name": "El Puerto Escondido",
@@ -38646,8 +38987,11 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-ce964bc25d64d8a0ce72"
+      "priority": 6,
+      "id": "hh-v2-ce964bc25d64d8a0ce72",
+      "websiteHints": [
+        "https://www.ippudous.com/ippudo-v-west-hollywood"
+      ]
     },
     {
       "name": "El Rey Mexican Food And Cafe",
@@ -39490,12 +39834,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8490 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.madeoristorante.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-93a345511cd832711f23"
+      "priority": 7,
+      "id": "hh-v2-93a345511cd832711f23",
+      "websiteHints": [
+        "https://www.madeoristorante.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.madeoristorante.com/"
+        ]
+      }
     },
     {
       "name": "Catalina Cantina",
@@ -41440,7 +41795,8 @@
       "address": "1735 VINE ST, LOS ANGELES, CA 90028",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "county"
       ],
       "priority": 5,
       "id": "hh-v2-6e4fcd606a324bcb9dd8"
@@ -42795,13 +43151,24 @@
       "area": "Burbank",
       "city": "Burbank",
       "address": "2411 W BURBANK BLVD, BURBANK, CA 91506",
-      "url": "",
+      "url": "https://bbcafe.la/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-ff3abb279aed0692a354"
+      "priority": 7,
+      "id": "hh-v2-ff3abb279aed0692a354",
+      "websiteHints": [
+        "https://bbcafe.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://bbcafe.la/"
+        ]
+      }
     },
     {
       "name": "Coachs",
@@ -43047,13 +43414,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7494 SANTA MONICA BLVD STE B, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://javistacoffee.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-7dd2aa591e972359f80e"
+      "priority": 7,
+      "id": "hh-v2-7dd2aa591e972359f80e",
+      "websiteHints": [
+        "https://www.javistacoffee.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.javistacoffee.com/"
+        ]
+      }
     },
     {
       "name": "Takao Restaurant",
@@ -44737,11 +45115,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-4aa53341483e61c03730",
-      "osm": "node/13406889141"
+      "osm": "node/13406889141",
+      "websiteHints": [
+        "https://www.goldendragonla.com/"
+      ]
     },
     {
       "name": "The Night We Met",
@@ -45000,13 +45382,25 @@
       "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5904 N FIGUEROA ST, LOS ANGELES, CA 90042",
-      "url": "",
+      "url": "https://www.kitchenmousela.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-28d7a7ceb83d72504f4f"
+      "priority": 7,
+      "id": "hh-v2-28d7a7ceb83d72504f4f",
+      "websiteHints": [
+        "https://www.kitchenmousela.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.kitchenmousela.com/"
+        ]
+      }
     },
     {
       "name": "Sushi Fumi",
@@ -45349,8 +45743,22 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-c7e9031a6272d42f7650"
+      "priority": 6,
+      "id": "hh-v2-c7e9031a6272d42f7650",
+      "websiteHints": [
+        "https://www.3rdbasela.com/",
+        "https://www.banhoui.com/",
+        "https://bbqchicken.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.3rdbasela.com/",
+          "https://www.banhoui.com/",
+          "https://bbqchicken.com/"
+        ]
+      }
     },
     {
       "name": "Chipotle Mexican Grill Store #3534",
@@ -47509,10 +47917,21 @@
       "address": "2100 SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-49d432de3e628a070c8c"
+      "priority": 6,
+      "id": "hh-v2-49d432de3e628a070c8c",
+      "websiteHints": [
+        "https://menandbeasts.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://menandbeasts.com/"
+        ]
+      }
     },
     {
       "name": "Barro'S Pizza Whittier Llc",
@@ -48590,13 +49009,24 @@
       "area": "Beverly Hills",
       "city": "Beverly Hills",
       "address": "434 N CANON DR, BEVERLY HILLS, CA 90210",
-      "url": "",
+      "url": "https://www.lascalabeverlyhills.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-cabcd290e2b0d49a0958"
+      "priority": 7,
+      "id": "hh-v2-cabcd290e2b0d49a0958",
+      "websiteHints": [
+        "https://www.lascalabeverlyhills.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.lascalabeverlyhills.com/"
+        ]
+      }
     },
     {
       "name": "Loews Hollywood Hotel",
@@ -49124,13 +49554,26 @@
       "area": "Studio City",
       "city": "Studio City",
       "address": "12833 VENTURA BLVD # 129, STUDIO CITY, CA 91604",
-      "url": "",
+      "url": "https://sugarfishsushi.com/locations/studio-city/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-7decbf96d9b45fc3c6f8"
+      "priority": 7,
+      "id": "hh-v2-7decbf96d9b45fc3c6f8",
+      "websiteHints": [
+        "https://sugarfishsushi.com/our-locations/studio-city",
+        "https://sugarfishsushi.com/food-menus/la-singlepg-menu/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://sugarfishsushi.com/our-locations/studio-city",
+          "https://sugarfishsushi.com/food-menus/la-singlepg-menu/"
+        ]
+      }
     },
     {
       "name": "Canyon Coffee",
@@ -51455,6 +51898,7 @@
       "url": "https://theboilingcrab.com/locations/koreatown/",
       "sources": [
         "abc",
+        "county",
         "osm"
       ],
       "priority": 4,
@@ -54529,7 +54973,8 @@
       "address": "1109 GLENDON AVE, LOS ANGELES, CA 90024",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "county"
       ],
       "priority": 3,
       "id": "hh-v2-9bb8918ffbc99b41f35e"
@@ -55146,13 +55591,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7205 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://joneshollywood.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-43a280e795c6e7d54fdd"
+      "priority": 7,
+      "id": "hh-v2-43a280e795c6e7d54fdd",
+      "websiteHints": [
+        "https://joneshollywood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://joneshollywood.com/"
+        ]
+      }
     },
     {
       "name": "Ali'I Hawaiian Grill",
@@ -55173,10 +55629,21 @@
       "address": "856 S VERMONT AVE STE C, LOS ANGELES, CA 90005",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-f3771b46f12da375ece1"
+      "priority": 5,
+      "id": "hh-v2-f3771b46f12da375ece1",
+      "websiteHints": [
+        "https://www.soowongalbi.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.soowongalbi.com/"
+        ]
+      }
     },
     {
       "name": "All Events Catering",
@@ -55491,8 +55958,11 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-ef5fdcb9f0cfaa772cd3"
+      "priority": 6,
+      "id": "hh-v2-ef5fdcb9f0cfaa772cd3",
+      "websiteHints": [
+        "https://gardensoftaxco.com/"
+      ]
     },
     {
       "name": "Wagyu Raku",
@@ -56620,12 +57090,23 @@
       "area": "Rancho Palos Verdes",
       "city": "Rancho Palos Verdes",
       "address": "29701 S WESTERN AVE UNIT 103, RANCHO PALOS VERDES, CA 90275",
-      "url": "",
+      "url": "https://www.burattino.com/ordering",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-6e9fcf72b9add29e257a"
+      "priority": 7,
+      "id": "hh-v2-6e9fcf72b9add29e257a",
+      "websiteHints": [
+        "https://www.burattinopizza.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.burattinopizza.com/"
+        ]
+      }
     },
     {
       "name": "Akbar Cuisine Of India",
@@ -57025,8 +57506,12 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-d7bb00bd9f74b96d53af"
+      "priority": 6,
+      "id": "hh-v2-d7bb00bd9f74b96d53af",
+      "websiteHints": [
+        "https://dialogcafe.la/",
+        "https://www.dialogcafe.la/"
+      ]
     },
     {
       "name": "The Nook",
@@ -58470,13 +58955,25 @@
       "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1263 W TEMPLE ST, LOS ANGELES, CA 90026",
-      "url": "",
+      "url": "https://www.thunderboltla.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-ceb6dc307578c208802e"
+      "priority": 7,
+      "id": "hh-v2-ceb6dc307578c208802e",
+      "websiteHints": [
+        "https://www.thunderboltla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.thunderboltla.com/"
+        ]
+      }
     },
     {
       "name": "The Bashful Butler",
@@ -59718,10 +60215,21 @@
       "address": "5560 W ADAMS BLVD, LOS ANGELES, CA 90016",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-d6b9ddff5982b1b2c466"
+      "priority": 6,
+      "id": "hh-v2-d6b9ddff5982b1b2c466",
+      "websiteHints": [
+        "https://www.farmhousethai.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.farmhousethai.com/"
+        ]
+      }
     },
     {
       "name": "Stacks On Route 66",
@@ -60292,8 +60800,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-22d957a731bf847b31b0"
+      "priority": 6,
+      "id": "hh-v2-22d957a731bf847b31b0",
+      "websiteHints": [
+        "https://perillala.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://perillala.com/"
+        ]
+      }
     },
     {
       "name": "Mr Furleys Bar",
@@ -60792,13 +61310,27 @@
       "area": "Sherman Oaks",
       "city": "Sherman Oaks",
       "address": "13824 VENTURA BLVD, SHERMAN OAKS, CA 91423",
-      "url": "",
+      "url": "https://www.sweetbutterkitchen.com/catering",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-5b7318be4c9b64fd1bb5"
+      "priority": 7,
+      "id": "hh-v2-5b7318be4c9b64fd1bb5",
+      "websiteHints": [
+        "https://sweetbutterkitchen.com/index.asp",
+        "https://www.sweetbutterkitchen.com/catering"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://sweetbutterkitchen.com/index.asp",
+          "https://www.sweetbutterkitchen.com/catering"
+        ]
+      }
     },
     {
       "name": "Eureka!",
@@ -63613,8 +64145,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-2877a56a2441f534961b"
+      "priority": 6,
+      "id": "hh-v2-2877a56a2441f534961b",
+      "websiteHints": [
+        "https://www.bristolfarms.com/hollywood-selma-store-coming-soon"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.bristolfarms.com/hollywood-selma-store-coming-soon"
+        ]
+      }
     },
     {
       "name": "Dashiwa Ramen",
@@ -63805,8 +64347,18 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-7eb0f5610b0d73c0bcab"
+      "priority": 6,
+      "id": "hh-v2-7eb0f5610b0d73c0bcab",
+      "websiteHints": [
+        "https://genwakoreanbbq.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://genwakoreanbbq.com/"
+        ]
+      }
     },
     {
       "name": "Industry Hills Equestrian Center",
@@ -65992,11 +66544,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-a00407d4612ddd272666",
-      "osm": "way/428612827"
+      "osm": "way/428612827",
+      "websiteHints": [
+        "https://cacaodeli.com/"
+      ]
     },
     {
       "name": "Joyce'S Coffee Shop",
@@ -68013,10 +68569,14 @@
       "address": "40 W GREEN ST, PASADENA, CA 91105",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "district"
       ],
-      "priority": 5,
-      "id": "hh-v2-bcda69f638392268ce5c"
+      "priority": 6,
+      "id": "hh-v2-bcda69f638392268ce5c",
+      "websiteHints": [
+        "https://www.agnesla.com/"
+      ]
     },
     {
       "name": "The Westin Long Beach",
@@ -68150,11 +68710,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-348025258c3cfa41b079",
-      "osm": "node/1957149368"
+      "osm": "node/1957149368",
+      "websiteHints": [
+        "https://www.carouselrestaurant.com/"
+      ]
     },
     {
       "name": "Victorian The",
@@ -69470,10 +70034,14 @@
       "url": "",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-cd40b1b4d6e76abcc034"
+      "priority": 5,
+      "id": "hh-v2-cd40b1b4d6e76abcc034",
+      "websiteHints": [
+        "https://www.joansonthird.com/"
+      ]
     },
     {
       "name": "Pacific Fish Center",
@@ -69918,8 +70486,11 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-e6223a4e44fd4e15beac"
+      "priority": 6,
+      "id": "hh-v2-e6223a4e44fd4e15beac",
+      "websiteHints": [
+        "https://www.atilosangeles.com/"
+      ]
     },
     {
       "name": "Tommie Hollywood",
@@ -70001,13 +70572,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "460 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90048",
-      "url": "",
+      "url": "https://pizzana.com/pages/locations",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-40259e6a8817876c7462"
+      "priority": 7,
+      "id": "hh-v2-40259e6a8817876c7462",
+      "websiteHints": [
+        "https://pizzana.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://pizzana.com/"
+        ]
+      }
     },
     {
       "name": "V'S Restaurant",
@@ -71099,13 +71681,25 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "2723 WILSHIRE BLVD, SANTA MONICA, CA 90403",
-      "url": "",
+      "url": "https://www.miloandolive.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-d11973106289c6275211"
+      "priority": 7,
+      "id": "hh-v2-d11973106289c6275211",
+      "websiteHints": [
+        "https://www.miloandolive.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.miloandolive.com/"
+        ]
+      }
     },
     {
       "name": "Pizza N Such",
@@ -72284,13 +72878,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "903 WESTBOURNE DR, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.vwineroom.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-9eef72f5484e4f200be4"
+      "priority": 7,
+      "id": "hh-v2-9eef72f5484e4f200be4",
+      "websiteHints": [
+        "https://www.vwineroom.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.vwineroom.com/"
+        ]
+      }
     },
     {
       "name": "Playa Vista Xd 9",
@@ -72710,8 +73315,12 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-e6bb5977114db9f90cc2"
+      "priority": 6,
+      "id": "hh-v2-e6bb5977114db9f90cc2",
+      "websiteHints": [
+        "https://uchi.uchirestaurants.com/",
+        "https://uchi.uchirestaurants.com/location/west-hollywood/"
+      ]
     },
     {
       "name": "The Glass House",
@@ -74648,8 +75257,18 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-13c368fa3802d928fda2"
+      "priority": 6,
+      "id": "hh-v2-13c368fa3802d928fda2",
+      "websiteHints": [
+        "https://blazepizza.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://blazepizza.com/"
+        ]
+      }
     },
     {
       "name": "Blaze Pizza",
@@ -75798,10 +76417,21 @@
       "url": "",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district"
       ],
       "priority": 5,
-      "id": "hh-v2-09b74183bbc53bc9718d"
+      "id": "hh-v2-09b74183bbc53bc9718d",
+      "websiteHints": [
+        "https://chosungalbee.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://chosungalbee.com/"
+        ]
+      }
     },
     {
       "name": "Chalios Mex Express",
@@ -76723,13 +77353,25 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "8781 W PICO BLVD, LOS ANGELES, CA 90035",
-      "url": "",
+      "url": "https://www.pizzeriasei.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-2fc77a3f39c23e88077a"
+      "priority": 7,
+      "id": "hh-v2-2fc77a3f39c23e88077a",
+      "websiteHints": [
+        "https://www.pizzeriasei.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pizzeriasei.com/"
+        ]
+      }
     },
     {
       "name": "Hideaway The",
@@ -77003,8 +77645,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-a59309a1d4bd24d3d887"
+      "priority": 6,
+      "id": "hh-v2-a59309a1d4bd24d3d887",
+      "websiteHints": [
+        "https://www.moxydtla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.moxydtla.com/"
+        ]
+      }
     },
     {
       "name": "Tosakko Ramen & Yakitori",
@@ -77035,13 +77687,24 @@
       "area": "Arcadia",
       "city": "Arcadia",
       "address": "48 E HUNTINGTON DR, ARCADIA, CA 91006",
-      "url": "",
+      "url": "https://www.allindiacafe.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-50769374b2ce589fea97"
+      "priority": 7,
+      "id": "hh-v2-50769374b2ce589fea97",
+      "websiteHints": [
+        "https://www.allindia.cafe/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.allindia.cafe/"
+        ]
+      }
     },
     {
       "name": "Las Ranas Cafe And Restaurant",
@@ -77910,13 +78573,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7853 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://www.kungpaobistro.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-4066edd96d5679b97e5f"
+      "priority": 7,
+      "id": "hh-v2-4066edd96d5679b97e5f",
+      "websiteHints": [
+        "https://www.kungpaobistro.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.kungpaobistro.com/"
+        ]
+      }
     },
     {
       "name": "Rj Southern Home Cooking",
@@ -78276,12 +78950,15 @@
       "area": "Sherman Oaks",
       "city": "Sherman Oaks",
       "address": "15301 VENTURA BLVD STE P22, SHERMAN OAKS, CA 91403",
-      "url": "",
+      "url": "https://locations.pfchangs.com/ca/shermanoaks/",
       "sources": [
-        "abc"
+        "abc",
+        "county",
+        "official-chain"
       ],
-      "priority": 5,
-      "id": "hh-v2-61dd7b1a367e0ca116f5"
+      "priority": 8,
+      "id": "hh-v2-61dd7b1a367e0ca116f5",
+      "brandName": "P.F. Chang’s"
     },
     {
       "name": "El Carbonero Restaurant",
@@ -78350,13 +79027,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7969 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://www.delilahrestaurants.com/location/los-angeles/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-4f3f7d342a7aa41f78fe"
+      "priority": 7,
+      "id": "hh-v2-4f3f7d342a7aa41f78fe",
+      "websiteHints": [
+        "https://www.delilahrestaurants.com/location/los-angeles/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.delilahrestaurants.com/location/los-angeles/"
+        ]
+      }
     },
     {
       "name": "Aviator Nation",
@@ -79050,12 +79738,24 @@
       "area": "Brentwood",
       "city": "Los Angeles",
       "address": "11712 SAN VICENTE BLVD, LOS ANGELES, CA 90049",
-      "url": "",
+      "url": "https://pizzana.com/pages/locations",
       "sources": [
-        "abc"
+        "abc",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-acd20fea37908e6d043a"
+      "priority": 7,
+      "id": "hh-v2-acd20fea37908e6d043a",
+      "websiteHints": [
+        "https://www.pizzana.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pizzana.com/"
+        ]
+      }
     },
     {
       "name": "Heartwell Golf Course",
@@ -79621,11 +80321,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-9953bdecb9df44b213e8",
-      "osm": "node/13115718810"
+      "osm": "node/13115718810",
+      "websiteHints": [
+        "https://www.cicadaclub.com/"
+      ]
     },
     {
       "name": "One Peace",
@@ -80204,11 +80908,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-ad037478c486843b08b8",
-      "osm": "node/13253138005"
+      "osm": "node/13253138005",
+      "websiteHints": [
+        "https://www.vin-folk.com/"
+      ]
     },
     {
       "name": "Ocha Classic Restaurant",
@@ -80869,10 +81577,21 @@
       "url": "",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 3,
-      "id": "hh-v2-9e2fddb1de92c6eff305"
+      "priority": 6,
+      "id": "hh-v2-9e2fddb1de92c6eff305",
+      "websiteHints": [
+        "https://www.desanopizza.it/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.desanopizza.it/"
+        ]
+      }
     },
     {
       "name": "The 4Th Horseman Lbc",
@@ -83100,13 +83819,25 @@
       "area": "Hollywood",
       "city": "Los Angeles",
       "address": "1534 N MCCADDEN PL, LOS ANGELES, CA 90028",
-      "url": "",
+      "url": "https://damicheleusa.com/contact-hollywood/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-2329e90a07fa60f3b448"
+      "priority": 7,
+      "id": "hh-v2-2329e90a07fa60f3b448",
+      "websiteHints": [
+        "https://damicheleusa.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://damicheleusa.com/"
+        ]
+      }
     },
     {
       "name": "Capri Lounge The",
@@ -83265,8 +83996,11 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-9b85bbfb4e2bb3bcfc5b"
+      "priority": 6,
+      "id": "hh-v2-9b85bbfb4e2bb3bcfc5b",
+      "websiteHints": [
+        "https://www.coucou.la/"
+      ]
     },
     {
       "name": "Zane Kitchen",
@@ -84412,8 +85146,18 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-018487a8dd5c35dc7868"
+      "priority": 6,
+      "id": "hh-v2-018487a8dd5c35dc7868",
+      "websiteHints": [
+        "https://girlandthegoat.com/los-angeles"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://girlandthegoat.com/los-angeles"
+        ]
+      }
     },
     {
       "name": "El 7 Mares Restaurant",
@@ -85858,8 +86602,18 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-a118b602ffcf481d9145"
+      "priority": 6,
+      "id": "hh-v2-a118b602ffcf481d9145",
+      "websiteHints": [
+        "https://bossafood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://bossafood.com/"
+        ]
+      }
     },
     {
       "name": "Sora",
@@ -86079,11 +86833,15 @@
       "url": "https://myhomestate.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-9732cdce83a710e8043c",
-      "osm": "node/4318961849"
+      "osm": "node/4318961849",
+      "websiteHints": [
+        "https://www.myhomestate.com/"
+      ]
     },
     {
       "name": "Zumayas Mexican Cafe",
@@ -86619,13 +87377,25 @@
       "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "705 W 9TH ST, LOS ANGELES, CA 90015",
-      "url": "",
+      "url": "https://www.baarbaarla.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-4fc5e866ebff6e52665e"
+      "priority": 7,
+      "id": "hh-v2-4fc5e866ebff6e52665e",
+      "websiteHints": [
+        "https://www.baarbaarla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.baarbaarla.com/"
+        ]
+      }
     },
     {
       "name": "Homestate",
@@ -87497,13 +88267,28 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "2301 N HIGHLAND AVE, LOS ANGELES, CA 90068",
-      "url": "",
+      "url": "https://www.hollywoodbowl.com/visit/plan-your-visit",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-e543806a73cca3474a3c"
+      "priority": 7,
+      "id": "hh-v2-e543806a73cca3474a3c",
+      "websiteHints": [
+        "https://www.hollywoodbowl.org/",
+        "https://www.hollywoodbowl.com/visit/when-youre-here/picnicking",
+        "https://www.hollywoodbowl.com/visit/when-youre-here/food-wine/picnic-boxes"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.hollywoodbowl.org/",
+          "https://www.hollywoodbowl.com/visit/when-youre-here/picnicking",
+          "https://www.hollywoodbowl.com/visit/when-youre-here/food-wine/picnic-boxes"
+        ]
+      }
     },
     {
       "name": "Streamlive",
@@ -87535,12 +88320,25 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8490 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.1hotels.com/west-hollywood/taste/juniper-lounge-and-garden",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-553bb2b11ae715fafa40"
+      "priority": 7,
+      "id": "hh-v2-553bb2b11ae715fafa40",
+      "websiteHints": [
+        "https://www.1hotels.com/west-hollywood/taste/juniper-lounge-and-garden",
+        "https://www.1hotels.com/west-hollywood/taste/harriets-rooftop"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.1hotels.com/west-hollywood/taste/juniper-lounge-and-garden",
+          "https://www.1hotels.com/west-hollywood/taste/harriets-rooftop"
+        ]
+      }
     },
     {
       "name": "Gino'S East Of Chicago",
@@ -88081,8 +88879,18 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-232b6122f66bfde2b9bc"
+      "priority": 6,
+      "id": "hh-v2-232b6122f66bfde2b9bc",
+      "websiteHints": [
+        "https://www.scratchbarla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.scratchbarla.com/"
+        ]
+      }
     },
     {
       "name": "Le Oriental Bistro",
@@ -89165,8 +89973,11 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-f45bab50065b6da41e9b"
+      "priority": 6,
+      "id": "hh-v2-f45bab50065b6da41e9b",
+      "websiteHints": [
+        "https://www.mendocinofarms.com/"
+      ]
     },
     {
       "name": "Mariscos Mi Lindo Sinaloa & Sports Bar",
@@ -90482,8 +91293,11 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-c406cfa54a0e5f2d585a"
+      "priority": 6,
+      "id": "hh-v2-c406cfa54a0e5f2d585a",
+      "websiteHints": [
+        "https://flippersus.com/"
+      ]
     },
     {
       "name": "Pho So 1 Restaurant",
@@ -92181,13 +92995,24 @@
       "area": "Toluca Lake",
       "city": "Toluca Lake",
       "address": "10717 RIVERSIDE DR, TOLUCA LAKE, CA 91602",
-      "url": "",
+      "url": "https://cascabelrestaurant.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-ca0dc0eced8fd085f183"
+      "priority": 7,
+      "id": "hh-v2-ca0dc0eced8fd085f183",
+      "websiteHints": [
+        "https://www.cascabelrestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.cascabelrestaurant.com/"
+        ]
+      }
     },
     {
       "name": "The Preserve",
@@ -95188,13 +96013,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8439 W SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.katanarobata.com/location/katana/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-4d072d60285969c43c64"
+      "priority": 7,
+      "id": "hh-v2-4d072d60285969c43c64",
+      "websiteHints": [
+        "https://katanarobata.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://katanarobata.com/"
+        ]
+      }
     },
     {
       "name": "Hilton Garden Inn",
@@ -95979,8 +96815,11 @@
       "sources": [
         "abc"
       ],
-      "priority": 5,
-      "id": "hh-v2-db77c28ba357cca36f15"
+      "priority": 6,
+      "id": "hh-v2-db77c28ba357cca36f15",
+      "websiteHints": [
+        "https://www.surrestaurant.com/"
+      ]
     },
     {
       "name": "The State",
@@ -100853,8 +101692,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-a51ea9857419642d6af9"
+      "priority": 6,
+      "id": "hh-v2-a51ea9857419642d6af9",
+      "websiteHints": [
+        "https://grandcentralmarket.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://grandcentralmarket.com/"
+        ]
+      }
     },
     {
       "name": "Kotsu Ramen And Gyoza",
@@ -102851,8 +103700,18 @@
         "abc",
         "county"
       ],
-      "priority": 3,
-      "id": "hh-v2-ab5c6553f0891598c604"
+      "priority": 6,
+      "id": "hh-v2-ab5c6553f0891598c604",
+      "websiteHints": [
+        "https://izakayatora.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://izakayatora.com/"
+        ]
+      }
     },
     {
       "name": "Chipotle Mexican Grill",
@@ -102908,12 +103767,24 @@
       "area": "Hollywood",
       "city": "Los Angeles",
       "address": "1717 VINE ST, LOS ANGELES, CA 90028",
-      "url": "",
+      "url": "https://jemmarestaurants.com/hollywood",
       "sources": [
-        "abc"
+        "abc",
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-798a3a38d31a60af5093"
+      "priority": 7,
+      "id": "hh-v2-798a3a38d31a60af5093",
+      "websiteHints": [
+        "https://jemmarestaurants.com/hollywood"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://jemmarestaurants.com/hollywood"
+        ]
+      }
     },
     {
       "name": "California Surf Club",
@@ -107016,7 +107887,8 @@
       "address": "800 W 7TH ST, LOS ANGELES, CA 90017",
       "url": "",
       "sources": [
-        "abc"
+        "abc",
+        "county"
       ],
       "priority": 5,
       "id": "hh-v2-a895bdbf78742c0eee8b"
@@ -108123,13 +108995,25 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "7315 MELROSE AVE, LOS ANGELES, CA 90046",
-      "url": "",
+      "url": "https://www.ronanla.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-2506d5ed2898cf6f6f67"
+      "priority": 7,
+      "id": "hh-v2-2506d5ed2898cf6f6f67",
+      "websiteHints": [
+        "https://www.ronanla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.ronanla.com/"
+        ]
+      }
     },
     {
       "name": "Hotel Bel Air",
@@ -109782,11 +110666,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-3429b3cdb826083109ca",
-      "osm": "node/5707486714"
+      "osm": "node/5707486714",
+      "websiteHints": [
+        "https://www.triplebeampizza.com/"
+      ]
     },
     {
       "name": "Mil Mul",
@@ -110467,11 +111355,15 @@
       "url": "https://www.philippes.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-41eba06243c78707e4c0",
-      "osm": "node/470872073"
+      "osm": "node/470872073",
+      "websiteHints": [
+        "https://www.philippes.com/"
+      ]
     },
     {
       "name": "Uncle Fossil Wine & Spirits",
@@ -110669,13 +111561,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7326 SANTA MONICA BLVD STE 10, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://phoragela.com/locations/west-hollywood/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-6490c0990214412cefed"
+      "priority": 7,
+      "id": "hh-v2-6490c0990214412cefed",
+      "websiteHints": [
+        "https://phoragela.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://phoragela.com/"
+        ]
+      }
     },
     {
       "name": "Vitos Pizza",
@@ -113235,13 +114138,24 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "631 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.darling.la/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-916291644319cf6edc4a"
+      "priority": 7,
+      "id": "hh-v2-916291644319cf6edc4a",
+      "websiteHints": [
+        "https://www.darling.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.darling.la/"
+        ]
+      }
     },
     {
       "name": "Parolaccia",
@@ -116004,12 +116918,24 @@
       "area": "West Adams",
       "city": "Los Angeles",
       "address": "5359 W ADAMS BLVD, LOS ANGELES, CA 90016",
-      "url": "",
+      "url": "https://www.altaadams.com/",
       "sources": [
-        "abc"
+        "abc",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-574255d9d41fe13b8f23"
+      "priority": 7,
+      "id": "hh-v2-574255d9d41fe13b8f23",
+      "websiteHints": [
+        "https://www.altaadams.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.altaadams.com/"
+        ]
+      }
     },
     {
       "name": "Maestro",
@@ -117778,9 +118704,12 @@
         "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a76ed2c5659f92abca31",
-      "osm": "node/11967880247"
+      "osm": "node/11967880247",
+      "websiteHints": [
+        "https://www.ammatoli.com/"
+      ]
     },
     {
       "name": "A&W Seafood Restaurant",
@@ -118423,11 +119352,16 @@
       "url": "https://www.parksbbq.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-eaadce50a604662cdeee",
-      "osm": "node/9854569195"
+      "osm": "node/9854569195",
+      "websiteHints": [
+        "https://parksbbq.com/new/",
+        "https://parksbbq.com/"
+      ]
     },
     {
       "name": "El Burrito Jr",
@@ -119427,8 +120361,18 @@
       "sources": [
         "abc"
       ],
-      "priority": 3,
-      "id": "hh-v2-73650fdcb617275cf5f5"
+      "priority": 6,
+      "id": "hh-v2-73650fdcb617275cf5f5",
+      "websiteHints": [
+        "https://www.bluenotejazz.com/la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.bluenotejazz.com/la/"
+        ]
+      }
     },
     {
       "name": "Neils Pasta & Seafood Grill",
@@ -131590,12 +132534,24 @@
       "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "114 E 2ND ST, LOS ANGELES, CA 90012",
-      "url": "",
+      "url": "https://redbird.la/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-1fafe2ab7481810b7a64"
+      "priority": 7,
+      "id": "hh-v2-1fafe2ab7481810b7a64",
+      "websiteHints": [
+        "https://redbird.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://redbird.la/"
+        ]
+      }
     },
     {
       "name": "Starbucks Coffee #6915",
@@ -138424,10 +139380,21 @@
       "address": "3287 WILSHIRE BLVD B, LOS ANGELES, CA 90010",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-0e45a2540edcdf02091f"
+      "priority": 6,
+      "id": "hh-v2-0e45a2540edcdf02091f",
+      "websiteHints": [
+        "https://www.caffebeneusa.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.caffebeneusa.com/"
+        ]
+      }
     },
     {
       "name": "Bagocrab",
@@ -138964,12 +139931,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8289 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://www.ardenweho.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-9b9b95292d2ee95071e4"
+      "priority": 7,
+      "id": "hh-v2-9b9b95292d2ee95071e4",
+      "websiteHints": [
+        "https://ardenweho.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://ardenweho.com/"
+        ]
+      }
     },
     {
       "name": "Playa Baja Mexican & Seafood Restauran",
@@ -139018,18 +139996,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-f1f4e8859a9b38445ae8"
-    },
-    {
-      "name": "Jemma Hollywood",
-      "area": "Hollywood",
-      "city": "Los Angeles",
-      "address": "1717 VINE ST, LOS ANGELES, CA 90028",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-f3a475c83878563742a4"
     },
     {
       "name": "Verve Coffee Roasters",
@@ -139994,12 +140960,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8440 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.thecasamadera.com/locations/west-hollywood-california",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-b61960033723bf9b49ff"
+      "priority": 7,
+      "id": "hh-v2-b61960033723bf9b49ff",
+      "websiteHints": [
+        "https://thecasamadera.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://thecasamadera.com/"
+        ]
+      }
     },
     {
       "name": "La Dolce Vita",
@@ -140668,8 +141645,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-21c3d97ad9133ad22022"
+      "priority": 6,
+      "id": "hh-v2-21c3d97ad9133ad22022",
+      "websiteHints": [
+        "https://thebutchersdaughter.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://thebutchersdaughter.com/"
+        ]
+      }
     },
     {
       "name": "Mekenies",
@@ -140752,8 +141739,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-1b5db5e2c3bed0146d45"
+      "priority": 6,
+      "id": "hh-v2-1b5db5e2c3bed0146d45",
+      "websiteHints": [
+        "https://www.originkbbq.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.originkbbq.com/"
+        ]
+      }
     },
     {
       "name": "Jim'S Burgers",
@@ -147016,12 +148013,25 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8358 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://www.sunsettowerhotel.com/restaurants-and-bar/tower-bar",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-271c133426bf2771d69b"
+      "priority": 7,
+      "id": "hh-v2-271c133426bf2771d69b",
+      "websiteHints": [
+        "https://www.sunsettowerhotel.com/restaurants-and-bar/tower-bar",
+        "https://www.sunsettowerhotel.com/menus"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.sunsettowerhotel.com/restaurants-and-bar/tower-bar",
+          "https://www.sunsettowerhotel.com/menus"
+        ]
+      }
     },
     {
       "name": "Bavel",
@@ -147878,10 +148888,21 @@
       "address": "610 S SERRANO AVE, LOS ANGELES, CA 90005",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-c657d887810da2695e1f"
+      "priority": 6,
+      "id": "hh-v2-c657d887810da2695e1f",
+      "websiteHints": [
+        "https://www.concertousa.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.concertousa.com/"
+        ]
+      }
     },
     {
       "name": "Sun Nong Dan",
@@ -148640,8 +149661,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-fcd3d386a0854b09fa3d"
+      "priority": 6,
+      "id": "hh-v2-fcd3d386a0854b09fa3d",
+      "websiteHints": [
+        "https://www.bbcmcafe.com/"
+      ]
     },
     {
       "name": "Backyard Grub & Brews",
@@ -151478,10 +152502,21 @@
       "address": "13333 SOUTH ST, CERRITOS, CA 90703",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-47676d489119b94f22dd"
+      "priority": 6,
+      "id": "hh-v2-47676d489119b94f22dd",
+      "websiteHints": [
+        "https://amorytacos.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://amorytacos.com/"
+        ]
+      }
     },
     {
       "name": "Chipotle Mexican Grill #2185",
@@ -152982,12 +154017,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "8284 MELROSE AVE, LOS ANGELES, CA 90046",
-      "url": "",
+      "url": "https://www.crossroadskitchen.com/los-angeles",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-760b89103f75850c789a"
+      "priority": 7,
+      "id": "hh-v2-760b89103f75850c789a",
+      "websiteHints": [
+        "https://www.crossroadskitchen.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.crossroadskitchen.com/"
+        ]
+      }
     },
     {
       "name": "The Morrison",
@@ -153048,10 +154094,14 @@
       "address": "609 N LA BREA AVE, LOS ANGELES, CA 90036",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-c97f4466383b4a574abb"
+      "priority": 6,
+      "id": "hh-v2-c97f4466383b4a574abb",
+      "websiteHints": [
+        "https://www.bludsosbbq.com/"
+      ]
     },
     {
       "name": "Chipotle Mexican Grill",
@@ -153218,8 +154268,20 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-66face4c2019a1f6d867"
+      "priority": 6,
+      "id": "hh-v2-66face4c2019a1f6d867",
+      "websiteHints": [
+        "https://www.vibratogrilljazz.com/",
+        "https://www.vibratogrilljazz.com/music"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.vibratogrilljazz.com/",
+          "https://www.vibratogrilljazz.com/music"
+        ]
+      }
     },
     {
       "name": "Whole Foods Market #19",
@@ -153912,12 +154974,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "709 N LA BREA AVE, LOS ANGELES, CA 90038",
-      "url": "",
+      "url": "https://www.pinkshollywood.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-e8e9ab0b4f5691338691"
+      "priority": 7,
+      "id": "hh-v2-e8e9ab0b4f5691338691",
+      "websiteHints": [
+        "https://www.pinkshollywood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pinkshollywood.com/"
+        ]
+      }
     },
     {
       "name": "Pit Fire Pizza",
@@ -156612,18 +157685,6 @@
       "id": "hh-v2-564ab5dab6f23289f535"
     },
     {
-      "name": "The Boiling Crab Ktown",
-      "area": "Koreatown",
-      "city": "Los Angeles",
-      "address": "3377 WILSHIRE BLVD STE #114, LOS ANGELES, CA 90010",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-e23b8f3f7d4b3b598695"
-    },
-    {
       "name": "Taj Mahal Of India",
       "area": "Los Angeles",
       "city": "Los Angeles",
@@ -157335,23 +158396,39 @@
       "url": "https://providencela.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-008396d03335193dcb42",
-      "osm": "node/5032166523"
+      "osm": "node/5032166523",
+      "websiteHints": [
+        "https://www.providencela.com/"
+      ]
     },
     {
       "name": "Pizzeria Mozza",
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "641 N HIGHLAND AVE, LOS ANGELES, CA 90036",
-      "url": "",
+      "url": "https://www.pizzeriamozza.com/location/pizzeria-mozza-los-angeles/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-401b508e68d608e9c14e"
+      "priority": 7,
+      "id": "hh-v2-401b508e68d608e9c14e",
+      "websiteHints": [
+        "https://pizzeriamozza.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://pizzeriamozza.com/"
+        ]
+      }
     },
     {
       "name": "Prosecco",
@@ -158432,8 +159509,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-d54fe34746319483f120"
+      "priority": 6,
+      "id": "hh-v2-d54fe34746319483f120",
+      "websiteHints": [
+        "https://www.scopaitalianroots.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.scopaitalianroots.com/"
+        ]
+      }
     },
     {
       "name": "Luxe Sunset Boulevard Hotel",
@@ -161488,8 +162575,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-f14b0cccd62fea3fd56b"
+      "priority": 6,
+      "id": "hh-v2-f14b0cccd62fea3fd56b",
+      "websiteHints": [
+        "https://craigs.la/"
+      ]
     },
     {
       "name": "Crenshaw Christian Center",
@@ -162605,12 +163695,24 @@
       "area": "Northridge",
       "city": "Northridge",
       "address": "19565 PARTHENIA ST, NORTHRIDGE, CA 91324",
-      "url": "",
+      "url": "https://brentsdeli.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-26acebef41ecb2579073"
+      "priority": 7,
+      "id": "hh-v2-26acebef41ecb2579073",
+      "websiteHints": [
+        "https://www.brentsdeli.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.brentsdeli.com/"
+        ]
+      }
     },
     {
       "name": "Denny’S",
@@ -163228,11 +164330,15 @@
       "url": "https://www.alejosrestaurant.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-9067c001acb4f76e4400",
-      "osm": "node/13353721062"
+      "osm": "node/13353721062",
+      "websiteHints": [
+        "https://www.alejosrestaurant.com/"
+      ]
     },
     {
       "name": "Alibi Room",
@@ -163299,12 +164405,23 @@
       "area": "Burbank",
       "city": "Burbank",
       "address": "353 N PASS AVE STE B-C, BURBANK, CA 91505",
-      "url": "",
+      "url": "https://www.beabeas.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-728e077c68dbb0af1c87"
+      "priority": 7,
+      "id": "hh-v2-728e077c68dbb0af1c87",
+      "websiteHints": [
+        "https://beabeas.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://beabeas.com/"
+        ]
+      }
     },
     {
       "name": "Lunch Box Bar",
@@ -180691,12 +181808,24 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "534 N HOOVER ST, LOS ANGELES, CA 90004",
-      "url": "",
+      "url": "https://cafecitoorganico.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-19954d0cf4211c2d036d"
+      "priority": 7,
+      "id": "hh-v2-19954d0cf4211c2d036d",
+      "websiteHints": [
+        "https://cafecitoorganico.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://cafecitoorganico.com/"
+        ]
+      }
     },
     {
       "name": "Ben & Jerry'S Of Valencia",
@@ -181615,18 +182744,6 @@
       "id": "hh-v2-3623e26562a8bfc484f5"
     },
     {
-      "name": "Wokcano Downtown La",
-      "area": "Downtown LA",
-      "city": "Los Angeles",
-      "address": "800 W 7TH ST, LOS ANGELES, CA 90017",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-df3bc14d1f0291a8b23f"
-    },
-    {
       "name": "Veterans Of Foreign Wars #28",
       "area": "Redondo Beach",
       "city": "Redondo Beach",
@@ -182477,18 +183594,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-c467244ee233f39636aa"
-    },
-    {
-      "name": "Avalon",
-      "area": "Hollywood",
-      "city": "Los Angeles",
-      "address": "1735 VINE ST, LOS ANGELES, CA 90028",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-87779d9a954b03a2b414"
     },
     {
       "name": "Auntie Anne'S Pretzels #142",
@@ -184185,18 +185290,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-1125678691ec9908af6c"
-    },
-    {
-      "name": "Tender Greens Westwood",
-      "area": "Westwood",
-      "city": "Los Angeles",
-      "address": "1109 GLENDON AVE, LOS ANGELES, CA 90024",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-c3301dfcec543d5bc2b1"
     },
     {
       "name": "Food Mongers",
@@ -193347,8 +194440,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-1fda268703ae7857f721"
+      "priority": 6,
+      "id": "hh-v2-1fda268703ae7857f721",
+      "websiteHints": [
+        "https://www.drakeshollywood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.drakeshollywood.com/"
+        ]
+      }
     },
     {
       "name": "Sbarro Pizza",
@@ -199903,8 +201006,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-fc381ba559ce9316f67d"
+      "priority": 6,
+      "id": "hh-v2-fc381ba559ce9316f67d",
+      "websiteHints": [
+        "https://www.ospivenice.com/"
+      ]
     },
     {
       "name": "Myeong Ga Tofu House / Mg Tofu House",
@@ -202597,12 +203703,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7156 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://theformosacafe.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-966556c2c0b43f689b2c"
+      "priority": 7,
+      "id": "hh-v2-966556c2c0b43f689b2c",
+      "websiteHints": [
+        "https://theformosacafe.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://theformosacafe.com/"
+        ]
+      }
     },
     {
       "name": "Pupuseria Rio Lempa",
@@ -202935,12 +204052,23 @@
       "area": "Venice",
       "city": "Venice",
       "address": "425 ROSE AVE, VENICE, CA 90291",
-      "url": "",
+      "url": "https://www.americanbeauty.la/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-19b355b115ab21c8e54a"
+      "priority": 7,
+      "id": "hh-v2-19b355b115ab21c8e54a",
+      "websiteHints": [
+        "https://www.americanbeauty.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.americanbeauty.la/"
+        ]
+      }
     },
     {
       "name": "Anna Wang'S Kitchen",
@@ -205417,10 +206545,21 @@
       "address": "5303 W PICO BLVD, LOS ANGELES, CA 90019",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-1215e29abdacca6e8cb2"
+      "priority": 6,
+      "id": "hh-v2-1215e29abdacca6e8cb2",
+      "websiteHints": [
+        "https://www.skysgourmettacos.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.skysgourmettacos.com/"
+        ]
+      }
     },
     {
       "name": "The Poke Co & Wings",
@@ -207329,12 +208468,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "1253 N LA BREA AVE, WEST HOLLYWOOD, CA 90038",
-      "url": "",
+      "url": "https://www.otusthaikitchen.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-768f93c4703d1998a06c"
+      "priority": 7,
+      "id": "hh-v2-768f93c4703d1998a06c",
+      "websiteHints": [
+        "https://www.otusthaikitchen.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.otusthaikitchen.com/"
+        ]
+      }
     },
     {
       "name": "Chong Qing Special Noodles",
@@ -217326,12 +218476,24 @@
       "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "800 E 3RD ST, LOS ANGELES, CA 90013",
-      "url": "",
+      "url": "https://www.wurstkuche.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-db41a4fa7358592170ce"
+      "priority": 7,
+      "id": "hh-v2-db41a4fa7358592170ce",
+      "websiteHints": [
+        "https://www.wurstkuche.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.wurstkuche.com/"
+        ]
+      }
     },
     {
       "name": "Wahoo'S Fish Taco",
@@ -217462,8 +218624,20 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-7e6f80530eb86a47a2ef"
+      "priority": 6,
+      "id": "hh-v2-7e6f80530eb86a47a2ef",
+      "websiteHints": [
+        "https://www.urthcaffe.com/",
+        "https://www.urthcaffe.com/melrose"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.urthcaffe.com/",
+          "https://www.urthcaffe.com/melrose"
+        ]
+      }
     },
     {
       "name": "Treasure Pot Thai Restaurant",
@@ -217798,10 +218972,21 @@
       "address": "1267 W TEMPLE ST, LOS ANGELES, CA 90026",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-bc72bff523fe379f3513"
+      "priority": 6,
+      "id": "hh-v2-bc72bff523fe379f3513",
+      "websiteHints": [
+        "https://www.theparksfinest.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.theparksfinest.com/"
+        ]
+      }
     },
     {
       "name": "The Pan",
@@ -226628,8 +227813,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-ba7c400811aa1b90bfba"
+      "priority": 6,
+      "id": "hh-v2-ba7c400811aa1b90bfba",
+      "websiteHints": [
+        "https://astroburger.com/"
+      ]
     },
     {
       "name": "Antigua Guatemala",
@@ -228775,11 +229963,15 @@
       "url": "https://yamashirohollywood.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-5e2d25065a729f675500",
-      "osm": "relation/12378891"
+      "osm": "relation/12378891",
+      "websiteHints": [
+        "https://www.yamashirohollywood.com/"
+      ]
     },
     {
       "name": "Alhambra/San Gabriel Elks Lodge #1328",
@@ -233028,10 +234220,21 @@
       "address": "621 S WESTERN AVE STE 100, LOS ANGELES, CA 90005",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-dacb50a790c6bc82e699"
+      "priority": 6,
+      "id": "hh-v2-dacb50a790c6bc82e699",
+      "websiteHints": [
+        "https://jeongyukjeom.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://jeongyukjeom.com/"
+        ]
+      }
     },
     {
       "name": "The Stand/ Calabasas",
@@ -233687,11 +234890,15 @@
       "url": "https://www.71above.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-3e91f18825ceb1502713",
-      "osm": "node/4465168798"
+      "osm": "node/4465168798",
+      "websiteHints": [
+        "https://www.71above.com/"
+      ]
     },
     {
       "name": "Sheraton Cerritos",
@@ -234232,8 +235439,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-b44bcf0cb0abf73cabe2"
+      "priority": 6,
+      "id": "hh-v2-b44bcf0cb0abf73cabe2",
+      "websiteHints": [
+        "https://quarterskbbq.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://quarterskbbq.com/"
+        ]
+      }
     },
     {
       "name": "The Boiling Crab",
@@ -235358,9 +236575,12 @@
         "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-0f099986b20481e5b7c2",
-      "osm": "way/440858057"
+      "osm": "way/440858057",
+      "websiteHints": [
+        "https://www.thelobster.com/"
+      ]
     },
     {
       "name": "The Rose Cafe & Market Inc",
@@ -235577,34 +236797,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-198281a92c1ca18cf17b"
-    },
-    {
-      "name": "P F Chang'S China Bistro",
-      "area": "Sherman Oaks",
-      "city": "Sherman Oaks",
-      "address": "15301 VENTURA BLVD STE P-22, SHERMAN OAKS, CA 91403",
-      "url": "https://locations.pfchangs.com/ca/shermanoaks/",
-      "sources": [
-        "county",
-        "official-chain"
-      ],
-      "priority": 8,
-      "id": "hh-v2-2648f3ded28ad9ac37a4",
-      "brandName": "P.F. Chang’s"
-    },
-    {
-      "name": "P F Chang'S China Bistro",
-      "area": "Woodland Hills",
-      "city": "Woodland Hills",
-      "address": "21821 OXNARD ST, WOODLAND HILLS, CA 91367",
-      "url": "https://locations.pfchangs.com/ca/woodlandhills/",
-      "sources": [
-        "county",
-        "official-chain"
-      ],
-      "priority": 8,
-      "id": "hh-v2-f3d7d9ebb07ef4e24b16",
-      "brandName": "P.F. Chang’s"
     },
     {
       "name": "Olive Garden Restaurant#1563",
@@ -236303,8 +237495,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-66b8e6cee26181c38fd5"
+      "priority": 6,
+      "id": "hh-v2-66b8e6cee26181c38fd5",
+      "websiteHints": [
+        "https://blackangus.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://blackangus.com/"
+        ]
+      }
     },
     {
       "name": "Benihana",
@@ -236359,12 +237561,23 @@
       "area": "Studio City",
       "city": "Studio City",
       "address": "11915 VENTURA BLVD, STUDIO CITY, CA 91604",
-      "url": "",
+      "url": "https://blackmarketliquorbar.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-90bd67e1ad8767728799"
+      "priority": 7,
+      "id": "hh-v2-90bd67e1ad8767728799",
+      "websiteHints": [
+        "https://blackmarketliquorbar.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://blackmarketliquorbar.com/"
+        ]
+      }
     },
     {
       "name": "West Covina Elks Lodge #1996",
@@ -239017,10 +240230,14 @@
       "address": "1121 S WESTERN AVE, LOS ANGELES, CA 90006",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-d9ae7d09be6571d95638"
+      "priority": 5,
+      "id": "hh-v2-d9ae7d09be6571d95638",
+      "websiteHints": [
+        "https://www.elcholo.com/"
+      ]
     },
     {
       "name": "Golfer'S Lounge",
@@ -239595,12 +240812,23 @@
       "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1001 N ALAMEDA ST, LOS ANGELES, CA 90012",
-      "url": "",
+      "url": "https://philippes.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-b138a2473e7c8d06abbd"
+      "priority": 7,
+      "id": "hh-v2-b138a2473e7c8d06abbd",
+      "websiteHints": [
+        "https://www.philippes.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.philippes.com/"
+        ]
+      }
     },
     {
       "name": "Oakmont Country Club",
@@ -241959,12 +243187,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "5975 SANTA MONICA BLVD, LOS ANGELES, CA 90038",
-      "url": "",
+      "url": "https://hollywooddistillery.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-acd75dbbb1c92cb957f1"
+      "priority": 7,
+      "id": "hh-v2-acd75dbbb1c92cb957f1",
+      "websiteHints": [
+        "https://www.1010burger.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.1010burger.com/"
+        ]
+      }
     },
     {
       "name": "Smalls La Cafe & Market",
@@ -247677,12 +248916,24 @@
       "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1638 W TEMPLE ST, LOS ANGELES, CA 90026",
-      "url": "",
+      "url": "https://coupletcoffee.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-cea67cd96905dee9bec0"
+      "priority": 7,
+      "id": "hh-v2-cea67cd96905dee9bec0",
+      "websiteHints": [
+        "https://bloomandplume.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://bloomandplume.com/"
+        ]
+      }
     },
     {
       "name": "Boba Luna",
@@ -249297,12 +250548,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "10581 1/2 W PICO BLVD, LOS ANGELES, CA 90064",
-      "url": "",
+      "url": "https://luigifineo.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-1e7ea399c85b08b85cab"
+      "priority": 7,
+      "id": "hh-v2-1e7ea399c85b08b85cab",
+      "websiteHints": [
+        "https://luigifineo.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://luigifineo.com/"
+        ]
+      }
     },
     {
       "name": "Robek'S Juice",
@@ -251653,12 +252915,23 @@
       "area": "Burbank",
       "city": "Burbank",
       "address": "117 N SAN FERNANDO BLVD, BURBANK, CA 91502",
-      "url": "",
+      "url": "https://artelicela.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-680811cedacaaf7f5ee5"
+      "priority": 7,
+      "id": "hh-v2-680811cedacaaf7f5ee5",
+      "websiteHints": [
+        "https://artelicela.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://artelicela.com/"
+        ]
+      }
     },
     {
       "name": "Nothing Bundt Cakes",
@@ -254130,12 +255403,23 @@
       "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5911 HOLLYWOOD BLVD, LOS ANGELES, CA 90028",
-      "url": "",
+      "url": "https://breadnbutter.la/contact-1",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-2d1b1bb0c970c739e3dc"
+      "priority": 7,
+      "id": "hh-v2-2d1b1bb0c970c739e3dc",
+      "websiteHints": [
+        "https://breadnbutter.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://breadnbutter.la/"
+        ]
+      }
     },
     {
       "name": "Go Greek Yogurt",
@@ -257170,12 +258454,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "7900 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
-      "url": "",
+      "url": "https://www.mamiekitchen.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-6d86051ed0a0968349a7"
+      "priority": 7,
+      "id": "hh-v2-6d86051ed0a0968349a7",
+      "websiteHints": [
+        "https://www.mamiekitchen.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.mamiekitchen.com/"
+        ]
+      }
     },
     {
       "name": "Bout It",
@@ -258226,12 +259521,26 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "144 N LARCHMONT BLVD, LOS ANGELES, CA 90004",
-      "url": "",
+      "url": "https://suasuperette.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-bc98d4a70adde3a0816e"
+      "priority": 7,
+      "id": "hh-v2-bc98d4a70adde3a0816e",
+      "websiteHints": [
+        "https://suasuperette.com/",
+        "https://suasuperette.com/pages/menu"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://suasuperette.com/",
+          "https://suasuperette.com/pages/menu"
+        ]
+      }
     },
     {
       "name": "Brothers Fresh Marketplace-Bakery",
@@ -268002,12 +269311,26 @@
       "area": "Westwood",
       "city": "Los Angeles",
       "address": "10874 KINROSS AVE, LOS ANGELES, CA 90024",
-      "url": "",
+      "url": "https://www.tacos1986.com/locations",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-af44f5f66dea87537de6"
+      "priority": 7,
+      "id": "hh-v2-af44f5f66dea87537de6",
+      "websiteHints": [
+        "https://www.tacos1986.com/locations",
+        "https://tacos1986.com/locations"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.tacos1986.com/locations",
+          "https://tacos1986.com/locations"
+        ]
+      }
     },
     {
       "name": "Nevera Juice Bar",
@@ -268842,12 +270165,24 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "1320 E 7TH ST STE 100, LOS ANGELES, CA 90021",
-      "url": "",
+      "url": "https://www.pizzeriabianco.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-36c240a2cdc4358d3ef9"
+      "priority": 7,
+      "id": "hh-v2-36c240a2cdc4358d3ef9",
+      "websiteHints": [
+        "https://www.pizzeriabianco.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pizzeriabianco.com/"
+        ]
+      }
     },
     {
       "name": "It'S Boba Time",
@@ -270622,8 +271957,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-602d7b4511f5c826487f"
+      "priority": 6,
+      "id": "hh-v2-602d7b4511f5c826487f",
+      "websiteHints": [
+        "https://ballersandbrew.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://ballersandbrew.com/"
+        ]
+      }
     },
     {
       "name": "Papa Johns",
@@ -272074,12 +273419,24 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "828 PICO BLVD UNIT 2, SANTA MONICA, CA 90405",
-      "url": "",
+      "url": "https://www.ladyandlarder.com/pages/locations",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-66c01d3567475fb23472"
+      "priority": 7,
+      "id": "hh-v2-66c01d3567475fb23472",
+      "websiteHints": [
+        "https://www.ladyandlarder.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.ladyandlarder.com/"
+        ]
+      }
     },
     {
       "name": "Lollicup Fresh Cerritos Mall",
@@ -276056,8 +277413,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-8e27c852ed6ea719bec7"
+      "priority": 6,
+      "id": "hh-v2-8e27c852ed6ea719bec7",
+      "websiteHints": [
+        "https://sunlifeorganics.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://sunlifeorganics.com/"
+        ]
+      }
     },
     {
       "name": "Subway #2053",
@@ -279630,12 +280997,24 @@
       "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1670 BEVERLY BLVD # 2, LOS ANGELES, CA 90026",
-      "url": "",
+      "url": "https://www.bobaguys.com/los-angeles-express",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-625183b65beb78e7faa2"
+      "priority": 7,
+      "id": "hh-v2-625183b65beb78e7faa2",
+      "websiteHints": [
+        "https://www.bobaguys.com/los-angeles-express"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.bobaguys.com/los-angeles-express"
+        ]
+      }
     },
     {
       "name": "Jersey Mike'S Subs",
@@ -281314,8 +282693,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-8dfb641529f8ac65de96"
+      "priority": 6,
+      "id": "hh-v2-8dfb641529f8ac65de96",
+      "websiteHints": [
+        "https://www.aftersicecream.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.aftersicecream.com/"
+        ]
+      }
     },
     {
       "name": "Aide'S Cafe",
@@ -283596,8 +284985,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-208f7f04b8f6f15682a2"
+      "priority": 6,
+      "id": "hh-v2-208f7f04b8f6f15682a2",
+      "websiteHints": [
+        "https://www.thedonutmanca.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.thedonutmanca.com/"
+        ]
+      }
     },
     {
       "name": "Manna Donuts",
@@ -285070,12 +286469,24 @@
       "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3450 W 6TH ST STE 109A, LOS ANGELES, CA 90020",
-      "url": "",
+      "url": "https://www.holyroly.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-6b76c4f64efdbb23522d"
+      "priority": 7,
+      "id": "hh-v2-6b76c4f64efdbb23522d",
+      "websiteHints": [
+        "https://www.holyroly.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.holyroly.com/"
+        ]
+      }
     },
     {
       "name": "Mega Glatt Mart",
@@ -285742,12 +287153,23 @@
       "area": "West Hollywood",
       "city": "West Hollywood",
       "address": "8949 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90069",
-      "url": "",
+      "url": "https://saltandstraw.com/pages/locations",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-2ae7ba4f5d73f1b5ac72"
+      "priority": 7,
+      "id": "hh-v2-2ae7ba4f5d73f1b5ac72",
+      "websiteHints": [
+        "https://saltandstraw.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://saltandstraw.com/"
+        ]
+      }
     },
     {
       "name": "La Monarca Bakery",
@@ -304462,8 +305884,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-d13c5d62ef466240314e"
+      "priority": 6,
+      "id": "hh-v2-d13c5d62ef466240314e",
+      "websiteHints": [
+        "https://blackelephantcoffee.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://blackelephantcoffee.com/"
+        ]
+      }
     },
     {
       "name": "Sasoun Bakery#4",
@@ -319850,8 +321282,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-38201799b30cf07da274"
+      "priority": 6,
+      "id": "hh-v2-38201799b30cf07da274",
+      "websiteHints": [
+        "https://mewame.me/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://mewame.me/"
+        ]
+      }
     },
     {
       "name": "Pinkberry",
@@ -323960,20 +325402,6 @@
       "id": "hh-v2-58b008d50e9e3c989801"
     },
     {
-      "name": "Bacari Sherman Oaks- Bar",
-      "area": "Sherman Oaks",
-      "city": "Sherman Oaks",
-      "address": "14106 VENTURA BLVD, SHERMAN OAKS, CA 91423",
-      "url": "https://www.eatwithbacari.com/sherman-oaks",
-      "sources": [
-        "county",
-        "official-chain"
-      ],
-      "priority": 8,
-      "id": "hh-v2-528aee43cbbcdad17245",
-      "brandName": "Bacari"
-    },
-    {
       "name": "Starbucks Coffee #65084",
       "area": "Los Angeles",
       "city": "Los Angeles",
@@ -324018,8 +325446,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-d19dd15c602d0bfdf8ec"
+      "priority": 6,
+      "id": "hh-v2-d19dd15c602d0bfdf8ec",
+      "websiteHints": [
+        "https://www.everytable.com/"
+      ]
     },
     {
       "name": "Target T0257 - Starbucks",
@@ -324090,8 +325521,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-f3881a5110927d001237"
+      "priority": 6,
+      "id": "hh-v2-f3881a5110927d001237",
+      "websiteHints": [
+        "https://urbandessertlab.com/"
+      ]
     },
     {
       "name": "Chuze Fitness",
@@ -326720,8 +328154,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-ad6180d31a97a2d84f3c"
+      "priority": 6,
+      "id": "hh-v2-ad6180d31a97a2d84f3c",
+      "websiteHints": [
+        "https://www.farmcupcoffee.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.farmcupcoffee.com/"
+        ]
+      }
     },
     {
       "name": "Ding Tea Hawthorne",
@@ -328016,8 +329460,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-750a459e81f255ad03e9"
+      "priority": 6,
+      "id": "hh-v2-750a459e81f255ad03e9",
+      "websiteHints": [
+        "https://www.dayglowcoffee.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.dayglowcoffee.com/"
+        ]
+      }
     },
     {
       "name": "Zacatecas Bar",
@@ -328184,8 +329638,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-76b2f3771b429b0ac9c7"
+      "priority": 6,
+      "id": "hh-v2-76b2f3771b429b0ac9c7",
+      "websiteHints": [
+        "https://www.benjerry.com/hollywoodandhighland"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.benjerry.com/hollywoodandhighland"
+        ]
+      }
     },
     {
       "name": "Dip N Mix",
@@ -328556,8 +330020,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-f2bb4e007c31caa58006"
+      "priority": 6,
+      "id": "hh-v2-f2bb4e007c31caa58006",
+      "websiteHints": [
+        "https://chachamatcha.com/pages/location/we-ho"
+      ]
     },
     {
       "name": "Mr Popcorn",
@@ -338990,8 +340457,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-c64481fe45ac5c87400b"
+      "priority": 6,
+      "id": "hh-v2-c64481fe45ac5c87400b",
+      "websiteHints": [
+        "https://www.oakberry.com/"
+      ]
     },
     {
       "name": "Pokitomik Montebello",
@@ -340206,18 +341676,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-677d89351740951ec1f8"
-    },
-    {
-      "name": "Sogo Highland Park",
-      "area": "Highland Park",
-      "city": "Los Angeles",
-      "address": "5535 YORK BLVD, LOS ANGELES, CA 90042",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-7374a9c79291419b90bd"
     },
     {
       "name": "Simply Salad",
@@ -351903,10 +353361,21 @@
       "address": "1800 S HOOVER ST, LOS ANGELES, CA 90006",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-d60549644b540f6e35df"
+      "priority": 6,
+      "id": "hh-v2-d60549644b540f6e35df",
+      "websiteHints": [
+        "https://www.laflordeyucatan.net/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.laflordeyucatan.net/"
+        ]
+      }
     },
     {
       "name": "Mr Shushi",
@@ -366225,10 +367694,21 @@
       "address": "1102 LAWRENCE ST, LOS ANGELES, CA 90021",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-0b962567f19011f766f6"
+      "priority": 6,
+      "id": "hh-v2-0b962567f19011f766f6",
+      "websiteHints": [
+        "https://www.guzzubentoya.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.guzzubentoya.com/"
+        ]
+      }
     },
     {
       "name": "My Home Restaurant",
@@ -374841,12 +376321,24 @@
       "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2029 BLAKE AVE # 104, LOS ANGELES, CA 90039",
-      "url": "",
+      "url": "https://www.justwhatikneadedbakery.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-2a75c075b5d74e302ff0"
+      "priority": 7,
+      "id": "hh-v2-2a75c075b5d74e302ff0",
+      "websiteHints": [
+        "https://www.justwhatikneadedbakery.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.justwhatikneadedbakery.com/"
+        ]
+      }
     },
     {
       "name": "Burrito Bomba",
@@ -380361,12 +381853,23 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "10801 W PICO BLVD, LOS ANGELES, CA 90064",
-      "url": "",
+      "url": "https://theapplepan.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-079c30609ade0e4e8a82"
+      "priority": 7,
+      "id": "hh-v2-079c30609ade0e4e8a82",
+      "websiteHints": [
+        "https://theapplepan.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://theapplepan.com/"
+        ]
+      }
     },
     {
       "name": "Lupe'S Place",
@@ -380520,11 +382023,15 @@
       "url": "https://www.woonkitchen.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-7cf382436d4dac3457ac",
-      "osm": "node/13889958401"
+      "osm": "node/13889958401",
+      "websiteHints": [
+        "https://www.woonkitchen.com/"
+      ]
     },
     {
       "name": "Mat Son",
@@ -381831,10 +383338,21 @@
       "address": "1667 BEVERLY BLVD, LOS ANGELES, CA 90026",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-ae99dbdd4d07e67dc763"
+      "priority": 6,
+      "id": "hh-v2-ae99dbdd4d07e67dc763",
+      "websiteHints": [
+        "https://www.hifi-kitchen.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.hifi-kitchen.com/"
+        ]
+      }
     },
     {
       "name": "Noodle Stars",
@@ -382551,12 +384069,24 @@
       "area": "Koreatown",
       "city": "Los Angeles",
       "address": "516 S WESTERN AVE, LOS ANGELES, CA 90020",
-      "url": "",
+      "url": "https://montysgoodburger.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-263a29585ca1243057a2"
+      "priority": 7,
+      "id": "hh-v2-263a29585ca1243057a2",
+      "websiteHints": [
+        "https://montysgoodburger.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://montysgoodburger.com/"
+        ]
+      }
     },
     {
       "name": "China Wok",
@@ -383375,10 +384905,14 @@
       "address": "923 FOREST AVE, LOS ANGELES, CA 90033",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-ae9e46a722dc3afe69e7"
+      "priority": 5,
+      "id": "hh-v2-ae9e46a722dc3afe69e7",
+      "websiteHints": [
+        "https://xtiosu-kitchen.business.site/"
+      ]
     },
     {
       "name": "Poke Bar",
@@ -385380,11 +386914,15 @@
       "url": "https://www.holboxla.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f8996d17ee0ea08915ed",
-      "osm": "node/6655857589"
+      "osm": "node/6655857589",
+      "websiteHints": [
+        "https://www.holboxla.com/"
+      ]
     },
     {
       "name": "Afc Sushi @ Ralphs",
@@ -390333,10 +391871,21 @@
       "address": "29701 S WESTERN AVE # 103, RANCHO PALOS VERDES, CA 90275",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-cf1d48db0e963aa34c3d"
+      "priority": 5,
+      "id": "hh-v2-cf1d48db0e963aa34c3d",
+      "websiteHints": [
+        "https://www.burattinopizza.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.burattinopizza.com/"
+        ]
+      }
     },
     {
       "name": "Senorita Abby'S",
@@ -390439,12 +391988,24 @@
       "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "208 E 8TH ST, LOS ANGELES, CA 90014",
-      "url": "",
+      "url": "https://www.sonoratown.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-3d1d1185f52e85be1e1f"
+      "priority": 7,
+      "id": "hh-v2-3d1d1185f52e85be1e1f",
+      "websiteHints": [
+        "https://www.sonoratownla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.sonoratownla.com/"
+        ]
+      }
     },
     {
       "name": "Afc @ Ralph'S # 110",
@@ -392641,12 +394202,24 @@
       "area": "Sun Valley",
       "city": "Sun Valley",
       "address": "8879 LAUREL CANYON BLVD UNIT A, SUN VALLEY, CA 91352",
-      "url": "",
+      "url": "https://786degrees.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-c422f347645d70ae6cd4"
+      "priority": 7,
+      "id": "hh-v2-c422f347645d70ae6cd4",
+      "websiteHints": [
+        "https://786degrees.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://786degrees.com/"
+        ]
+      }
     },
     {
       "name": "Carmen'S Bionicos",
@@ -392893,12 +394466,23 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "829 BROADWAY, SANTA MONICA, CA 90401",
-      "url": "",
+      "url": "https://www.sweetfin.com/locations",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-f5a09eb6847c8e5f3279"
+      "priority": 7,
+      "id": "hh-v2-f5a09eb6847c8e5f3279",
+      "websiteHints": [
+        "https://www.sweetfin.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.sweetfin.com/"
+        ]
+      }
     },
     {
       "name": "Angelo Bakery",
@@ -393217,12 +394801,24 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "412 N FAIRFAX AVE, LOS ANGELES, CA 90036",
-      "url": "",
+      "url": "https://www.jonandvinnys.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-176895ac67da305aebf3"
+      "priority": 7,
+      "id": "hh-v2-176895ac67da305aebf3",
+      "websiteHints": [
+        "https://www.jonandvinnys.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.jonandvinnys.com/"
+        ]
+      }
     },
     {
       "name": "Afc Sushi @ Ralph'S #39",
@@ -393829,12 +395425,24 @@
       "area": "Los Angeles",
       "city": "Los Angeles",
       "address": "446 N FAIRFAX AVE, LOS ANGELES, CA 90036",
-      "url": "",
+      "url": "https://primepizza.com/locations",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-516e0431cd358a7b65e1"
+      "priority": 7,
+      "id": "hh-v2-516e0431cd358a7b65e1",
+      "websiteHints": [
+        "https://primepizza.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://primepizza.la/"
+        ]
+      }
     },
     {
       "name": "Hongkong Fishbowl",
@@ -394221,18 +395829,6 @@
       ],
       "priority": 1,
       "id": "hh-v2-73ede84ae48e6b018bd4"
-    },
-    {
-      "name": "The Boiling Crab (Take Out)",
-      "area": "Koreatown",
-      "city": "Los Angeles",
-      "address": "3377 WILSHIRE BLVD #107, LOS ANGELES, CA 90010",
-      "url": "",
-      "sources": [
-        "county"
-      ],
-      "priority": 1,
-      "id": "hh-v2-156771919b6cbef7d325"
     },
     {
       "name": "Kobee Factory",
@@ -400909,10 +402505,21 @@
       "address": "5176 WILSHIRE BLVD, LOS ANGELES, CA 90036",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-964dfa4fa20fb47aec8f"
+      "priority": 6,
+      "id": "hh-v2-964dfa4fa20fb47aec8f",
+      "websiteHints": [
+        "https://www.apolloniaspizzeria.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.apolloniaspizzeria.com/"
+        ]
+      }
     },
     {
       "name": "Andys Sub Shop",
@@ -411649,8 +413256,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-48c03ec5c0ea63e7493f"
+      "priority": 6,
+      "id": "hh-v2-48c03ec5c0ea63e7493f",
+      "websiteHints": [
+        "https://www.guzzubentoya.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.guzzubentoya.com/"
+        ]
+      }
     },
     {
       "name": "China Beauty",
@@ -414349,11 +415966,15 @@
       "address": "5115 Wilshire Boulevard, Los Angeles, CA 90036",
       "url": "https://locu.com/places/genwa-los-angeles-us/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-e0f9cb6f22df2bbe3563",
-      "osm": "node/3243783312"
+      "osm": "node/3243783312",
+      "websiteHints": [
+        "https://genwakoreanbbq.com/"
+      ]
     },
     {
       "name": "The Blind Donkey",
@@ -414427,11 +416048,15 @@
       "address": "500 West Main Street, Alhambra, CA 91801",
       "url": "https://lunasiadimsum.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-88b38545571007561838",
-      "osm": "node/3445784788"
+      "osm": "node/3445784788",
+      "websiteHints": [
+        "https://www.lunasiachinesecuisine.com/"
+      ]
     },
     {
       "name": "Phoenix Food Boutique",
@@ -414869,11 +416494,15 @@
       "address": "2980 Los Feliz Boulevard, Los Angeles, CA 90039",
       "url": "https://www.lawrysonline.com/tam-oshanter/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-f238844c658f08308971",
-      "osm": "node/4140126364"
+      "osm": "node/4140126364",
+      "websiteHints": [
+        "https://www.lawrysonline.com/tam-o-shanter/"
+      ]
     },
     {
       "name": "Velevt Margareta",
@@ -415664,11 +417293,15 @@
       "address": "8164 West 3rd Street, Los Angeles, CA 90048",
       "url": "https://thelittledoor.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-73b61fda365e53da07e5",
-      "osm": "node/5142134732"
+      "osm": "node/5142134732",
+      "websiteHints": [
+        "https://thelittledoor.com/"
+      ]
     },
     {
       "name": "Burger Lounge",
@@ -418563,11 +420196,15 @@
       "address": "314 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://kouraku.square.site/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-9055b90f06e0f2500e30",
-      "osm": "node/10301708322"
+      "osm": "node/10301708322",
+      "websiteHints": [
+        "https://kourakula.com/"
+      ]
     },
     {
       "name": "Korea BBQ House",
@@ -420123,11 +421760,15 @@
       "address": "6067 Wilshire Boulevard, Los Angeles, CA 90036",
       "url": "https://fannysla.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-85009c98c40a3e2257d0",
-      "osm": "node/12596707802"
+      "osm": "node/12596707802",
+      "websiteHints": [
+        "https://www.fannysla.com/"
+      ]
     },
     {
       "name": "Bo Daddy's BBQ",
@@ -424049,11 +425690,15 @@
       "address": "800 W Olympic Blvd, Los Angeles, CA 90015",
       "url": "https://www.flemingssteakhouse.com/locations/ca/los-angeles/prime-steakhouse",
       "sources": [
+        "district",
         "official-chain"
       ],
       "priority": 8,
       "id": "hh-v2-e919b5dfea787dc71335",
-      "brandName": "Fleming’s Prime Steakhouse"
+      "brandName": "Fleming’s Prime Steakhouse",
+      "websiteHints": [
+        "https://www.flemingssteakhouse.com/locations/ca/los-angeles/"
+      ]
     },
     {
       "name": "Fleming’s Prime Steakhouse",
@@ -424106,6 +425751,1465 @@
       "priority": 8,
       "id": "hh-v2-56fe9091665acb61a6c3",
       "brandName": "Fogo de Chão"
+    },
+    {
+      "name": "Lucky Strike Lanes",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "800 W OLYMPIC BLVD # A250, LOS ANGELES, CA 90015",
+      "url": "",
+      "sources": [
+        "abc"
+      ],
+      "priority": 5,
+      "id": "hh-v2-44ccf34f5b9093f1fe26"
+    },
+    {
+      "name": "Jemma Hollywood",
+      "area": "Hollywood",
+      "city": "Los Angeles",
+      "address": "1717 VINE ST, LOS ANGELES, CA 90028",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-f3a475c83878563742a4"
+    },
+    {
+      "name": "The Hoxton Hotel - Cabra La",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "1060 S BROADWAY, LOS ANGELES, CA 90015",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-45284be48c156075ce4b"
+    },
+    {
+      "name": "Bacari Gdl",
+      "area": "Glendale",
+      "city": "Glendale",
+      "address": "757 AMERICANA WAY, GLENDALE, CA 91210",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-00e1d12c1c5dfed34598"
+    },
+    {
+      "name": "Wokcano Downtown La",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "800 W 7TH ST, LOS ANGELES, CA 90017",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-df3bc14d1f0291a8b23f"
+    },
+    {
+      "name": "Tender Greens Westwood",
+      "area": "Westwood",
+      "city": "Los Angeles",
+      "address": "1109 GLENDON AVE, LOS ANGELES, CA 90024",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-c3301dfcec543d5bc2b1"
+    },
+    {
+      "name": "Bacari Sherman Oaks- Bar",
+      "area": "Sherman Oaks",
+      "city": "Sherman Oaks",
+      "address": "14106 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-528aee43cbbcdad17245"
+    },
+    {
+      "name": "Sogo Highland Park",
+      "area": "Highland Park",
+      "city": "Los Angeles",
+      "address": "5535 YORK BLVD, LOS ANGELES, CA 90042",
+      "url": "",
+      "sources": [
+        "county"
+      ],
+      "priority": 1,
+      "id": "hh-v2-7374a9c79291419b90bd"
+    },
+    {
+      "name": "A Food Affair Restaurant",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "1513 South Robertson Blvd., Los Angeles, CA 90035",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-7b80d9a18a090062c346",
+      "websiteHints": [
+        "https://afoodaffair.com/"
+      ]
+    },
+    {
+      "name": "ABSteak by Chef Akira Back",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "8500 Beverly Blvd., Los Angeles, CA 90048",
+      "url": "https://absteakla.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-e16fda45136ebfd139eb",
+      "websiteHints": [
+        "https://absteakla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://absteakla.com/"
+        ]
+      }
+    },
+    {
+      "name": "ALK at The Godfrey Hotel Hollywood",
+      "area": "Hollywood",
+      "city": "Los Angeles",
+      "address": "1400 Cahuenga Blvd, Los Angeles, CA 90028",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-67a62f9ff1e788c064fb",
+      "websiteHints": [
+        "https://www.godfreyhotelhollywood.com/alk.html"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.godfreyhotelhollywood.com/alk.html"
+        ]
+      }
+    },
+    {
+      "name": "a.o.c. - West Hollywood",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "8700 W. 3rd St., Los Angeles, CA 90048",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-8fcffd8cdc7bf1f415e6",
+      "websiteHints": [
+        "https://www.aocwinebar.com/"
+      ]
+    },
+    {
+      "name": "Ardor",
+      "area": "West Hollywood",
+      "city": "West Hollywood",
+      "address": "9040 W Sunset Blvd., West Hollywood, CA 90069",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-7d3e5851e01a93dbb32f",
+      "websiteHints": [
+        "https://www.ardorweho.com/"
+      ]
+    },
+    {
+      "name": "French Dip - Philippe The Original",
+      "area": "Downtown LA / Chinatown",
+      "city": "Los Angeles",
+      "address": "1001 N. Alameda St., Los Angeles, CA 90012",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-4ca994298e0dcf287cb1",
+      "websiteHints": [
+        "https://www.philippes.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.philippes.com/"
+        ]
+      }
+    },
+    {
+      "name": "Strawberry Donut - The Donut Man",
+      "area": "Glendora",
+      "city": "Glendora",
+      "address": "915 E Route 66, Glendora, CA 91740",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-d25d4889695d9e79c050",
+      "websiteHints": [
+        "https://www.thedonutmanca.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.thedonutmanca.com/"
+        ]
+      }
+    },
+    {
+      "name": "Original #19 - Langer’s Deli",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "704 S. Alvarado St., Los Angeles, CA 90057",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-8373538c880a7dd61729",
+      "websiteHints": [
+        "https://www.langersdeli.com/"
+      ]
+    },
+    {
+      "name": "Chili Dog - Pink's",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "709 N La Brea Ave, Los Angeles, CA 90038",
+      "url": "https://www.pinkshollywood.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-3d235ddaf373c26bb791",
+      "websiteHints": [
+        "https://www.pinkshollywood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pinkshollywood.com/"
+        ]
+      }
+    },
+    {
+      "name": "Martini - Musso & Frank Grill",
+      "area": "Hollywood",
+      "city": "Los Angeles",
+      "address": "6667 Hollywood Blvd, Los Angeles, CA 90028",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-12fd46a2ee1dba4188df",
+      "websiteHints": [
+        "https://www.mussoandfrank.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.mussoandfrank.com/"
+        ]
+      }
+    },
+    {
+      "name": "Prime Rib Dinner - Lawry's Prime Rib",
+      "area": "Beverly Hills",
+      "city": "Beverly Hills",
+      "address": "100 N. La Cienega Blvd, Beverly Hills, CA 90211",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-58168029af0289bdad0f",
+      "websiteHints": [
+        "https://www.lawrysonline.com/lawrys-the-prime-rib-beverly-hills/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.lawrysonline.com/lawrys-the-prime-rib-beverly-hills/"
+        ]
+      }
+    },
+    {
+      "name": "Smoked Salmon Pizza - Spago",
+      "area": "Beverly Hills",
+      "city": "Beverly Hills",
+      "address": "176 N. Canon Dr., Beverly Hills, CA 90210",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-fbd7326e244e391f9749",
+      "websiteHints": [
+        "https://wolfgangpuck.com/restaurants/spago-beverly-hills/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://wolfgangpuck.com/restaurants/spago-beverly-hills/"
+        ]
+      }
+    },
+    {
+      "name": "Chopped Salad - La Scala",
+      "area": "Beverly Hills",
+      "city": "Beverly Hills",
+      "address": "434 N Canon Dr, Beverly Hills, CA 90210",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-f44bbc297d7eb9591d04",
+      "websiteHints": [
+        "https://www.lascalabeverlyhills.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.lascalabeverlyhills.com/"
+        ]
+      }
+    },
+    {
+      "name": "Hickory Burger - The Apple Pan",
+      "area": "West Los Angeles",
+      "city": "West Los Angeles",
+      "address": "10801 W. Pico Blvd, West Los Angeles, CA 90064",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-b90b1871e3ff63c5e4cf",
+      "websiteHints": [
+        "https://theapplepan.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://theapplepan.com/"
+        ]
+      }
+    },
+    {
+      "name": "The Godmother - Bay Cities Italian Deli & Bakery",
+      "area": "Santa Monica",
+      "city": "Santa Monica",
+      "address": "1517 Lincoln Blvd., Santa Monica, CA 90401",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-593aab1da65d0bd50688",
+      "websiteHints": [
+        "https://www.bcdeli.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.bcdeli.com/"
+        ]
+      }
+    },
+    {
+      "name": "Egg Rolls - Golden Deli",
+      "area": "San Gabriel",
+      "city": "San Gabriel",
+      "address": "815 W. Las Tunas Dr., San Gabriel, CA 91770",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-077503f902605aa81c64",
+      "websiteHints": [
+        "https://www.goldendelirestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.goldendelirestaurant.com/"
+        ]
+      }
+    },
+    {
+      "name": "DTLA Cheese",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "317 S. Broadway, Los Angeles, CA 90013",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-eae8777553bb0550cc18",
+      "websiteHints": [
+        "https://www.dtlacheese.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.dtlacheese.com/"
+        ]
+      }
+    },
+    {
+      "name": "MIAN - West Adams",
+      "area": "West Adams",
+      "city": "Los Angeles",
+      "address": "5263 W. Adams Blvd., Los Angeles, CA 90016",
+      "url": "https://miantaste.com/contacts/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-37175e054d7d8fbb5459",
+      "websiteHints": [
+        "https://miantaste.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://miantaste.com/"
+        ]
+      }
+    },
+    {
+      "name": "The Oaks Gourmet",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "1915 N. Bronson, Los Angeles, CA 90068",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-c225b363a84bcbed6dda",
+      "websiteHints": [
+        "https://www.theoaksgourmet.com/"
+      ]
+    },
+    {
+      "name": "Perilla LA",
+      "area": "Downtown LA / Chinatown",
+      "city": "Los Angeles",
+      "address": "1027 Alpine St. Bldg E, Los Angeles, CA 90012",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-38ca661a06d7627c7a75",
+      "websiteHints": [
+        "https://perillala.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://perillala.com/"
+        ]
+      }
+    },
+    {
+      "name": "SUGARFISH by Sushi Nozawa",
+      "area": "Studio City",
+      "city": "Studio City",
+      "address": "12833 Ventura Blvd., Suite 129, Studio City, CA 91604",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-c7769f4bdf31f18f6fb1",
+      "websiteHints": [
+        "https://sugarfishsushi.com/our-locations/studio-city"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://sugarfishsushi.com/our-locations/studio-city"
+        ]
+      }
+    },
+    {
+      "name": "Providence *** + Green Star",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "5955 Melrose Ave., Los Angeles, CA 90038",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-682667c45d55d20301f7",
+      "websiteHints": [
+        "https://www.providencela.com/"
+      ]
+    },
+    {
+      "name": "New: Somni ***",
+      "area": "West Hollywood",
+      "city": "West Hollywood",
+      "address": "9045 Nemo St., West Hollywood, CA 90069",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-be18549c0b8aef154050",
+      "websiteHints": [
+        "https://www.somnirestaurant.com/"
+      ]
+    },
+    {
+      "name": "New: Mori Nozomi *",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "11500 W. Pico Blvd., Los Angeles, CA 90064",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-7b275c491c1a9f0e6f1c",
+      "websiteHints": [
+        "https://www.morinozomi.com/"
+      ]
+    },
+    {
+      "name": "Komal",
+      "area": "University Park / West Adams",
+      "city": "Los Angeles",
+      "address": "3655 S. Grand Ave, Los Angeles, CA 90007",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-d0c34af6c6f90c34b9cd",
+      "websiteHints": [
+        "https://komal.toast.site/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://komal.toast.site/"
+        ]
+      }
+    },
+    {
+      "name": "Din Tai Fung",
+      "area": "Glendale",
+      "city": "Glendale",
+      "address": "171 Caruso Ave, Glendale, CA 91210",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-162d285b47eefb62a2f1",
+      "websiteHints": [
+        "https://americanaatbrand.com/dining/din-tai-fung/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://americanaatbrand.com/dining/din-tai-fung/"
+        ]
+      }
+    },
+    {
+      "name": "Fogo de Chão",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "800 S. Figueroa St., Los Angeles, CA 90017",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-00ca32057b0e3fad706e",
+      "websiteHints": [
+        "https://fogodechao.com/location/los-angeles/"
+      ]
+    },
+    {
+      "name": "Guelaguetza Restaurant",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "3014 W. Olympic Boulevard, Los Angeles, CA 90006",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-679d39f9598a10de1d97",
+      "websiteHints": [
+        "https://www.ilovemole.com/"
+      ]
+    },
+    {
+      "name": "Gyu-Kaku Japanese BBQ",
+      "area": "Sherman Oaks",
+      "city": "Sherman Oaks",
+      "address": "14457 Ventura Blvd, Sherman Oaks, CA 91423",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-facc8e4a1f5571989208",
+      "websiteHints": [
+        "https://www.gyu-kaku.com/sherman-oaks/"
+      ]
+    },
+    {
+      "name": "Smoke House Restaurant",
+      "area": "Burbank",
+      "city": "Burbank",
+      "address": "4420 Lakeside Dr., Burbank, CA 91505",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-5eabce12d7234c262084",
+      "websiteHints": [
+        "https://www.smokehouse1946.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.smokehouse1946.com/"
+        ]
+      }
+    },
+    {
+      "name": "Crossroads Kitchen",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "8284 Melrose Ave, Los Angeles, CA 90046",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-caeafeacc833dcb5ff21",
+      "websiteHints": [
+        "https://www.crossroadskitchen.com/"
+      ]
+    },
+    {
+      "name": "Jackson Kalb: Jame Enoteca",
+      "area": "El Segundo",
+      "city": "El Segundo",
+      "address": "241 Main St., El Segundo, CA 90245",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-827aa0554f99dfc7e608",
+      "websiteHints": [
+        "https://www.eatjame.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.eatjame.com/"
+        ]
+      }
+    },
+    {
+      "name": "Jackson Kalb: Ospi",
+      "area": "Venice",
+      "city": "Venice",
+      "address": "2025 Pacific Ave, Venice, CA 90291",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-a3cf471b788f357da1ca",
+      "websiteHints": [
+        "https://www.ospivenice.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.ospivenice.com/"
+        ]
+      }
+    },
+    {
+      "name": "Jackson Kalb: Jemma Hollywood",
+      "area": "Hollywood",
+      "city": "Los Angeles",
+      "address": "1717 Vine Street, Los Angeles, CA 90028",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-0c32700ecf4e8c59e4e0",
+      "websiteHints": [
+        "https://jemmarestaurants.com/hollywood"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://jemmarestaurants.com/hollywood"
+        ]
+      }
+    },
+    {
+      "name": "Stephanie Izard: Girl & the Goat",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "555 Mateo St., Los Angeles, CA 90013",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-35e952f1434d13b2f613",
+      "websiteHints": [
+        "https://girlandthegoat.com/los-angeles"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://girlandthegoat.com/los-angeles"
+        ]
+      }
+    },
+    {
+      "name": "Alex Eusebio: Cascabel",
+      "area": "Toluca Lake",
+      "city": "Toluca Lake",
+      "address": "10717 Riverside Dr., Toluca Lake, CA 91602",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-ff6eda76c83cd037068a",
+      "websiteHints": [
+        "https://www.cascabelrestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.cascabelrestaurant.com/"
+        ]
+      }
+    },
+    {
+      "name": "Alex Eusebio: Sweetsalt Food Shop",
+      "area": "Toluca Lake",
+      "city": "Toluca Lake",
+      "address": "10218 Riverside Dr., Toluca Lake, CA 91602",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-65a84bc8cbd027ce1b60",
+      "websiteHints": [
+        "https://www.sweetsaltfood.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.sweetsaltfood.com/"
+        ]
+      }
+    },
+    {
+      "name": "Antonia Lofaso: Black Market Liquor Bar",
+      "area": "Studio City",
+      "city": "Studio City",
+      "address": "11915 Ventura Blvd., Studio City, CA 91604",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-15e54df5c219ddd4f446",
+      "websiteHints": [
+        "https://blackmarketliquorbar.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://blackmarketliquorbar.com/"
+        ]
+      }
+    },
+    {
+      "name": "Antonio Lofaso: DAMA",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "612 E. 11th Street, Los Angeles, CA 90015",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-67b18e951394217166b7",
+      "websiteHints": [
+        "https://www.damafashiondistrict.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.damafashiondistrict.com/"
+        ]
+      }
+    },
+    {
+      "name": "Antonia Lofaso: Scopa Italian Roots",
+      "area": "Venice",
+      "city": "Venice",
+      "address": "2905 Washington Blvd, Venice, CA 90292",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-d2038d3988119d3a43f2",
+      "websiteHints": [
+        "https://www.scopaitalianroots.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.scopaitalianroots.com/"
+        ]
+      }
+    },
+    {
+      "name": "Brooke Williamson: Playa Provisions",
+      "area": "Playa del Rey",
+      "city": "Playa del Rey",
+      "address": "119 Culver Blvd, Playa del Rey, CA 90293",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-b7f9a2779f0fdbd42ef1",
+      "websiteHints": [
+        "https://playaprovisions.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://playaprovisions.com/"
+        ]
+      }
+    },
+    {
+      "name": "Dakota Weiss: Sweetfin",
+      "area": "Santa Monica",
+      "city": "Santa Monica",
+      "address": "829 Broadway, Santa Monica, CA 90401",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-a3a2cf6270cdf86274d4",
+      "websiteHints": [
+        "https://www.sweetfin.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.sweetfin.com/"
+        ]
+      }
+    },
+    {
+      "name": "Elia Aboumrad: Cassell’s Hamburgers",
+      "area": "Koreatown",
+      "city": "Los Angeles",
+      "address": "3600 W. 6th St., Los Angeles, CA 90020",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-439d42df69987f229afa",
+      "websiteHints": [
+        "https://www.cassellshamburgers.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.cassellshamburgers.com/"
+        ]
+      }
+    },
+    {
+      "name": "Ilan Hall: Ramen Hood",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "317 S Broadway Street #C2, Los Angeles, CA 90013",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-bdfac0be3809c216c7ba",
+      "websiteHints": [
+        "https://www.ramenhoodla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.ramenhoodla.com/"
+        ]
+      }
+    },
+    {
+      "name": "Mei Lin: Daybird",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "240 N. Virgil Ave. #5, Los Angeles, CA 90004",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-5bbd2ff936e4d5127457",
+      "websiteHints": [
+        "https://www.daybirdla.com/"
+      ]
+    },
+    {
+      "name": "Phillip Frankland Lee: Scratch | Bar & Kitchen",
+      "area": "Encino",
+      "city": "Encino",
+      "address": "16101 Ventura Blvd #255, Encino, CA 91436",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-801a7fa5d3f4762186e8",
+      "websiteHints": [
+        "https://www.scratchbarla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.scratchbarla.com/"
+        ]
+      }
+    },
+    {
+      "name": "Phillip Frankland Lee: Pasta|Bar",
+      "area": "Encino",
+      "city": "Encino",
+      "address": "16101 Ventura Blvd #255, Encino, CA 91436",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-821f463648b9a27cc5c3",
+      "websiteHints": [
+        "https://www.pastabarencino.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.pastabarencino.com/"
+        ]
+      }
+    },
+    {
+      "name": "Phillip Frankland Lee: Sushi|Bar",
+      "area": "Encino",
+      "city": "Encino",
+      "address": "16101 Ventura Blvd, #255, Encino, CA 91436",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-39e74614bf775d896319",
+      "websiteHints": [
+        "https://www.sushibyscratchrestaurants.com/losangeles"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.sushibyscratchrestaurants.com/losangeles"
+        ]
+      }
+    },
+    {
+      "name": "The Corner Place",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "2819 James M Wood Blvd, Los Angeles, CA 90006",
+      "url": "https://cornerplacerestaurant.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-3be48ec15934a36ed027",
+      "websiteHints": [
+        "https://www.cornerplacerestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.cornerplacerestaurant.com/"
+        ]
+      }
+    },
+    {
+      "name": "Daedo Sikdang",
+      "area": "Koreatown",
+      "city": "Los Angeles",
+      "address": "4001 W. 6th St., Los Angeles, CA 90020",
+      "url": "https://daedosikdang.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-3c115207c36231e92327",
+      "websiteHints": [
+        "https://www.daedosikdang.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.daedosikdang.com/"
+        ]
+      }
+    },
+    {
+      "name": "Leo's Tacos",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "1515 S La Brea Ave, Los Angeles, CA 90019",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-9156b6be4ca4d4960ef4",
+      "websiteHints": [
+        "https://leostacostruck.com/"
+      ]
+    },
+    {
+      "name": "Salazar",
+      "area": "Atwater Village",
+      "city": "Los Angeles",
+      "address": "2490 N. Fletcher Dr., Los Angeles, CA 90039",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-85166e0cdf3b86d03d6e",
+      "websiteHints": [
+        "https://salazarla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://salazarla.com/"
+        ]
+      }
+    },
+    {
+      "name": "Villa's Tacos",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "317 S. Broadway, Los Angeles, CA 90013",
+      "url": "https://www.villastacos.com/villas-tacos-locations/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-bf1f2cbf6245a802d50f",
+      "websiteHints": [
+        "https://grandcentralmarket.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://grandcentralmarket.com/"
+        ]
+      }
+    },
+    {
+      "name": "Bacari Silver Lake",
+      "area": "Echo Park / Silver Lake",
+      "city": "Los Angeles",
+      "address": "3626 Sunset Blvd., Los Angeles, CA 90026",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-8b8d583fd8051c1f03e1",
+      "websiteHints": [
+        "https://www.eatwithbacari.com/silverlake"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.eatwithbacari.com/silverlake"
+        ]
+      }
+    },
+    {
+      "name": "Nobu Malibu",
+      "area": "Malibu",
+      "city": "Malibu",
+      "address": "3835 Cross Creek Rd., Malibu, CA 90265",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-727b6252aa5e5ae4178b",
+      "websiteHints": [
+        "https://www.noburestaurants.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.noburestaurants.com/"
+        ]
+      }
+    },
+    {
+      "name": "Bestia",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "2121 7th Place, Los Angeles, CA 90021",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-9a60c374a68df371f149",
+      "websiteHints": [
+        "https://bestiala.com/"
+      ]
+    },
+    {
+      "name": "Lodge Bread Company",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "11918 W. Washington Blvd., Los Angeles, CA 90066",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-3a212c021504482c9b62",
+      "websiteHints": [
+        "https://www.lodgebread.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.lodgebread.com/"
+        ]
+      }
+    },
+    {
+      "name": "Pijja Palace",
+      "area": "Echo Park / Silver Lake",
+      "city": "Los Angeles",
+      "address": "2711 Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.pijjapalace.com/location/pijja-palace/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-261e6d7c2153e9d70476",
+      "websiteHints": [
+        "https://www.pijjapalace.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pijjapalace.com/"
+        ]
+      }
+    },
+    {
+      "name": "Superfine Pizza",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "1101 San Pedro St unit f, Los Angeles, CA 90015",
+      "url": "https://www.superfinepizza.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-3b27313d37343b8cb227",
+      "websiteHints": [
+        "https://www.superfinepizza.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.superfinepizza.com/"
+        ]
+      }
+    },
+    {
+      "name": "Document Coffee Bar",
+      "area": "Koreatown",
+      "city": "Los Angeles",
+      "address": "3850 Wilshire Blvd. Ste 107, Los Angeles, CA 90010",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-9d25f163cc6df255e196",
+      "websiteHints": [
+        "https://documentcoffeebar.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://documentcoffeebar.com/"
+        ]
+      }
+    },
+    {
+      "name": "Les Sisters Southern Kitchen",
+      "area": "Chatsworth",
+      "city": "Chatsworth",
+      "address": "21818 Devonshire St, Chatsworth, CA 91311",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-3b7a56bcb208e5ecd9d2",
+      "websiteHints": [
+        "https://www.lessisters.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.lessisters.com/"
+        ]
+      }
+    },
+    {
+      "name": "Fish - NBC Seafood",
+      "area": "Monterey Park",
+      "city": "Monterey Park",
+      "address": "404 S Atlantic Blvd, Monterey Park, CA 91754",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-4f9ba635e95d3ff5bd54",
+      "websiteHints": [
+        "https://www.nbcrestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.nbcrestaurant.com/"
+        ]
+      }
+    },
+    {
+      "name": "Noodles - Bang Bang Noodles",
+      "area": "Culver City",
+      "city": "Culver City",
+      "address": "9355 Culver Blvd., Culver City, CA 90232",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-00567bc22cc527b988fe",
+      "websiteHints": [
+        "https://www.citizenpublicmarket.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.citizenpublicmarket.com/"
+        ]
+      }
+    },
+    {
+      "name": "Rice Cakes - Tasty Noodle House",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "2117 Sawtelle Blvd, Los Angeles, CA 90025",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-b56312c653c9dc3f7ad3",
+      "websiteHints": [
+        "https://www.tastynoodlehouse.us/"
+      ]
+    },
+    {
+      "name": "Spring Rolls - Lunasia",
+      "area": "Alhambra",
+      "city": "Alhambra",
+      "address": "500 W Main St, Alhambra, CA 91801",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-1eed3f6b968d3a8d8ee0",
+      "websiteHints": [
+        "https://www.lunasiachinesecuisine.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.lunasiachinesecuisine.com/"
+        ]
+      }
+    },
+    {
+      "name": "Dumplings - Firstborn",
+      "area": "Downtown LA / Chinatown",
+      "city": "Los Angeles",
+      "address": "978 N Broadway, Los Angeles, CA 90012",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-19b31a73cc53bca3bb32",
+      "websiteHints": [
+        "https://www.firstborn.la/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.firstborn.la/"
+        ]
+      }
+    },
+    {
+      "name": "Crawfords Chicken",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "2616 Beverly Blvd, Los Angeles, CA 90057",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-3dd6394336244a6a68d5",
+      "websiteHints": [
+        "https://www.crawfordschicken.la/"
+      ]
     }
   ],
   "attribution": "© OpenStreetMap contributors (ODbL); California ABC public license export; County of Los Angeles restaurant inventory."
