@@ -141,9 +141,34 @@ class ExtendedHTML(h.HTML):
         self.images=[];super().__init__(raw,url)
     def handle_starttag(self,tag,attrs):
         if tag=="img":
-            a=dict(attrs);src=a.get("data-src") or a.get("src");alt=a.get("alt","")
-            if src:self.images.append((urljoin(self.url,src),alt))
+            a=dict(attrs);src=a.get("data-src") or a.get("src");alt=a.get("alt") or ""
+            # HTMLParser returns None for bare attributes (e.g. <img alt>).
+            # Malformed URL attributes must not prevent parsing the page.
+            if isinstance(src,str) and src.strip():
+                try:self.images.append((urljoin(self.url,src),alt))
+                except (TypeError,ValueError):pass
+        elif tag=="a":
+            # The inherited parser uses urljoin directly; normalize missing
+            # or malformed hrefs to an inert self-link.
+            href=dict(attrs).get("href")
+            try:resolved=urljoin(self.url,href) if isinstance(href,str) else ""
+            except (TypeError,ValueError):resolved=""
+            attrs=[(k,v) for k,v in attrs if k!="href"]+[("href",resolved)]
         super().handle_starttag(tag,attrs)
+
+def page_links(page,include_images=False):
+    """Yield normalized, safe-to-inspect link pairs from HTML/image sources.
+    An empty label is valid; the URL path may identify a happy-hour menu.
+    This does not change the downstream domain/robots/identity checks."""
+    entries=list(getattr(page,"links",None) or [])
+    if include_images:entries.extend(getattr(page,"images",None) or [])
+    for entry in entries:
+        if not isinstance(entry,(tuple,list)) or len(entry)!=2:continue
+        url,label=entry
+        if not isinstance(url,str):continue
+        u=h.canonical(url)
+        if not u:continue
+        yield u,label if isinstance(label,str) else ""
 
 class Web(h.Web):
     def download(self,url,limit=1_800_000,timeout=18,robots=True,headers=None):
@@ -292,8 +317,7 @@ def directory_urls(registry,web,config,cursor=0):
     mirror. Match location identity before attaching outbound official URLs."""
     root=web.fetch(config["url"]);host=urlsplit(root.url).hostname.removeprefix("www.")
     links=[]
-    for url,label in root.links:
-        u=h.canonical(url)
+    for u,label in page_links(root):
         if not u or u==h.canonical(root.url):continue
         if urlsplit(u).hostname.removeprefix("www.")==host and any(urlsplit(u).path.startswith(x) and urlsplit(u).path!=x for x in config["paths"]):
             if u not in links:links.append(u)
@@ -311,7 +335,7 @@ def directory_urls(registry,web,config,cursor=0):
         # External site labels and candidate names; do not collect social,
         # booking, advertising, affiliate links or event tickets.
         externals=[]
-        for url,label in p.links:
+        for url,label in page_links(p):
             u=website(url)
             if u and urlsplit(u).hostname.removeprefix("www.")!=host and not re.search(r"\b(?:reserve|book|order|ticket|subscribe|facebook|instagram|twitter|directions)\b",label,re.I):
                 externals.append((u,clean(label)))
@@ -379,8 +403,7 @@ def extract_schedule(text):
 def menu_links(page):
     host=urlsplit(page.url).hostname.removeprefix("www.")
     options=[]
-    for url,label in list(page.links)+getattr(page,"images",[]):
-        u=h.canonical(url)
+    for u,label in page_links(page,include_images=True):
         if not u or u==h.canonical(page.url) or urlsplit(u).hostname.removeprefix("www.")!=host:continue
         what=(label+" "+urlsplit(u).path.replace("-"," ").replace("_"," "))
         ismedia=bool(MEDIA_EXT.search(u))
@@ -505,6 +528,22 @@ def recheck(v,web,shared=False,lead=None):
     elif why in {"explicitly suspended","conflicting linked schedules; review","conflicting or multiple schedules"}:v["activeEligible"]=False
     if h.stale(v):v["activeEligible"]=False
     return v,why,e
+
+def safe_check_new(c,web,shared=False):
+    try:
+        w,status,e=verification(c,web,shared)
+        return c,(to_row(c,w,e) if w else None),status,e
+    except Exception as exc:
+        # One broken third-party page must not abort the entire parallel
+        # refresh. No new listing is approved without schedule evidence.
+        return c,None,"venue check failed: "+type(exc).__name__,{}
+
+def safe_check_existing(v,web,shared=False,lead=None):
+    try:return recheck(v,web,shared,lead)
+    except Exception as exc:
+        # Retain the prior record, last verified date and special prices;
+        # the existing stale-date policy still applies at publication.
+        return dict(v),"venue check failed: "+type(exc).__name__,{}
 
 def age(value):
     try:return (dt.date.fromisoformat(TODAY)-dt.date.fromisoformat(value)).days
@@ -658,10 +697,9 @@ def main():
         host=urlsplit(v.get("url","")).hostname
         return bool(host and len(domain_places[host.removeprefix("www.")])>=2)
     def check_new(c):
-        w,status,e=verification(c,web,shared(c))
-        return c,(to_row(c,w,e) if w else None),status,e
+        return safe_check_new(c,web,shared(c))
     def check_existing(v):
-        return recheck(v,web,shared(v),registry.find(v))
+        return safe_check_existing(v,web,shared(v),registry.find(v))
     if not a.offline:
         # Separate rotating batches; protect the runner budget and preserve
         # checked data if a source is unavailable. Deadline checked between batches.
@@ -734,6 +772,28 @@ def self_test():
             class Fake:
                 def fetch(self,u):return good
             w,s,e=verification(c,Fake());self.assertEqual(s,"schedule confirmed");self.assertTrue(h.valid(to_row(c,w,e)))
+        def test_unlabeled_and_bad_menu_links(self):
+            c=candidate("Test Bar","123 Main St","Los Angeles","90012","https://example.com/","abc")
+            page=ExtendedHTML('<h1>Test Bar</h1><p>123 Main Street, Los Angeles CA 90012</p><h2>Happy Hour</h2><p>Mon-Fri 3 PM-6 PM</p><img src="/happy-hour.jpg" alt><img src="/dinner.jpg" alt><img src="https://[broken" alt><a href="https://[broken">Bad</a><a href>Missing</a>',c["url"])
+            page.images.extend([("https://example.com/happy-hour.pdf",None),(None,"menu"),("https://example.com/other-menu.png",False),("incomplete",),None])
+            found=menu_links(page)
+            self.assertIn("https://example.com/happy-hour.jpg",found)
+            self.assertIn("https://example.com/happy-hour.pdf",found)
+            self.assertNotIn("https://example.com/dinner.jpg",found)
+            class Fake:
+                def fetch(self,u):return page
+            w,status,e=verification(c,Fake())
+            self.assertEqual(status,"schedule confirmed");self.assertTrue(w)
+        def test_worker_failure_isolation(self):
+            from unittest.mock import patch
+            c=candidate("Test Bar","123 Main St","Los Angeles","90012","https://example.com/","abc")
+            current={**c,"checked":"2026-12-01","specials":{"items":[{"name":"Tacos","priceCents":500}]}}
+            with patch(__name__+".verification",side_effect=TypeError("bad page")):
+                _,record,status,_=safe_check_new(c,None)
+                self.assertIsNone(record);self.assertEqual(status,"venue check failed: TypeError")
+            with patch(__name__+".recheck",side_effect=ValueError("bad page")):
+                saved,status,_=safe_check_existing(current,None)
+                self.assertEqual(saved,current);self.assertEqual(status,"venue check failed: ValueError")
         def test_balanced(self):
             a={"id":"a","area":"A","priority":1};b={"id":"b","area":"B","priority":1};c={"id":"c","area":"A","priority":5}
             self.assertEqual([x["id"] for x in balanced([a,b,c],{"A":10,"B":0},{},2)],["b","c"])

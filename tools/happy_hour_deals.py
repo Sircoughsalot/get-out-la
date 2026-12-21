@@ -162,9 +162,8 @@ def allowed_menu(url,host):
     return bool(u and origin(u)==host)
 def linked_media(page):
     out=[]
-    for url,label in list(page.links)+getattr(page,"images",[]):
-        u=h.canonical(url)
-        if not u or not v2.MEDIA_EXT.search(u):continue
+    for u,label in v2.page_links(page,include_images=True):
+        if not v2.MEDIA_EXT.search(u):continue
         if any(x in origin(u) for x in ("goldenbuzz.social","yelp.com","instagram.com","facebook.com")):continue
         hint=label+" "+urlsplit(u).path.replace("-"," ").replace("_"," ")
         if v2.ALIAS.search(hint) or (v2.ALIAS.search(page.url.replace("-"," ")) and re.search(r"\b(?:specials?|menus?)\b",hint,re.I)):
