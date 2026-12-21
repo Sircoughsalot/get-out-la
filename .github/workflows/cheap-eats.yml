@@ -78,7 +78,7 @@ jobs:
           from pathlib import Path
           a=json.loads((Path(os.environ["CHEAP_DATA_DIR"])/"cheap-eats-audit.json").read_text())
           print("## Cheap Eats refresh")
-          for k in ["trackedLocations","verifiedLocations","specials","everydayItems","needsReconfirmation","candidatePool","candidateChecks","searchRequests","reviewCount"]:
+          for k in ["trackedLocations","verifiedLocations","specials","everydayItems","needsReconfirmation","candidatePool","candidateChecks","websiteReadyCandidates","websiteReadyChecks","newLocations","searchRequests","reviewCount"]:
               print(f"- {k}: {a.get(k,0)}")
           print("### Discovery sources")
           for k,v in a["sourceRuns"].items():
