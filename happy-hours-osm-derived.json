@@ -154,13 +154,231 @@
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
-      "osm": "node/11671344249"
+      "osm": "node/11671344249",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-484a0736de839dcc9d76",
+      "name": "Montrose Town Kitchen & Grill",
+      "area": "Montrose",
+      "address": "2276 Honolulu Avenue, Montrose, CA 91020",
+      "url": "https://www.townkitchenandgrill.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://www.townkitchenandgrill.com/",
+      "sourceUrl": "https://www.townkitchenandgrill.com/",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5231582613",
+      "city": "Montrose"
+    },
+    {
+      "id": "hh-v2-cebeb7403c359b29f8c1",
+      "name": "Fogo De Chao",
+      "area": "Pasadena",
+      "address": "234 E COLORADO BLVD, PASADENA, CA 91101",
+      "url": "https://fogodechao.com/location/pasadena/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "11:30",
+          "end": "21:30"
+        }
+      ],
+      "menuUrl": "https://fogodechao.com/location/pasadena/",
+      "sourceUrl": "https://fogodechao.com/location/pasadena/",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official branch-specific HTML",
+      "osm": "node/4588406491",
+      "brandName": "Fogo de Chão",
+      "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-bec5fd4ed9491e90dfd1",
+      "name": "Twohey'S Restaurant",
+      "area": "South Pasadena",
+      "address": "424 FAIR OAKS AVE, SOUTH PASADENA, CA 91030",
+      "url": "https://www.twoheys.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://www.twoheys.com/",
+      "sourceUrl": "https://www.twoheys.com/",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5821909194",
+      "city": "South Pasadena"
+    },
+    {
+      "id": "hh-v2-1bccf4f5721f04e14b10",
+      "name": "Takami Sushi & Robata",
+      "area": "Downtown LA",
+      "address": "811 WILSHIRE BLVD # 2100, LOS ANGELES, CA 90017",
+      "url": "https://www.takamisushi.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://takamisushi.com/los-angeles-rooftop-dtla-takami-sushi-rooftop-restaurant-happy-hour-menu",
+      "sourceUrl": "https://takamisushi.com/los-angeles-rooftop-dtla-takami-sushi-rooftop-restaurant-happy-hour-menu",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6622905760",
+      "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-82ca35cb834985a5aa8e",
+      "name": "Simonette",
+      "area": "Culver City",
+      "address": "3927 VAN BUREN PL, CULVER CITY, CA 90232",
+      "url": "https://www.palisociety.com/hotels/culver-city/dining/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.palisociety.com/hotels/culver-city/dining",
+      "sourceUrl": "https://www.palisociety.com/hotels/culver-city/dining",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6329581293",
+      "city": "Culver City"
+    },
+    {
+      "id": "hh-v2-76eb62ade2cf74ce7603",
+      "name": "Sausal",
+      "area": "El Segundo",
+      "address": "219 MAIN ST, EL SEGUNDO, CA 90245",
+      "url": "https://www.sausal.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.sausal.com/",
+      "sourceUrl": "https://www.sausal.com/",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/7574352426",
+      "city": "El Segundo"
+    },
+    {
+      "id": "hh-v2-114faa6faba813867250",
+      "name": "By Brazil",
+      "area": "Torrance",
+      "address": "1615 CABRILLO AVE, TORRANCE, CA 90501",
+      "url": "https://bybrazilbarbeque.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://bybrazilbarbeque.com/",
+      "sourceUrl": "https://bybrazilbarbeque.com/",
+      "sourceType": "official-v3",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "way/412295052",
+      "city": "Torrance"
     }
   ],
   "leads": [
     {
       "name": "General Lee'S",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "475 GIN LING WAY, LOS ANGELES, CA 90012",
       "url": "https://www.generallees.com/",
@@ -234,7 +452,7 @@
     },
     {
       "name": "Highland Park Brewery",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1220 N SPRING ST, LOS ANGELES, CA 90012",
       "url": "https://hpb.la/",
@@ -469,7 +687,7 @@
     },
     {
       "name": "Salazar",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2490 FLETCHER DR, LOS ANGELES, CA 90039",
       "url": "https://www.salazarla.com/",
@@ -499,7 +717,7 @@
     },
     {
       "name": "Speranza",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2547 HYPERION AVE, LOS ANGELES, CA 90027",
       "url": "https://www.trycaviar.com/la/speranza-4068",
@@ -559,7 +777,7 @@
     },
     {
       "name": "King Chang La",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3732 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://kingchangla.com/",
@@ -574,7 +792,7 @@
     },
     {
       "name": "Jincook",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "337 E 1ST ST, LOS ANGELES, CA 90012",
       "url": "https://www.jincooks.com/",
@@ -603,7 +821,7 @@
     },
     {
       "name": "Origin Korean Bbq",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 W 6TH ST STE 20, LOS ANGELES, CA 90020",
       "url": "https://www.originkbbq.com/",
@@ -645,7 +863,7 @@
     },
     {
       "name": "Offbeat Bar The",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "6316 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "https://offbeatbar.com/",
@@ -688,7 +906,7 @@
     },
     {
       "name": "Far Bar",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "347 E 1ST ST, LOS ANGELES, CA 90012",
       "url": "https://www.farbarla.com/",
@@ -849,7 +1067,7 @@
     },
     {
       "name": "Rosemary Grill",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "510 W 7TH STREET, LOS ANGELES, CA 90014",
       "url": "https://rosemary-grill.com/",
@@ -864,7 +1082,7 @@
     },
     {
       "name": "Bollywood Bites Inc",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1051 GAYLEY AVE, LOS ANGELES, CA 90024",
       "url": "https://www.thebollywoodbites.com/",
@@ -879,7 +1097,7 @@
     },
     {
       "name": "Little Joy Cocktails Llc",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1477 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://littlejoy.la/",
@@ -938,7 +1156,7 @@
     },
     {
       "name": "Sushi & Teri Jvp",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "116 JAPANESE VILLAGE PLAZA MALL, LOS ANGELES, CA 90012",
       "url": "https://www.sushiandteri.com/",
@@ -967,7 +1185,7 @@
     },
     {
       "name": "Shamshiri Grill",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1712 WESTWOOD BLVD, LOS ANGELES, CA 90024",
       "url": "https://shamshiri.com/",
@@ -1304,7 +1522,7 @@
     },
     {
       "name": "Hail Mary Pizza",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3219 GLENDALE BLVD, LOS ANGELES, CA 90039",
       "url": "https://hailmarypizzala.com/",
@@ -1391,7 +1609,7 @@
     },
     {
       "name": "Hinano Cafe",
-      "area": "Los Angeles",
+      "area": "Marina del Rey",
       "city": "Los Angeles",
       "address": "15 WASHINGTON BLVD, LOS ANGELES, CA 90292",
       "url": "https://www.hinanocafevenice.com/",
@@ -1477,7 +1695,7 @@
     },
     {
       "name": "Dublins Irish Whiskey Pub",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "815 W 7TH ST, LOS ANGELES, CA 90017",
       "url": "https://www.dublinson7th.com/",
@@ -1547,7 +1765,7 @@
     },
     {
       "name": "Hop Woo Bbq & Seafood Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "845 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://hopwoo.com/",
@@ -1636,7 +1854,7 @@
     },
     {
       "name": "Mirate",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1712 N VERMONT AVE, LOS ANGELES, CA 90027",
       "url": "https://www.mirate.la/",
@@ -1741,7 +1959,7 @@
     },
     {
       "name": "Buffalo Wild Wings",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "555 N SPRING ST STE A101-103, LOS ANGELES, CA 90012",
       "url": "https://www.buffalowildwings.com/locations/us/ca/los-angeles/555-north-springs-st/sports-bar-1727/",
@@ -1756,7 +1974,7 @@
     },
     {
       "name": "Le Comptoir",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3606 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://www.lecomptoirla.com/",
@@ -1771,7 +1989,7 @@
     },
     {
       "name": "Full Moon House",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "960 N HILL ST, LOS ANGELES, CA 90012",
       "url": "https://www.fullmoonhouse.com/",
@@ -1789,15 +2007,17 @@
       "area": "Agoura Hills",
       "city": "Agoura Hills",
       "address": "5050 CORNELL RD, AGOURA HILLS, CA 91301",
-      "url": "https://www.woodranch.com/restaurants/agourahills",
+      "url": "https://www.woodranch.com/restaurants/agourahills/",
       "sources": [
         "abc",
         "county",
+        "official-chain",
         "osm"
       ],
-      "priority": 5,
+      "priority": 8,
       "id": "hh-v2-9f8e4a1285445976a037",
-      "osm": "way/399563989"
+      "osm": "way/399563989",
+      "brandName": "Wood Ranch"
     },
     {
       "name": "Gaucho Beach",
@@ -1815,7 +2035,7 @@
     },
     {
       "name": "Kazu Nori",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1110 GAYLEY AVE, LOS ANGELES, CA 90024",
       "url": "https://www.handrollbar.com/locations/westwood/",
@@ -1948,7 +2168,7 @@
     },
     {
       "name": "Ramen Of York",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5051 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "https://ramenofyork.com/",
@@ -2109,7 +2329,7 @@
     },
     {
       "name": "Yupdduk La",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3603 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://www.almghospitality.com/ydla",
@@ -2124,7 +2344,7 @@
     },
     {
       "name": "The Butcher'S Daughter",
-      "area": "Los Angeles",
+      "area": "Venice",
       "city": "Los Angeles",
       "address": "1205 ABBOT KINNEY BLVD, LOS ANGELES, CA 90291",
       "url": "https://www.thebutchersdaughter.com/",
@@ -2154,7 +2374,7 @@
     },
     {
       "name": "Cheech'S Pizza",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2116 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://cheechs-pizza.squarespace.com/",
@@ -2169,7 +2389,7 @@
     },
     {
       "name": "Casa Leo",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4500 LOS FELIZ BLVD STE C, LOS ANGELES, CA 90027",
       "url": "https://www.casaleola.com/",
@@ -2198,7 +2418,7 @@
     },
     {
       "name": "La Pupusa Urban Eatery",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "1051 W WASHINGTON BLVD STE G & H, LOS ANGELES, CA 90015",
       "url": "https://www.lapupusaurbana.com/",
@@ -2272,7 +2492,7 @@
     },
     {
       "name": "Thai Patio Restaurant By Jb",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5273 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://thaipatio.menutoeat.com/",
@@ -2508,7 +2728,7 @@
     },
     {
       "name": "Sunnin Lebanese Cafe",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1776 WESTWOOD BLVD, LOS ANGELES, CA 90024",
       "url": "https://sunnin.com/",
@@ -2538,7 +2758,7 @@
     },
     {
       "name": "Ramen Yamadaya",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "137 JAPANESE VILLAGE PLAZA MALL, LOS ANGELES, CA 90012",
       "url": "https://www.ramen-yamadaya.com/",
@@ -2627,7 +2847,7 @@
     },
     {
       "name": "Cinco",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "7241 W MANCHESTER AVE, LOS ANGELES, CA 90045",
       "url": "https://www.cincola.com/",
@@ -2672,7 +2892,7 @@
     },
     {
       "name": "Momed",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3245 CASITAS AVE, LOS ANGELES, CA 90039",
       "url": "https://www.atmomed.com/",
@@ -2700,7 +2920,7 @@
     },
     {
       "name": "Chulita",
-      "area": "Los Angeles",
+      "area": "Venice",
       "city": "Los Angeles",
       "address": "533 ROSE AVE, LOS ANGELES, CA 90291",
       "url": "https://www.chulita.com/",
@@ -2714,7 +2934,7 @@
     },
     {
       "name": "Q",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "521 W 7TH ST, LOS ANGELES, CA 90014",
       "url": "https://www.qsushila.com/",
@@ -2742,7 +2962,7 @@
     },
     {
       "name": "Hop Li Seafood Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "526 ALPINE ST, LOS ANGELES, CA 90012",
       "url": "https://hopliseafoodlosangeles.com/",
@@ -2932,7 +3152,7 @@
     },
     {
       "name": "Broadway Cuisine",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "913 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://broadway-cuisine.com/",
@@ -2962,7 +3182,7 @@
     },
     {
       "name": "Takami Sushi & Robata",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "811 WILSHIRE BLVD # 2100, LOS ANGELES, CA 90017",
       "url": "https://www.takamisushi.com/",
@@ -2976,7 +3196,7 @@
     },
     {
       "name": "Cafe Bleu",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3470 W 6TH ST STE 8B, LOS ANGELES, CA 90020",
       "url": "https://www.cafebleula.com/",
@@ -3299,7 +3519,7 @@
     },
     {
       "name": "Night Market Sahm",
-      "area": "Los Angeles",
+      "area": "Venice",
       "city": "Los Angeles",
       "address": "2533 LINCOLN BLVD, LOS ANGELES, CA 90291",
       "url": "https://www.nightmarketsong.com/nm-sahm/",
@@ -3314,7 +3534,7 @@
     },
     {
       "name": "Home Restaurant Savp Inc",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1760 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://www.homerestaurantla.com/los-feliz",
@@ -3342,7 +3562,7 @@
     },
     {
       "name": "Izakaya Go",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "136 S CENTRAL AVE, LOS ANGELES, CA 90012",
       "url": "https://izakayago.com/",
@@ -3385,7 +3605,7 @@
     },
     {
       "name": "Little Doms",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2128 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://www.littledoms.com/",
@@ -3429,7 +3649,7 @@
     },
     {
       "name": "Golden Dragon Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "960 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://goldendragontg.com/",
@@ -3459,7 +3679,7 @@
     },
     {
       "name": "Hms Bounty Inc",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3357 WILSHIRE BLVD, LOS ANGELES, CA 90010",
       "url": "https://www.thehmsbounty.com/",
@@ -3620,7 +3840,7 @@
     },
     {
       "name": "Prime Pizza",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "141 S CENTRAL AVE, LOS ANGELES, CA 90012",
       "url": "https://primepizza.com/",
@@ -3780,7 +4000,7 @@
     },
     {
       "name": "Barneys Beanery",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1037 BROXTON AVE, LOS ANGELES, CA 90024",
       "url": "https://barneysbeanery.com/",
@@ -3824,7 +4044,7 @@
     },
     {
       "name": "Ten Raku",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "4177 W 3RD ST, LOS ANGELES, CA 90020",
       "url": "https://www.tenrakukbbq.com/",
@@ -3956,7 +4176,7 @@
     },
     {
       "name": "The Boiling Crab Koreatown",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3377 WILSHIRE BLVD, LOS ANGELES, CA 90010",
       "url": "https://theboilingcrab.com/locations/koreatown/",
@@ -4028,7 +4248,7 @@
     },
     {
       "name": "Musso & Frank Grill",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6667 HOLLYWOOD BLVD, LOS ANGELES, CA 90028",
       "url": "https://mussoandfrank.com/",
@@ -4260,7 +4480,7 @@
     },
     {
       "name": "California Pizza Kitchen",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1001 BROXTON AVE, LOS ANGELES, CA 90024",
       "url": "https://www.cpk.com/locations/california-pizza-kitchen-westwood",
@@ -4524,7 +4744,7 @@
     },
     {
       "name": "Tenants Of The Trees",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2810 HYPERION AVE, LOS ANGELES, CA 90027",
       "url": "https://tenantsofthetrees.com/",
@@ -4539,7 +4759,7 @@
     },
     {
       "name": "Court Cafe",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "5496 CENTINELA AVE, LOS ANGELES, CA 90045",
       "url": "https://courtcafela.com/",
@@ -4568,7 +4788,7 @@
     },
     {
       "name": "Pomodoro Trattoria",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1393 WESTWOOD BLVD, LOS ANGELES, CA 90024",
       "url": "https://www.pomodorowestwood.com/",
@@ -4654,7 +4874,7 @@
     },
     {
       "name": "Kazu Nori",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 W 6TH ST STE 50, LOS ANGELES, CA 90020",
       "url": "https://www.handrollbar.com/locations/koreatown/",
@@ -4739,7 +4959,7 @@
     },
     {
       "name": "H & H Brazilian Steakhouse",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "518 W 7TH ST, LOS ANGELES, CA 90014",
       "url": "https://www.hhsteakhouse.com/location/hh-brazilian-steakhouse/",
@@ -4812,7 +5032,7 @@
     },
     {
       "name": "Astro Family Restaurant",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2300 FLETCHER DR, LOS ANGELES, CA 90039",
       "url": "https://www.astrofamilyrestaurant.com/",
@@ -4976,7 +5196,7 @@
     },
     {
       "name": "Wolf And Crane",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "366 E 2ND ST, LOS ANGELES, CA 90012",
       "url": "https://wolfandcranebar.com/",
@@ -5081,15 +5301,17 @@
       "area": "Cerritos",
       "city": "Cerritos",
       "address": "12801 TOWNE CENTER DR, CERRITOS, CA 90703",
-      "url": "https://www.woodranch.com/",
+      "url": "https://www.woodranch.com/restaurants/cerritos/",
       "sources": [
         "abc",
         "county",
+        "official-chain",
         "osm"
       ],
-      "priority": 5,
+      "priority": 8,
       "id": "hh-v2-ae2fd061f19fbba0de91",
-      "osm": "way/229352095"
+      "osm": "way/229352095",
+      "brandName": "Wood Ranch"
     },
     {
       "name": "Laalaapan",
@@ -5164,7 +5386,7 @@
     },
     {
       "name": "Carousel Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5112 HOLLYWOOD BLVD STE 105-107, LOS ANGELES, CA 90027",
       "url": "https://www.carouselrestaurant.com/",
@@ -5194,7 +5416,7 @@
     },
     {
       "name": "Cha Cha Lounge",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2375 GLENDALE BLVD, LOS ANGELES, CA 90039",
       "url": "https://chachalounge.com/losangeles",
@@ -5209,7 +5431,7 @@
     },
     {
       "name": "Yai Restaurant",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5757 HOLLYWOOD BLVD, LOS ANGELES, CA 90028",
       "url": "https://yai.menutoeat.com/",
@@ -5297,7 +5519,7 @@
     },
     {
       "name": "Abc Seafood Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "205 ORD ST, LOS ANGELES, CA 90012",
       "url": "https://www.abcseafoodla.com/",
@@ -5312,7 +5534,7 @@
     },
     {
       "name": "Cafe Triste",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "980 N BROADWAY UNIT A, LOS ANGELES, CA 90012",
       "url": "https://www.cafetristela.com/",
@@ -5399,7 +5621,7 @@
     },
     {
       "name": "L&E Oyster Bar",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1637 SILVER LAKE BLVD, LOS ANGELES, CA 90026",
       "url": "https://leoysterbar.com/",
@@ -5442,7 +5664,7 @@
     },
     {
       "name": "Palermo Italian Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1858 N VERMONT AVE, LOS ANGELES, CA 90027",
       "url": "https://palermorestaurant.net/",
@@ -5528,7 +5750,7 @@
     },
     {
       "name": "Tabula Rasa",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5125 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.tabularasabar.com/",
@@ -5602,7 +5824,7 @@
     },
     {
       "name": "Poppy + Rose",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "765 WALL ST, LOS ANGELES, CA 90014",
       "url": "https://www.poppyandrose.com/",
@@ -5724,11 +5946,13 @@
       "url": "https://fogodechao.com/location/pasadena/",
       "sources": [
         "abc",
+        "official-chain",
         "osm"
       ],
-      "priority": 5,
+      "priority": 8,
       "id": "hh-v2-cebeb7403c359b29f8c1",
-      "osm": "node/4588406491"
+      "osm": "node/4588406491",
+      "brandName": "Fogo de Chão"
     },
     {
       "name": "Pho Legend Inc.",
@@ -5747,7 +5971,7 @@
     },
     {
       "name": "Covell",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4628 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.barcovell.com/",
@@ -5821,7 +6045,7 @@
     },
     {
       "name": "Pigya",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3400 W 8TH ST, LOS ANGELES, CA 90005",
       "url": "https://www.pigyarestaurant.com/",
@@ -5895,7 +6119,7 @@
     },
     {
       "name": "Green Leaves Vegan",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1769 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://glvegan.com/",
@@ -5982,7 +6206,7 @@
     },
     {
       "name": "Emporium Thai Cuisine",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1275 WESTWOOD BLVD, LOS ANGELES, CA 90024",
       "url": "https://www.ethaicuisine.com/",
@@ -6055,7 +6279,7 @@
     },
     {
       "name": "Fukurou Ramen",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5103 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.fukurouramenca.com/",
@@ -6084,7 +6308,7 @@
     },
     {
       "name": "Las Ranas Cafe And Restaurant",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "5237 W ADAMS BLVD, LOS ANGELES, CA 90016",
       "url": "https://lasranascafela.com/",
@@ -6156,7 +6380,7 @@
     },
     {
       "name": "Ototo",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1360 ALLISON AVE, LOS ANGELES, CA 90026",
       "url": "https://www.ototo.la/",
@@ -6186,7 +6410,7 @@
     },
     {
       "name": "The Semi-Tropic",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1412 GLENDALE BLVD, LOS ANGELES, CA 90026",
       "url": "https://thesemitropic.com/",
@@ -6273,7 +6497,7 @@
     },
     {
       "name": "Cicada Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "617 S OLIVE ST, LOS ANGELES, CA 90014",
       "url": "https://www.cicadarestaurant.com/",
@@ -6493,7 +6717,7 @@
     },
     {
       "name": "Rodeo Mexican Grill",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1721 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://rodeomexicangrill.com/",
@@ -6522,7 +6746,7 @@
     },
     {
       "name": "Michelangelo Ristorante",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2742 ROWENA AVE, LOS ANGELES, CA 90039",
       "url": "https://www.michelangelo-silverlake.com/",
@@ -6536,7 +6760,7 @@
     },
     {
       "name": "Sushi Gen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "422 E 2ND ST, LOS ANGELES, CA 90012",
       "url": "https://www.sushigen-dtla.com/",
@@ -6623,7 +6847,7 @@
     },
     {
       "name": "Tokyo Haus Sushi & Grill",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "123 ASTRONAUT ELLISON S ONIZUKA ST SUITE 204, LOS ANGELES, CA 90012",
       "url": "https://www.tokyohausushi.com/",
@@ -6652,7 +6876,7 @@
     },
     {
       "name": "Los Feliz Cafe",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3207 LOS FELIZ BLVD, LOS ANGELES, CA 90039",
       "url": "https://losfelizcafe.com/",
@@ -6881,7 +7105,7 @@
     },
     {
       "name": "Bar Ama",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "118 W 4TH ST, LOS ANGELES, CA 90013",
       "url": "https://www.bar-ama.com/",
@@ -6911,7 +7135,7 @@
     },
     {
       "name": "Bon Shabu",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3454 WILSHIRE BLVD, LOS ANGELES, CA 90010",
       "url": "https://www.bonshabula.com/",
@@ -6954,7 +7178,7 @@
     },
     {
       "name": "Homestate",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4624 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://myhomestate.com/",
@@ -6983,7 +7207,7 @@
     },
     {
       "name": "Guisados",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "541 S SPRING ST STE 101-103, LOS ANGELES, CA 90013",
       "url": "https://www.guisados.la/",
@@ -7203,7 +7427,7 @@
     },
     {
       "name": "Men Oh",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "456 E 2ND ST, LOS ANGELES, CA 90012",
       "url": "https://www.menohusa.com/",
@@ -7262,7 +7486,7 @@
     },
     {
       "name": "Lasita",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 N BROADWAY STE 122, LOS ANGELES, CA 90012",
       "url": "https://www.lasita-la.com/",
@@ -7350,7 +7574,7 @@
     },
     {
       "name": "Lingua Franca",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2990 ALLESANDRO ST, LOS ANGELES, CA 90039",
       "url": "https://www.linguafrancaco.com/",
@@ -7409,7 +7633,7 @@
     },
     {
       "name": "Il Capriccio",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1757 N VERMONT AVE, LOS ANGELES, CA 90027",
       "url": "https://ilcapriccioonvermont.com/",
@@ -7452,7 +7676,7 @@
     },
     {
       "name": "Maccheroni Republic",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "332 S BROADWAY, LOS ANGELES, CA 90013",
       "url": "https://www.maccheronirepublic.com/",
@@ -7523,7 +7747,7 @@
     },
     {
       "name": "Bottega Louie",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "700 S GRAND AVE, LOS ANGELES, CA 90017",
       "url": "https://bottegalouie.com/dtla",
@@ -7581,7 +7805,7 @@
     },
     {
       "name": "Kiez Kuche & Beer Garden",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "4939 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "https://www.kiezla.com/",
@@ -7595,7 +7819,7 @@
     },
     {
       "name": "Hollywood Thai Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5241 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://hollywoodthai.net/",
@@ -7654,7 +7878,7 @@
     },
     {
       "name": "Sidewalk Grill",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1727 N VERMONT AVE STE 102, LOS ANGELES, CA 90027",
       "url": "https://thesidewalkgrill.com/",
@@ -7740,7 +7964,7 @@
     },
     {
       "name": "Casita Del Campo",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1920 HYPERION AVE, LOS ANGELES, CA 90027",
       "url": "https://www.casitadelcampo.net/",
@@ -7785,7 +8009,7 @@
     },
     {
       "name": "Louders",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3470 W 6TH ST STE 2A, LOS ANGELES, CA 90020",
       "url": "https://www.loudersla.com/",
@@ -7813,7 +8037,7 @@
     },
     {
       "name": "Jinya Ramen Bar",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "700 WILSHIRE BLVD UNIT B, LOS ANGELES, CA 90017",
       "url": "https://www.jinyaramenbar.com/locations/downtown-la/",
@@ -7912,7 +8136,7 @@
     },
     {
       "name": "Mizlala",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "5400 W ADAMS BLVD, LOS ANGELES, CA 90016",
       "url": "https://mizlala.com/westadams",
@@ -7942,7 +8166,7 @@
     },
     {
       "name": "Yang Chow Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "819 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://yangchow.com/",
@@ -7957,7 +8181,7 @@
     },
     {
       "name": "Firstborn",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "978 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://firstborn.la/",
@@ -8088,7 +8312,7 @@
     },
     {
       "name": "Sushi Zanmai",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 W 6TH ST STE 150, LOS ANGELES, CA 90020",
       "url": "https://sushizanmai-usa.com/",
@@ -8147,7 +8371,7 @@
     },
     {
       "name": "Izakaya Bizan",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "333 S ALAMEDA ST STE 314, LOS ANGELES, CA 90013",
       "url": "https://www.izakayabizan.com/",
@@ -8338,7 +8562,7 @@
     },
     {
       "name": "Westwood Thai Cafe",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1375 WESTWOOD BLVD, LOS ANGELES, CA 90024",
       "url": "https://westwoodthaicafe.com/",
@@ -8499,7 +8723,7 @@
     },
     {
       "name": "Triple Beam Pizza",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5918 N FIGUEROA ST, LOS ANGELES, CA 90042",
       "url": "https://www.triplebeampizza.com/location/highland-park/",
@@ -8601,7 +8825,7 @@
     },
     {
       "name": "Philippe The Original",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1001 N ALAMEDA ST, LOS ANGELES, CA 90012",
       "url": "https://www.philippes.com/",
@@ -8687,7 +8911,7 @@
     },
     {
       "name": "Shabu Shabu House",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "127 JAPANESE VILLAGE PLAZA MALL, LOS ANGELES, CA 90012",
       "url": "https://www.shabuhouselosangeles.com/",
@@ -8774,7 +8998,7 @@
     },
     {
       "name": "Tsubaki",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1356 ALLISON AVE, LOS ANGELES, CA 90026",
       "url": "https://tsubakila.com/",
@@ -8919,7 +9143,7 @@
     },
     {
       "name": "Kismet",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4648 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.kismetlosangeles.com/",
@@ -9591,7 +9815,7 @@
     },
     {
       "name": "Chubby Cattle",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "356 E 2ND ST STE 356, LOS ANGELES, CA 90012",
       "url": "https://www.chubbycattle.com/project/chubby-cattle-little-tokyo/",
@@ -9689,7 +9913,7 @@
     },
     {
       "name": "The Nook Breakfast Spot",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8311 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://www.nookbkfspot.com/",
@@ -9829,7 +10053,7 @@
     },
     {
       "name": "Gyukaku",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "514 W 7TH ST, LOS ANGELES, CA 90014",
       "url": "https://www.gyu-kaku.com/downtownla/",
@@ -9871,7 +10095,7 @@
     },
     {
       "name": "Encanto",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2121 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://www.encantola.com/contact",
@@ -9927,7 +10151,7 @@
     },
     {
       "name": "Denny'S #7569",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "888 FIGUEROA ST, LOS ANGELES, CA 90017",
       "url": "https://locations.dennys.com/CA/LOS-ANGELES/247569",
@@ -9941,7 +10165,7 @@
     },
     {
       "name": "Bacari Silverlake",
-      "area": "Los Angeles",
+      "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "3626 W SUNSET BLVD, LOS ANGELES, CA 90007",
       "url": "https://www.eatwithbacari.com/silverlake",
@@ -10137,7 +10361,7 @@
     },
     {
       "name": "Full House Seafood Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "963 N HILL ST, LOS ANGELES, CA 90012",
       "url": "https://www.fullhouseseafood.com/",
@@ -10165,7 +10389,7 @@
     },
     {
       "name": "Bavel",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "500 MATEO ST, LOS ANGELES, CA 90013",
       "url": "https://baveldtla.com/",
@@ -10221,7 +10445,7 @@
     },
     {
       "name": "Hong Kong Bbq Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "803 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://www.hongkongbbqla.com/",
@@ -10249,7 +10473,7 @@
     },
     {
       "name": "33 Taps Silverlake",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3725 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.33taps.com/",
@@ -10305,7 +10529,7 @@
     },
     {
       "name": "Tacos El Gavilan",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "7070 W SUNSET BLVD, LOS ANGELES, CA 90028",
       "url": "https://www.tacoselgavilan.com/",
@@ -10375,7 +10599,7 @@
     },
     {
       "name": "Escala",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3451 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://escalaktown.com/",
@@ -10389,7 +10613,7 @@
     },
     {
       "name": "El Condor",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3701 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.elcondorla.com/",
@@ -10445,7 +10669,7 @@
     },
     {
       "name": "Ahgassi Gopchang",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3744 W 6TH ST, LOS ANGELES, CA 90005",
       "url": "https://www.kijung.com/ahgassi-gopchang/",
@@ -10641,7 +10865,7 @@
     },
     {
       "name": "Thai Original Bbq",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "4055 W 3RD ST, LOS ANGELES, CA 90020",
       "url": "https://www.thaibbqla.com/",
@@ -10767,7 +10991,7 @@
     },
     {
       "name": "Oomasa",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "100 JAPANESE VILLAGE PLAZA MALL, LOS ANGELES, CA 90012",
       "url": "https://www.oomasarestaurant.com/",
@@ -10809,7 +11033,7 @@
     },
     {
       "name": "Hae Jang Chon Korean Bbq Restaurant",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3821 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://www.haejangchon.com/",
@@ -10851,7 +11075,7 @@
     },
     {
       "name": "La Poubelle",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5907 FRANKLIN AVE, LOS ANGELES, CA 90028",
       "url": "https://www.lapoubellebistro.com/",
@@ -10865,7 +11089,7 @@
     },
     {
       "name": "House Of Pies",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1869 N VERMONT AVE, LOS ANGELES, CA 90027",
       "url": "https://houseofpiesla.com/",
@@ -10893,7 +11117,7 @@
     },
     {
       "name": "Eight Korean Bbq",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "863 S WESTERN AVE, LOS ANGELES, CA 90005",
       "url": "https://eightkoreanbbq.com/los-angeles",
@@ -10907,7 +11131,7 @@
     },
     {
       "name": "Edendale",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2838 ROWENA AVE, LOS ANGELES, CA 90039",
       "url": "https://www.theedendale.com/",
@@ -10935,7 +11159,7 @@
     },
     {
       "name": "Denny'S #6220",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8601 BELLANCA AVE, LOS ANGELES, CA 90045",
       "url": "https://locations.dennys.com/CA/LOS-ANGELES/246220",
@@ -10977,7 +11201,7 @@
     },
     {
       "name": "Guisados",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1261 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.guisados.la/",
@@ -10991,7 +11215,7 @@
     },
     {
       "name": "Cole'S",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "118 E 6TH ST, LOS ANGELES, CA 90014",
       "url": "https://www.colesfrenchdip.com/",
@@ -11061,7 +11285,7 @@
     },
     {
       "name": "Denny'S #1728",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6100 SUNSET BLVD, LOS ANGELES, CA 90028",
       "url": "https://dennys.com/",
@@ -11145,7 +11369,7 @@
     },
     {
       "name": "Alejo'S Presto Trattoria",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8343 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://www.alejosrestaurant.com/",
@@ -11173,7 +11397,7 @@
     },
     {
       "name": "Beach Pizza",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8601 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://beachpizzawestchester.com/",
@@ -11425,7 +11649,7 @@
     },
     {
       "name": "Totoyama Sushi & Ramen",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6201 HOLLYWOOD BLVD STE 118, LOS ANGELES, CA 90028",
       "url": "https://www.totoyamasushi.com/",
@@ -11453,7 +11677,7 @@
     },
     {
       "name": "The Shrimp Lover",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5112 HOLLYWOOD BLVD STE 101, LOS ANGELES, CA 90027",
       "url": "https://www.theshrimplover.com/",
@@ -11523,7 +11747,7 @@
     },
     {
       "name": "Hironori Craft Ramen",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8321 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://hironori.com/westchester",
@@ -11579,7 +11803,7 @@
     },
     {
       "name": "Tokyo Fried Chicken",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "801 S OLIVE ST UNIT C, LOS ANGELES, CA 90014",
       "url": "https://tokyofriedchicken.com/",
@@ -11635,7 +11859,7 @@
     },
     {
       "name": "Mustard Seed Cafe",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1948 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://mustardlosfeliz.com/",
@@ -11677,7 +11901,7 @@
     },
     {
       "name": "Vicky'S",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "5410 W ADAMS BLVD, LOS ANGELES, CA 90016",
       "url": "https://www.vickysallday.com/",
@@ -11705,7 +11929,7 @@
     },
     {
       "name": "Pa Ord Noodle",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5301 W SUNSET BLVD #8-9, LOS ANGELES, CA 90027",
       "url": "https://www.paordtheoriginal.com/",
@@ -11747,7 +11971,7 @@
     },
     {
       "name": "Mr Noodle",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "936 BROXTON AVE, LOS ANGELES, CA 90024",
       "url": "https://misternoodle.com/",
@@ -11831,7 +12055,7 @@
     },
     {
       "name": "Sanamluang Cafe",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5176 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://sanamluangcafe.com/",
@@ -11845,7 +12069,7 @@
     },
     {
       "name": "The Douglas",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1400 SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.thedouglasla.com/",
@@ -11943,7 +12167,7 @@
     },
     {
       "name": "The Manchester",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8522 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://www.themanchester.la/",
@@ -11985,7 +12209,7 @@
     },
     {
       "name": "Spoon And Pork",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3131 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.spoonandpork.com/",
@@ -12013,7 +12237,7 @@
     },
     {
       "name": "Scum And Villainy Cantina",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6377 HOLLYWOOD BLVD # 1, LOS ANGELES, CA 90028",
       "url": "https://scumandvillainycantina.com/",
@@ -12237,7 +12461,7 @@
     },
     {
       "name": "Sticky Rice Echo Park",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1801 SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.eatstickyrice.com/echopark",
@@ -12251,7 +12475,7 @@
     },
     {
       "name": "Joy",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5100 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "https://www.joyonyork.com/",
@@ -12265,7 +12489,7 @@
     },
     {
       "name": "East Garden",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "750 N HILL ST STE F, LOS ANGELES, CA 90012",
       "url": "https://www.east-garden-restaurant.com/",
@@ -12293,7 +12517,7 @@
     },
     {
       "name": "Open Face Food Shop",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "5577 W ADAMS BLVD, LOS ANGELES, CA 90016",
       "url": "https://openfacefoodshop.com/",
@@ -12517,7 +12741,7 @@
     },
     {
       "name": "Guero'S Cocina Mexicana, Inc",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "737 S LOS ANGELES ST, LOS ANGELES, CA 90014",
       "url": "https://guerosla.com/",
@@ -12531,7 +12755,7 @@
     },
     {
       "name": "Allacqua",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3280 GLENDALE BLVD, LOS ANGELES, CA 90039",
       "url": "https://www.allacquarestaurant.com/",
@@ -12699,7 +12923,7 @@
     },
     {
       "name": "Sugarfish",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "600 W 7TH ST STE 150, LOS ANGELES, CA 90017",
       "url": "https://sugarfishsushi.com/",
@@ -12755,7 +12979,7 @@
     },
     {
       "name": "Kim Chuy Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 N BROADWAY STE 103, LOS ANGELES, CA 90012",
       "url": "https://kimchuy.com/",
@@ -12825,7 +13049,7 @@
     },
     {
       "name": "Dan Sung Sa",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3317 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://dansungsala.com/",
@@ -12839,7 +13063,7 @@
     },
     {
       "name": "Barbrix",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2442 HYPERION AVE, LOS ANGELES, CA 90027",
       "url": "https://www.barbrix.com/home",
@@ -12937,7 +13161,7 @@
     },
     {
       "name": "Ruen Pair Thai Cuisine",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5257 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.ruenpairthai.com/",
@@ -13063,7 +13287,7 @@
     },
     {
       "name": "New Kamara Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "709 N HILL ST STE #14, LOS ANGELES, CA 90012",
       "url": "https://www.newkamararestaurant.com/",
@@ -13077,7 +13301,7 @@
     },
     {
       "name": "Gingergrass Silverlake Llc",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2396 GLENDALE BLVD, LOS ANGELES, CA 90039",
       "url": "https://www.gingergrass.com/",
@@ -13091,7 +13315,7 @@
     },
     {
       "name": "Fred 62",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1850 N VERMONT AVE, LOS ANGELES, CA 90027",
       "url": "https://fred62.com/",
@@ -13175,7 +13399,7 @@
     },
     {
       "name": "Crispy Pork Gang & Grill",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5253 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://www.crispyporkgangla.com/",
@@ -13189,7 +13413,7 @@
     },
     {
       "name": "Chunju Han-Il Kwan",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3450 W 6TH ST STE #106, LOS ANGELES, CA 90020",
       "url": "https://www.chikkoreanrestaurant.com/",
@@ -13259,7 +13483,7 @@
     },
     {
       "name": "Alcove Cafe & Bakery",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1929 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://www.alcovecafe.com/",
@@ -13273,7 +13497,7 @@
     },
     {
       "name": "Aloha Cafe",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "410 E 2ND ST, LOS ANGELES, CA 90012",
       "url": "https://www.eatatalohacafe.com/",
@@ -13385,7 +13609,7 @@
     },
     {
       "name": "Mama Lu'S Dumpling House",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "700 N SPRING ST, LOS ANGELES, CA 90012",
       "url": "https://www.mamalusdumpling.com/",
@@ -13679,7 +13903,7 @@
     },
     {
       "name": "Dave & Buster'S #0078",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6801 HOLLYWOOD BLVD #363, LOS ANGELES, CA 90028",
       "url": "https://www.daveandbusters.com/los-angeles/hollywood",
@@ -13722,7 +13946,7 @@
     },
     {
       "name": "Oo Kook Korean Bbq Storage",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3385 W 8TH ST, LOS ANGELES, CA 90005",
       "url": "https://ookookkoreanbbq.net/",
@@ -13820,7 +14044,7 @@
     },
     {
       "name": "Katsuya Hollywood",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6300 HOLLYWOOD BLVD, LOS ANGELES, CA 90028",
       "url": "https://www.katsuyarestaurant.com/hollywood/",
@@ -13876,7 +14100,7 @@
     },
     {
       "name": "Denny'S #1918",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "5535 W CENTURY BLVD, LOS ANGELES, CA 90045",
       "url": "https://www.dennys.com/",
@@ -13960,7 +14184,7 @@
     },
     {
       "name": "Howlin Rays",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 N BROADWAY, LOS ANGELES, CA 90012",
       "url": "https://howlinrays.com/",
@@ -13988,7 +14212,7 @@
     },
     {
       "name": "Noname Pizza",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3111 GLENDALE BLVD # 4, LOS ANGELES, CA 90039",
       "url": "https://www.nonamepizzaca.com/",
@@ -14128,7 +14352,7 @@
     },
     {
       "name": "Goldburger",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5623 YORK BLVD, LOS ANGELES, CA 90042",
       "url": "https://www.goldburgerla.com/",
@@ -14170,7 +14394,7 @@
     },
     {
       "name": "Sonoratown",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "5610 SAN VICENTE BLVD, LOS ANGELES, CA 90010",
       "url": "https://www.sonoratown.com/",
@@ -14338,7 +14562,7 @@
     },
     {
       "name": "Homeboy Diner",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "200 N SPRING ST # 210, LOS ANGELES, CA 90012",
       "url": "https://homeboyindustries.org/",
@@ -14366,7 +14590,7 @@
     },
     {
       "name": "Tomato Pie Pizza",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2457 HYPERION AVE # B, LOS ANGELES, CA 90027",
       "url": "https://www.tomatopiepizzajoint.com/location/silver-lake/",
@@ -14408,7 +14632,7 @@
     },
     {
       "name": "Pizza Hut #26149",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "718 S LOS ANGELES ST STE #C, LOS ANGELES, CA 90014",
       "url": "https://locations.pizzahut.com/ca/los-angeles/718-s-los-angeles-st",
@@ -14674,7 +14898,7 @@
     },
     {
       "name": "Silverlake Lounge",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2906 SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://www.thesilverlakelounge.com/",
@@ -14702,7 +14926,7 @@
     },
     {
       "name": "The Mermaid Llc",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "428 E 2ND ST, LOS ANGELES, CA 90012",
       "url": "https://www.themermaid.la/",
@@ -14758,7 +14982,7 @@
     },
     {
       "name": "W Brazilian Steakhouse",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3444 WILSHIRE BLVD, LOS ANGELES, CA 90010",
       "url": "https://www.wsteak.net/",
@@ -14800,7 +15024,7 @@
     },
     {
       "name": "Men & Beasts",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2100 W SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://menandbeasts.com/",
@@ -14814,7 +15038,7 @@
     },
     {
       "name": "Tane Vegan Izakaya",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5805 YORK BLVD # B, LOS ANGELES, CA 90042",
       "url": "https://tanevegan.com/locations/highland-park",
@@ -14856,7 +15080,7 @@
     },
     {
       "name": "Pho N Mor",
-      "area": "Los Angeles",
+      "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "3335 S FIGUEROA ST UNIT P, LOS ANGELES, CA 90007",
       "url": "https://phonmor.com/",
@@ -14968,7 +15192,7 @@
     },
     {
       "name": "Vala Kitchen",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6110 SUNSET BLVD, LOS ANGELES, CA 90028",
       "url": "https://valakitchen.com/",
@@ -14982,7 +15206,7 @@
     },
     {
       "name": "Bird'S Nest",
-      "area": "Los Angeles",
+      "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "2403 S VERMONT AVE, LOS ANGELES, CA 90007",
       "url": "https://birdsnestla.com/",
@@ -14996,7 +15220,7 @@
     },
     {
       "name": "Uncle John'S Cafe",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "421 W 8TH ST, LOS ANGELES, CA 90014",
       "url": "https://unclejohnsdtla.com/",
@@ -15234,7 +15458,7 @@
     },
     {
       "name": "Villa'S Tacos Los Angeles",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5455 N FIGUEROA ST, LOS ANGELES, CA 90042",
       "url": "https://villastacos.com/",
@@ -15248,7 +15472,7 @@
     },
     {
       "name": "My Thai",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3407 W 6TH ST, LOS ANGELES, CA 90020",
       "url": "https://mythaiktown.com/",
@@ -15290,7 +15514,7 @@
     },
     {
       "name": "Pizzana",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3515 SUNSET BLVD, LOS ANGELES, CA 90026",
       "url": "https://pizzana.com/",
@@ -15346,7 +15570,7 @@
     },
     {
       "name": "Burger District",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "231 E 9TH ST, LOS ANGELES, CA 90015",
       "url": "https://burgerdistrict.com/",
@@ -15360,7 +15584,7 @@
     },
     {
       "name": "Boo'S Philly Cheesesteaks Ktown",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3377 WILSHIRE BLVD STE 103, LOS ANGELES, CA 90010",
       "url": "https://boosphilly.com/",
@@ -15486,7 +15710,7 @@
     },
     {
       "name": "Hot Tongue Pizza",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2590 GLENDALE BLVD STE B, LOS ANGELES, CA 90039",
       "url": "https://hottonguepizza.com/",
@@ -15500,7 +15724,7 @@
     },
     {
       "name": "Quarter Sheets",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1305 PORTIA ST, LOS ANGELES, CA 90026",
       "url": "https://www.quartersheetspizza.com/",
@@ -15542,7 +15766,7 @@
     },
     {
       "name": "Broken Mouth",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "718 S LOS ANGELES ST STE D, LOS ANGELES, CA 90014",
       "url": "https://www.eatbrokenmouth.com/",
@@ -15724,7 +15948,7 @@
     },
     {
       "name": "Salaya",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5185 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
       "url": "https://salayala.com/",
@@ -15766,7 +15990,7 @@
     },
     {
       "name": "Azay",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "226 E 1ST ST, LOS ANGELES, CA 90012",
       "url": "https://www.azaylittletokyo.com/",
@@ -15822,7 +16046,7 @@
     },
     {
       "name": "Woon",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2920 W TEMPLE ST, LOS ANGELES, CA 90026",
       "url": "https://www.woonkitchen.com/",
@@ -15892,7 +16116,7 @@
     },
     {
       "name": "Sustain A Bowl",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8338 LINCOLN BLVD, LOS ANGELES, CA 90045",
       "url": "https://eatsustainabowl.com/",
@@ -15920,7 +16144,7 @@
     },
     {
       "name": "Mason'S Dumpling Shop",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5803 N FIGUEROA ST, LOS ANGELES, CA 90042",
       "url": "https://www.masonsdumplingshop.com/",
@@ -15976,7 +16200,7 @@
     },
     {
       "name": "Cafe Glace",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1441 WESTWOOD BLVD # A, LOS ANGELES, CA 90024",
       "url": "https://www.cafe-glace.com/",
@@ -15990,7 +16214,7 @@
     },
     {
       "name": "Holbox",
-      "area": "Los Angeles",
+      "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "3655 S GRAND AVE # C9, LOS ANGELES, CA 90007",
       "url": "https://www.holboxla.com/",
@@ -16116,7 +16340,7 @@
     },
     {
       "name": "Neri'S Bakery & Fast Food",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3377 WILSHIRE BLVD #100A, LOS ANGELES, CA 90010",
       "url": "https://www.nerisrestaurant.com/",
@@ -16200,7 +16424,7 @@
     },
     {
       "name": "La Pergoletta",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1802 HILLHURST AVE, LOS ANGELES, CA 90027",
       "url": "https://www.lapergoletta.com/",
@@ -16242,7 +16466,7 @@
     },
     {
       "name": "Thien Huong Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 N BROADWAY STE #107, LOS ANGELES, CA 90012",
       "url": "https://thienhuongla.squarespace.com/",
@@ -16382,7 +16606,7 @@
     },
     {
       "name": "Mexicali Taco And Co",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "702 N FIGUEROA ST, LOS ANGELES, CA 90012",
       "url": "https://mexicalitaco.com/",
@@ -16410,7 +16634,7 @@
     },
     {
       "name": "Jade Wok Chinese Cuisine",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "625 W COLLEGE ST STE #109, LOS ANGELES, CA 90012",
       "url": "https://www.jadewokchinese.com/",
@@ -16438,7 +16662,7 @@
     },
     {
       "name": "For The Win",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6221 FRANKLIN AVE, LOS ANGELES, CA 90028",
       "url": "https://forthewinla.com/",
@@ -16452,7 +16676,7 @@
     },
     {
       "name": "Giamela'S",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "3178 LOS FELIZ BLVD, LOS ANGELES, CA 90039",
       "url": "https://www.giamelas.com/",
@@ -16587,7 +16811,7 @@
     },
     {
       "name": "Izakaya Gazen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "362 East 1st Street, Los Angeles, CA 90012",
       "url": "https://gazen-la.com/",
@@ -16717,7 +16941,7 @@
     },
     {
       "name": "Messhall Kitchen",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4500 Los Feliz Boulevard, Los Angeles, CA 90027",
       "url": "https://www.messhallkitchen.com/",
@@ -16730,7 +16954,7 @@
     },
     {
       "name": "Pattaya Bai Thai Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1727 North Vermont Avenue, Los Angeles, CA 90027",
       "url": "https://www.pattayabaythai.com/",
@@ -16743,7 +16967,7 @@
     },
     {
       "name": "Simply Thai",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1850 Hillhurst Avenue, Los Angeles, CA 90027",
       "url": "https://simplythailosfeliz.net/",
@@ -16756,7 +16980,7 @@
     },
     {
       "name": "Chi Dynasty",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1813 Russell Avenue, Los Angeles, CA 90027",
       "url": "https://chidynasty.com/",
@@ -16769,7 +16993,7 @@
     },
     {
       "name": "Louvre Banquet Hall",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1767 North Vermont Avenue, Los Angeles, CA 90027",
       "url": "https://www.louvrehall.com/",
@@ -16782,7 +17006,7 @@
     },
     {
       "name": "Figaro Bistrot",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1802 North Vermont Avenue, Los Angeles, CA 90027",
       "url": "https://www.figarobistrot.com/",
@@ -16795,7 +17019,7 @@
     },
     {
       "name": "Vandell",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1966 Hillhurst Avenue, Los Angeles, CA 90027",
       "url": "https://thevandell.com/",
@@ -16808,7 +17032,7 @@
     },
     {
       "name": "Trattoria Farfalla",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1978 Hillhurst Avenue, Los Angeles, CA 90027",
       "url": "https://trattoriafarfalla.com/",
@@ -16821,7 +17045,7 @@
     },
     {
       "name": "The Dresden Restaurant & Lounge",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1760 North Vermont Avenue, Los Angeles, CA 90027",
       "url": "https://www.thedresden.com/",
@@ -16899,7 +17123,7 @@
     },
     {
       "name": "Wurstküche",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "800 E. 3rd, Los Angeles, CA 90013",
       "url": "https://www.wurstkuche.com/",
@@ -16951,7 +17175,7 @@
     },
     {
       "name": "Mr. Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "341 East 1st Street, Los Angeles, CA 90012",
       "url": "https://www.mrramendtla.com/",
@@ -16964,7 +17188,7 @@
     },
     {
       "name": "Rakkan Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "359 East 1st Street, Los Angeles, CA 90012",
       "url": "https://rakkanramen.com/locations/dtla/",
@@ -16977,7 +17201,7 @@
     },
     {
       "name": "Korean BBQ House",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "123 Astronaut Ellison S Onizuka Street, Los Angeles, CA 90012",
       "url": "https://www.koreabbqhouse.com/",
@@ -16990,7 +17214,7 @@
     },
     {
       "name": "Daikokuya Annex",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "321 East 1st Street, Los Angeles, CA 90012",
       "url": "https://group.bishamon-ten.com/daikokuya/annex/",
@@ -17003,7 +17227,7 @@
     },
     {
       "name": "Hachioji Craft Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "313 East 1st Street, Los Angeles, CA 90012",
       "url": "https://group.bishamon-ten.com/hachiouji/",
@@ -17021,15 +17245,17 @@
       "address": "6250 Canoga Avenue, Woodland Hills, CA 91367",
       "url": "https://www.mortons.com/location/mortons-the-steakhouse-woodland-hills-ca/",
       "sources": [
+        "official-chain",
         "osm"
       ],
-      "priority": 4,
+      "priority": 8,
       "id": "hh-v2-02406888fce911303553",
-      "osm": "node/1537567609"
+      "osm": "node/1537567609",
+      "brandName": "Morton’s The Steakhouse"
     },
     {
       "name": "Seven Grand Whiskey Bar",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "513 West 7th Street, Los Angeles, CA 90014",
       "url": "https://www.sevengrandbars.com/la",
@@ -17042,7 +17268,7 @@
     },
     {
       "name": "Ihop",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "800 South Flower Street, Los Angeles, CA 90017",
       "url": "https://restaurants.ihop.com/en-us/ca/los-angeles/breakfast-800-s-flower-st-797",
@@ -17055,7 +17281,7 @@
     },
     {
       "name": "Community",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2044 Hillhurst Avenue, Los Angeles, CA 90027",
       "url": "https://communitylosfeliz.com/",
@@ -17263,7 +17489,7 @@
     },
     {
       "name": "Tempo Cantina",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6714 Hollywood Boulevard, Los Angeles, CA 90028",
       "url": "https://tempocantina.com/",
@@ -17289,7 +17515,7 @@
     },
     {
       "name": "Girl At The White Horse",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1532 N Western Ave, Los Angeles, CA 90027",
       "url": "https://www.girlatthewhitehorse.com/",
@@ -17354,7 +17580,7 @@
     },
     {
       "name": "Polanco Modern Mexican Steakhouse",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "840 South Spring Street, Los Angeles, CA 90014",
       "url": "https://polancorestaurantgroup.com/",
@@ -17484,7 +17710,7 @@
     },
     {
       "name": "Toshi's Sushi",
-      "area": "Los Angeles",
+      "area": "Sherman Oaks",
       "city": "Los Angeles",
       "address": "15489 Ventura Boulevard, Los Angeles, CA 91403",
       "url": "https://www.toshi-la.com/",
@@ -17627,7 +17853,7 @@
     },
     {
       "name": "Chiguacle",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "103, Los Angeles, CA 90012",
       "url": "https://www.chiguacle.com/",
@@ -17653,7 +17879,7 @@
     },
     {
       "name": "Justice Urban Tavern",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "120 Los Angeles Street, Los Angeles, CA 90012",
       "url": "https://www.justicela.com/",
@@ -17666,7 +17892,7 @@
     },
     {
       "name": "Rocco's Italian Market and Deli",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1761 North Vermont Avenue, Los Angeles, CA 90027",
       "url": "https://roccos-deli.com/",
@@ -17757,7 +17983,7 @@
     },
     {
       "name": "Anarbagh Indian Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4656 Franklin Ave, Los Angeles, CA 90027",
       "url": "https://www.anarbaghlaca.com/",
@@ -18095,7 +18321,7 @@
     },
     {
       "name": "Shin-Sen-Gumi Hakata Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "132 South Central Avenue, Los Angeles, CA 90012",
       "url": "https://shinsengumigroup.com/restaurants/shin-sen-gumi-hakata-ramen-little-tokyo/",
@@ -18147,7 +18373,7 @@
     },
     {
       "name": "Ambue",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5615 Hollywood Boulevard, Los Angeles, CA 90028",
       "url": "https://www.ambuerestaurant.com/",
@@ -18238,7 +18464,7 @@
     },
     {
       "name": "Stout",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "1544 North Cahuenga Blvd, Los Angeles, CA 90028",
       "url": "https://www.stoutburgersandbeers.com/",
@@ -18290,7 +18516,7 @@
     },
     {
       "name": "Pine & Crane Silverlake",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1521 Griffith Park Boulevard, Los Angeles, CA 90026",
       "url": "https://www.pineandcrane.com/silverlake",
@@ -18303,7 +18529,7 @@
     },
     {
       "name": "TBLA Catering & Cafe",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "765 Santee Street, Los Angeles, CA 90014",
       "url": "https://www.tblacaters.com/",
@@ -18316,7 +18542,7 @@
     },
     {
       "name": "Wendell",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "656 South Main Street, Los Angeles, CA 90014",
       "url": "https://www.wendellbardtla.com/",
@@ -18329,7 +18555,7 @@
     },
     {
       "name": "Wood Spoon",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "107 West 9th Street, Los Angeles, CA 90015",
       "url": "https://www.woodspoonla.com/",
@@ -18342,7 +18568,7 @@
     },
     {
       "name": "Peking Tavern",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "806 South Spring Street, Los Angeles, CA 90014",
       "url": "https://pekingtavern.com/",
@@ -18355,7 +18581,7 @@
     },
     {
       "name": "Terroni",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "802 South Spring Street, Los Angeles, CA 90014",
       "url": "https://www.terroni.com/",
@@ -18368,7 +18594,7 @@
     },
     {
       "name": "Two Boots",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "828 South Broadway, Los Angeles, CA 90014",
       "url": "https://twoboots.com/",
@@ -18381,7 +18607,7 @@
     },
     {
       "name": "Masa of Echo Park",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1800 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.masaofechopark.com/",
@@ -18394,7 +18620,7 @@
     },
     {
       "name": "Wood",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2861 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://woodsilverlake.com/",
@@ -18407,7 +18633,7 @@
     },
     {
       "name": "Silverlake Ramen",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2927 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.silverlakeramen.com/",
@@ -18420,7 +18646,7 @@
     },
     {
       "name": "Chiguacle",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3129 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://chiguacle.com/",
@@ -18472,7 +18698,7 @@
     },
     {
       "name": "Millie's Cafe",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3524 West Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.milliescafela.com/",
@@ -18498,7 +18724,7 @@
     },
     {
       "name": "Tam O'Shanter",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2980 Los Feliz Boulevard, Los Angeles, CA 90039",
       "url": "https://www.lawrysonline.com/tam-oshanter/",
@@ -18511,7 +18737,7 @@
     },
     {
       "name": "Velevt Margareta",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "1612 North Cahuenga Boulevard, Los Angeles, CA 90028",
       "url": "https://www.velvetmargarita.com/",
@@ -18537,7 +18763,7 @@
     },
     {
       "name": "Otium",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "222 South Hope Street, Los Angeles, CA 90012",
       "url": "https://otiumla.com/",
@@ -18672,11 +18898,13 @@
       "address": "33 Miller Alley, Pasadena, CA 91103",
       "url": "https://www.sushiroku.com/location/pasadena/",
       "sources": [
+        "official-chain",
         "osm"
       ],
-      "priority": 4,
+      "priority": 8,
       "id": "hh-v2-679f8dc183b2cfa03eb4",
-      "osm": "node/4584795980"
+      "osm": "node/4584795980",
+      "brandName": "Sushi Roku"
     },
     {
       "name": "Hawg Heaven BBQ",
@@ -18901,7 +19129,7 @@
     },
     {
       "name": "The Little Jewel of New Orleans",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "207 Ord Street, Los Angeles, CA 90012",
       "url": "https://littlejewel.net/",
@@ -18914,7 +19142,7 @@
     },
     {
       "name": "Golden Road Brewing Los Angeles",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "5410 San Fernando Road, Los Angeles, CA 90039",
       "url": "https://goldenroad.la/",
@@ -18940,7 +19168,7 @@
     },
     {
       "name": "Las Anitas",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "26 Olvera Street, Los Angeles, CA 90012",
       "url": "https://www.lasanitas.com/",
@@ -18953,7 +19181,7 @@
     },
     {
       "name": "Juanita's Cafe",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "20 Olvera Street, Los Angeles, CA 90012",
       "url": "https://www.juanitascafela.com/",
@@ -18966,7 +19194,7 @@
     },
     {
       "name": "Maruya",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "104 Japanese Village Plaza Mall, Los Angeles, CA 90012",
       "url": "https://ramenmaruyala.com/",
@@ -18979,7 +19207,7 @@
     },
     {
       "name": "Kope PokI",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1903 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://kopepokila.com/",
@@ -18992,7 +19220,7 @@
     },
     {
       "name": "The Waterfront",
-      "area": "Los Angeles",
+      "area": "Venice",
       "city": "Los Angeles",
       "address": "205 Ocean Front Walk, Los Angeles, CA 90291",
       "url": "https://thewaterfrontvenice.com/",
@@ -19005,7 +19233,7 @@
     },
     {
       "name": "Wurstküche",
-      "area": "Los Angeles",
+      "area": "Venice",
       "city": "Los Angeles",
       "address": "625 Lincoln Boulevard, Los Angeles, CA 90291",
       "url": "https://www.wurstkuche.com/",
@@ -19070,7 +19298,7 @@
     },
     {
       "name": "Redbird LA",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "114 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://redbird.la/",
@@ -19096,7 +19324,7 @@
     },
     {
       "name": "Gogobop Korean Rice Bar",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3456 Wilshire Boulevard, Los Angeles, CA 90010",
       "url": "https://www.gogobop.com/location/gogobop-koreatown/",
@@ -19395,7 +19623,7 @@
     },
     {
       "name": "Cava",
-      "area": "Los Angeles",
+      "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "3201 South Hoover Street, Los Angeles, CA 90007",
       "url": "https://cava.com/",
@@ -19408,7 +19636,7 @@
     },
     {
       "name": "Blue C Sushi",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6374 Sunset Boulevard, Los Angeles, CA 90028",
       "url": "https://www.bluecsushi.com/",
@@ -19590,7 +19818,7 @@
     },
     {
       "name": "Greekman's",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2619 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.greekmansla.com/",
@@ -19603,7 +19831,7 @@
     },
     {
       "name": "Café Tondo",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1135 North Alameda Street, Los Angeles, CA 90012",
       "url": "https://cafetondo.com/",
@@ -19629,7 +19857,7 @@
     },
     {
       "name": "Blossom",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "451 Gin Ling Way, Los Angeles, CA 90012",
       "url": "https://sageblossomrestaurant.com/",
@@ -19655,7 +19883,7 @@
     },
     {
       "name": "Ihop",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8600 South Sepulveda Boulevard, Los Angeles, CA 90045",
       "url": "https://restaurants.ihop.com/en-us/ca/los-angeles/breakfast-8600-s-sepulveda-blvd-782",
@@ -19681,7 +19909,7 @@
     },
     {
       "name": "Mixto Comida Latina",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2827 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://www.mixtomixto.com/",
@@ -19694,7 +19922,7 @@
     },
     {
       "name": "What the Fish",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2804 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://whatthefishsushi.com/",
@@ -19707,7 +19935,7 @@
     },
     {
       "name": "The Fix Burger",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2520 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://thefixburger.com/",
@@ -19720,7 +19948,7 @@
     },
     {
       "name": "The Friend",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2611 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://www.thefriendbar.com/",
@@ -19733,7 +19961,7 @@
     },
     {
       "name": "Mi Corazón Mexican Cuisine",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2609 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://mi-corazon.net/",
@@ -19746,7 +19974,7 @@
     },
     {
       "name": "Hyperion Public",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2538 Hyperion Avenue, Los Angeles, CA 90027",
       "url": "https://www.hyperionpublic.com/",
@@ -19772,7 +20000,7 @@
     },
     {
       "name": "Kombu Sushi",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3719 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://kombusushica.com/",
@@ -19785,7 +20013,7 @@
     },
     {
       "name": "Night + Market Song",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3322 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.nightmarketla.com/",
@@ -19798,7 +20026,7 @@
     },
     {
       "name": "The Thirsty Crow",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2939 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.thirstycrowbar.com/",
@@ -19850,7 +20078,7 @@
     },
     {
       "name": "Pho Cafe",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2841 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://phocafe.juisyfood.com/",
@@ -19863,7 +20091,7 @@
     },
     {
       "name": "Pitfire Pizza Echo Park",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "2141 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://pitfirepizza.com/",
@@ -19915,7 +20143,7 @@
     },
     {
       "name": "Sugarfish by Sushi Nozawa",
-      "area": "Los Angeles",
+      "area": "Brentwood",
       "city": "Los Angeles",
       "address": "11640 West San Vicente Boulevard, Los Angeles, CA 90049",
       "url": "https://sugarfishsushi.com/our-locations/brentwood/",
@@ -19941,7 +20169,7 @@
     },
     {
       "name": "The Arroyo Club",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5631 North Figueroa Street, Los Angeles, CA 90042",
       "url": "https://www.cafebirdiela.com/",
@@ -20045,7 +20273,7 @@
     },
     {
       "name": "The Normandie Club",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3612 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.thenormandieclub.com/",
@@ -20214,7 +20442,7 @@
     },
     {
       "name": "SUGARFISH Hollywood",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "6115 West Sunset Boulevard, Los Angeles, CA 90028",
       "url": "https://sugarfishsushi.com/our-locations/hollywood/",
@@ -20266,7 +20494,7 @@
     },
     {
       "name": "Orochon Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "123 Astronaut Ellison S Onizuka Street, Los Angeles, CA 90012",
       "url": "https://www.orochonramenla.com/",
@@ -20279,7 +20507,7 @@
     },
     {
       "name": "Precinct DTLA",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "357 South Broadway, Los Angeles, CA 90013",
       "url": "https://precinctdtla.com/",
@@ -20292,7 +20520,7 @@
     },
     {
       "name": "Homebound Brewhaus",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "800 North Alameda Street, Los Angeles, CA 90012",
       "url": "https://www.homeboundbrewhaus.com/",
@@ -20305,7 +20533,7 @@
     },
     {
       "name": "HomeState",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5611 North Figueroa Street, Los Angeles, CA 90042",
       "url": "https://www.myhomestate.com/highland-park-los-angeles/",
@@ -20318,7 +20546,7 @@
     },
     {
       "name": "Melrose Cafe",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1308 N Edgemont Street, Los Angeles, CA 90027",
       "url": "https://www.melrose-cafe.com/",
@@ -20331,7 +20559,7 @@
     },
     {
       "name": "Ramen Tatsunoya",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "3440 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.tatsunoya.net/",
@@ -20357,7 +20585,7 @@
     },
     {
       "name": "Aliki‘s Greek Tavern",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "5862 Arbor Vitae Street, Los Angeles, CA 90045",
       "url": "https://alikis-greek-taverna.restaurants-world.com/",
@@ -20500,7 +20728,7 @@
     },
     {
       "name": "Elevate Lounge",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "811 Wilshire Boulevard, Los Angeles, CA 90017",
       "url": "https://www.elevatelounge.com/",
@@ -20539,7 +20767,7 @@
     },
     {
       "name": "Tang Huo Kung Fu Spicy Hot Pot",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3450 West 6th Street, Los Angeles, CA 90020",
       "url": "https://tanghuokungfula.com/",
@@ -20617,7 +20845,7 @@
     },
     {
       "name": "Golden Road Brewery",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "317 South Broadway, Los Angeles, CA 90013",
       "url": "https://www.goldenroad.la/",
@@ -20656,7 +20884,7 @@
     },
     {
       "name": "Majordomo",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1725 Naud Street, Los Angeles, CA 90012",
       "url": "https://www.majordomo.la/",
@@ -20669,7 +20897,7 @@
     },
     {
       "name": "First Draft Taproom & Kitchen",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "1230 South Olive Street, Los Angeles, CA 90015",
       "url": "https://www.firstdraft.beer/",
@@ -21007,7 +21235,7 @@
     },
     {
       "name": "Cassell's Hamburger",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3600 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.cassellshamburgers.com/",
@@ -21124,7 +21352,7 @@
     },
     {
       "name": "Hippo",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5916½ North Figueroa Street, Los Angeles, CA 90042",
       "url": "https://www.hipporestaurant.com/",
@@ -21150,7 +21378,7 @@
     },
     {
       "name": "Hangari Kalguksu",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3470 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.hangarikalguksu.com/",
@@ -21384,7 +21612,7 @@
     },
     {
       "name": "Redwood Bar and Grill",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "316 West 2nd Street, Los Angeles, CA 90012",
       "url": "https://theredwoodbar.com/",
@@ -21397,7 +21625,7 @@
     },
     {
       "name": "Attari",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1388 Westwood Boulevard, Los Angeles, CA 90024",
       "url": "https://www.attarisandwiches.com/",
@@ -21410,7 +21638,7 @@
     },
     {
       "name": "Hana lchimonme",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "333 South Alameda Street, Los Angeles, CA 90013",
       "url": "https://www.hanaichimonmeusa.com/",
@@ -21501,7 +21729,7 @@
     },
     {
       "name": "Spitz - Little Tokyo",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "371 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://spitz-restaurant.com/",
@@ -21514,7 +21742,7 @@
     },
     {
       "name": "Chinchikurin",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "350 East 1st Street, Los Angeles, CA 90012",
       "url": "https://www.chinchikurin-usa.com/l-little-tokyo.html",
@@ -21540,7 +21768,7 @@
     },
     {
       "name": "Meet Fresh",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "10923 Weyburn Avenue, Los Angeles, CA 90024",
       "url": "https://meetfresh.us/",
@@ -21644,7 +21872,7 @@
     },
     {
       "name": "Delphi",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1383 Westwood Boulevard, Los Angeles, CA 90024",
       "url": "https://www.delphigreek.com/",
@@ -21683,7 +21911,7 @@
     },
     {
       "name": "Kabuki",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "6081 Center Drive, Los Angeles, CA 90045",
       "url": "https://www.kabukirestaurants.com/location/kabuki-restaurants-howard-hughes-center/",
@@ -21709,7 +21937,7 @@
     },
     {
       "name": "CoCo Ichibanya",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3500 West 6th Street, Los Angeles, CA 90020",
       "url": "https://ichibanyausa.com/koreatown/",
@@ -21787,7 +22015,7 @@
     },
     {
       "name": "Pearl River Deli",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "935 Mei Ling Way, Los Angeles, CA 90012",
       "url": "https://pearlriverdeli.com/",
@@ -21956,7 +22184,7 @@
     },
     {
       "name": "Mary and Robb's Westwood Cafe",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1455 Westwood Boulevard, Los Angeles, CA 90024",
       "url": "https://westwood.cafe/",
@@ -22008,7 +22236,7 @@
     },
     {
       "name": "Benny's Tacos & Rotisserie Chicken",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "7101 West Manchester Avenue, Los Angeles, CA 90045",
       "url": "https://bennystacos.com/bennys-tacos-westchester/",
@@ -22112,7 +22340,7 @@
     },
     {
       "name": "Kura Sushi",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "333 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://kurasushi.com/locations/los-angeles-ca-little-tokyo/",
@@ -22151,7 +22379,7 @@
     },
     {
       "name": "Pizza Hut",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "2800 Crenshaw Boulevard, Los Angeles, CA 90016",
       "url": "https://locations.pizzahut.com/ca/los-angeles/2800-crenshaw-blvd",
@@ -22177,7 +22405,7 @@
     },
     {
       "name": "TOT Little Tokyo",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "345 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://kagurausa.com/?loc=tot",
@@ -22190,7 +22418,7 @@
     },
     {
       "name": "Kouraku",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "314 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://kouraku.square.site/",
@@ -22203,7 +22431,7 @@
     },
     {
       "name": "Korea BBQ House",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "123 Astronaut Ellison S Onizuka Street, Los Angeles, CA 90012",
       "url": "https://www.koreabbqhouse.com/",
@@ -22281,7 +22509,7 @@
     },
     {
       "name": "Amboy Quality Meats & Delicious Burgers",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 North Broadway, Los Angeles, CA 90012",
       "url": "https://amboyqmdb.square.site/?location=CA95XQF6N4AMA",
@@ -22320,7 +22548,7 @@
     },
     {
       "name": "Botanica Restaurant & Market",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1620 Silver Lake Boulevard, Los Angeles, CA 90026",
       "url": "https://botanicarestaurant.com/",
@@ -22424,7 +22652,7 @@
     },
     {
       "name": "Quarters",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.quarterskbbq.com/",
@@ -22437,7 +22665,7 @@
     },
     {
       "name": "Cap't Loui",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 West 6th Street, Los Angeles, CA 90020",
       "url": "https://captloui.com/los-angeles-koreatown-ca",
@@ -22463,7 +22691,7 @@
     },
     {
       "name": "bb.q Chicken",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "442 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://bbqchicken.com/",
@@ -22476,7 +22704,7 @@
     },
     {
       "name": "Tenno",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "207 South Central Avenue, Los Angeles, CA 90012",
       "url": "https://www.tennosushi.com/",
@@ -22489,7 +22717,7 @@
     },
     {
       "name": "Sushi Gala",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "103 Japanese Village Plaza Mall, Los Angeles, CA 90012",
       "url": "https://www.sushigala.com/",
@@ -22515,7 +22743,7 @@
     },
     {
       "name": "Korea Town Pizza",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3900 Wilshire Boulevard, Los Angeles, CA 90010",
       "url": "https://koreatownpizzaco.com/",
@@ -22619,7 +22847,7 @@
     },
     {
       "name": "Good Housekeeping HLP",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5635 N Figueroa Street, Los Angeles, CA 90042",
       "url": "https://www.goodhousekeepinghlp.com/",
@@ -22645,7 +22873,7 @@
     },
     {
       "name": "Golden Tree",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "640 North Broadway, Los Angeles, CA 90012",
       "url": "https://goldentreerestaurantla.com/",
@@ -22723,7 +22951,7 @@
     },
     {
       "name": "Gyoza Bar",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1501 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.gyozabar.com/",
@@ -22736,7 +22964,7 @@
     },
     {
       "name": "Lowboy",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1540 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://lowboybar.com/",
@@ -22788,7 +23016,7 @@
     },
     {
       "name": "Alta",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "5359 West Adams Boulevard, Los Angeles, CA 90016",
       "url": "https://altaadams.com/",
@@ -22905,7 +23133,7 @@
     },
     {
       "name": "Tamon Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "328 East 1st Street, Los Angeles, CA 90012",
       "url": "https://group.bishamon-ten.com/tamon/",
@@ -23009,7 +23237,7 @@
     },
     {
       "name": "Roasted Duck by Pa Ord",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5136 Hollywood Boulevard, Los Angeles, CA 90027",
       "url": "https://www.ordroastedduck.com/",
@@ -23529,7 +23757,7 @@
     },
     {
       "name": "Beetle House",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "7080 Hollywood Boulevard, Los Angeles, CA 90028",
       "url": "https://beetlehousela.com/",
@@ -23698,7 +23926,7 @@
     },
     {
       "name": "Checker Hall",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "104 N Avenue 56, Los Angeles, CA 90042",
       "url": "https://www.checkerhall.com/",
@@ -23763,7 +23991,7 @@
     },
     {
       "name": "Bo Daddy's BBQ",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "1415 South Hill Street, Los Angeles, CA 90015",
       "url": "https://www.bodaddys.com/",
@@ -23906,7 +24134,7 @@
     },
     {
       "name": "Phoenix Inn Chinese Cuisine",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "301 Ord Street, Los Angeles, CA 90012",
       "url": "https://phoenixfood.us/",
@@ -23971,7 +24199,7 @@
     },
     {
       "name": "Moohan KBBQ",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3435 Wilshire Boulevard, Los Angeles, CA 90010",
       "url": "https://www.moohankbbq.com/",
@@ -24075,7 +24303,7 @@
     },
     {
       "name": "Queen's Raw Bar and Grill",
-      "area": "Los Angeles",
+      "area": "Highland Park",
       "city": "Los Angeles",
       "address": "4701 York Blvd, Los Angeles, CA 90042",
       "url": "https://queensrawbar.com/",
@@ -24101,7 +24329,7 @@
     },
     {
       "name": "Boichik Bagels",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "4655 Hollywood Boulevard, Los Angeles, CA 90027",
       "url": "https://boichikbagels.com/",
@@ -24257,7 +24485,7 @@
     },
     {
       "name": "Suehiro Mini",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "642 North Broadway, Los Angeles, CA 90012",
       "url": "https://www.suehirocafe.com/china-town",
@@ -24270,7 +24498,7 @@
     },
     {
       "name": "Qin West Noodle",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "727 North Broadway, Los Angeles, CA 90012",
       "url": "https://www.qinwestnoodle.com/",
@@ -24283,7 +24511,7 @@
     },
     {
       "name": "Mayflower Seafood Restaurant",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "679 North Spring Street, Los Angeles, CA 90012",
       "url": "https://www.mayflower-seafood-restaurant.com/",
@@ -24296,7 +24524,7 @@
     },
     {
       "name": "K's Bistro by Kanpai",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "8325 Lincoln Boulevard, Los Angeles, CA 90045",
       "url": "https://kanpai-sushi.net/",
@@ -24309,7 +24537,7 @@
     },
     {
       "name": "Pho Saigon Republic",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "818 North Spring Street, Los Angeles, CA 90012",
       "url": "https://phosaigonrepublic.square.site/s/order?location=L1X1M1S7RBJG7",
@@ -24361,7 +24589,7 @@
     },
     {
       "name": "Onigiri Sun",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "321 East 1st Street, Los Angeles, CA 90012",
       "url": "https://onigirisun.com/",
@@ -24556,7 +24784,7 @@
     },
     {
       "name": "Mona Pasta Bar",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "111 West 9th Street, Los Angeles, CA 90015",
       "url": "https://monapastabar.com/",
@@ -25115,7 +25343,7 @@
     },
     {
       "name": "Jade Karaoke",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "808 South Western Avenue, Los Angeles, CA 90005",
       "url": "https://www.jade-la.com/",
@@ -25193,7 +25421,7 @@
     },
     {
       "name": "ABL Hollywood",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "1649 North Cahuenga Boulevard, Los Angeles, CA 90028",
       "url": "https://www.abeautifullifejamaican.com/",
@@ -25219,7 +25447,7 @@
     },
     {
       "name": "Redwhite Boneless Ramen",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "630 West 6th Street, Los Angeles, CA 90017",
       "url": "https://redwhiteusa.com/",
@@ -25297,7 +25525,7 @@
     },
     {
       "name": "Woo Hyang Woo",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3429 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.hyungroupusa.com/woohyangwoo-about",
@@ -25310,7 +25538,7 @@
     },
     {
       "name": "Danbi",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3465 West 6th Street, Los Angeles, CA 90020",
       "url": "https://danbi-la.com/",
@@ -25323,7 +25551,7 @@
     },
     {
       "name": "Nandarang",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3815 West 6th Street, Los Angeles, CA 90020",
       "url": "https://nandarangla.com/",
@@ -25336,7 +25564,7 @@
     },
     {
       "name": "La Sorted's Pizza",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "984 North Broadway, Los Angeles, CA 90012",
       "url": "https://www.lasorteds.com/",
@@ -25349,7 +25577,7 @@
     },
     {
       "name": "Paik's Noodle",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3470 West 6th Street, Los Angeles, CA 90020",
       "url": "https://www.paiksnoodleus.com/",
@@ -25401,7 +25629,7 @@
     },
     {
       "name": "Spirit House",
-      "area": "Los Angeles",
+      "area": "Echo Park / Silver Lake",
       "city": "Los Angeles",
       "address": "1801 Sunset Boulevard, Los Angeles, CA 90026",
       "url": "https://www.eatstickyrice.com/spirithouse",
@@ -25427,7 +25655,7 @@
     },
     {
       "name": "Kinjiro",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "424 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://www.kinjiro-la.com/",
@@ -25440,7 +25668,7 @@
     },
     {
       "name": "Shin Sen Gumi",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "368 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://shinsengumigroup.com/restaurants/yakitoriizakaya-littletokyo/",
@@ -25518,7 +25746,7 @@
     },
     {
       "name": "La Sandunga Oaxacan Cuisine",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "317 South Broadway, Los Angeles, CA 90013",
       "url": "https://la-sandunga-oaxacan-cuisine.square.site/",
@@ -25544,7 +25772,7 @@
     },
     {
       "name": "Palm Sugar",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1091 Weyburn Place, Los Angeles, CA 90024",
       "url": "https://www.palmsugarthaitogo.com/",
@@ -25557,7 +25785,7 @@
     },
     {
       "name": "Mandi House",
-      "area": "Los Angeles",
+      "area": "Westwood",
       "city": "Los Angeles",
       "address": "1083 Gayley Avenue, Los Angeles, CA 90024",
       "url": "https://mandihousela.com/",
@@ -25570,7 +25798,7 @@
     },
     {
       "name": "Ootoro",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "232 East 2nd Street, Los Angeles, CA 90012",
       "url": "https://www.ootorosushi.com/online_order.php?store=3",
@@ -25635,7 +25863,7 @@
     },
     {
       "name": "La Luz Del Dia",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1 Olvera Street, Los Angeles, CA 90012",
       "url": "https://luzdeldia.com/",
@@ -25648,7 +25876,7 @@
     },
     {
       "name": "Los Compadres de Oaxaca",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "640 North Broadway, Los Angeles, CA 90012",
       "url": "https://www.loscompadresdeoaxacarestaurant.com/",
@@ -25687,7 +25915,7 @@
     },
     {
       "name": "Niteglow",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "843 North Spring Street, Los Angeles, CA 90012",
       "url": "https://niteglowbeer.com/pages/la-chinatown",
@@ -25726,7 +25954,7 @@
     },
     {
       "name": "Baekjeong",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "3429 West 8th Street, Los Angeles, CA 90005",
       "url": "https://www.baekjeongkbbq.com/",
@@ -25752,7 +25980,7 @@
     },
     {
       "name": "Tu Madre",
-      "area": "Los Angeles",
+      "area": "Brentwood",
       "city": "Los Angeles",
       "address": "11714 San Vicente, Los Angeles, CA 90049",
       "url": "https://www.tumadre.com/",
@@ -26051,7 +26279,7 @@
     },
     {
       "name": "Guisado's",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "2100 Cesar E Chavez Avenue, Los Angeles, CA 90013",
       "url": "https://www.guisados.co/",
@@ -26415,7 +26643,7 @@
     },
     {
       "name": "Ocha Classic Restaurant",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5310 Hollywood Boulevard, Los Angeles, CA 90027",
       "url": "https://ochaclassicrestaurant.com/",
@@ -26428,7 +26656,7 @@
     },
     {
       "name": "TGI Friday's",
-      "area": "Los Angeles",
+      "area": "Westchester",
       "city": "Los Angeles",
       "address": "6721 La Tijera Boulevard, Los Angeles, CA 90045",
       "url": "https://locations.tgifridays.com/ca/los-angeles/6721-la-tijera-blvd.html",
@@ -26454,7 +26682,7 @@
     },
     {
       "name": "ตำหนัก ไทย (Tumnak Thai)",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "5267 Hollywood Boulevard, Los Angeles, CA 90027",
       "url": "https://www.redcornerasia.com/",
@@ -26493,7 +26721,7 @@
     },
     {
       "name": "Spitz",
-      "area": "Los Angeles",
+      "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "1725 Hillhurst Avenue, Los Angeles, CA 90027",
       "url": "https://eatatspitz.com/",
@@ -26571,7 +26799,7 @@
     },
     {
       "name": "Beer Belly - Koreatown",
-      "area": "Los Angeles",
+      "area": "Koreatown",
       "city": "Los Angeles",
       "address": "532 South Western Avenue, Los Angeles, CA 90020",
       "url": "https://www.beerbellyla.com/",
@@ -26597,7 +26825,7 @@
     },
     {
       "name": "Moroccan Lounge",
-      "area": "Los Angeles",
+      "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "901 East 1st Street, Los Angeles, CA 90012",
       "url": "https://www.themoroccan.com/",
@@ -26610,7 +26838,7 @@
     },
     {
       "name": "Strada",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "825 James M Wood Boulevard, Los Angeles, CA 90017",
       "url": "https://stradadtla.com/",
@@ -26623,7 +26851,7 @@
     },
     {
       "name": "Hill Grill",
-      "area": "Los Angeles",
+      "area": "Downtown LA",
       "city": "Los Angeles",
       "address": "1061 Hill Street, Los Angeles, CA 90015",
       "url": "https://hillgrilldtla.com/",
@@ -26636,7 +26864,7 @@
     },
     {
       "name": "Collins Fish Market",
-      "area": "Los Angeles",
+      "area": "West Adams",
       "city": "Los Angeles",
       "address": "4873 West Adams Boulevard, Los Angeles, CA 90016",
       "url": "https://collinsfishmarket.com/",
@@ -26649,7 +26877,7 @@
     },
     {
       "name": "Zebulon L.A.",
-      "area": "Los Angeles",
+      "area": "Atwater Village",
       "city": "Los Angeles",
       "address": "2478 Fletcher Drive, Los Angeles, CA 90039",
       "url": "https://zebulon.la/",
@@ -27481,7 +27709,7 @@
     },
     {
       "name": "Natalie Peruvian Seafood",
-      "area": "Los Angeles",
+      "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5759 Hollywood Boulevard, Los Angeles, CA 90028",
       "url": "https://natalieperuvianla.com/",
