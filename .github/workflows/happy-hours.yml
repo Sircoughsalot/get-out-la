@@ -2,11 +2,11 @@ name: Refresh LA happy hours
 # Independent from the event feed, sports feed and Pages deployments.
 on:
   schedule:
-    - cron: "41 12 * * *" # daily, 4:41/5:41 AM Pacific
+    - cron: "41 4,12,20 * * *" # three daily runs, every eight hours
   workflow_dispatch:
     inputs:
       force_discovery:
-        description: Refresh the government and directory candidate sources now
+        description: Refresh the government, chain and directory candidate sources now
         type: boolean
         default: false
       search_budget:
@@ -42,6 +42,7 @@ jobs:
           python tools/refresh_happy_hours.py --self-test
           python tools/refresh_happy_hours_v2.py --self-test
           python tools/test_happy_hour_deals.py
+          python tools/test_happy_hour_discovery_v3.py
       - name: Open independent happy-hours-data branch
         shell: bash
         run: |
@@ -69,7 +70,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$SEARCH_BUDGET" =~ ^([0-9]|[1-4][0-9]|50)$ ]] || { echo "Search budget must be 0–50"; exit 1; }
-          args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 100 --max-rechecks 250 --minutes 32 --search-budget "$SEARCH_BUDGET")
+          args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 200 --max-rechecks 250 --minutes 32 --search-budget "$SEARCH_BUDGET")
           if [[ "$FORCE_DISCOVERY" == "true" ]]; then args+=(--force-discovery); fi
           python tools/refresh_happy_hours_v2.py "${args[@]}"
       - name: Enrich happy-hour menu details
@@ -85,7 +86,7 @@ jobs:
           from pathlib import Path
           a=json.loads((Path(os.environ["HAPPY_DATA_DIR"])/"happy-hours-audit.json").read_text())
           print("## Happy-hour directory refresh")
-          for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","candidatePool","withWebsite","withoutWebsite","searchRequests"):
+          for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","targetedCandidateChecks","candidatePool","withWebsite","withoutWebsite","searchRequests"):
               print(f"- {key}: {a[key]}")
           print("### Menu coverage")
           for key in ("locationsWithDeals","locationsWithPrices","locationsWithUnpricedItemsOnly","verifiedDealItems","verifiedPricedItems","menuChecks","menuChecksTotal","menuSearchRequests"):
