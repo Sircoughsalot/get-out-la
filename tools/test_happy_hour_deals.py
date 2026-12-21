@@ -59,4 +59,52 @@ class DealsTests(unittest.TestCase):
     def test_cdn_link(self):
         p=v2.ExtendedHTML('<h1>Happy Hour</h1><a href="https://cdn.example.com/x.pdf">Happy Hour food menu</a><a href="https://goldenbuzz.social/happy-hour.pdf">Happy Hour menu</a>','https://example.com/happy-hour')
         self.assertEqual(m.linked_media(p),["https://cdn.example.com/x.pdf"])
+
+    def test_bare_prices_and_unpriced(self):
+        rows=m.extract_menu_details("Happy Hour\nFood\nStreet Tacos 8\nSliders\n9\nDrinks\nMargarita 7\nMartini 9\nDinner Menu Starts Here\nFood\nPizza $20")
+        self.assertEqual([(x["name"],x["priceCents"]) for x in rows],[("Street Tacos",800),("Sliders",900),("Margarita",700),("Martini",900)])
+        rows=m.extract_menu_details("Happy Hour\nFood\nTacos\nSliders\nDrinks\nMargarita\nMartini\nDinner\nPizza\nFries")
+        self.assertEqual(len(rows),4)
+        self.assertTrue(all(x["priceUnavailable"] for x in rows))
+        self.assertFalse(m.extract_menu_details("Happy Hour\nFood\nTacos 8\nMondays only"))
+        self.assertFalse(m.extract_menu_details("Happy Hour\nFood\nTacos 8\nSliders 9\nMondays only"))
+        self.assertFalse(m.extract_menu_details("Lunch\nFood\nTacos 8\nSliders 9"))
+        self.assertFalse(m.extract_menu_details("Happy Hour\nFood\nTacos\n120 CAL\nFries\n220 CAL"))
+    def test_generic_image_and_regular_menu_safety(self):
+        p=v2.ExtendedHTML('<h1>Menus</h1><img src="https://cdn.example.com/unnamed-01.jpg" alt><img src="https://cdn.example.com/hero.png">','https://example.com/menu')
+        self.assertEqual(m.linked_media(p),["https://cdn.example.com/unnamed-01.jpg"])
+        p=v2.ExtendedHTML('<h1>Welcome</h1><img src="https://cdn.example.com/unnamed-01.jpg" alt>','https://example.com/')
+        self.assertEqual(m.linked_media(p),[])
+        self.assertFalse(m.extract_menu_details("Lunch\nFood\nTacos 8\nSliders 9"))
+    def test_complementary_menus_and_conflicts(self):
+        a=[m.item("Tacos","food",priceCents=500)]
+        b=[m.item("Margarita","cocktail",priceCents=700)]
+        self.assertEqual(m.combine_items([a,b]),a+b)
+        self.assertEqual(m.combine_items([a,[m.item("Tacos","food",priceUnavailable=True)]]),a)
+        self.assertIsNone(m.combine_items([a,[m.item("Tacos","food",priceCents=600)]]))
+    def test_regional_menu_unpriced(self):
+        text="Happy Hour Schedule\nEats\nStreet Tacos\n460 CAL\nCheddar Fries\n1160 CAL\nDrinks\nMai Tai"
+        self.assertEqual(len(m.islands_menu(text)),3)
+        self.assertTrue(all(x["priceUnavailable"] for x in m.islands_menu(text)))
+        self.assertFalse(m.islands_menu("Lunch\nStreet Tacos"))
+    def test_schedule_review_independent(self):
+        v={"checked":"2026-12-17"}
+        e={"source":"https://example.com/menu","menuAbsent":True}
+        with patch.object(v2,"TODAY","2026-12-20"):
+            v2.schedule_review(v,"no explicit recurring happy-hour schedule",e)
+            v2.schedule_review(v,"no explicit recurring happy-hour schedule",e)
+            self.assertEqual(v["scheduleMisses"]["count"],1)
+            self.assertNotIn("activeEligible",v)
+        with patch.object(v2,"TODAY","2026-12-21"):
+            v2.schedule_review(v,"HTTP 403",{})
+            self.assertNotIn("activeEligible",v)
+            v2.schedule_review(v,"no explicit recurring happy-hour schedule",e)
+            self.assertFalse(v["activeEligible"])
+        chosen=v2.merge_schedule_review({"checked":"2026-12-21"},v)
+        self.assertFalse(chosen["activeEligible"])
+        chosen=v2.merge_schedule_review({"checked":"2026-12-22"},v)
+        self.assertNotIn("scheduleReview",chosen)
+        v2.schedule_review(v,"schedule reconfirmed",e)
+        self.assertNotIn("scheduleReview",v)
+
 if __name__=="__main__":unittest.main(verbosity=2)

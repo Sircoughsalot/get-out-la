@@ -464,6 +464,7 @@ def verification(c,web,shared=False):
     if h.CLOSURE.search(p.text):return None,"explicitly suspended",{"source":p.url}
     w,why=extract_schedule(p.text)
     evidence=[]
+    menu_absent=bool(re.search(r"\bmenus?\b",urlsplit(p.url).path,re.I) and not ALIAS.search(p.text))
     if w:evidence.append((w,p.url,"official HTML"))
     if why=="conflicting or multiple schedules":return None,why,{"source":p.url}
     if why=="discontinued":return None,"explicitly suspended",{"source":p.url}
@@ -479,6 +480,7 @@ def verification(c,web,shared=False):
                 if shared and not matches_page(c,type("Page",(),{"text":raw})()):continue
             else:
                 linked=web.fetch(u);src=linked.url
+                if ALIAS.search(linked.text):menu_absent=False
                 if shared and not matches_page(c,linked):continue
                 wins,tag=extract_schedule(linked.text);tag="official HTML" if wins else tag
                 if not wins and tag=="conflicting or multiple schedules":return None,tag,{"source":src}
@@ -491,8 +493,8 @@ def verification(c,web,shared=False):
                         if shared and not matches_page(c,type("Page",(),{"text":raw})()):continue
             if wins:evidence.append((wins,src,tag))
             elif "OCR" in tag or "PDF" in tag:why=tag
-        except h.PageError:continue
-    if not evidence:return None,why,{"source":p.url}
+        except h.PageError:menu_absent=False;continue
+    if not evidence:return None,why,{"source":p.url,"menuAbsent":menu_absent}
     signatures={tuple(sorted(h.signature(x[0]))) for x in evidence}
     if len(signatures)!=1:return None,"conflicting linked schedules; review",{"source":p.url}
     w,src,method=evidence[0]
@@ -512,6 +514,8 @@ def recheck(v,web,shared=False,lead=None):
         elif regional=="possible schedule change; review required" or h.stale(v):v["activeEligible"]=False
         return v,regional,{"source":v.get("sourceUrl")}
     c={**v,"city":city_of(v),"url":website(v.get("url"))}
+    reviewed=website(v.get("scheduleReview",{}).get("sourceUrl",""))
+    if reviewed and c["url"] and urlsplit(reviewed).hostname==urlsplit(c["url"]).hostname:c["url"]=reviewed
     if not c["url"] and lead and lead.get("url"):c["url"]=lead["url"]
     if not c["url"]:return v,"official website missing; review",{}
     # Independently confirmed recent source wins; secondary source never
@@ -538,8 +542,39 @@ def safe_check_new(c,web,shared=False):
         # refresh. No new listing is approved without schedule evidence.
         return c,None,"venue check failed: "+type(exc).__name__,{}
 
+def schedule_review(v,status,e):
+    """Record explicit independent review evidence, not a failed fetch.
+    Two separate successful checks of an official menu with no HH mention
+    trigger reconfirmation. Never claim that the offer was discontinued."""
+    if status=="schedule reconfirmed":
+        v.pop("scheduleReview",None);v.pop("scheduleMisses",None)
+    elif status=="no explicit recurring happy-hour schedule" and e.get("menuAbsent") and e.get("source"):
+        misses=v.get("scheduleMisses",{})
+        count=misses.get("count",0)+(misses.get("checked")!=TODAY)
+        v["scheduleMisses"]={"checked":TODAY,"count":count}
+        if count>=2:
+            v["activeEligible"]=False
+            v["scheduleReview"]={"checked":TODAY,"reason":"The current official menu no longer confirms happy-hour hours; check with the venue.","sourceUrl":e["source"]}
+    elif v.get("activeEligible") is False and e.get("source") and status in {"explicitly suspended","conflicting linked schedules; review","conflicting or multiple schedules","possible schedule change; review","possible schedule change; review required"}:
+        v["scheduleReview"]={"checked":TODAY,"reason":"The published happy-hour schedule needs reconfirmation.","sourceUrl":e["source"]}
+    return v,status,e
+
+def merge_schedule_review(chosen,other):
+    # A same-day stale copy cannot reactivate a reviewed schedule.
+    review=other.get("scheduleReview")
+    current=chosen.get("scheduleReview")
+    if isinstance(review,dict) and review.get("checked","")>=chosen.get("checked","") and (not current or review.get("checked","")>=current.get("checked","")):
+        chosen["scheduleReview"]=review;chosen["activeEligible"]=False
+    if chosen.get("scheduleReview") and chosen["scheduleReview"].get("checked","")<chosen.get("checked",""):
+        chosen.pop("scheduleReview",None)
+    for key,date_key in (("scheduleMisses","checked"),("menuCheck","attempted")):
+        old=other.get(key,{})
+        if isinstance(old,dict) and old.get(date_key,"")>chosen.get(key,{}).get(date_key,""):
+            if key!="scheduleMisses" or old.get(date_key,"")>=chosen.get("checked",""):chosen[key]=old
+    return chosen
+
 def safe_check_existing(v,web,shared=False,lead=None):
-    try:return recheck(v,web,shared,lead)
+    try:return schedule_review(*recheck(v,web,shared,lead))
     except Exception as exc:
         # Retain the prior record, last verified date and special prices;
         # the existing stale-date policy still applies at publication.
@@ -621,7 +656,8 @@ def main():
             chosen={**v,"id":prior["id"]} if v.get("checked","")>=prior.get("checked","") else dict(prior)
             # Deal verification dates are independent from schedule dates.
             options=[x.get("specials") for x in (v,prior) if isinstance(x.get("specials"),dict)]
-            if options:chosen["specials"]=max(options,key=lambda x:x.get("checked",""))
+            if options:chosen["specials"]=max(options,key=lambda x:(x.get("checked",""),x.get("status")=="review"))
+            chosen=merge_schedule_review(merge_schedule_review(chosen,prior),v)
             venues[prior["id"]]=chosen
     previous=h.read(audit_file,{})
     last={r["id"]:r for r in previous.get("checks",[]) if isinstance(r,dict) and "id" in r}

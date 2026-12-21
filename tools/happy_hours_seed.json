@@ -58,7 +58,7 @@
       "area": "Silver Lake",
       "address": "1710 Silver Lake Blvd, Los Angeles, CA",
       "url": "https://barbesito.com/about",
-      "menuUrl": "https://barbesito.com/about",
+      "menuUrl": "https://barbesito.com/menu",
       "windows": [
         {
           "days": [
@@ -72,7 +72,7 @@
           "end": "17:00"
         }
       ],
-      "deal": "Spanish tapas and drinks; check daily menu.",
+      "deal": "Happy hour confirmed; a separate happy-hour menu was not found.",
       "note": "Holiday closure 12/24–12/26; dinner-only reopening 12/27.",
       "closedDates": [
         "2026-12-24",
@@ -80,7 +80,11 @@
         "2026-12-26",
         "2026-12-27"
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20",
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "no verified item-level happy-hour prices"
+      }
     },
     {
       "id": "hh-04",
@@ -406,7 +410,7 @@
       "area": "East Hollywood",
       "address": "5125 Hollywood Blvd, Los Angeles, CA 90027",
       "url": "https://www.tabularasabar.com/",
-      "menuUrl": "https://www.tabularasabar.com/",
+      "menuUrl": "https://www.tabularasabar.com/welcome",
       "windows": [
         {
           "days": [
@@ -425,7 +429,29 @@
       "deal": "Wine bar happy hour; current selection varies.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-20",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.tabularasabar.com/welcome",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "House wines",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 600
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-13",
@@ -1076,7 +1102,7 @@
       "area": "West Hollywood",
       "address": "120 N Robertson Blvd, Los Angeles, CA 90048",
       "url": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/",
-      "menuUrl": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/",
+      "menuUrl": "https://www.thehenryrestaurant.com/menus/?location=the-henry-west-hollywood&menu=happy-hour-menu",
       "windows": [
         {
           "days": [
@@ -1095,7 +1121,34 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.thehenryrestaurant.com/menus/?location=the-henry-west-hollywood&menu=happy-hour-menu",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Specialty cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Bottles of wine",
+            "kind": "wine",
+            "discountPercent": 50
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-26",
@@ -1557,8 +1610,8 @@
       "name": "Agnes Restaurant & Cheesery",
       "area": "Pasadena",
       "address": "40 W Green St, Pasadena, CA 91105",
-      "url": "https://www.agnesla.com/happyhourmenu",
-      "menuUrl": "https://www.agnesla.com/happyhourmenu",
+      "url": "https://www.agnesla.com/menu",
+      "menuUrl": "https://www.agnesla.com/menu",
       "windows": [
         {
           "days": [
@@ -1577,7 +1630,17 @@
       "deal": "Counter-service menu with cheese boards, snacks and seasonal specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-20",
+        "reason": "The current menu no longer lists happy-hour hours; confirm with venue.",
+        "sourceUrl": "https://www.agnesla.com/menu"
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "menu needs reconfirmation"
+      }
     },
     {
       "id": "hh-39",
@@ -1752,11 +1815,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-cerritos",
@@ -1779,11 +1969,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-glendale",
@@ -1806,11 +2123,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-long-beach",
@@ -1833,11 +2277,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-manhattan-beach",
@@ -1860,11 +2431,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-pasadena",
@@ -1887,11 +2585,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-porter-ranch",
@@ -1914,11 +2739,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-redondo-beach",
@@ -1941,11 +2893,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-sherman-oaks",
@@ -1968,11 +3047,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-torrance",
@@ -1995,11 +3201,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-valencia",
@@ -2022,11 +3355,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-west-covina",
@@ -2049,11 +3509,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-islands-westchester",
@@ -2076,11 +3663,138 @@
         }
       ],
       "deal": "Appetizer and drink specials.",
-      "note": "See venue menu for details.",
+      "note": "Official menu advertises seasonal extended hours; confirm additional sessions and local prices.",
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Chips & Salsa",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Cheddar Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Onion Rings",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Beachside Sliders",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Street Tacos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Spinach Artichoke Dip",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Boneless Wings & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tempura Green Beans",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Tiki Tenders & Fries",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands Nachitos",
+            "kind": "food",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mai Tai",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Deep Blue Sea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Big Island Iced Tea",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Moscow Mule",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Hugo Spritz",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mangorita",
+            "kind": "cocktail",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Mango Mock-Arita",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Zero Proof Paloma",
+            "kind": "drink",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Domestic Bottled Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Islands House Beer",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Cabernet",
+            "kind": "wine",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Copper Ridge Chardonnay",
+            "kind": "wine",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-el-torito-lakewood",
@@ -4161,7 +5875,7 @@
       "area": "Melrose",
       "address": "7229 Melrose Ave, Los Angeles, CA 90046",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
         {
           "days": [
@@ -4180,7 +5894,66 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-lala-s-argentine-grill-studio-city",
@@ -4188,7 +5961,7 @@
       "area": "Studio City",
       "address": "11935 Ventura Blvd, Studio City, CA 91604",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
         {
           "days": [
@@ -4207,7 +5980,66 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-lala-s-argentine-grill-downtown",
@@ -4215,7 +6047,7 @@
       "area": "Downtown",
       "address": "105 W 9th St, Los Angeles, CA 90015",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
         {
           "days": [
@@ -4234,7 +6066,66 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-rock-brews-el-segundo",
@@ -5872,7 +7763,44 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Classic cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wines",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "House draft beers",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Rotating draft beers",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Pabst Blue Ribbon (16 oz)",
+            "kind": "beer",
+            "priceCents": 400
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-seed-samba",
@@ -5898,7 +7826,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Aperol spritz",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Espresso martini",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Moscow mule",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Agua Verde mocktail",
+            "kind": "drink",
+            "priceCents": 700
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Sake by the glass",
+            "kind": "drink",
+            "priceCents": 900
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Edamame",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Green bean tempura",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Plantain chips",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Wagyu slider",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Salmon avocado sushi",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Spicy tuna sushi",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Shrimp tempura",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-20",
+        "reason": "The official event and location pages disagree on the start time (4 PM vs. 5 PM); confirm before visiting.",
+        "sourceUrl": "https://www.sushisamba.com/locations/los-angeles"
+      }
     },
     {
       "id": "hh-v2-seed-ruth",
@@ -6562,7 +8578,74 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.cincola.com/menu/happy-hour/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.cincola.com/menu/happy-hour/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Street tacos (4)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrito",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "House wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Tommy's margarita",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Paloma",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Sporting Life",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Army | Navy",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Blue Jay Way",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Aperol spritz",
+            "kind": "cocktail",
+            "priceCents": 1200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-source-engine28",
