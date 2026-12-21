@@ -144,7 +144,35 @@
       "deal": "$4 house beer, $5 sake carafe, $7 wine; $10 well cocktail.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.sunsetsushila.com/pdf/sunset-sushi-menu.pdf#page=3",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "House beer",
+            "kind": "beer",
+            "priceCents": 400
+          },
+          {
+            "name": "Sake carafe",
+            "kind": "cocktail",
+            "priceCents": 500
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "Well cocktail",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      }
     },
     {
       "id": "hh-06",
@@ -204,7 +232,35 @@
       "note": "Bar seating; Tuesday extended through close. Monday closed.",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.encantola.com/bar-menu",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Select tacos",
+            "kind": "food",
+            "priceCents": 595
+          },
+          {
+            "name": "Beers",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wines",
+            "kind": "wine",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-08",
@@ -291,7 +347,35 @@
       "deal": "$2 off beer, wine, cocktails and elixirs.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://bonvivantmarketcafe.com/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "discountCents": 200
+          },
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "discountCents": 200
+          },
+          {
+            "name": "Elixirs",
+            "kind": "drink",
+            "discountCents": 200
+          }
+        ]
+      }
     },
     {
       "id": "hh-11",
@@ -318,7 +402,20 @@
       "deal": "$9 classic cocktails; additional drink specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.thefable.la/happy-hour",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Classic cocktails",
+            "kind": "cocktail",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-12",
@@ -433,7 +530,35 @@
       "deal": "$4 draft beers, $9 glass of wine, $10 cocktails, $16 tinned fish plate.",
       "note": "Monday closed.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.delanonna.com/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 400
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Tinned fish plate",
+            "kind": "food",
+            "priceCents": 1600
+          }
+        ]
+      }
     },
     {
       "id": "hh-16",
@@ -465,7 +590,36 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.perchla.com/menu-aperitif",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Small bites",
+            "kind": "food",
+            "priceCents": 500,
+            "priceMaxCents": 900
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      }
     },
     {
       "id": "hh-17",
@@ -596,7 +750,40 @@
       "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
       "note": "Kitchen may close before the bar, especially Thursday.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eatdrink33.com/",
+        "method": "official all-location menu review",
+        "items": [
+          {
+            "name": "Select beers",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "House liquors",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Select wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Food specials",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-21",
@@ -646,7 +833,40 @@
       "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
       "note": "Kitchen closes one hour early Mon–Thu and Sun.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eatdrink33.com/",
+        "method": "official all-location menu review",
+        "items": [
+          {
+            "name": "Select beers",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "House liquors",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Select wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Food specials",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-22",
@@ -696,7 +916,40 @@
       "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
       "note": "Kitchen may close before the bar.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eatdrink33.com/",
+        "method": "official all-location menu review",
+        "items": [
+          {
+            "name": "Select beers",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "House liquors",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Select wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Food specials",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-23",
@@ -746,7 +999,40 @@
       "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
       "note": "Kitchen closes one hour before the bar.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eatdrink33.com/",
+        "method": "official all-location menu review",
+        "items": [
+          {
+            "name": "Select beers",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "House liquors",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Select wines",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Food specials",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-24",
@@ -779,7 +1065,30 @@
       "deal": "$4 select beers, $8 beer-and-pizza-slice combo, $7 wells.",
       "note": "Advertised 3–8 PM daily; Mon–Thu opening is 5 PM, so countdown begins at opening.",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.elbowroomla.com/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Select beers",
+            "kind": "beer",
+            "priceCents": 400
+          },
+          {
+            "name": "Beer and pizza slice combo",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "priceCents": 700
+          }
+        ]
+      }
     },
     {
       "id": "hh-25",
@@ -890,7 +1199,21 @@
       "note": "Some special events and holiday weekends excluded.",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.fiestacantina.com/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Regular-price drinks",
+            "kind": "drink",
+            "offer": "Two for one",
+            "note": "Exclusions apply"
+          }
+        ]
+      }
     },
     {
       "id": "hh-29",
@@ -918,7 +1241,30 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://lezinque.com/century-city",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2"
+      "sourceType": "official-v2",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://lezinque.com/century-city",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 1300
+          },
+          {
+            "name": "Three tapas",
+            "kind": "food",
+            "priceCents": 2600
+          }
+        ]
+      }
     },
     {
       "id": "hh-30",
@@ -946,7 +1292,30 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://lezinque.com/west-hollywood",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2"
+      "sourceType": "official-v2",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://lezinque.com/west-hollywood",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 1300
+          },
+          {
+            "name": "Three tapas",
+            "kind": "food",
+            "priceCents": 2600
+          }
+        ]
+      }
     },
     {
       "id": "hh-31",
@@ -1052,7 +1421,30 @@
       "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.bludsosbbq.com/happyhour",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Select appetizers",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Loaded fries or nachos",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Select beverages",
+            "kind": "drink",
+            "discountCents": 200
+          }
+        ]
+      }
     },
     {
       "id": "hh-35",
@@ -1077,7 +1469,30 @@
       "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.bludsosbbq.com/happyhour",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Select appetizers",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Loaded fries or nachos",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Select beverages",
+            "kind": "drink",
+            "discountCents": 200
+          }
+        ]
+      }
     },
     {
       "id": "hh-36",
@@ -1144,7 +1559,30 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.dinerantonette.com/contact",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Spirits",
+            "kind": "cocktail",
+            "discountPercent": 50
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "discountPercent": 50
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "discountPercent": 50
+          }
+        ]
+      }
     },
     {
       "id": "hh-38",
@@ -1203,7 +1641,35 @@
       "note": "Bar seating only; venue hours page excludes Fri/Sat.",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.marinapasadena.com/menu/happy-hour/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Fries",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Select plates",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-40",
@@ -1229,7 +1695,21 @@
       "deal": "Advertised 2-for-1 happy hour; see current menu.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://themixxclub.com/happy-hour-pasadena/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Happy-hour special",
+            "kind": "other",
+            "offer": "Two for one",
+            "note": "Check menu for eligible items"
+          }
+        ]
+      }
     },
     {
       "id": "hh-41",
@@ -1257,7 +1737,35 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.laureltavern.com/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2"
+      "sourceType": "official-v2",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-17",
+        "sourceUrl": "https://www.laureltavern.com/",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Fish taco or chicken slider",
+            "kind": "food",
+            "priceCents": 300
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-islands-burbank",
@@ -1635,7 +2143,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-redondo-beach",
@@ -1662,7 +2258,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-woodland-hills",
@@ -1689,7 +2373,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-torrance",
@@ -1716,7 +2488,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-marina-del-rey",
@@ -1743,7 +2603,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-west-covina",
@@ -1770,7 +2718,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-northridge",
@@ -1797,7 +2833,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-sherman-oaks",
@@ -1824,7 +2948,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-el-torito-pasadena",
@@ -1851,7 +3063,95 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+        "method": "official shared menu; participating local branches previously confirmed",
+        "items": [
+          {
+            "name": "Street tacos",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Queso dip",
+            "kind": "food",
+            "priceCents": 400
+          },
+          {
+            "name": "Signature margarita",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Pueblo Viejo shot",
+            "kind": "cocktail",
+            "priceCents": 400
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 600
+          },
+          {
+            "name": "Jalapeño poppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "BBQ chicken quesadilla",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Watermelon hibiscus margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy flautas",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Guacamole and chicharrón",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Jalapeño cucumber margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita flight",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Beef birria tacos (2)",
+            "kind": "food",
+            "priceCents": 1200
+          }
+        ]
+      }
     },
     {
       "id": "hh-the-cheesecake-factory-cerritos",
@@ -2933,7 +4233,50 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "BITES",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "draft beer",
+            "kind": "beer",
+            "priceCents": 3800
+          },
+          {
+            "name": "(Argentina)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Peru)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Mexico)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(California)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Corkage Fee",
+            "kind": "wine",
+            "priceCents": 1500
+          }
+        ]
+      }
     },
     {
       "id": "hh-lala-s-argentine-grill-studio-city",
@@ -2960,7 +4303,50 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "BITES",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "draft beer",
+            "kind": "beer",
+            "priceCents": 3800
+          },
+          {
+            "name": "(Argentina)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Peru)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Mexico)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(California)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Corkage Fee",
+            "kind": "wine",
+            "priceCents": 1500
+          }
+        ]
+      }
     },
     {
       "id": "hh-lala-s-argentine-grill-downtown",
@@ -2987,7 +4373,50 @@
       "closedDates": [],
       "checked": "2026-12-20",
       "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official"
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "BITES",
+            "kind": "food",
+            "priceCents": 350
+          },
+          {
+            "name": "draft beer",
+            "kind": "beer",
+            "priceCents": 3800
+          },
+          {
+            "name": "(Argentina)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Peru)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(Mexico)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "(California)",
+            "kind": "beer",
+            "priceCents": 800
+          },
+          {
+            "name": "Corkage Fee",
+            "kind": "wine",
+            "priceCents": 1500
+          }
+        ]
+      }
     },
     {
       "id": "hh-rock-brews-el-segundo",
@@ -4009,7 +5438,35 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-20",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://kalaveras.com/long-beach/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "KALA SAMPLER",
+            "kind": "food",
+            "priceCents": 2000
+          },
+          {
+            "name": "GUACAMOLE",
+            "kind": "food",
+            "priceCents": 2250
+          },
+          {
+            "name": "Pico - queso fresco",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "NACHOS",
+            "kind": "food",
+            "priceCents": 2000
+          }
+        ]
+      }
     },
     {
       "id": "hh-lunetta",
@@ -4062,7 +5519,25 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-20",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.ajavineyards.com/visit",
+        "method": "existing verified listing summary",
+        "items": [
+          {
+            "name": "Flights",
+            "kind": "wine",
+            "discountCents": 500
+          },
+          {
+            "name": "Select wines",
+            "kind": "wine",
+            "discountCents": 500
+          }
+        ]
+      }
     },
     {
       "id": "hh-red-o",
@@ -4204,7 +5679,75 @@
       ],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Zucca chips",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Garlic knot sliders",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Sicilian meatballs",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White truffle garlic bread",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Fried seafood",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrata",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select wines by the glass",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Select craft cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select spritzes",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Zero-proof drinks",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All beers",
+            "kind": "beer",
+            "priceCents": 650
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-seed-north-es",
@@ -4233,7 +5776,75 @@
       ],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Zucca chips",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Garlic knot sliders",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Sicilian meatballs",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White truffle garlic bread",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Fried seafood",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrata",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select wines by the glass",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Select craft cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select spritzes",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Zero-proof drinks",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All beers",
+            "kind": "beer",
+            "priceCents": 550
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-seed-north-torrance",
@@ -4262,7 +5873,75 @@
       ],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Zucca chips",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Garlic knot sliders",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Sicilian meatballs",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White truffle garlic bread",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Fried seafood",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrata",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select wines by the glass",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Select craft cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select spritzes",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Zero-proof drinks",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All beers",
+            "kind": "beer",
+            "priceCents": 550
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-seed-north-topanga",
@@ -4291,7 +5970,75 @@
       ],
       "checked": "2026-12-20",
       "sourceUrl": "https://www.northitalia.com/locations/topanga-ca/",
-      "sourceType": "official-website"
+      "sourceType": "official-website",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.northitalia.com/locations/topanga-ca/",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Zucca chips",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Garlic knot sliders",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Sicilian meatballs",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margherita flatbread",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "White truffle garlic bread",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Fried seafood",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Burrata",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select wines by the glass",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Select craft cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select spritzes",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Zero-proof drinks",
+            "kind": "drink",
+            "priceCents": 800
+          },
+          {
+            "name": "All beers",
+            "kind": "beer",
+            "priceCents": 550
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-seed-high-low",
@@ -4639,7 +6386,85 @@
       "sourceUrl": "https://www.bambooclublb.com/happy-hour-1",
       "sourceType": "official-website",
       "verificationMethod": "manual official menu review",
-      "activeEligible": false
+      "activeEligible": false,
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.bambooclublb.com/happy-hour-1",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Boilermaker",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Fries",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Coconut shrimp",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Spam on a stick",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Wings",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Vegetable egg rolls",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Pork potstickers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Classic burger",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Fried chicken sandwich",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Chicken bowl",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Tiki cocktails",
+            "kind": "cocktail",
+            "discountCents": 200,
+            "note": "Excludes Tinsel Club and Coconut Corner"
+          },
+          {
+            "name": "Mai tai",
+            "kind": "cocktail",
+            "priceCents": 1000,
+            "note": "Mondays only",
+            "days": [
+              1
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-source-zarape-weho",
@@ -4809,7 +6634,50 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.elportalrestaurant.com/menus/happy-hour?location=pasadena",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.elportalrestaurant.com/menus/happy-hour?location=pasadena",
+        "method": "official menu review",
+        "items": [
+          {
+            "name": "Street tacos (3)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Pork sliders (3)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Chicken wings (8)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Taquitos or flautas",
+            "kind": "food",
+            "priceCents": 1600
+          },
+          {
+            "name": "Patron margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Mexican old fashioned",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Mexican mule",
+            "kind": "cocktail",
+            "priceCents": 900
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-source-plate38",
@@ -4888,7 +6756,40 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://vromans1894.com/menu/",
       "sourceType": "official-website",
-      "verificationMethod": "manual official menu review"
+      "verificationMethod": "manual official menu review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://vromans1894.com/menu/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Personal Mini Cheese & Meat Box",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Draft French Pilsner",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Beer of the Week",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Suspense Spritz",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Edgar Allen POE me a Shot",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-source-cinco",
@@ -4945,7 +6846,90 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://www.engineco.com/",
       "sourceType": "official-v2",
-      "verificationMethod": "official HTML"
+      "verificationMethod": "official HTML",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-20",
+        "sourceUrl": "https://www.engineco.com/happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "DRINKS",
+            "kind": "drink",
+            "priceCents": 1000
+          },
+          {
+            "name": "Truffle Portobello Fries (GF*)",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hummus (GF**)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Truffle Mac & Cheese Balls (*)",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Calamari",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "French Fries",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Served with House Ketchup",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Bottled Beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House Red Wine",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "Hahn Red Blend",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "House White Wine",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "Cline Sauvignon Blanc",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "House Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "House Martini",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Negroni Blanc",
+            "kind": "cocktail",
+            "priceCents": 1300
+          }
+        ]
+      }
     },
     {
       "id": "hh-v2-source-red-lion",
@@ -5105,6 +7089,42 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "way/461862619"
+    },
+    {
+      "id": "hh-v2-429992e057609fa2be9b",
+      "name": "Lure Fish House",
+      "area": "Porter Ranch",
+      "address": "20001 RINALDI ST STE S7, PORTER RANCH, CA 91326",
+      "url": "https://www.lurefishhouse.com/location/lure-fish-house-porter-ranch/",
+      "windows": [
+        {
+          "days": [
+            0
+          ],
+          "start": "11:30",
+          "end": "17:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.lurefishhouse.com/location/lure-fish-house-porter-ranch/",
+      "sourceUrl": "https://www.lurefishhouse.com/location/lure-fish-house-porter-ranch/",
+      "sourceType": "official-v2",
+      "checked": "2026-12-20",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "way/1264391993"
     }
   ],
   "excludedLocations": [
