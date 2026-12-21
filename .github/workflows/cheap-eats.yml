@@ -1,0 +1,102 @@
+name: Refresh LA Cheap Eats
+on:
+  schedule:
+    - cron: "23 7,19 * * *"
+  workflow_dispatch:
+    inputs:
+      force_discovery:
+        description: Refresh government, directory, market and chain sources now
+        type: boolean
+        default: false
+      max_candidates:
+        description: Venue checks per refresh (1–500)
+        type: number
+        default: 500
+      search_budget:
+        description: Optional Brave Search requests (0–50; requires key; default free)
+        type: number
+        default: 0
+permissions:
+  contents: write
+concurrency:
+  group: la-cheap-eats
+  cancel-in-progress: false
+jobs:
+  cheap-eats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install menu readers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng
+          python -m pip install "lxml>=5,<7"
+      - name: Test parser and seed (no network)
+        run: python tools/test_cheap_eats.py
+      - name: Open separate cheap-eats-data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=cheap-eats-data
+          data_dir="$RUNNER_TEMP/cheap-eats"
+          status=0
+          git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null || status=$?
+          if [ "$status" = 0 ]; then
+            git fetch --no-tags origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git worktree add --detach "$data_dir" "origin/$branch"
+          elif [ "$status" = 2 ]; then
+            git worktree add --detach "$data_dir" HEAD
+            git -C "$data_dir" switch --orphan "$branch"
+          else
+            exit "$status"
+          fi
+          echo "CHEAP_DATA_DIR=$data_dir" >> "$GITHUB_ENV"
+      - name: Discover restaurant sites and verify menus
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          SEARCH_BUDGET: ${{ inputs.search_budget || 0 }}
+          MAX_CANDIDATES: ${{ inputs.max_candidates || 500 }}
+          FORCE_DISCOVERY: ${{ inputs.force_discovery || false }}
+        run: |
+          set -euo pipefail
+          [[ "$SEARCH_BUDGET" =~ ^([0-9]|[1-4][0-9]|50)$ ]] || { echo "Search budget must be 0–50"; exit 1; }
+          [[ "$MAX_CANDIDATES" =~ ^[0-9]+$ ]] && (( MAX_CANDIDATES >= 1 && MAX_CANDIDATES <= 500 )) || { echo "Candidate limit must be 1–500"; exit 1; }
+          args=(--output "$CHEAP_DATA_DIR/cheap-eats.json" --max-candidates "$MAX_CANDIDATES" --search-budget "$SEARCH_BUDGET" --minutes 48)
+          if [[ "$FORCE_DISCOVERY" = true ]]; then args+=(--force-discovery); fi
+          python tools/refresh_cheap_eats.py "${args[@]}"
+      - name: Report source and directory coverage
+        shell: bash
+        run: |
+          python - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
+          import os,json
+          from pathlib import Path
+          a=json.loads((Path(os.environ["CHEAP_DATA_DIR"])/"cheap-eats-audit.json").read_text())
+          print("## Cheap Eats refresh")
+          for k in ["trackedLocations","verifiedLocations","specials","everydayItems","needsReconfirmation","candidatePool","candidateChecks","searchRequests","reviewCount"]:
+              print(f"- {k}: {a.get(k,0)}")
+          print("### Discovery sources")
+          for k,v in a["sourceRuns"].items():
+              print(f"- {k}: {v['status']} {v.get('detail','')} {v.get('remoteStatus','')}")
+          print("### Check outcomes")
+          for k,v in a["checkResults"].items(): print(f"- {k}: {v}")
+          print("### Verified location coverage")
+          for k,v in sorted(a["coverage"].items(),key=lambda kv:(kv[1],kv[0])): print(f"- {k}: {v}")
+          PYTHON
+      - name: Publish only Cheap Eats files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$CHEAP_DATA_DIR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cheap-eats.json cheap-eats-audit.json cheap-eats-state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh LA Cheap Eats"
+            git push origin HEAD:refs/heads/cheap-eats-data
+          fi
