@@ -1,0 +1,1682 @@
+{
+  "trackedLocations": 112,
+  "specials": 200,
+  "everydayItems": 986,
+  "verifiedLocations": 112,
+  "needsReconfirmation": 0,
+  "candidatePool": 37204,
+  "candidateChecks": 500,
+  "websiteReadyCandidates": 373,
+  "websiteReadyChecks": 364,
+  "newLocations": 36,
+  "searchRequests": 0,
+  "coverage": {
+    "Arts District": 1,
+    "West LA": 3,
+    "Monrovia": 1,
+    "Melrose": 1,
+    "Burbank": 4,
+    "El Segundo": 3,
+    "Fairfax": 2,
+    "Studio City": 5,
+    "North Hollywood": 5,
+    "Marina Del Rey": 1,
+    "Downtown LA": 7,
+    "University Park": 1,
+    "Toluca Lake": 1,
+    "Hollywood": 4,
+    "Marina del Rey": 1,
+    "Valley Village": 1,
+    "Venice": 1,
+    "Woodland Hills": 2,
+    "West Hollywood": 3,
+    "Culver City": 3,
+    "Santa Monica": 4,
+    "Mid City": 2,
+    "Sawtelle": 1,
+    "North Hills": 1,
+    "Atwater Village": 4,
+    "Alhambra": 2,
+    "Encino": 2,
+    "Signal Hill": 1,
+    "Glendale": 1,
+    "Long Beach": 7,
+    "Altadena": 1,
+    "Pasadena": 7,
+    "Sherman Oaks": 1,
+    "Montebello": 1,
+    "East Hollywood": 2,
+    "Koreatown": 1,
+    "Westchester": 1,
+    "West Covina": 2,
+    "Los Feliz": 2,
+    "Little Tokyo": 1,
+    "Northridge": 2,
+    "Beverly Hills": 1,
+    "Van Nuys": 1,
+    "Mar Vista": 1,
+    "South Pasadena": 1,
+    "Lincoln Heights": 1,
+    "Sylmar": 1,
+    "Hollywood / Sunset Blvd": 1,
+    "Silver Lake": 1,
+    "Torrance": 1,
+    "Redondo Beach": 1,
+    "Eagle Rock": 1,
+    "San Pedro": 1,
+    "Tujunga": 1,
+    "Westwood": 1,
+    "Sun Valley": 1,
+    "West Los Angeles": 1
+  },
+  "sourceRuns": {
+    "Happy Hours reuse": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "records": 448,
+      "remoteStatus": "ok"
+    },
+    "OpenStreetMap website leads": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "HTTP 502"
+    },
+    "Downtown Long Beach lunch leads": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "request unavailable"
+    },
+    "Meal Steals": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 2,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 1,
+      "more": false
+    },
+    "Eater LA": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 4,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 3,
+      "totalLinks": 23,
+      "more": true
+    },
+    "The Infatuation": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 6,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 5,
+      "totalLinks": 35,
+      "more": true
+    },
+    "Dine LA": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 7,
+      "linked": 6,
+      "websiteHints": 6,
+      "cursor": 6,
+      "totalLinks": 522,
+      "more": true
+    },
+    "Visit Pasadena": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
+    },
+    "Visit Long Beach": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
+    },
+    "Downtown LA": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
+    },
+    "Visit Burbank": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false
+    },
+    "Visit Santa Monica": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 6,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 5,
+      "totalLinks": 13,
+      "more": true
+    },
+    "Chain: Sonoratown": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Shakey’s Pizza Parlor": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 25,
+      "linked": 0,
+      "totalLinks": 24,
+      "cursor": 8,
+      "more": true,
+      "failed": 0
+    },
+    "Chain: Del Taco": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "official locator unavailable"
+    },
+    "Chain: Panda Express": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "official locator unavailable"
+    },
+    "Chain: The Great White Hut": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "official locator unavailable"
+    },
+    "Chain: Flavor of India": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: King Taco": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Prime Pizza": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Baja Cali Fish & Tacos": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Cactus Taqueria": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Pablito's Tacos": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0
+    },
+    "Chain: Daniel's Tacos": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "official locator unavailable"
+    },
+    "Chain: Trejo's Tacos": {
+      "status": "error",
+      "checked": "2026-12-21",
+      "detail": "official locator unavailable"
+    },
+    "County restaurant permits": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "records": 30354,
+      "cursor": -1,
+      "more": false
+    },
+    "County food market permits": {
+      "status": "ok",
+      "checked": "2026-12-21",
+      "records": 10853,
+      "cursor": -1,
+      "more": false
+    }
+  },
+  "checkResults": {
+    "no unambiguous food prices": 134,
+    "website not confirmed": 220,
+    "shared brand menu requires branch review": 95,
+    "verified menu items": 51
+  },
+  "reviewQueue": [
+    {
+      "name": "Hae Ha Heng",
+      "address": "301 S Western Ave #209, Los Angeles, CA",
+      "url": "https://www.myhaehaheng.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Flavor of India",
+      "address": "161 E Orange Grove Ave, Burbank, CA",
+      "url": "https://flavorofindia.com/deals/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Flavor of India",
+      "address": "12321 Ventura Blvd, Studio City, CA",
+      "url": "https://flavorofindia.com/deals/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Flavor of India",
+      "address": "7950 Sunset Blvd #105, West Hollywood, CA",
+      "url": "https://flavorofindia.com/deals/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "LALA’S Argentine Grill",
+      "address": "105 W 9th St, Los Angeles, CA",
+      "url": "https://lalasgrill.com/menu.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "LALA’S Argentine Grill",
+      "address": "7229 Melrose Ave, Los Angeles, CA",
+      "url": "https://lalasgrill.com/menu.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "LALA’S Argentine Grill",
+      "address": "11935 Ventura Blvd, Studio City, CA",
+      "url": "https://lalasgrill.com/menu.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Nalu Vida",
+      "address": "1 Washington Blvd, Venice, CA",
+      "url": "https://naluvida.com/food-menu/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Della Terra",
+      "address": "7675 Beverly Blvd, Los Angeles, CA",
+      "url": "https://dellaterrarestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Magnolia Grille",
+      "address": "10530 Magnolia Blvd, North Hollywood, CA",
+      "url": "https://themagnoliagrille.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "446 N Fairfax Ave, Los Angeles, CA 90036",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "1900 Allen Ave, Altadena, CA 91001",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "141 S Central Ave, Los Angeles, CA 90012",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "603 N Hollywood Way, Burbank, CA 91505",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "1811 Pico Blvd, Santa Monica, CA 90405",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "150 Pacific Coast Hwy Ste A, El Segundo, CA 90245",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "12219 Santa Monica Blvd, Los Angeles, CA 90025",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "6439 Canoga Ave, Woodland Hills, CA 91367",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "5212 Whitsett Ave, Valley Village, CA 91607",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Prime Pizza",
+      "address": "3720 Sepulveda Blvd, Torrance, CA 90505",
+      "url": "https://primepizza.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "2001 W Valley Blvd, Alhambra, CA 91803",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "31 E Main St, Alhambra, CA 91801",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "2487 E Washington Blvd, Pasadena, CA 91104",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "490 N Lake Ave, Pasadena, CA 91101",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "314 W Huntington Dr, Monrovia, CA 91016",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baja Cali Fish & Tacos",
+      "address": "1535 E Amar Rd, West Covina, CA 91792",
+      "url": "https://www.bajacali.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Pablito's Tacos",
+      "address": "3803 W Burbank Blvd, Burbank, CA 91505",
+      "url": "https://pablitostacos.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Pablito's Tacos",
+      "address": "5600 Vineland Ave, North Hollywood, CA 91601",
+      "url": "https://pablitostacos.com/late-night-tacos/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Pablito's Tacos",
+      "address": "14519 Sherman Way, Van Nuys, CA 91405",
+      "url": "https://pablitostacos.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Jimmy E's Bar + Grill",
+      "address": "2951 Cherry Ave, Signal Hill, CA",
+      "url": "https://jimmyesbarandgrill.com/lunch-specials",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Krua Thai",
+      "address": "13130 Sherman Way, North Hollywood, CA 91605",
+      "url": "https://kruathainoho.com/lunch-specials/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Ai Japanese Restaurant",
+      "address": "1013 Fair Oaks Ave, South Pasadena, CA",
+      "url": "https://aisouthpasadena.com/lunch-menu-1130am-3pm/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Tacolina",
+      "address": "2815 Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.tacolina.la/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sonoratown",
+      "address": "208 E 8th St, Los Angeles, CA 90014",
+      "url": "https://www.sonoratown.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sonoratown",
+      "address": "5610 San Vicente Blvd, Los Angeles, CA 90019",
+      "url": "https://www.sonoratown.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sonoratown",
+      "address": "244 E 3rd St, Long Beach, CA 90802",
+      "url": "https://www.sonoratown.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Cactus Taqueria",
+      "address": "4370 Beverly Blvd, Los Angeles, CA 90004",
+      "url": "https://cactustaqueriainc.com/about-us/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Cactus Taqueria",
+      "address": "11401 Moorpark St, Studio City, CA 91602",
+      "url": "https://cactustaqueriainc.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Cactus Taqueria",
+      "address": "4378 Woodman Ave, Sherman Oaks, CA 91423",
+      "url": "https://cactustaqueriainc.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Cactus Taqueria",
+      "address": "16060 Ventura Blvd #103, Encino, CA 91436",
+      "url": "https://cactustaqueriainc.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "A&T Burgers",
+      "address": "11318 S Avalon Blvd, Los Angeles, CA 90061",
+      "url": "https://www.aandtburgers.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "A&T Burgers",
+      "address": "9401 Avalon Blvd, Los Angeles, CA 90003",
+      "url": "https://www.aandtburgers.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kalaveras Silver Lake",
+      "address": "401 Silver Lake Blvd, Los Angeles, CA 90026",
+      "url": "https://kalaveras.com/silver-lake/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Black Cat",
+      "address": "3909 W Sunset Blvd, Los Angeles, CA 90029",
+      "url": "https://www.theblackcatla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bar Besito",
+      "address": "1710 Silver Lake Blvd, Los Angeles, CA",
+      "url": "https://barbesito.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "3626 Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.eatwithbacari.com/silverlake",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "A Tí",
+      "address": "1498 W Sunset Blvd #2, Los Angeles, CA 90026",
+      "url": "https://www.atilosangeles.com/location/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bon Vivant Market & Café",
+      "address": "3155 Glendale Blvd, Los Angeles, CA 90039",
+      "url": "https://bonvivantmarketcafe.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Fable",
+      "address": "1630 Colorado Blvd, Los Angeles, CA 90041",
+      "url": "https://www.thefable.la/happy-hour",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Tabula Rasa Bar",
+      "address": "5125 Hollywood Blvd, Los Angeles, CA 90027",
+      "url": "https://www.tabularasabar.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Love Hour",
+      "address": "532 S Western Ave, Los Angeles, CA 90020",
+      "url": "https://love-hour.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "De La Nonna",
+      "address": "710 E 4th Pl, Los Angeles, CA 90013",
+      "url": "https://www.delanonna.com/contact",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Perch",
+      "address": "448 S Hill St, Los Angeles, CA 90013",
+      "url": "https://www.perchla.com/menu-aperitif",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "33 Taps Silver Lake",
+      "address": "3725 W Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.eatdrink33.com/location/33-taps-silver-lake/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "33 Taps DTLA",
+      "address": "1240 S Figueroa St, Los Angeles, CA 90015",
+      "url": "https://www.eatdrink33.com/location/downtown-la/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "33 Taps Culver City",
+      "address": "9739 Culver Blvd, Culver City, CA 90232",
+      "url": "https://www.eatdrink33.com/location/culver-city/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "33 Taps West Hollywood",
+      "address": "8941 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://www.eatdrink33.com/location/westhollywood/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Henry",
+      "address": "120 N Robertson Blvd, Los Angeles, CA 90048",
+      "url": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Laurel Hardware",
+      "address": "7984 Santa Monica Blvd, West Hollywood, CA 90046",
+      "url": "https://www.laurelhardware.com/home",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Christian’s",
+      "address": "9000 Sunset Blvd, West Hollywood, CA 90069",
+      "url": "https://christianswinebarandrestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Zinqué Century City",
+      "address": "10250 Santa Monica Blvd Suite 2790, Los Angeles, CA 90067",
+      "url": "https://lezinque.com/century-city",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Zinqué West Hollywood",
+      "address": "8684 Melrose Ave, West Hollywood, CA 90069",
+      "url": "https://lezinque.com/west-hollywood",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Coucou Venice",
+      "address": "218 Main St, Venice, CA",
+      "url": "https://www.coucou.la/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Coucou West Hollywood",
+      "address": "9045 Santa Monica Blvd, West Hollywood, CA",
+      "url": "https://www.coucou.la/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Coucou Manhattan Beach",
+      "address": "1131 Manhattan Ave, Manhattan Beach, CA",
+      "url": "https://www.coucou.la/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Bludso’s BBQ Mid-City",
+      "address": "609 N La Brea Ave, Los Angeles, CA",
+      "url": "https://www.bludsosbbq.com/happyhour",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Bludso’s BBQ Santa Monica",
+      "address": "1329 Santa Monica Blvd, Santa Monica, CA",
+      "url": "https://www.bludsosbbq.com/happyhour",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Diner Antonette",
+      "address": "1213–1215 Wilshire Blvd, Santa Monica, CA 90403",
+      "url": "https://www.dinerantonette.com/contact",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Agnes Restaurant & Cheesery",
+      "address": "40 W Green St, Pasadena, CA 91105",
+      "url": "https://www.agnesla.com/menu",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Marina",
+      "address": "841 Cordova St, Pasadena, CA 91101",
+      "url": "https://www.marinapasadena.com/location/marina/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Mixx",
+      "address": "443 E Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://themixxclub.com/happy-hour-pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Islands Burbank",
+      "address": "101 E Orange Grove Ave, Burbank, CA 91502",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Cerritos",
+      "address": "12751 Towne Center Dr N-11, Cerritos, CA 90703",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Long Beach",
+      "address": "55 S Pine Ave, Long Beach, CA 90802",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Manhattan Beach",
+      "address": "3200 N Sepulveda Blvd, Manhattan Beach, CA 90266",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Pasadena",
+      "address": "3533 E Foothill Blvd, Pasadena, CA 91107",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Porter Ranch",
+      "address": "11400 Porter Ranch Dr, Northridge, CA 91326",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Redondo Beach",
+      "address": "1609 Hawthorne Blvd, Redondo Beach, CA 90278",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Sherman Oaks",
+      "address": "14141 Ventura Blvd #2, Sherman Oaks, CA 91423",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Torrance",
+      "address": "2647 Pacific Coast Hwy, Torrance, CA 90505",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Valencia",
+      "address": "24180 Valencia Blvd, Santa Clarita, CA 91355",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands West Covina",
+      "address": "139 N Barranca St, West Covina, CA 91791",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Islands Westchester",
+      "address": "6081 Center Dr #104, Los Angeles, CA 90045",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "El Torito Lakewood",
+      "address": "5242 Lakewood Blvd, Lakewood, CA",
+      "url": "https://www.eltorito.com/location/lakewood/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Redondo Beach",
+      "address": "100 Fishermans Wharf, Redondo Beach, CA",
+      "url": "https://www.eltorito.com/location/redondo-beach/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Woodland Hills",
+      "address": "6040 Canoga Ave, Woodland Hills, CA",
+      "url": "https://www.eltorito.com/location/woodland-hills/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Torrance",
+      "address": "23225 Hawthorne Blvd, Torrance, CA",
+      "url": "https://www.eltorito.com/location/torrance/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Marina del Rey",
+      "address": "13715 Fiji Way, Marina del Rey, CA",
+      "url": "https://www.eltorito.com/location/marina-del-rey/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito West Covina",
+      "address": "3133 E Garvey Ave N, West Covina, CA",
+      "url": "https://www.eltorito.com/location/west-covina/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Northridge",
+      "address": "8855 Tampa Ave, Northridge, CA",
+      "url": "https://www.eltorito.com/location/northridge/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Sherman Oaks",
+      "address": "14433 1/2 Ventura Blvd, Sherman Oaks, CA",
+      "url": "https://www.eltorito.com/location/sherman-oaks/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "El Torito Pasadena",
+      "address": "3333 E Foothill Blvd, Pasadena, CA",
+      "url": "https://www.eltorito.com/location/pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Cerritos",
+      "address": "201 Los Cerritos Center, Cerritos, CA 90703",
+      "url": "https://locations.thecheesecakefactory.com/ca/cerritos-189.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Pasadena",
+      "address": "2 W Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://locations.thecheesecakefactory.com/ca/pasadena-18.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Canoga Park",
+      "address": "6600 Topanga Canyon Blvd Ste 51, Canoga Park, CA 91303",
+      "url": "https://locations.thecheesecakefactory.com/ca/canoga-park-170.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Valencia",
+      "address": "24250 Town Center Dr #110, Valencia, CA 91355",
+      "url": "https://locations.thecheesecakefactory.com/ca/valencia-198.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Fairfax",
+      "address": "189 The Grove Dr K-90, Los Angeles, CA 90036",
+      "url": "https://locations.thecheesecakefactory.com/ca/los-angeles-92.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "The Cheesecake Factory Redondo Beach",
+      "address": "605 N Harbor Dr, Redondo Beach, CA 90277",
+      "url": "https://locations.thecheesecakefactory.com/ca/redondo-beach-3.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Beverly Hills",
+      "address": "364 N Beverly Dr, Beverly Hills, CA 90210",
+      "url": "https://locations.thecheesecakefactory.com/ca/beverly-hills-1.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Glendale",
+      "address": "511 Americana Way, Glendale, CA 91210",
+      "url": "https://locations.thecheesecakefactory.com/ca/glendale-141.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Sherman Oaks",
+      "address": "15301 Ventura Blvd P-1, Sherman Oaks, CA 91403",
+      "url": "https://locations.thecheesecakefactory.com/ca/sherman-oaks-44.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Marina del Rey",
+      "address": "4142 Via Marina, Marina del Rey, CA 90292",
+      "url": "https://locations.thecheesecakefactory.com/ca/marina-del-rey-2.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory Santa Monica",
+      "address": "395 Santa Monica Place Ste 305, Santa Monica, CA 90401",
+      "url": "https://locations.thecheesecakefactory.com/ca/santa-monica-186.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lazy Dog Downtown",
+      "address": "800 W Olympic Blvd A-180, Los Angeles, CA 90015",
+      "url": "https://lazydogrestaurants.com/pages/los-angeles-ca-la-live",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Lazy Dog Cerritos",
+      "address": "278 Los Cerritos Center, Cerritos, CA 90703",
+      "url": "https://lazydogrestaurants.com/pages/cerritos-ca",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lazy Dog Downey",
+      "address": "8800 Apollo Way, Downey, CA 90242",
+      "url": "https://lazydogrestaurants.com/pages/downey-ca",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lazy Dog West Covina",
+      "address": "1440 Plaza Dr, West Covina, CA 91790",
+      "url": "https://lazydogrestaurants.com/pages/west-covina-ca",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lazy Dog Torrance",
+      "address": "3525 W Carson St, Torrance, CA 90503",
+      "url": "https://lazydogrestaurants.com/pages/torrance-ca",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lazy Dog Valencia",
+      "address": "24201 Valencia Blvd, Valencia, CA 91355",
+      "url": "https://lazydogrestaurants.com/pages/valencia-ca",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku West LA",
+      "address": "10925 W Pico Blvd, Los Angeles, CA 90064",
+      "url": "https://www.gyu-kaku.com/west-la/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Torrance",
+      "address": "24631 Crenshaw Blvd, Torrance, CA 90505",
+      "url": "https://www.gyu-kaku.com/torrance/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Downtown",
+      "address": "514 W 7th St, Los Angeles, CA 90014",
+      "url": "https://www.gyu-kaku.com/downtownla/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Gyu-Kaku Pasadena",
+      "address": "70 W Green St, Pasadena, CA 91105",
+      "url": "https://www.gyu-kaku.com/pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Sherman Oaks",
+      "address": "14457 Ventura Blvd, Sherman Oaks, CA 91423",
+      "url": "https://www.gyu-kaku.com/sherman-oaks/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Beverly Hills",
+      "address": "163 N La Cienega Blvd, Beverly Hills, CA 90211",
+      "url": "https://www.gyu-kaku.com/beverly-hills/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Burbank",
+      "address": "116 S San Fernando Blvd, Burbank, CA 91502",
+      "url": "https://www.gyu-kaku.com/burbank/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Cerritos",
+      "address": "11324 South St, Cerritos, CA 90703",
+      "url": "https://www.gyu-kaku.com/cerritos/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gyu-Kaku Valencia",
+      "address": "27025 McBean Pkwy, Valencia, CA 91355",
+      "url": "https://www.gyu-kaku.com/valencia/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bar CDMX",
+      "address": "515 W 7th St, Los Angeles, CA 90014",
+      "url": "https://www.barcdmx.la/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bar Magnolia",
+      "address": "939 S Figueroa St Ste 400, Los Angeles, CA 90015",
+      "url": "https://www.hotelfigueroa.com/bars-restaurants/bar-magnolia/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Damian",
+      "address": "2132 E 7th Pl, Los Angeles, CA 90021",
+      "url": "https://damianrestaurants.com/damian/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Library Bar",
+      "address": "630 W 6th St Ste 116A, Los Angeles, CA 90017",
+      "url": "https://www.librarybarla.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Moonlark’s Dinette",
+      "address": "1060 S Broadway, Los Angeles, CA 90015",
+      "url": "https://moonlarksla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lunetta",
+      "address": "2420 / 2424 Pico Blvd, Santa Monica, CA 90405",
+      "url": "https://www.lunettasm.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "AJA Vineyards",
+      "address": "1417 2nd St Ste C, Santa Monica, CA 90401",
+      "url": "https://www.ajavineyards.com/visit",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Red O",
+      "address": "1541 Ocean Ave Ste 120, Santa Monica, CA 90401",
+      "url": "https://www.redorestaurant.com/santa-monica",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sirena at The Georgian",
+      "address": "1415 Ocean Ave, Santa Monica, CA 90401",
+      "url": "https://www.thegeorgian.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "North Italia Santa Monica",
+      "address": "1442 2nd Street, Santa Monica, CA 90401",
+      "url": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "North Italia El Segundo",
+      "address": "840 S CA-1 #110, El Segundo, CA 90245",
+      "url": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "North Italia Torrance",
+      "address": "21532 Hawthorne Blvd, Torrance, CA 90503",
+      "url": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "North Italia Canoga Park",
+      "address": "6600 Topanga Canyon Blvd Suite #52, Canoga Park, CA 91303",
+      "url": "https://www.northitalia.com/locations/topanga-ca/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sushisamba",
+      "address": "639 N La Peer Dr, West Hollywood, CA 90069",
+      "url": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Ruth's Chris Steak House Pasadena",
+      "address": "369 E Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://www.ruthschris.com/happy-hour/ca/pasadena-restaurant/7334",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Kabuki Japanese Restaurant Pasadena",
+      "address": "2675 E Colorado Blvd, Pasadena, CA 91107",
+      "url": "https://www.kabukirestaurants.com/location/kabuki-restaurants-pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Finney’s Crafthouse Burbank",
+      "address": "164 E Palm Ave #102, Burbank, CA 91502",
+      "url": "https://finneyscrafthouse.com/locations/burbank/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Finney’s Crafthouse Porter Ranch",
+      "address": "20065 Rinaldi St Suite 170, Porter Ranch, CA 91326",
+      "url": "https://finneyscrafthouse.com/locations/porter-ranch/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Finney’s Crafthouse Stevenson Ranch",
+      "address": "25636 The Old Road, Stevenson Ranch, CA 91381",
+      "url": "https://finneyscrafthouse.com/locations/stevenson-ranch/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Finney’s Crafthouse Claremont",
+      "address": "129 Harvard Ave N, Claremont, CA 91711",
+      "url": "https://finneyscrafthouse.com/locations/claremont/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Zarape Cocina & Cantina West Hollywood",
+      "address": "8351 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://zarapecocinacantina.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Zarape Cocina & Cantina Long Beach",
+      "address": "4702 2nd St, Long Beach, CA 90803",
+      "url": "https://zarapecocinacantina.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Engine Co. No. 28",
+      "address": "644 S Figueroa St, Los Angeles, CA 90017",
+      "url": "https://www.engineco.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "La Boheme",
+      "address": "8400 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://www.labohemeweho.com/location/la-boheme/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Granville",
+      "address": "121 N San Fernando Blvd, Burbank, CA 91502",
+      "url": "https://www.granville.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Granville",
+      "address": "8701 Beverly Blvd, West Hollywood, CA 90048",
+      "url": "https://www.granville.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Granville",
+      "address": "11136 Magnolia Blvd, North Hollywood, CA 91601",
+      "url": "https://www.granville.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Granville",
+      "address": "12345 Ventura Blvd, Studio City, CA 91604",
+      "url": "https://www.granville.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Granville",
+      "address": "270 S Lake Ave, Pasadena, CA 91101",
+      "url": "https://www.granville.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Barney’s Beanery",
+      "address": "99 E Colorado Blvd, Pasadena, CA 91105",
+      "url": "https://barneysbeanery.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Barney’s Beanery",
+      "address": "1351 3rd Street Promenade, Santa Monica, CA 90401",
+      "url": "https://barneysbeanery.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Barney’s Beanery",
+      "address": "1037 Broxton Ave, Los Angeles, CA 90024",
+      "url": "https://barneysbeanery.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Eureka!",
+      "address": "12101 S Crenshaw Blvd, Hawthorne, CA 90250",
+      "url": "https://eurekarestaurantgroup.com/locations/hawthorne-tasting-kitchen",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Eureka!",
+      "address": "11167 E 183rd St, Cerritos, CA 90703",
+      "url": "https://eurekarestaurantgroup.com/locations/cerritos",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Eureka!",
+      "address": "6250 Topanga Canyon Blvd, Woodland Hills, CA 91367",
+      "url": "https://eurekarestaurantgroup.com/locations/woodland-hills",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Eureka!",
+      "address": "580 W First St, Claremont, CA 91711",
+      "url": "https://eurekarestaurantgroup.com/locations/claremont",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "2308 S Union Ave, Los Angeles, CA 90007",
+      "url": "https://www.eatwithbacari.com/west-adams",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "757 Americana Way, Glendale, CA 91210",
+      "url": "https://www.eatwithbacari.com/glendale",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "8030 W 3rd St #3/4, Los Angeles, CA 90048",
+      "url": "https://www.eatwithbacari.com/west-3rd",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "3833 Main St, Culver City, CA 90232",
+      "url": "https://www.eatwithbacari.com/culver-city",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "6805 S Vista Del Mar Ln, Playa Del Rey, CA 90293",
+      "url": "https://www.eatwithbacari.com/playa-del-rey",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "14106 Ventura Blvd, Sherman Oaks, CA 91423",
+      "url": "https://www.eatwithbacari.com/sherman-oaks",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Fleming’s Prime Steakhouse",
+      "address": "800 W Olympic Blvd #A135, Los Angeles, CA 90015",
+      "url": "https://www.flemingssteakhouse.com/locations/ca/los-angeles/prime-steakhouse",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Fleming’s Prime Steakhouse",
+      "address": "6373 Topanga Canyon Blvd, Woodland Hills, CA 91367",
+      "url": "https://www.flemingssteakhouse.com/locations/ca/woodland-hills/prime-steakhouse",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Fleming’s Prime Steakhouse",
+      "address": "2301 Rosecrans Ave #1125, El Segundo, CA 90245",
+      "url": "https://www.flemingssteakhouse.com/locations/ca/el-segundo/prime-steakhouse",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sushi Roku",
+      "address": "3110 Sepulveda Blvd, Manhattan Beach, CA 90266",
+      "url": "https://www.sushiroku.com/location/manhattan-beach/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sushi Roku",
+      "address": "33 Miller Alley, Pasadena, CA 91103",
+      "url": "https://www.sushiroku.com/location/pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sushi Roku",
+      "address": "1401 Ocean Ave, Santa Monica, CA 90401",
+      "url": "https://www.sushiroku.com/location/santa-monica/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The CanTiki",
+      "address": "11100 Magnolia Blvd, North Hollywood, CA 91601",
+      "url": "https://www.thecantiki.com/happy-hour",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Ospi",
+      "address": "2025 Pacific Ave, Venice, CA 90291",
+      "url": "https://ospi.com/venice/hours-location",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Beach and Brew",
+      "address": "405 Washington Blvd, Venice, CA 90292",
+      "url": "https://www.beachandbrewvenice.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wood Ranch",
+      "address": "110 N 1st St, Burbank, CA 91502",
+      "url": "https://www.woodranch.com/restaurants/burbank/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wood Ranch",
+      "address": "5050 Cornell Rd, Agoura Hills, CA 91301",
+      "url": "https://www.woodranch.com/restaurants/agourahills/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wood Ranch",
+      "address": "9301 Tampa Ave, Northridge, CA 91324",
+      "url": "https://www.woodranch.com/restaurants/Northridge/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wood Ranch",
+      "address": "1550 Rosecrans Ave, Manhattan Beach, CA 90266",
+      "url": "https://www.woodranch.com/restaurants/manhattan-beach/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Morton’s The Steakhouse",
+      "address": "6250 Canoga Ave Suite 111, Woodland Hills, CA 91367",
+      "url": "https://www.mortons.com/location/mortons-the-steakhouse-woodland-hills-ca/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wildcrust",
+      "address": "4705 YORK BLVD UNIT 103 & 104, LOS ANGELES, CA 90042",
+      "url": "https://www.wildcrustla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Lure Fish House",
+      "address": "30970 RUSSELL RANCH RD, WESTLAKE VILLAGE, CA 91362",
+      "url": "https://www.lurefishhouse.com/location/lure-fish-house-westlake/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Lure Fish House",
+      "address": "20001 RINALDI ST STE S7, PORTER RANCH, CA 91326",
+      "url": "https://www.lurefishhouse.com/location/lure-fish-house-porter-ranch/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Bacari",
+      "address": "9601 BRIGHTON WAY, BEVERLY HILLS, CA 90210",
+      "url": "https://www.eatwithbacari.com/beverly-hills",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Eureka!",
+      "address": "183 on 11167 East 183rd Street, Cerritos, CA 90703",
+      "url": "https://eurekarestaurantgroup.com/locations/cerritos",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Twohey'S Restaurant",
+      "address": "424 FAIR OAKS AVE, SOUTH PASADENA, CA 91030",
+      "url": "https://www.twoheys.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bacari",
+      "address": "5620 2nd St., Long Beach, CA 90803",
+      "url": "https://www.eatwithbacari.com/long-beach",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Simonette",
+      "address": "3927 VAN BUREN PL, CULVER CITY, CA 90232",
+      "url": "https://www.palisociety.com/hotels/culver-city/dining",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "By Brazil",
+      "address": "1615 CABRILLO AVE, TORRANCE, CA 90501",
+      "url": "https://bybrazilbarbeque.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Alexander'S Steakhouse",
+      "address": "111 N LOS ROBLES AVE, PASADENA, CA 91101",
+      "url": "https://alexanderssteakhouse.com/pasadena/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Manchester",
+      "address": "8522 LINCOLN BLVD, LOS ANGELES, CA 90045",
+      "url": "https://www.themanchester.la/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Great Greek",
+      "address": "13362 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "https://greatgreek.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Casa Martin",
+      "address": "1654 OCEAN AVE UNIT B&C, SANTA MONICA, CA 90401",
+      "url": "https://www.casamartinsm.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Tokyo Wako",
+      "address": "401 East Huntington Drive, Arcadia, CA 91006",
+      "url": "https://www.tokyo-wako.com/location/tokyo-wako-arcadia/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Big Way Hot Pot",
+      "address": "500 N ATLANTIC BLVD # 116, MONTEREY PARK, CA 91754",
+      "url": "https://www.bigwayhotpot.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Gaucho Beach",
+      "address": "780 E SHORELINE DR, LONG BEACH, CA 90802",
+      "url": "https://www.gauchobeach.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Fox & Farrow",
+      "address": "1332 Hermosa Avenue, Hermosa Beach, CA 90254",
+      "url": "https://www.foxandfarrow.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Waterfront",
+      "address": "205 Ocean Front Walk, Los Angeles, CA 90291",
+      "url": "https://www.thewaterfrontvenice.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Normandie Club",
+      "address": "3612 West 6th Street, Los Angeles, CA 90020",
+      "url": "https://www.thenormandieclub.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Cafe O",
+      "address": "270 E MAGNOLIA BLVD, BURBANK, CA 91502",
+      "url": "https://cafeorestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Belles Beach House",
+      "address": "24 WINDWARD AVE, VENICE, CA 90291",
+      "url": "https://www.bellesbeachhouse.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Ai",
+      "address": "1013 Fair Oaks Avenue, South Pasadena, CA 91030",
+      "url": "https://aisouthpasadena.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Port City Tavern",
+      "address": "4306 E ANAHEIM ST, LONG BEACH, CA 90804",
+      "url": "https://www.portcitytavernlb.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Darling",
+      "address": "631 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.darling.la/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Dave & Buster'S",
+      "address": "400 S BALDWIN AVE # 93OU, ARCADIA, CA 91007",
+      "url": "https://www.daveandbusters.com/us/en/about/locations/arcadia-santa-anita",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Formosa",
+      "address": "7156 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
+      "url": "https://theformosacafe.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Fred 62",
+      "address": "1850 N VERMONT AVE, LOS ANGELES, CA 90027",
+      "url": "https://fred62.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Casa Madera",
+      "address": "8440 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.thecasamadera.com/locations/west-hollywood-california",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Shakey'S Pizza Parlor",
+      "address": "1955 S ATLANTIC BLVD, MONTEREY PARK, CA 91754",
+      "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sur Restaurant",
+      "address": "606-614 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.surrestaurant.com/location/sur-restaurant/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "FYC Bar + Kitchen",
+      "address": "322 North Pass Avenue, Burbank, CA 91505",
+      "url": "https://www.hotelamarano.com/dining/fyc-bar-and-kitchen/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "address": "400 S BALDWIN AVE STE #903, ARCADIA, CA 91007",
+      "url": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Formosa Cafe",
+      "address": "7156 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
+      "url": "https://theformosacafe.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Jinya Ramen Bar",
+      "address": "700 WILSHIRE BLVD UNIT B, LOS ANGELES, CA 90017",
+      "url": "https://www.jinyaramenbar.com/locations/downtown-la/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "1212 Santa Monica",
+      "address": "1212 3rd Street Promenade, Santa Monica, CA 90401",
+      "url": "https://www.1212santamonica.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "A Food Affair Restaurant",
+      "address": "1513 South Robertson Blvd., Los Angeles, CA 90035",
+      "url": "https://www.afoodaffair.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "ABSteak by Chef Akira Back",
+      "address": "8500 Beverly Blvd., Los Angeles, CA 90048",
+      "url": "https://absteakla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Barney'S Beanery",
+      "address": "8447 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://barneysbeanery.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Joselito'S",
+      "address": "2345 HONOLULU AVE, MONTROSE, CA 91020",
+      "url": "https://joselitosmontrose.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Little Belize Restaurant",
+      "address": "217 E NUTWOOD ST, INGLEWOOD, CA 90301",
+      "url": "https://littlebelizerestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Shakey'S Pizza Parlor",
+      "address": "2234 W VALLEY BLVD, ALHAMBRA, CA 91803",
+      "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Shakey'S Pizza Parlor",
+      "address": "9290 E WHITTIER BLVD, PICO RIVERA, CA 90660",
+      "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kalaveras",
+      "address": "16530 BELLFLOWER BLVD, BELLFLOWER, CA 90706",
+      "url": "https://kalaveras.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Flavor Of India",
+      "address": "7950 SUNSET BLVD # 105, LOS ANGELES, CA 90046",
+      "url": "https://flavorofindia.com/deals/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Zinque",
+      "address": "939 S BROADWAY # 1, LOS ANGELES, CA 90015",
+      "url": "https://lezinque.com/century-city",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sushi Stop",
+      "address": "116 E PALM AVE, BURBANK, CA 91384",
+      "url": "https://sushistop.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kalaveras",
+      "address": "1418 S AZUSA AVE, INDUSTRY, CA 91748",
+      "url": "https://kalaveras.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kokoroll Cafe",
+      "address": "22749 HAWTHORNE BLVD, TORRANCE, CA 90505",
+      "url": "https://kokorollcafe.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Zinque",
+      "address": "23841 MALIBU RD UNIT 21, MALIBU, CA 90265",
+      "url": "https://lezinque.com/century-city",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kbella Pizza Llc",
+      "address": "11028 WASHINGTON BLVD, CULVER CITY, CA 90232",
+      "url": "https://www.kbellapizza.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Cactus Taqueria Encino",
+      "address": "16060 VENTURA BLVD 103, ENCINO, CA 91436",
+      "url": "https://cactustaqueriainc.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Stagger Coffee",
+      "address": "3069 1/2 W 8TH ST, LOS ANGELES, CA 90005",
+      "url": "https://staggercoffee.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Malou Coffee",
+      "address": "912 S BARRINGTON AVE, LOS ANGELES, CA 90049",
+      "url": "https://www.maloucoffee.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Happy Lamb Hot Pot",
+      "address": "17603 COLIMA, CITY OF INDUSTRY, CA 91748",
+      "url": "https://happylambhotpot.com/locations/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Big Way Hot Pot",
+      "address": "18904 GALE AVE, ROWLAND HEIGHTS, CA 91748",
+      "url": "https://www.bigwayhotpot.com/",
+      "reason": "shared brand menu requires branch review"
+    }
+  ],
+  "reviewCount": 229
+}
