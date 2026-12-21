@@ -1,20 +1,24 @@
 {
   "schema": 2,
   "generatedAt": "2026-12-20",
-  "trackedLocations": 144,
-  "eligibleLocations": 128,
+  "trackedLocations": 161,
+  "eligibleLocations": 144,
   "newLocations": 0,
-  "rechecked": 0,
-  "candidateChecks": 2,
-  "candidatePool": 34536,
-  "withoutWebsite": 34527,
-  "withWebsite": 9,
+  "rechecked": 17,
+  "candidateChecks": 0,
+  "candidatePool": 33878,
+  "withoutWebsite": 33868,
+  "withWebsite": 10,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
+  "knownClosedLocations": 1,
   "results": {
-    "website/address not corroborated": 1,
-    "no explicit recurring happy-hour schedule": 1
+    "partial schedule match; review": 2,
+    "conflicting or multiple schedules": 1,
+    "website/address not corroborated": 2,
+    "schedule reconfirmed": 9,
+    "robots unavailable or restricted": 3
   },
   "sourceRuns": {
     "abc": {
@@ -33,22 +37,22 @@
     },
     "osm": {
       "status": "unavailable",
-      "detail": "HTTP 502"
+      "detail": "request unavailable"
     },
     "Downtown LA Happy Hour Finder": {
       "status": "refreshed",
       "updated": "2026-12-20",
       "pages": 3,
       "linked": 0,
-      "cursor": 4,
+      "cursor": 6,
       "totalLinks": 2
     },
     "Visit Santa Monica business specials": {
       "status": "refreshed",
       "updated": "2026-12-20",
       "pages": 15,
-      "linked": 2,
-      "cursor": 28,
+      "linked": 1,
+      "cursor": 42,
       "totalLinks": 29
     },
     "Visit Long Beach dining": {
@@ -56,17 +60,17 @@
       "updated": "2026-12-20",
       "pages": 15,
       "linked": 0,
-      "cursor": 28,
+      "cursor": 42,
       "totalLinks": 14
     }
   },
   "neighborhoods": {
     "Acton": {
-      "candidates": 18,
+      "candidates": 16,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 18,
+      "awaitingWebsite": 16,
       "candidateChecked": 0,
       "review": 0
     },
@@ -89,11 +93,11 @@
       "review": 0
     },
     "Alhambra": {
-      "candidates": 296,
+      "candidates": 292,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 296,
+      "awaitingWebsite": 292,
       "candidateChecked": 0,
       "review": 0
     },
@@ -107,29 +111,29 @@
       "review": 0
     },
     "Arcadia": {
-      "candidates": 349,
+      "candidates": 332,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 349,
+      "awaitingWebsite": 332,
       "candidateChecked": 0,
       "review": 0
     },
     "Arleta": {
-      "candidates": 38,
+      "candidates": 36,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 38,
+      "awaitingWebsite": 36,
       "candidateChecked": 0,
       "review": 0
     },
     "Artesia": {
-      "candidates": 203,
+      "candidates": 196,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 203,
+      "awaitingWebsite": 196,
       "candidateChecked": 0,
       "review": 0
     },
@@ -152,20 +156,20 @@
       "review": 0
     },
     "Avalon": {
-      "candidates": 89,
+      "candidates": 86,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 89,
+      "awaitingWebsite": 86,
       "candidateChecked": 0,
       "review": 0
     },
     "Azusa": {
-      "candidates": 180,
+      "candidates": 175,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 180,
+      "awaitingWebsite": 175,
       "candidateChecked": 0,
       "review": 0
     },
@@ -179,11 +183,11 @@
       "review": 0
     },
     "Baldwin Park": {
-      "candidates": 161,
+      "candidates": 160,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 161,
+      "awaitingWebsite": 160,
       "candidateChecked": 0,
       "review": 0
     },
@@ -206,29 +210,29 @@
       "review": 0
     },
     "Bell Gardens": {
-      "candidates": 103,
+      "candidates": 102,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 103,
+      "awaitingWebsite": 102,
       "candidateChecked": 0,
       "review": 0
     },
     "Bellflower": {
-      "candidates": 203,
+      "candidates": 202,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 203,
+      "awaitingWebsite": 202,
       "candidateChecked": 0,
       "review": 0
     },
     "Beverly Hills": {
-      "candidates": 328,
+      "candidates": 320,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 328,
+      "awaitingWebsite": 320,
       "candidateChecked": 0,
       "review": 0
     },
@@ -269,11 +273,11 @@
       "review": 0
     },
     "Burbank": {
-      "candidates": 582,
+      "candidates": 573,
       "hasWebsite": 0,
-      "tracked": 2,
-      "eligible": 2,
-      "awaitingWebsite": 582,
+      "tracked": 3,
+      "eligible": 3,
+      "awaitingWebsite": 573,
       "candidateChecked": 0,
       "review": 0
     },
@@ -287,38 +291,38 @@
       "review": 0
     },
     "Calabasas": {
-      "candidates": 96,
+      "candidates": 91,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 96,
+      "awaitingWebsite": 91,
       "candidateChecked": 0,
       "review": 0
     },
     "Canoga Park": {
-      "candidates": 269,
+      "candidates": 263,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 269,
+      "awaitingWebsite": 263,
       "candidateChecked": 0,
       "review": 0
     },
     "Canyon Country": {
-      "candidates": 70,
+      "candidates": 69,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 70,
+      "awaitingWebsite": 69,
       "candidateChecked": 0,
       "review": 0
     },
     "Carson": {
-      "candidates": 305,
+      "candidates": 301,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 305,
+      "awaitingWebsite": 301,
       "candidateChecked": 0,
       "review": 0
     },
@@ -377,11 +381,11 @@
       "review": 0
     },
     "Cerritos": {
-      "candidates": 251,
+      "candidates": 247,
       "hasWebsite": 0,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 251,
+      "awaitingWebsite": 247,
       "candidateChecked": 0,
       "review": 0
     },
@@ -395,11 +399,11 @@
       "review": 0
     },
     "Chatsworth": {
-      "candidates": 149,
+      "candidates": 147,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 149,
+      "awaitingWebsite": 147,
       "candidateChecked": 0,
       "review": 0
     },
@@ -440,11 +444,11 @@
       "review": 0
     },
     "Claremont": {
-      "candidates": 194,
+      "candidates": 191,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 194,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 191,
       "candidateChecked": 0,
       "review": 0
     },
@@ -467,11 +471,11 @@
       "review": 0
     },
     "Commerce": {
-      "candidates": 105,
+      "candidates": 104,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 105,
+      "awaitingWebsite": 104,
       "candidateChecked": 0,
       "review": 0
     },
@@ -503,11 +507,11 @@
       "review": 0
     },
     "Covina": {
-      "candidates": 246,
+      "candidates": 244,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 246,
+      "awaitingWebsite": 244,
       "candidateChecked": 0,
       "review": 0
     },
@@ -530,11 +534,11 @@
       "review": 0
     },
     "Culver City": {
-      "candidates": 388,
+      "candidates": 377,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 388,
+      "awaitingWebsite": 377,
       "candidateChecked": 0,
       "review": 0
     },
@@ -548,28 +552,28 @@
       "review": 0
     },
     "Diamond Bar": {
-      "candidates": 167,
+      "candidates": 162,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 167,
+      "awaitingWebsite": 162,
       "candidateChecked": 0,
       "review": 0
     },
     "Downey": {
-      "candidates": 408,
+      "candidates": 401,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 408,
+      "awaitingWebsite": 401,
       "candidateChecked": 0,
       "review": 0
     },
     "Downtown": {
       "candidates": 0,
       "hasWebsite": 0,
-      "tracked": 18,
-      "eligible": 16,
+      "tracked": 19,
+      "eligible": 17,
       "awaitingWebsite": 0,
       "candidateChecked": 0,
       "review": 2
@@ -665,11 +669,11 @@
       "review": 0
     },
     "Duarte": {
-      "candidates": 83,
+      "candidates": 82,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 83,
+      "awaitingWebsite": 82,
       "candidateChecked": 0,
       "review": 0
     },
@@ -719,20 +723,20 @@
       "review": 0
     },
     "El Monte": {
-      "candidates": 275,
+      "candidates": 274,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 275,
+      "awaitingWebsite": 274,
       "candidateChecked": 0,
       "review": 0
     },
     "El Segundo": {
-      "candidates": 249,
+      "candidates": 245,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 249,
+      "awaitingWebsite": 245,
       "candidateChecked": 0,
       "review": 0
     },
@@ -746,11 +750,11 @@
       "review": 0
     },
     "Encino": {
-      "candidates": 180,
+      "candidates": 176,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 180,
+      "awaitingWebsite": 176,
       "candidateChecked": 0,
       "review": 0
     },
@@ -773,11 +777,11 @@
       "review": 0
     },
     "Gardena": {
-      "candidates": 431,
+      "candidates": 421,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 431,
+      "awaitingWebsite": 421,
       "candidateChecked": 0,
       "review": 0
     },
@@ -791,20 +795,20 @@
       "review": 0
     },
     "Glendale": {
-      "candidates": 698,
+      "candidates": 686,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 698,
+      "awaitingWebsite": 686,
       "candidateChecked": 0,
       "review": 0
     },
     "Glendora": {
-      "candidates": 206,
+      "candidates": 198,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 206,
+      "awaitingWebsite": 198,
       "candidateChecked": 0,
       "review": 0
     },
@@ -818,11 +822,11 @@
       "review": 0
     },
     "Granada Hills": {
-      "candidates": 131,
+      "candidates": 129,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 131,
+      "awaitingWebsite": 129,
       "candidateChecked": 0,
       "review": 0
     },
@@ -845,11 +849,11 @@
       "review": 0
     },
     "Hacienda Heights": {
-      "candidates": 113,
+      "candidates": 112,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 113,
+      "awaitingWebsite": 112,
       "candidateChecked": 0,
       "review": 0
     },
@@ -890,20 +894,20 @@
       "review": 0
     },
     "Hawthorne": {
-      "candidates": 210,
+      "candidates": 209,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 210,
+      "awaitingWebsite": 209,
       "candidateChecked": 0,
       "review": 0
     },
     "Hermosa Beach": {
-      "candidates": 155,
+      "candidates": 147,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 155,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 147,
       "candidateChecked": 0,
       "review": 0
     },
@@ -953,20 +957,20 @@
       "review": 0
     },
     "Industry": {
-      "candidates": 141,
+      "candidates": 132,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 141,
+      "awaitingWebsite": 132,
       "candidateChecked": 0,
       "review": 0
     },
     "Inglewood": {
-      "candidates": 339,
+      "candidates": 338,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 339,
+      "awaitingWebsite": 338,
       "candidateChecked": 0,
       "review": 0
     },
@@ -998,11 +1002,11 @@
       "review": 0
     },
     "La Canada Flintridge": {
-      "candidates": 89,
+      "candidates": 86,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 89,
+      "awaitingWebsite": 86,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1025,11 +1029,11 @@
       "review": 0
     },
     "La Mirada": {
-      "candidates": 150,
+      "candidates": 149,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 150,
+      "awaitingWebsite": 149,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1043,20 +1047,20 @@
       "review": 0
     },
     "La Puente": {
-      "candidates": 206,
+      "candidates": 205,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 206,
+      "awaitingWebsite": 205,
       "candidateChecked": 0,
       "review": 0
     },
     "La Verne": {
-      "candidates": 145,
+      "candidates": 141,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 145,
+      "awaitingWebsite": 141,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1070,11 +1074,11 @@
       "review": 0
     },
     "Lake Hughes": {
-      "candidates": 7,
+      "candidates": 6,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 7,
+      "awaitingWebsite": 6,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1106,20 +1110,20 @@
       "review": 0
     },
     "Lakewood": {
-      "candidates": 254,
+      "candidates": 251,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 254,
+      "awaitingWebsite": 251,
       "candidateChecked": 0,
       "review": 0
     },
     "Lancaster": {
-      "candidates": 466,
+      "candidates": 461,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 466,
+      "awaitingWebsite": 461,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1187,38 +1191,38 @@
       "review": 0
     },
     "Llano": {
-      "candidates": 2,
+      "candidates": 1,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 2,
+      "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
     },
     "Lomita": {
-      "candidates": 109,
+      "candidates": 106,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 109,
+      "awaitingWebsite": 106,
       "candidateChecked": 0,
       "review": 0
     },
     "Long Beach": {
-      "candidates": 546,
+      "candidates": 543,
       "hasWebsite": 6,
-      "tracked": 5,
-      "eligible": 5,
-      "awaitingWebsite": 540,
+      "tracked": 7,
+      "eligible": 6,
+      "awaitingWebsite": 537,
       "candidateChecked": 6,
-      "review": 0
+      "review": 1
     },
     "Los Angeles": {
-      "candidates": 9087,
+      "candidates": 8921,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 9087,
+      "awaitingWebsite": 8921,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1232,29 +1236,29 @@
       "review": 1
     },
     "Lynwood": {
-      "candidates": 173,
+      "candidates": 171,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 173,
+      "awaitingWebsite": 171,
       "candidateChecked": 0,
       "review": 0
     },
     "Malibu": {
-      "candidates": 107,
+      "candidates": 99,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 107,
+      "awaitingWebsite": 99,
       "candidateChecked": 0,
       "review": 0
     },
     "Manhattan Beach": {
-      "candidates": 220,
+      "candidates": 209,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 220,
+      "awaitingWebsite": 209,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1268,19 +1272,19 @@
       "review": 0
     },
     "Marina Del Rey": {
-      "candidates": 155,
+      "candidates": 149,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 155,
+      "awaitingWebsite": 149,
       "candidateChecked": 0,
       "review": 0
     },
     "Marina del Rey": {
       "candidates": 1,
       "hasWebsite": 0,
-      "tracked": 2,
-      "eligible": 2,
+      "tracked": 3,
+      "eligible": 3,
       "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
@@ -1367,38 +1371,38 @@
       "review": 0
     },
     "Monrovia": {
-      "candidates": 186,
+      "candidates": 181,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 186,
+      "awaitingWebsite": 181,
       "candidateChecked": 0,
       "review": 0
     },
     "Montebello": {
-      "candidates": 236,
+      "candidates": 232,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 0,
-      "awaitingWebsite": 236,
+      "awaitingWebsite": 232,
       "candidateChecked": 0,
       "review": 1
     },
     "Monterey Park": {
-      "candidates": 255,
+      "candidates": 248,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 255,
+      "awaitingWebsite": 248,
       "candidateChecked": 0,
       "review": 0
     },
     "Montrose": {
-      "candidates": 64,
+      "candidates": 61,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 64,
+      "awaitingWebsite": 61,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1421,11 +1425,11 @@
       "review": 0
     },
     "Newhall": {
-      "candidates": 69,
+      "candidates": 65,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 69,
+      "awaitingWebsite": 65,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1439,11 +1443,11 @@
       "review": 0
     },
     "North Hollywood": {
-      "candidates": 528,
+      "candidates": 522,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 528,
+      "awaitingWebsite": 522,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1475,11 +1479,11 @@
       "review": 0
     },
     "Northridge": {
-      "candidates": 393,
+      "candidates": 383,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 1,
-      "awaitingWebsite": 393,
+      "awaitingWebsite": 383,
       "candidateChecked": 0,
       "review": 1
     },
@@ -1520,11 +1524,11 @@
       "review": 0
     },
     "Norwalk": {
-      "candidates": 239,
+      "candidates": 238,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 239,
+      "awaitingWebsite": 238,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1556,11 +1560,11 @@
       "review": 0
     },
     "Pacoima": {
-      "candidates": 122,
+      "candidates": 119,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 122,
+      "awaitingWebsite": 119,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1574,11 +1578,11 @@
       "review": 0
     },
     "Palmdale": {
-      "candidates": 443,
+      "candidates": 429,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 443,
+      "awaitingWebsite": 429,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1592,29 +1596,29 @@
       "review": 0
     },
     "Palos Verdes Estates": {
-      "candidates": 17,
+      "candidates": 16,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 17,
+      "awaitingWebsite": 16,
       "candidateChecked": 0,
       "review": 0
     },
     "Panorama City": {
-      "candidates": 172,
+      "candidates": 171,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 172,
+      "awaitingWebsite": 171,
       "candidateChecked": 0,
       "review": 0
     },
     "Paramount": {
-      "candidates": 151,
+      "candidates": 150,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 151,
+      "awaitingWebsite": 150,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1628,11 +1632,11 @@
       "review": 0
     },
     "Pasadena": {
-      "candidates": 328,
+      "candidates": 327,
       "hasWebsite": 0,
-      "tracked": 10,
-      "eligible": 9,
-      "awaitingWebsite": 328,
+      "tracked": 14,
+      "eligible": 13,
+      "awaitingWebsite": 327,
       "candidateChecked": 0,
       "review": 1
     },
@@ -1655,20 +1659,20 @@
       "review": 0
     },
     "Pico Rivera": {
-      "candidates": 209,
+      "candidates": 206,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 209,
+      "awaitingWebsite": 206,
       "candidateChecked": 0,
       "review": 0
     },
     "Playa Del Rey": {
-      "candidates": 38,
+      "candidates": 36,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 38,
+      "awaitingWebsite": 36,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1682,20 +1686,20 @@
       "review": 0
     },
     "Pomona": {
-      "candidates": 363,
+      "candidates": 358,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 363,
+      "awaitingWebsite": 358,
       "candidateChecked": 0,
       "review": 0
     },
     "Porter Ranch": {
-      "candidates": 48,
+      "candidates": 45,
       "hasWebsite": 0,
-      "tracked": 1,
-      "eligible": 1,
-      "awaitingWebsite": 48,
+      "tracked": 2,
+      "eligible": 2,
+      "awaitingWebsite": 45,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1736,20 +1740,20 @@
       "review": 0
     },
     "Redondo Beach": {
-      "candidates": 397,
+      "candidates": 386,
       "hasWebsite": 0,
       "tracked": 5,
       "eligible": 4,
-      "awaitingWebsite": 397,
+      "awaitingWebsite": 386,
       "candidateChecked": 0,
       "review": 1
     },
     "Reseda": {
-      "candidates": 146,
+      "candidates": 145,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 146,
+      "awaitingWebsite": 145,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1772,20 +1776,20 @@
       "review": 0
     },
     "Rolling Hills Estates": {
-      "candidates": 58,
+      "candidates": 56,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 58,
+      "awaitingWebsite": 56,
       "candidateChecked": 0,
       "review": 0
     },
     "Rosemead": {
-      "candidates": 196,
+      "candidates": 193,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 196,
+      "awaitingWebsite": 193,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1799,11 +1803,11 @@
       "review": 0
     },
     "Rowland Heights": {
-      "candidates": 271,
+      "candidates": 261,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 271,
+      "awaitingWebsite": 261,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1817,29 +1821,29 @@
       "review": 0
     },
     "San Dimas": {
-      "candidates": 132,
+      "candidates": 129,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 132,
+      "awaitingWebsite": 129,
       "candidateChecked": 0,
       "review": 0
     },
     "San Fernando": {
-      "candidates": 151,
+      "candidates": 146,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 151,
+      "awaitingWebsite": 146,
       "candidateChecked": 0,
       "review": 0
     },
     "San Gabriel": {
-      "candidates": 289,
+      "candidates": 277,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 289,
+      "awaitingWebsite": 277,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1853,38 +1857,38 @@
       "review": 0
     },
     "San Pedro": {
-      "candidates": 214,
+      "candidates": 211,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 0,
-      "awaitingWebsite": 214,
+      "awaitingWebsite": 211,
       "candidateChecked": 0,
       "review": 1
     },
     "Santa Clarita": {
-      "candidates": 513,
+      "candidates": 495,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 513,
+      "awaitingWebsite": 495,
       "candidateChecked": 0,
       "review": 0
     },
     "Santa Fe Springs": {
-      "candidates": 109,
+      "candidates": 108,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 109,
+      "awaitingWebsite": 108,
       "candidateChecked": 0,
       "review": 0
     },
     "Santa Monica": {
-      "candidates": 685,
-      "hasWebsite": 3,
+      "candidates": 671,
+      "hasWebsite": 4,
       "tracked": 10,
       "eligible": 8,
-      "awaitingWebsite": 682,
+      "awaitingWebsite": 667,
       "candidateChecked": 3,
       "review": 2
     },
@@ -1916,11 +1920,11 @@
       "review": 0
     },
     "Sherman Oaks": {
-      "candidates": 329,
+      "candidates": 319,
       "hasWebsite": 0,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 329,
+      "awaitingWebsite": 319,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1934,47 +1938,47 @@
       "review": 0
     },
     "Sierra Madre": {
-      "candidates": 39,
+      "candidates": 38,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 39,
+      "awaitingWebsite": 38,
       "candidateChecked": 0,
       "review": 0
     },
     "Signal Hill": {
-      "candidates": 48,
+      "candidates": 47,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 48,
+      "awaitingWebsite": 47,
       "candidateChecked": 0,
       "review": 0
     },
     "Silver Lake": {
       "candidates": 1,
       "hasWebsite": 0,
-      "tracked": 6,
-      "eligible": 6,
+      "tracked": 7,
+      "eligible": 7,
       "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
     },
     "South El Monte": {
-      "candidates": 107,
+      "candidates": 106,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 107,
+      "awaitingWebsite": 106,
       "candidateChecked": 0,
       "review": 0
     },
     "South Gate": {
-      "candidates": 251,
+      "candidates": 249,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 251,
+      "awaitingWebsite": 249,
       "candidateChecked": 0,
       "review": 0
     },
@@ -1988,11 +1992,11 @@
       "review": 0
     },
     "South Pasadena": {
-      "candidates": 102,
+      "candidates": 100,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 102,
+      "awaitingWebsite": 100,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2024,20 +2028,20 @@
       "review": 0
     },
     "Stevenson Ranch": {
-      "candidates": 50,
+      "candidates": 49,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 50,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 49,
       "candidateChecked": 0,
       "review": 0
     },
     "Studio City": {
-      "candidates": 280,
+      "candidates": 272,
       "hasWebsite": 0,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 280,
+      "awaitingWebsite": 272,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2069,11 +2073,11 @@
       "review": 0
     },
     "Sylmar": {
-      "candidates": 122,
+      "candidates": 120,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 122,
+      "awaitingWebsite": 120,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2087,11 +2091,11 @@
       "review": 0
     },
     "Temple City": {
-      "candidates": 115,
+      "candidates": 114,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 115,
+      "awaitingWebsite": 114,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2123,11 +2127,11 @@
       "review": 0
     },
     "Torrance": {
-      "candidates": 802,
+      "candidates": 783,
       "hasWebsite": 0,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 802,
+      "awaitingWebsite": 783,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2141,11 +2145,11 @@
       "review": 0
     },
     "Tujunga": {
-      "candidates": 51,
+      "candidates": 50,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 51,
+      "awaitingWebsite": 50,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2159,20 +2163,20 @@
       "review": 0
     },
     "Valencia": {
-      "candidates": 184,
+      "candidates": 178,
       "hasWebsite": 0,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 184,
+      "awaitingWebsite": 178,
       "candidateChecked": 0,
       "review": 0
     },
     "Valley Village": {
-      "candidates": 64,
+      "candidates": 62,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 64,
+      "awaitingWebsite": 62,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2186,20 +2190,20 @@
       "review": 0
     },
     "Van Nuys": {
-      "candidates": 410,
+      "candidates": 405,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 410,
+      "awaitingWebsite": 405,
       "candidateChecked": 0,
       "review": 0
     },
     "Venice": {
-      "candidates": 219,
+      "candidates": 214,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 219,
+      "awaitingWebsite": 214,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2240,11 +2244,11 @@
       "review": 0
     },
     "Walnut": {
-      "candidates": 113,
+      "candidates": 111,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 113,
+      "awaitingWebsite": 111,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2276,11 +2280,11 @@
       "review": 0
     },
     "West Covina": {
-      "candidates": 399,
+      "candidates": 392,
       "hasWebsite": 0,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 399,
+      "awaitingWebsite": 392,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2294,11 +2298,11 @@
       "review": 0
     },
     "West Hollywood": {
-      "candidates": 431,
+      "candidates": 419,
       "hasWebsite": 0,
-      "tracked": 9,
-      "eligible": 8,
-      "awaitingWebsite": 431,
+      "tracked": 11,
+      "eligible": 10,
+      "awaitingWebsite": 419,
       "candidateChecked": 0,
       "review": 1
     },
@@ -2332,18 +2336,18 @@
     "Westchester": {
       "candidates": 4,
       "hasWebsite": 0,
-      "tracked": 1,
-      "eligible": 1,
+      "tracked": 2,
+      "eligible": 2,
       "awaitingWebsite": 4,
       "candidateChecked": 0,
       "review": 0
     },
     "Westlake Village": {
-      "candidates": 90,
+      "candidates": 86,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 90,
+      "awaitingWebsite": 86,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2357,20 +2361,20 @@
       "review": 0
     },
     "Whittier": {
-      "candidates": 479,
+      "candidates": 468,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 479,
+      "awaitingWebsite": 468,
       "candidateChecked": 0,
       "review": 0
     },
     "Wilmington": {
-      "candidates": 106,
+      "candidates": 105,
       "hasWebsite": 0,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 106,
+      "awaitingWebsite": 105,
       "candidateChecked": 0,
       "review": 0
     },
@@ -2411,11 +2415,11 @@
       "review": 0
     },
     "Woodland Hills": {
-      "candidates": 314,
+      "candidates": 308,
       "hasWebsite": 0,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 314,
+      "awaitingWebsite": 308,
       "candidateChecked": 0,
       "review": 0
     },
@@ -3936,6 +3940,182 @@
       "status": "no explicit recurring happy-hour schedule",
       "candidate": true,
       "source": "https://papillegustativela.com/"
+    },
+    {
+      "id": "hh-v2-source-1894",
+      "name": "The 1894",
+      "area": "Pasadena",
+      "url": "https://vromans1894.com/",
+      "attempted": "2026-12-20",
+      "status": "partial schedule match; review",
+      "candidate": false,
+      "source": "https://vromans1894.com/menu/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-bamboo",
+      "name": "The Bamboo Club",
+      "area": "Long Beach",
+      "url": "https://www.bambooclublb.com/",
+      "attempted": "2026-12-20",
+      "status": "conflicting or multiple schedules",
+      "candidate": false,
+      "source": "https://www.bambooclublb.com/happy-hour-1"
+    },
+    {
+      "id": "hh-v2-source-cinco",
+      "name": "Cinco",
+      "area": "Westchester",
+      "url": "https://www.cincola.com/menu/happy-hour/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": false
+    },
+    {
+      "id": "hh-v2-source-derwolf",
+      "name": "DerWolf",
+      "area": "Pasadena",
+      "url": "https://www.thederwolfpasadena.com/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://www.thederwolfpasadena.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-el-portal",
+      "name": "El Portal",
+      "area": "Pasadena",
+      "url": "https://www.elportalrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": false
+    },
+    {
+      "id": "hh-v2-source-engine28",
+      "name": "Engine Co. No. 28",
+      "area": "Downtown",
+      "url": "https://www.engineco.com/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://www.engineco.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-finneys-burbank",
+      "name": "Finney’s Crafthouse Burbank",
+      "area": "Burbank",
+      "url": "https://finneyscrafthouse.com/locations/burbank/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://finneyscrafthouse.com/locations/burbank/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-finneys-claremont",
+      "name": "Finney’s Crafthouse Claremont",
+      "area": "Claremont",
+      "url": "https://finneyscrafthouse.com/locations/claremont/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://finneyscrafthouse.com/locations/claremont/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-finneys-porter-ranch",
+      "name": "Finney’s Crafthouse Porter Ranch",
+      "area": "Porter Ranch",
+      "url": "https://finneyscrafthouse.com/locations/porter-ranch/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://finneyscrafthouse.com/locations/porter-ranch/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-finneys-stevenson-ranch",
+      "name": "Finney’s Crafthouse Stevenson Ranch",
+      "area": "Stevenson Ranch",
+      "url": "https://finneyscrafthouse.com/locations/stevenson-ranch/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://finneyscrafthouse.com/locations/stevenson-ranch/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-gin-rummy",
+      "name": "Gin Rummy",
+      "area": "Marina del Rey",
+      "url": "https://ginrummybar.com/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://ginrummybar.com/venice-gin-rummy-happy-hours-specials",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-la-boheme",
+      "name": "La Boheme",
+      "area": "West Hollywood",
+      "url": "https://www.labohemeweho.com/location/la-boheme/",
+      "attempted": "2026-12-20",
+      "status": "partial schedule match; review",
+      "candidate": false,
+      "source": "https://www.labohemeweho.com/menus/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-plate38",
+      "name": "Plate 38 Kitchen and Bar",
+      "area": "Pasadena",
+      "url": "https://plate38.com/happy-hour/",
+      "attempted": "2026-12-20",
+      "status": "website/address not corroborated",
+      "candidate": false
+    },
+    {
+      "id": "hh-v2-source-red-lion",
+      "name": "The Red Lion Tavern",
+      "area": "Silver Lake",
+      "url": "https://www.redliontavern.net/menu",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": false
+    },
+    {
+      "id": "hh-v2-source-zanes",
+      "name": "Zane’s Restaurant",
+      "area": "Hermosa Beach",
+      "url": "https://www.zanesrestaurant.com/",
+      "attempted": "2026-12-20",
+      "status": "robots unavailable or restricted",
+      "candidate": false
+    },
+    {
+      "id": "hh-v2-source-zarape-lb",
+      "name": "Zarape Cocina & Cantina Long Beach",
+      "area": "Long Beach",
+      "url": "https://zarapecocinacantina.com/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://zarapecocinacantina.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-source-zarape-weho",
+      "name": "Zarape Cocina & Cantina West Hollywood",
+      "area": "West Hollywood",
+      "url": "https://zarapecocinacantina.com/",
+      "attempted": "2026-12-20",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "source": "https://zarapecocinacantina.com/",
+      "method": "official HTML"
     }
   ],
   "candidateCheckTotal": 9,
