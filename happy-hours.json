@@ -1,0 +1,4469 @@
+{
+  "timezone": "America/Los_Angeles",
+  "verified": "2026-12-20",
+  "generatedAt": "2026-12-20",
+  "venues": [
+    {
+      "id": "hh-01",
+      "name": "Kalaveras Silver Lake",
+      "area": "Silver Lake",
+      "address": "401 Silver Lake Blvd, Los Angeles, CA 90026",
+      "url": "https://kalaveras.com/silver-lake/",
+      "menuUrl": "https://kalaveras.com/silver-lake/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://kalaveras.com/silver-lake/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-02",
+      "name": "The Black Cat",
+      "area": "Silver Lake",
+      "address": "3909 W Sunset Blvd, Los Angeles, CA 90029",
+      "url": "https://www.theblackcatla.com/",
+      "menuUrl": "https://www.theblackcatla.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drink menu.",
+      "note": "21+ venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.theblackcatla.com/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-03",
+      "name": "Bar Besito",
+      "area": "Silver Lake",
+      "address": "1710 Silver Lake Blvd, Los Angeles, CA",
+      "url": "https://barbesito.com/about",
+      "menuUrl": "https://barbesito.com/about",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Spanish tapas and drinks; check daily menu.",
+      "note": "Holiday closure 12/24–12/26; dinner-only reopening 12/27.",
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-04",
+      "name": "Bacari Silverlake",
+      "area": "Silver Lake",
+      "address": "3626 Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.eatwithbacari.com/silverlake",
+      "menuUrl": "https://www.eatwithbacari.com/silverlake",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Special happy-hour pricing; exact current discounts on menu.",
+      "note": "Holiday hours may vary.",
+      "closedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eatwithbacari.com/silverlake",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-05",
+      "name": "Sunset Sushi",
+      "area": "Silver Lake",
+      "address": "4330 Sunset Blvd, Los Angeles, CA 90029",
+      "url": "https://www.sunsetsushila.com/pdf/sunset-sushi-menu.pdf#page=3",
+      "menuUrl": "https://www.sunsetsushila.com/pdf/sunset-sushi-menu.pdf#page=3",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:30",
+          "end": "19:00"
+        }
+      ],
+      "deal": "$4 house beer, $5 sake carafe, $7 wine; $10 well cocktail.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-06",
+      "name": "A Tí",
+      "area": "Echo Park",
+      "address": "1498 W Sunset Blvd #2, Los Angeles, CA 90026",
+      "url": "https://www.atilosangeles.com/location/",
+      "menuUrl": "https://www.atilosangeles.com/location/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Seasonal Mexican small plates; see current happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.atilosangeles.com/location/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-07",
+      "name": "Encanto",
+      "area": "Los Feliz",
+      "address": "2121 Hillhurst Ave, Los Angeles, CA 90027",
+      "url": "https://www.encantola.com/bar-menu",
+      "menuUrl": "https://www.encantola.com/bar-menu",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "15:00",
+          "end": "17:30"
+        },
+        {
+          "days": [
+            2
+          ],
+          "start": "15:00",
+          "end": "21:30"
+        }
+      ],
+      "deal": "$5.95 select tacos, $6 beers, $10 cocktails and $12 wines.",
+      "note": "Bar seating; Tuesday extended through close. Monday closed.",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-08",
+      "name": "The Roost",
+      "area": "Atwater Village",
+      "address": "3100 Los Feliz Blvd, Los Angeles, CA 90039",
+      "url": "https://theroostcocktails.com/",
+      "menuUrl": "https://theroostcocktails.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour drink specials; check current pricing.",
+      "note": "21+.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://theroostcocktails.com/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-09",
+      "name": "Momed",
+      "area": "Atwater Village",
+      "address": "3245 Casitas Ave, Los Angeles, CA 90039",
+      "url": "https://www.atmomed.com/hours-and-location",
+      "menuUrl": "https://www.atmomed.com/hours-and-location",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Mediterranean restaurant bar specials.",
+      "note": "Bar only.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-10",
+      "name": "Bon Vivant Market & Café",
+      "area": "Atwater Village",
+      "address": "3155 Glendale Blvd, Los Angeles, CA 90039",
+      "url": "https://bonvivantmarketcafe.com/",
+      "menuUrl": "https://bonvivantmarketcafe.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "deal": "$2 off beer, wine, cocktails and elixirs.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-11",
+      "name": "The Fable",
+      "area": "Eagle Rock",
+      "address": "1630 Colorado Blvd, Los Angeles, CA 90041",
+      "url": "https://www.thefable.la/happy-hour",
+      "menuUrl": "https://www.thefable.la/happy-hour",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "$9 classic cocktails; additional drink specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-12",
+      "name": "Tabula Rasa Bar",
+      "area": "East Hollywood",
+      "address": "5125 Hollywood Blvd, Los Angeles, CA 90027",
+      "url": "https://www.tabularasabar.com/",
+      "menuUrl": "https://www.tabularasabar.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Wine bar happy hour; current selection varies.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-13",
+      "name": "Love Hour",
+      "area": "Koreatown",
+      "address": "532 S Western Ave, Los Angeles, CA 90020",
+      "url": "https://love-hour.com/",
+      "menuUrl": "https://love-hour.com/",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cocktail bar and diner happy hour.",
+      "note": "Closed Monday and Tuesday; 21+ after 9 PM.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-14",
+      "name": "El Arco",
+      "area": "Lincoln Heights",
+      "address": "2622 Pasadena Ave, Los Angeles, CA 90031",
+      "url": "https://elarcolincolnheights.com/",
+      "menuUrl": "https://elarcolincolnheights.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        }
+      ],
+      "deal": "Mexican food and drink specials; see menu.",
+      "note": "Late-night window Tue–Fri, as published on the home page; contact page lists earlier general hours, so verify the late session.",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-15",
+      "name": "De La Nonna",
+      "area": "Arts District",
+      "address": "710 E 4th Pl, Los Angeles, CA 90013",
+      "url": "https://www.delanonna.com/",
+      "menuUrl": "https://www.delanonna.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$4 draft beers, $9 glass of wine, $10 cocktails, $16 tinned fish plate.",
+      "note": "Monday closed.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-16",
+      "name": "Perch",
+      "area": "Downtown LA",
+      "address": "448 S Hill St, Los Angeles, CA 90013",
+      "url": "https://www.perchla.com/menu-aperitif",
+      "menuUrl": "https://www.perchla.com/menu-aperitif",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Small bites $5–$9, $7 beer, $10 wine and cocktails.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-17",
+      "name": "JOEY DTLA",
+      "area": "Downtown LA",
+      "address": "700 W 7th St Suite S430, Los Angeles, CA 90017",
+      "url": "https://joeyrestaurants.com/location/joey-dtla",
+      "menuUrl": "https://joeyrestaurants.com/location/joey-dtla",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Food and drink specials; see location menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-18",
+      "name": "Bottega Louie DTLA",
+      "area": "Downtown LA",
+      "address": "700 S Grand Ave, Los Angeles, CA 90017",
+      "url": "https://bottegalouie.com/locations",
+      "menuUrl": "https://bottegalouie.com/locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Bar counter and bar tables; check menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-19",
+      "name": "Bottega Louie West Hollywood",
+      "area": "West Hollywood",
+      "address": "8936 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://bottegalouie.com/locations",
+      "menuUrl": "https://bottegalouie.com/locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Terrace and bar counter happy hour.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-20",
+      "name": "33 Taps Silver Lake",
+      "area": "Silver Lake",
+      "address": "3725 W Sunset Blvd, Los Angeles, CA 90026",
+      "url": "https://www.eatdrink33.com/location/33-taps-silver-lake/",
+      "menuUrl": "https://www.eatdrink33.com/menu/specials/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            4,
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "00:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:30",
+          "end": "22:00"
+        }
+      ],
+      "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
+      "note": "Kitchen may close before the bar, especially Thursday.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-21",
+      "name": "33 Taps DTLA",
+      "area": "Downtown LA",
+      "address": "1240 S Figueroa St, Los Angeles, CA 90015",
+      "url": "https://www.eatdrink33.com/location/downtown-la/",
+      "menuUrl": "https://www.eatdrink33.com/menu/specials/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "00:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:30",
+          "end": "22:00"
+        }
+      ],
+      "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
+      "note": "Kitchen closes one hour early Mon–Thu and Sun.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-22",
+      "name": "33 Taps Culver City",
+      "area": "Culver City",
+      "address": "9739 Culver Blvd, Culver City, CA 90232",
+      "url": "https://www.eatdrink33.com/location/culver-city/",
+      "menuUrl": "https://www.eatdrink33.com/menu/specials/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "00:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:30",
+          "end": "22:00"
+        }
+      ],
+      "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
+      "note": "Kitchen may close before the bar.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-23",
+      "name": "33 Taps West Hollywood",
+      "area": "West Hollywood",
+      "address": "8941 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://www.eatdrink33.com/location/westhollywood/",
+      "menuUrl": "https://www.eatdrink33.com/menu/specials/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "01:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "21:30",
+          "end": "22:00"
+        }
+      ],
+      "deal": "$5 select beers, $7 house liquors, $8 select cocktails/wine and $9 food specials.",
+      "note": "Kitchen closes one hour before the bar.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-24",
+      "name": "Elbow Room",
+      "area": "Hollywood",
+      "address": "1634 N Cahuenga Blvd, Los Angeles, CA 90028",
+      "url": "https://www.elbowroomla.com/",
+      "menuUrl": "https://www.elbowroomla.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            0,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "$4 select beers, $8 beer-and-pizza-slice combo, $7 wells.",
+      "note": "Advertised 3–8 PM daily; Mon–Thu opening is 5 PM, so countdown begins at opening.",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-25",
+      "name": "The Henry",
+      "area": "West Hollywood",
+      "address": "120 N Robertson Blvd, Los Angeles, CA 90048",
+      "url": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/",
+      "menuUrl": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour menu at bar and high tops.",
+      "note": "Christmas Day closed.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-26",
+      "name": "Laurel Hardware",
+      "area": "West Hollywood",
+      "address": "7984 Santa Monica Blvd, West Hollywood, CA 90046",
+      "url": "https://www.laurelhardware.com/home",
+      "menuUrl": "https://www.laurelhardware.com/home",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "One-hour happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-27",
+      "name": "Christian’s",
+      "area": "West Hollywood",
+      "address": "9000 Sunset Blvd, West Hollywood, CA 90069",
+      "url": "https://christianswinebarandrestaurant.com/",
+      "menuUrl": "https://christianswinebarandrestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Wine bar happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://christianswinebarandrestaurant.com/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-28",
+      "name": "Fiesta Cantina",
+      "area": "West Hollywood",
+      "address": "8865 Santa Monica Blvd, West Hollywood, CA 90069",
+      "url": "https://www.fiestacantina.com/",
+      "menuUrl": "https://www.fiestacantina.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Two-for-one regular-priced drinks; exclusions apply.",
+      "note": "Some special events and holiday weekends excluded.",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-29",
+      "name": "Zinqué Century City",
+      "area": "Century City",
+      "address": "10250 Santa Monica Blvd Suite 2790, Los Angeles, CA 90067",
+      "url": "https://lezinque.com/century-city",
+      "menuUrl": "https://lezinque.com/century-city",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$13 cocktails and wine by the glass; three tapas for $26.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lezinque.com/century-city",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-30",
+      "name": "Zinqué West Hollywood",
+      "area": "West Hollywood",
+      "address": "8684 Melrose Ave, West Hollywood, CA 90069",
+      "url": "https://lezinque.com/west-hollywood",
+      "menuUrl": "https://lezinque.com/west-hollywood",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$13 cocktails and wine by the glass; three tapas for $26.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lezinque.com/west-hollywood",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-31",
+      "name": "Coucou Venice",
+      "area": "Venice",
+      "address": "218 Main St, Venice, CA",
+      "url": "https://www.coucou.la/locations",
+      "menuUrl": "https://www.coucou.la/locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Daily apéro-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-32",
+      "name": "Coucou West Hollywood",
+      "area": "West Hollywood",
+      "address": "9045 Santa Monica Blvd, West Hollywood, CA",
+      "url": "https://www.coucou.la/locations",
+      "menuUrl": "https://www.coucou.la/locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Daily apéro-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-33",
+      "name": "Coucou Manhattan Beach",
+      "area": "Manhattan Beach",
+      "address": "1131 Manhattan Ave, Manhattan Beach, CA",
+      "url": "https://www.coucou.la/locations",
+      "menuUrl": "https://www.coucou.la/locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Daily apéro-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-34",
+      "name": "Bludso’s BBQ Mid-City",
+      "area": "Mid-City",
+      "address": "609 N La Brea Ave, Los Angeles, CA",
+      "url": "https://www.bludsosbbq.com/happyhour",
+      "menuUrl": "https://www.bludsosbbq.com/happyhour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-35",
+      "name": "Bludso’s BBQ Santa Monica",
+      "area": "Santa Monica",
+      "address": "1329 Santa Monica Blvd, Santa Monica, CA",
+      "url": "https://www.bludsosbbq.com/happyhour",
+      "menuUrl": "https://www.bludsosbbq.com/happyhour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-36",
+      "name": "The Nickel Mine",
+      "area": "West LA",
+      "address": "11363 Santa Monica Blvd, Los Angeles, CA 90025",
+      "url": "https://nickelmine.com/",
+      "menuUrl": "https://nickelmine.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Sports-bar happy-hour specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-37",
+      "name": "Diner Antonette",
+      "area": "Santa Monica",
+      "address": "1213–1215 Wilshire Blvd, Santa Monica, CA 90403",
+      "url": "https://www.dinerantonette.com/contact",
+      "menuUrl": "https://www.dinerantonette.com/contact",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "11:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "50% off spirits, wine and beer.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-38",
+      "name": "Agnes Restaurant & Cheesery",
+      "area": "Pasadena",
+      "address": "40 W Green St, Pasadena, CA 91105",
+      "url": "https://www.agnesla.com/happyhourmenu",
+      "menuUrl": "https://www.agnesla.com/happyhourmenu",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Counter-service menu with cheese boards, snacks and seasonal specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-39",
+      "name": "Marina",
+      "area": "Pasadena",
+      "address": "841 Cordova St, Pasadena, CA 91101",
+      "url": "https://www.marinapasadena.com/location/marina/",
+      "menuUrl": "https://www.marinapasadena.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            1
+          ],
+          "start": "17:00",
+          "end": "21:00"
+        }
+      ],
+      "deal": "$8 fries, $10 select plates, $9 well drinks and wines.",
+      "note": "Bar seating only; venue hours page excludes Fri/Sat.",
+      "closedDates": [],
+      "checked": "2026-12-17",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-40",
+      "name": "The Mixx",
+      "area": "Pasadena",
+      "address": "443 E Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://themixxclub.com/happy-hour-pasadena/",
+      "menuUrl": "https://themixxclub.com/happy-hour-pasadena/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Advertised 2-for-1 happy hour; see current menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hh-41",
+      "name": "Laurel Tavern",
+      "area": "Studio City",
+      "address": "11938 Ventura Blvd, Studio City, CA 91604",
+      "url": "https://www.laureltavern.com/",
+      "menuUrl": "https://www.laureltavern.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$3 fish taco or chicken slider, $7 beers, $9 wine and cocktails.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.laureltavern.com/",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v2"
+    },
+    {
+      "id": "hh-islands-burbank",
+      "name": "Islands Burbank",
+      "area": "Burbank",
+      "address": "101 E Orange Grove Ave, Burbank, CA 91502",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-cerritos",
+      "name": "Islands Cerritos",
+      "area": "Cerritos",
+      "address": "12751 Towne Center Dr N-11, Cerritos, CA 90703",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-glendale",
+      "name": "Islands Glendale",
+      "area": "Glendale",
+      "address": "117 W Broadway, Glendale, CA 91204",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-long-beach",
+      "name": "Islands Long Beach",
+      "area": "Long Beach",
+      "address": "55 S Pine Ave, Long Beach, CA 90802",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-manhattan-beach",
+      "name": "Islands Manhattan Beach",
+      "area": "Manhattan Beach",
+      "address": "3200 N Sepulveda Blvd, Manhattan Beach, CA 90266",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-pasadena",
+      "name": "Islands Pasadena",
+      "area": "Pasadena",
+      "address": "3533 E Foothill Blvd, Pasadena, CA 91107",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-porter-ranch",
+      "name": "Islands Porter Ranch",
+      "area": "Porter Ranch",
+      "address": "11400 Porter Ranch Dr, Northridge, CA 91326",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-redondo-beach",
+      "name": "Islands Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "1609 Hawthorne Blvd, Redondo Beach, CA 90278",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-sherman-oaks",
+      "name": "Islands Sherman Oaks",
+      "area": "Sherman Oaks",
+      "address": "14141 Ventura Blvd #2, Sherman Oaks, CA 91423",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-torrance",
+      "name": "Islands Torrance",
+      "area": "Torrance",
+      "address": "2647 Pacific Coast Hwy, Torrance, CA 90505",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-valencia",
+      "name": "Islands Valencia",
+      "area": "Valencia",
+      "address": "24180 Valencia Blvd, Santa Clarita, CA 91355",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-west-covina",
+      "name": "Islands West Covina",
+      "area": "West Covina",
+      "address": "139 N Barranca St, West Covina, CA 91791",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-islands-westchester",
+      "name": "Islands Westchester",
+      "area": "Westchester",
+      "address": "6081 Center Dr #104, Los Angeles, CA 90045",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "menuUrl": "https://www.islandsrestaurants.com/menu/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Appetizer and drink specials.",
+      "note": "See venue menu for details.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-lakewood",
+      "name": "El Torito Lakewood",
+      "area": "Lakewood",
+      "address": "5242 Lakewood Blvd, Lakewood, CA",
+      "url": "https://www.eltorito.com/location/lakewood/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-redondo-beach",
+      "name": "El Torito Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "100 Fishermans Wharf, Redondo Beach, CA",
+      "url": "https://www.eltorito.com/location/redondo-beach/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-woodland-hills",
+      "name": "El Torito Woodland Hills",
+      "area": "Woodland Hills",
+      "address": "6040 Canoga Ave, Woodland Hills, CA",
+      "url": "https://www.eltorito.com/location/woodland-hills/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-torrance",
+      "name": "El Torito Torrance",
+      "area": "Torrance",
+      "address": "23225 Hawthorne Blvd, Torrance, CA",
+      "url": "https://www.eltorito.com/location/torrance/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-marina-del-rey",
+      "name": "El Torito Marina del Rey",
+      "area": "Marina del Rey",
+      "address": "13715 Fiji Way, Marina del Rey, CA",
+      "url": "https://www.eltorito.com/location/marina-del-rey/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-west-covina",
+      "name": "El Torito West Covina",
+      "area": "West Covina",
+      "address": "3133 E Garvey Ave N, West Covina, CA",
+      "url": "https://www.eltorito.com/location/west-covina/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "21:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-northridge",
+      "name": "El Torito Northridge",
+      "area": "Northridge",
+      "address": "8855 Tampa Ave, Northridge, CA",
+      "url": "https://www.eltorito.com/location/northridge/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-sherman-oaks",
+      "name": "El Torito Sherman Oaks",
+      "area": "Sherman Oaks",
+      "address": "14433 1/2 Ventura Blvd, Sherman Oaks, CA",
+      "url": "https://www.eltorito.com/location/sherman-oaks/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-el-torito-pasadena",
+      "name": "El Torito Pasadena",
+      "area": "Pasadena",
+      "address": "3333 E Foothill Blvd, Pasadena, CA",
+      "url": "https://www.eltorito.com/location/pasadena/",
+      "menuUrl": "https://www.eltorito.com/special/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "21:00"
+        }
+      ],
+      "deal": "Cantina food and drink specials from $4.",
+      "note": "Cantina only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-cerritos",
+      "name": "The Cheesecake Factory Cerritos",
+      "area": "Cerritos",
+      "address": "201 Los Cerritos Center, Cerritos, CA 90703",
+      "url": "https://locations.thecheesecakefactory.com/ca/cerritos-189.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/cerritos-189.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/cerritos-189.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-pasadena",
+      "name": "The Cheesecake Factory Pasadena",
+      "area": "Pasadena",
+      "address": "2 W Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://locations.thecheesecakefactory.com/ca/pasadena-18.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/pasadena-18.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/pasadena-18.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-canoga-park",
+      "name": "The Cheesecake Factory Canoga Park",
+      "area": "Canoga Park",
+      "address": "6600 Topanga Canyon Blvd Ste 51, Canoga Park, CA 91303",
+      "url": "https://locations.thecheesecakefactory.com/ca/canoga-park-170.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/canoga-park-170.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/canoga-park-170.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-valencia",
+      "name": "The Cheesecake Factory Valencia",
+      "area": "Valencia",
+      "address": "24250 Town Center Dr #110, Valencia, CA 91355",
+      "url": "https://locations.thecheesecakefactory.com/ca/valencia-198.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/valencia-198.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/valencia-198.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-fairfax",
+      "name": "The Cheesecake Factory Fairfax",
+      "area": "Fairfax",
+      "address": "189 The Grove Dr K-90, Los Angeles, CA 90036",
+      "url": "https://locations.thecheesecakefactory.com/ca/los-angeles-92.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/los-angeles-92.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/los-angeles-92.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-redondo-beach",
+      "name": "The Cheesecake Factory Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "605 N Harbor Dr, Redondo Beach, CA 90277",
+      "url": "https://locations.thecheesecakefactory.com/ca/redondo-beach-3.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/redondo-beach-3.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/redondo-beach-3.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-beverly-hills",
+      "name": "The Cheesecake Factory Beverly Hills",
+      "area": "Beverly Hills",
+      "address": "364 N Beverly Dr, Beverly Hills, CA 90210",
+      "url": "https://locations.thecheesecakefactory.com/ca/beverly-hills-1.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/beverly-hills-1.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/beverly-hills-1.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-glendale",
+      "name": "The Cheesecake Factory Glendale",
+      "area": "Glendale",
+      "address": "511 Americana Way, Glendale, CA 91210",
+      "url": "https://locations.thecheesecakefactory.com/ca/glendale-141.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/glendale-141.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/glendale-141.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-sherman-oaks",
+      "name": "The Cheesecake Factory Sherman Oaks",
+      "area": "Sherman Oaks",
+      "address": "15301 Ventura Blvd P-1, Sherman Oaks, CA 91403",
+      "url": "https://locations.thecheesecakefactory.com/ca/sherman-oaks-44.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/sherman-oaks-44.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/sherman-oaks-44.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-marina-del-rey",
+      "name": "The Cheesecake Factory Marina del Rey",
+      "area": "Marina del Rey",
+      "address": "4142 Via Marina, Marina del Rey, CA 90292",
+      "url": "https://locations.thecheesecakefactory.com/ca/marina-del-rey-2.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/marina-del-rey-2.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/marina-del-rey-2.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-arcadia",
+      "name": "The Cheesecake Factory Arcadia",
+      "area": "Arcadia",
+      "address": "400 S Baldwin Ave 903-L, Arcadia, CA 91007",
+      "url": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-the-cheesecake-factory-santa-monica",
+      "name": "The Cheesecake Factory Santa Monica",
+      "area": "Santa Monica",
+      "address": "395 Santa Monica Place Ste 305, Santa Monica, CA 90401",
+      "url": "https://locations.thecheesecakefactory.com/ca/santa-monica-186.html",
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/santa-monica-186.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select small plates and drinks.",
+      "note": "Bar area only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/santa-monica-186.html",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-downtown",
+      "name": "Lazy Dog Downtown",
+      "area": "Downtown",
+      "address": "800 W Olympic Blvd A-180, Los Angeles, CA 90015",
+      "url": "https://lazydogrestaurants.com/pages/los-angeles-ca-la-live",
+      "menuUrl": "https://lazydogrestaurants.com/pages/los-angeles-ca-la-live",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "00:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/los-angeles-ca-la-live",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-cerritos",
+      "name": "Lazy Dog Cerritos",
+      "area": "Cerritos",
+      "address": "278 Los Cerritos Center, Cerritos, CA 90703",
+      "url": "https://lazydogrestaurants.com/pages/cerritos-ca",
+      "menuUrl": "https://lazydogrestaurants.com/pages/cerritos-ca",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "00:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/cerritos-ca",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-downey",
+      "name": "Lazy Dog Downey",
+      "area": "Downey",
+      "address": "8800 Apollo Way, Downey, CA 90242",
+      "url": "https://lazydogrestaurants.com/pages/downey-ca",
+      "menuUrl": "https://lazydogrestaurants.com/pages/downey-ca",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "00:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/downey-ca",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-west-covina",
+      "name": "Lazy Dog West Covina",
+      "area": "West Covina",
+      "address": "1440 Plaza Dr, West Covina, CA 91790",
+      "url": "https://lazydogrestaurants.com/pages/west-covina-ca",
+      "menuUrl": "https://lazydogrestaurants.com/pages/west-covina-ca",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "00:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/west-covina-ca",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-torrance",
+      "name": "Lazy Dog Torrance",
+      "area": "Torrance",
+      "address": "3525 W Carson St, Torrance, CA 90503",
+      "url": "https://lazydogrestaurants.com/pages/torrance-ca",
+      "menuUrl": "https://lazydogrestaurants.com/pages/torrance-ca",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "23:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/torrance-ca",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lazy-dog-valencia",
+      "name": "Lazy Dog Valencia",
+      "area": "Valencia",
+      "address": "24201 Valencia Blvd, Valencia, CA 91355",
+      "url": "https://lazydogrestaurants.com/pages/valencia-ca",
+      "menuUrl": "https://lazydogrestaurants.com/pages/valencia-ca",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "start": "21:00",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "21:00",
+          "end": "00:00"
+        }
+      ],
+      "deal": "Food and drink deals from $4.",
+      "note": "Select areas only; location-specific hours.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lazydogrestaurants.com/pages/valencia-ca",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-gyu-kaku-west-la",
+      "name": "Gyu-Kaku West LA",
+      "area": "West LA",
+      "address": "10925 W Pico Blvd, Los Angeles, CA 90064",
+      "url": "https://www.gyu-kaku.com/west-la/",
+      "menuUrl": "https://www.gyu-kaku.com/west-la/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "22:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "20:30",
+          "end": "22:45"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "23:45"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/west-la/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-torrance",
+      "name": "Gyu-Kaku Torrance",
+      "area": "Torrance",
+      "address": "24631 Crenshaw Blvd, Torrance, CA 90505",
+      "url": "https://www.gyu-kaku.com/torrance/",
+      "menuUrl": "https://www.gyu-kaku.com/torrance/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "20:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "20:30",
+          "end": "22:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/torrance/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-downtown",
+      "name": "Gyu-Kaku Downtown",
+      "area": "Downtown",
+      "address": "514 W 7th St, Los Angeles, CA 90014",
+      "url": "https://www.gyu-kaku.com/downtownla/",
+      "menuUrl": "https://www.gyu-kaku.com/downtownla/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "02:00"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/downtownla/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-pasadena",
+      "name": "Gyu-Kaku Pasadena",
+      "area": "Pasadena",
+      "address": "70 W Green St, Pasadena, CA 91105",
+      "url": "https://www.gyu-kaku.com/pasadena/",
+      "menuUrl": "https://www.gyu-kaku.com/pasadena/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "22:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "22:30"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "22:00",
+          "end": "23:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/pasadena/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-sherman-oaks",
+      "name": "Gyu-Kaku Sherman Oaks",
+      "area": "Sherman Oaks",
+      "address": "14457 Ventura Blvd, Sherman Oaks, CA 91423",
+      "url": "https://www.gyu-kaku.com/sherman-oaks/",
+      "menuUrl": "https://www.gyu-kaku.com/sherman-oaks/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "22:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "21:30",
+          "end": "22:45"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "22:30",
+          "end": "23:45"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/sherman-oaks/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-beverly-hills",
+      "name": "Gyu-Kaku Beverly Hills",
+      "area": "Beverly Hills",
+      "address": "163 N La Cienega Blvd, Beverly Hills, CA 90211",
+      "url": "https://www.gyu-kaku.com/beverly-hills/",
+      "menuUrl": "https://www.gyu-kaku.com/beverly-hills/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "21:45"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "20:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "20:30",
+          "end": "22:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/beverly-hills/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-burbank",
+      "name": "Gyu-Kaku Burbank",
+      "area": "Burbank",
+      "address": "116 S San Fernando Blvd, Burbank, CA 91502",
+      "url": "https://www.gyu-kaku.com/burbank/",
+      "menuUrl": "https://www.gyu-kaku.com/burbank/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "start": "20:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "22:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/burbank/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-cerritos",
+      "name": "Gyu-Kaku Cerritos",
+      "area": "Cerritos",
+      "address": "11324 South St, Cerritos, CA 90703",
+      "url": "https://www.gyu-kaku.com/cerritos/",
+      "menuUrl": "https://www.gyu-kaku.com/cerritos/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "12:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "11:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "start": "20:30",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "20:30",
+          "end": "22:30"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "20:30",
+          "end": "21:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/cerritos/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-gyu-kaku-valencia",
+      "name": "Gyu-Kaku Valencia",
+      "area": "Valencia",
+      "address": "27025 McBean Pkwy, Valencia, CA 91355",
+      "url": "https://www.gyu-kaku.com/valencia/",
+      "menuUrl": "https://www.gyu-kaku.com/valencia/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "16:00",
+          "end": "20:30"
+        },
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:30",
+          "end": "17:00"
+        },
+        {
+          "days": [
+            0,
+            5,
+            6
+          ],
+          "start": "20:00",
+          "end": "21:30"
+        }
+      ],
+      "deal": "Japanese BBQ happy-hour menu.",
+      "note": "Monday all-day offer uses posted last-seating times.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.gyu-kaku.com/valencia/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-lala-s-argentine-grill-melrose",
+      "name": "LALA’S Argentine Grill Melrose",
+      "area": "Melrose",
+      "address": "7229 Melrose Ave, Los Angeles, CA 90046",
+      "url": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy-hour specials.",
+      "note": "Additional Monday drink specials; check venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lalasgrill.com/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-lala-s-argentine-grill-studio-city",
+      "name": "LALA’S Argentine Grill Studio City",
+      "area": "Studio City",
+      "address": "11935 Ventura Blvd, Studio City, CA 91604",
+      "url": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy-hour specials.",
+      "note": "Additional Monday drink specials; check venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lalasgrill.com/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-lala-s-argentine-grill-downtown",
+      "name": "LALA’S Argentine Grill Downtown",
+      "area": "Downtown",
+      "address": "105 W 9th St, Los Angeles, CA 90015",
+      "url": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy-hour specials.",
+      "note": "Additional Monday drink specials; check venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://lalasgrill.com/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-rock-brews-el-segundo",
+      "name": "Rock & Brews El Segundo",
+      "area": "El Segundo",
+      "address": "143 Main St, El Segundo, CA 90245",
+      "url": "https://www.rockandbrews.com/el-segundo/",
+      "menuUrl": "https://www.rockandbrews.com/el-segundo/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour food and drink specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.rockandbrews.com/el-segundo/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-rock-brews-redondo-beach",
+      "name": "Rock & Brews Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "6300 S Pacific Coast Hwy, Redondo Beach, CA 90277",
+      "url": "https://www.rockandbrews.com/redondo-beach/",
+      "menuUrl": "https://www.rockandbrews.com/redondo-beach/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour food and drink specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.rockandbrews.com/redondo-beach/",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-kalaveras-montebello",
+      "name": "Kalaveras Montebello",
+      "area": "Montebello",
+      "address": "854 N Garfield Ave, Montebello, CA 90640",
+      "url": "https://kalaveras.com/montebello/",
+      "menuUrl": "https://kalaveras.com/montebello/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://kalaveras.com/montebello/",
+      "sourceType": "official",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-kalaveras-northridge",
+      "name": "Kalaveras Northridge",
+      "area": "Northridge",
+      "address": "19530 Nordhoff St, Northridge, CA 91324",
+      "url": "https://kalaveras.com/northridge/",
+      "menuUrl": "https://kalaveras.com/northridge/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://kalaveras.com/northridge/",
+      "sourceType": "official",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-kalaveras-redondo-beach",
+      "name": "Kalaveras Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "228 Ave I, Redondo Beach, CA 90277",
+      "url": "https://kalaveras.com/redondo-beach/",
+      "menuUrl": "https://kalaveras.com/redondo-beach/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://kalaveras.com/redondo-beach/",
+      "sourceType": "official",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-bj-s-restaurant-brewhouse-downey",
+      "name": "BJ’s Restaurant & Brewhouse Downey",
+      "area": "Downey",
+      "address": "121 Stonewood St, Downey, CA 90241",
+      "url": "https://www.bjsrestaurants.com/locations/ca/downey",
+      "menuUrl": "https://www.bjsrestaurants.com/locations/ca/downey",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour food and drink specials.",
+      "note": "Additional late-night and Sunday specials; confirm exact hours with restaurant.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.bjsrestaurants.com/locations/ca/downey",
+      "sourceType": "official"
+    },
+    {
+      "id": "hh-bar-cdmx",
+      "name": "Bar CDMX",
+      "area": "Downtown",
+      "address": "515 W 7th St, Los Angeles, CA 90014",
+      "url": "https://www.barcdmx.la/",
+      "menuUrl": "https://www.barcdmx.la/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-bar-magnolia",
+      "name": "Bar Magnolia",
+      "area": "Downtown",
+      "address": "939 S Figueroa St Ste 400, Los Angeles, CA 90015",
+      "url": "https://www.hotelfigueroa.com/bars-restaurants/bar-magnolia/",
+      "menuUrl": "https://www.hotelfigueroa.com/bars-restaurants/bar-magnolia/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-bossa-nova-brazilian-cuisine",
+      "name": "Bossa Nova Brazilian Cuisine",
+      "area": "Downtown",
+      "address": "321 W Olympic Blvd Ste B, Los Angeles, CA 90015",
+      "url": "https://www.bossafood.com/downtown-la",
+      "menuUrl": "https://www.bossafood.com/downtown-la",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-cineopera",
+      "name": "CineOpera",
+      "area": "Arts District",
+      "address": "812 E 3rd St, 2nd Floor, Los Angeles, CA 90013",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-damian",
+      "name": "Damian",
+      "area": "Arts District",
+      "address": "2132 E 7th Pl, Los Angeles, CA 90021",
+      "url": "https://damianrestaurants.com/damian/",
+      "menuUrl": "https://damianrestaurants.com/damian/",
+      "windows": [
+        {
+          "days": [
+            3,
+            4
+          ],
+          "start": "17:30",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-district-on-the-bloc",
+      "name": "District on the Bloc",
+      "area": "Downtown",
+      "address": "700 W 7th St, Plaza Level, Los Angeles, CA 90017",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-garcons-de-cafe",
+      "name": "Garcons de Cafe",
+      "area": "Downtown",
+      "address": "541 S Spring St, Los Angeles, CA 90013",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-hachioji-craft-ramen",
+      "name": "Hachioji Craft Ramen",
+      "area": "Little Tokyo",
+      "address": "313 E 1st St, Los Angeles, CA 90012",
+      "url": "https://www.hachiojiramen.com/",
+      "menuUrl": "https://www.hachiojiramen.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-library-bar",
+      "name": "Library Bar",
+      "area": "Downtown",
+      "address": "630 W 6th St Ste 116A, Los Angeles, CA 90017",
+      "url": "https://www.librarybarla.com/",
+      "menuUrl": "https://www.librarybarla.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-moonlark-s-dinette",
+      "name": "Moonlark’s Dinette",
+      "area": "Downtown",
+      "address": "1060 S Broadway, Los Angeles, CA 90015",
+      "url": "https://moonlarksla.com/",
+      "menuUrl": "https://moonlarksla.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "12:00",
+          "end": "15:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-propaganda-wine-bar",
+      "name": "Propaganda Wine Bar",
+      "area": "Arts District",
+      "address": "950 E 3rd St, Los Angeles, CA 90013",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-rappahannock-oyster-bar",
+      "name": "Rappahannock Oyster Bar",
+      "area": "Fashion District",
+      "address": "777 S Alameda St #154, Los Angeles, CA 90021",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-shekarchi-bar-grill",
+      "name": "Shekarchi Bar & Grill",
+      "area": "Downtown",
+      "address": "920 S Olive St, Los Angeles, CA 90015",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-sol-agave",
+      "name": "Sol Agave",
+      "area": "Downtown",
+      "address": "800 W Olympic Blvd A130, Los Angeles, CA 90015",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-tenno-sushi",
+      "name": "Tenno Sushi",
+      "area": "Little Tokyo",
+      "address": "207 S Central Ave, Los Angeles, CA 90012",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-the-redwood-bar-grill",
+      "name": "The Redwood Bar & Grill",
+      "area": "Downtown",
+      "address": "316 W 2nd St, Los Angeles, CA 90012",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-votana",
+      "name": "Votana",
+      "area": "Downtown",
+      "address": "426 S Hill St, Los Angeles, CA 90013",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-wokcano",
+      "name": "Wokcano",
+      "area": "Downtown",
+      "address": "800 W 7th St, Los Angeles, CA 90017",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-wolf-crane-bar",
+      "name": "Wolf & Crane Bar",
+      "area": "Little Tokyo",
+      "address": "366 E 2nd St, Los Angeles, CA 90012",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-yuko-kitchen",
+      "name": "Yuko Kitchen",
+      "area": "Downtown",
+      "address": "101 W 5th St, Los Angeles, CA 90013",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-joyce",
+      "name": "Joyce",
+      "area": "Downtown",
+      "address": "770 S Grand Ave A, Los Angeles, CA 90017",
+      "url": "https://www.joycela.com/",
+      "menuUrl": "https://www.joycela.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "23:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-peking-tavern",
+      "name": "Peking Tavern",
+      "area": "Little Tokyo",
+      "address": "236 S Los Angeles St Apt G, Los Angeles, CA 90012",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            2
+          ],
+          "start": "18:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-prank-bar",
+      "name": "Prank Bar",
+      "area": "Downtown",
+      "address": "1100 S Hope St, Los Angeles, CA 90015",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-the-mermaid",
+      "name": "The Mermaid",
+      "area": "Little Tokyo",
+      "address": "428 E 2nd St, Los Angeles, CA 90012",
+      "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "menuUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm schedule with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-parker-s-lighthouse",
+      "name": "Parker’s Lighthouse",
+      "area": "Long Beach",
+      "address": "435 Shoreline Village Dr, Long Beach, CA 90802",
+      "url": "https://www.visitlongbeach.com/directory/parkers-lighthouse-food-drink/",
+      "menuUrl": "https://www.visitlongbeach.com/directory/parkers-lighthouse-food-drink/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "15:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Bar/lounge hours; patio window differs.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.visitlongbeach.com/directory/parkers-lighthouse-food-drink/",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-la-traviata",
+      "name": "La Traviata",
+      "area": "Long Beach",
+      "address": "301 Cedar Ave, Long Beach, CA 90802",
+      "url": "https://www.visitlongbeach.com/directory/la-traviata-food-drink/",
+      "menuUrl": "https://www.visitlongbeach.com/directory/la-traviata-food-drink/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm hours with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.visitlongbeach.com/directory/la-traviata-food-drink/",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-broadway-cocktail-lounge",
+      "name": "Broadway Cocktail Lounge",
+      "area": "Long Beach",
+      "address": "1100 E Broadway, Long Beach, CA",
+      "url": "https://www.visitlongbeach.com/blog/bar-crawl-through-lb-gayborhood/",
+      "menuUrl": "https://www.visitlongbeach.com/blog/bar-crawl-through-lb-gayborhood/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "12:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm hours with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.visitlongbeach.com/blog/bar-crawl-through-lb-gayborhood/",
+      "sourceType": "local-directory"
+    },
+    {
+      "id": "hh-kalaveras-san-pedro",
+      "name": "Kalaveras San Pedro",
+      "area": "San Pedro",
+      "address": "383 W Fifth St, San Pedro, CA 90731",
+      "url": "https://kalaveras.com/san-pedro/",
+      "menuUrl": "https://kalaveras.com/san-pedro/",
+      "sourceUrl": "https://kalaveras.com/san-pedro/",
+      "sourceType": "official",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-kalaveras-long-beach",
+      "name": "Kalaveras Long Beach",
+      "area": "Long Beach",
+      "address": "91 S Pine Ave, Long Beach, CA 90802",
+      "url": "https://kalaveras.com/long-beach/",
+      "menuUrl": "https://kalaveras.com/long-beach/",
+      "sourceUrl": "https://kalaveras.com/long-beach/",
+      "sourceType": "official-v2",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Location-specific happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-lunetta",
+      "name": "Lunetta",
+      "area": "Santa Monica",
+      "address": "2420 / 2424 Pico Blvd, Santa Monica, CA 90405",
+      "url": "https://www.lunettasm.com/",
+      "menuUrl": "https://www.lunettasm.com/",
+      "sourceUrl": "https://www.lunettasm.com/",
+      "sourceType": "official",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Golden Hour food and drink specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "hh-aja-vineyards",
+      "name": "AJA Vineyards",
+      "area": "Santa Monica",
+      "address": "1417 2nd St Ste C, Santa Monica, CA 90401",
+      "url": "https://www.ajavineyards.com/visit",
+      "menuUrl": "https://www.ajavineyards.com/visit",
+      "sourceUrl": "https://www.ajavineyards.com/visit",
+      "sourceType": "official-v2",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$5 off flights and select wines.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-red-o",
+      "name": "RED O",
+      "area": "Santa Monica",
+      "address": "1541 Ocean Ave Ste 120, Santa Monica, CA 90401",
+      "url": "https://www.redorestaurant.com/santa-monica",
+      "menuUrl": "https://www.redorestaurant.com/santa-monica",
+      "sourceUrl": "https://www.redorestaurant.com/santa-monica",
+      "sourceType": "official",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Select food and drink specials.",
+      "note": "Location is closed Monday; official location schedule used.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "activeEligible": false
+    },
+    {
+      "id": "hh-sirena-at-the-georgian",
+      "name": "Sirena at The Georgian",
+      "area": "Santa Monica",
+      "address": "1415 Ocean Ave, Santa Monica, CA 90401",
+      "url": "https://www.thegeorgian.com/events/aperitivo-hour/",
+      "menuUrl": "https://www.thegeorgian.com/events/aperitivo-hour/",
+      "sourceUrl": "https://www.thegeorgian.com/events/aperitivo-hour/",
+      "sourceType": "official",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Aperitivo Hour cocktails and small bites.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "hh-bodega-wine-bar",
+      "name": "Bodega Wine Bar",
+      "area": "Santa Monica",
+      "address": "814 Broadway, Santa Monica, CA 90401",
+      "url": "https://bodegawinebar.com/",
+      "menuUrl": "https://www.downtownsm.com/business-directory/5885/bodega-wine-bar",
+      "sourceUrl": "https://www.downtownsm.com/business-directory/5885/bodega-wine-bar",
+      "sourceType": "local-directory",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Wine bar specials.",
+      "note": "Sunday and extended Monday offers vary; confirm at venue.",
+      "closedDates": [],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "hh-the-lobster",
+      "name": "The Lobster",
+      "area": "Santa Monica",
+      "address": "1602 Ocean Ave, Santa Monica, CA 90401",
+      "url": "https://thelobster.com/contact-us",
+      "menuUrl": "https://www.santamonica.com/business-specials/",
+      "sourceUrl": "https://www.santamonica.com/business-specials/",
+      "sourceType": "local-directory",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "Friday offers may run longer; confirm at venue.",
+      "closedDates": [],
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "hh-v2-seed-north-sm",
+      "name": "North Italia Santa Monica",
+      "area": "Santa Monica",
+      "address": "1442 2nd Street, Santa Monica, CA 90401",
+      "url": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
+      "menuUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks.",
+      "note": "Bar only.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-north-es",
+      "name": "North Italia El Segundo",
+      "area": "El Segundo",
+      "address": "840 S CA-1 #110, El Segundo, CA 90245",
+      "url": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
+      "menuUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks.",
+      "note": "Bar only.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-north-torrance",
+      "name": "North Italia Torrance",
+      "area": "Torrance",
+      "address": "21532 Hawthorne Blvd, Torrance, CA 90503",
+      "url": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
+      "menuUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks.",
+      "note": "Bar only.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-north-topanga",
+      "name": "North Italia Canoga Park",
+      "area": "Canoga Park",
+      "address": "6600 Topanga Canyon Blvd Suite #52, Canoga Park, CA 91303",
+      "url": "https://www.northitalia.com/locations/topanga-ca/",
+      "menuUrl": "https://www.northitalia.com/locations/topanga-ca/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks.",
+      "note": "Bar only.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.northitalia.com/locations/topanga-ca/",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-high-low",
+      "name": "The High Low Bar",
+      "area": "Atwater Village",
+      "address": "3000 Los Feliz Blvd, Los Angeles, CA 90039",
+      "url": "https://thehighlowbar.com/",
+      "menuUrl": "https://thehighlowbar.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://thehighlowbar.com/",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-tam",
+      "name": "Tam O'Shanter",
+      "area": "Atwater Village",
+      "address": "2980 Los Feliz Blvd, Los Angeles, CA 90039",
+      "url": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
+      "menuUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.lawrysonline.com/tam-o-shanter/happenings/happy-hour/",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-samba",
+      "name": "SUSHISAMBA",
+      "area": "West Hollywood",
+      "address": "639 N La Peer Dr, West Hollywood, CA 90069",
+      "url": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+      "menuUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Samba Hour food and drinks.",
+      "note": "Bar and lounge only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.sushisamba.com/los-angeles/whats-on/samba-hour-3",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    },
+    {
+      "id": "hh-v2-seed-ruth",
+      "name": "Ruth's Chris Steak House Pasadena",
+      "area": "Pasadena",
+      "address": "369 E Colorado Blvd, Pasadena, CA 91101",
+      "url": "https://www.ruthschris.com/happy-hour/ca/pasadena-restaurant/7334",
+      "menuUrl": "https://www.ruthschris.com/happy-hour/ca/pasadena-restaurant/7334",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks.",
+      "note": "Bar only.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.ruthschris.com/happy-hour/ca/pasadena-restaurant/7334",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-brookside",
+      "name": "Brookside Restaurant",
+      "area": "Pasadena",
+      "address": "1133 Rosemont Ave, Pasadena, CA 91103",
+      "url": "https://www.brooksidegc.com/brookside-restaurant/",
+      "menuUrl": "https://www.brooksidegc.com/brookside-restaurant/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour specials.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.brooksidegc.com/brookside-restaurant/",
+      "sourceType": "official-website"
+    },
+    {
+      "id": "hh-v2-seed-kabuki",
+      "name": "Kabuki Japanese Restaurant Pasadena",
+      "area": "Pasadena",
+      "address": "2675 E Colorado Blvd, Pasadena, CA 91107",
+      "url": "https://www.kabukirestaurants.com/location/kabuki-restaurants-pasadena/",
+      "menuUrl": "https://www.kabukirestaurants.com/location/kabuki-restaurants-pasadena/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour Japanese food and drinks.",
+      "note": "Additional late-night happy hour; confirm closing time with venue.",
+      "closedDates": [],
+      "checked": "2026-12-20",
+      "sourceUrl": "https://www.kabukirestaurants.com/location/kabuki-restaurants-pasadena/",
+      "sourceType": "official-v2",
+      "verificationMethod": "official HTML"
+    }
+  ],
+  "discoveryAttribution": "Venue leads from © OpenStreetMap contributors (ODbL), California ABC and County of Los Angeles; schedules from linked sources."
+}
