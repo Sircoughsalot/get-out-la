@@ -13,6 +13,10 @@ on:
         description: Optional Brave Search requests (0–50; requires key; default free)
         type: number
         default: 0
+      menu_search_budget:
+        description: Optional extra Brave menu searches (0–20; requires key; may incur API charges)
+        type: number
+        default: 0
 permissions:
   contents: write
 concurrency:
@@ -68,8 +72,12 @@ jobs:
           args=(--output "$HAPPY_DATA_DIR/happy-hours.json" --max-leads 100 --max-rechecks 250 --minutes 32 --search-budget "$SEARCH_BUDGET")
           if [[ "$FORCE_DISCOVERY" == "true" ]]; then args+=(--force-discovery); fi
           python tools/refresh_happy_hours_v2.py "${args[@]}"
-      - name: Enrich happy-hour menu prices
-        run: python tools/happy_hour_deals.py --output "$HAPPY_DATA_DIR/happy-hours.json" --max-checks 120 --minutes 8
+      - name: Enrich happy-hour menu details
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          MENU_SEARCH_BUDGET: ${{ inputs.menu_search_budget || 0 }}
+        run: |
+          python tools/happy_hour_deals.py --output "$HAPPY_DATA_DIR/happy-hours.json" --max-checks 120 --minutes 8 --search-budget "$MENU_SEARCH_BUDGET"
       - name: Summarize directory coverage
         run: |
           python - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
@@ -80,7 +88,7 @@ jobs:
           for key in ("trackedLocations","eligibleLocations","newLocations","rechecked","candidateChecks","candidatePool","withWebsite","withoutWebsite","searchRequests"):
               print(f"- {key}: {a[key]}")
           print("### Menu coverage")
-          for key in ("locationsWithDeals","verifiedDealItems","menuChecks","menuChecksTotal"):
+          for key in ("locationsWithDeals","locationsWithPrices","locationsWithUnpricedItemsOnly","verifiedDealItems","verifiedPricedItems","menuChecks","menuChecksTotal","menuSearchRequests"):
               print(f"- {key}: {a.get(key,0)}")
           for status,count in a.get("menuResults",{}).items():
               print(f"- {status}: {count}")
