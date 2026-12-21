@@ -13331,6 +13331,623 @@
         "attempted": "2026-12-21",
         "status": "confirmed"
       }
+    },
+    {
+      "id": "hh-v2-4cfd246f7eee6ec6f364",
+      "name": "Cafe O",
+      "area": "Burbank",
+      "address": "270 E MAGNOLIA BLVD, BURBANK, CA 91502",
+      "url": "https://cafeorestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "16:00"
+        }
+      ],
+      "menuUrl": "https://cafeorestaurant.com/food-menu/",
+      "sourceUrl": "https://cafeorestaurant.com/food-menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Burbank",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-95ab808b33a7b9dc2309",
+      "name": "Belles Beach House",
+      "area": "Venice",
+      "address": "24 WINDWARD AVE, VENICE, CA 90291",
+      "url": "https://www.bellesbeachhouse.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.bellesbeachhouse.com/menus/",
+      "sourceUrl": "https://www.bellesbeachhouse.com/menus/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Venice",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-e3743f9954cf23c4bc58",
+      "name": "Ai",
+      "area": "South Pasadena",
+      "address": "1013 Fair Oaks Avenue, South Pasadena, CA 91030",
+      "url": "https://aisouthpasadena.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://aisouthpasadena.com/bar-food-menu/",
+      "sourceUrl": "https://aisouthpasadena.com/bar-food-menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/589123058",
+      "city": "South Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-efc2bfa92d77bcdac030",
+      "name": "Port City Tavern",
+      "area": "Long Beach",
+      "address": "4306 E ANAHEIM ST, LONG BEACH, CA 90804",
+      "url": "https://www.portcitytavernlb.com/",
+      "windows": [
+        {
+          "days": [
+            0
+          ],
+          "start": "10:00",
+          "end": "12:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "12:00",
+          "end": "14:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.portcitytavernlb.com/happy-hour",
+      "sourceUrl": "https://www.portcitytavernlb.com/happy-hour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5640830025",
+      "city": "Long Beach",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.portcitytavernlb.com/happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Domestic Beers",
+            "kind": "beer",
+            "priceCents": 300
+          },
+          {
+            "name": "Draft Beers",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "Well Drinks",
+            "kind": "cocktail",
+            "priceCents": 500
+          },
+          {
+            "name": "Glasses of Wine",
+            "kind": "wine",
+            "priceCents": 500
+          },
+          {
+            "name": "Boilermakers",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Craft Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-916291644319cf6edc4a",
+      "name": "Darling",
+      "area": "West Hollywood",
+      "address": "631 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.darling.la/",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:30",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.darling.la/menu/happy-hour",
+      "sourceUrl": "https://www.darling.la/menu/happy-hour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-574e6bf7a7d4e4123ee1",
+      "name": "Dave & Buster'S",
+      "area": "Arcadia",
+      "address": "400 S BALDWIN AVE # 93OU, ARCADIA, CA 91007",
+      "url": "https://www.daveandbusters.com/us/en/about/locations/arcadia-santa-anita",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.daveandbusters.com/us/en/about/locations/arcadia-santa-anita",
+      "sourceUrl": "https://www.daveandbusters.com/us/en/about/locations/arcadia-santa-anita",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "osm": "node/9947878289",
+      "city": "Arcadia",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-966556c2c0b43f689b2c",
+      "name": "Formosa",
+      "area": "West Hollywood",
+      "address": "7156 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
+      "url": "https://theformosacafe.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://theformosacafe.com/menu",
+      "sourceUrl": "https://theformosacafe.com/menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://theformosacafe.com/menu",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Daily Wine",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Daily Beer",
+            "kind": "beer",
+            "priceCents": 500
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-595c1a68d0473ad3e7ff",
+      "name": "Fred 62",
+      "area": "Los Feliz",
+      "address": "1850 N VERMONT AVE, LOS ANGELES, CA 90027",
+      "url": "https://fred62.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://fred62.com/",
+      "sourceUrl": "https://fred62.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/902322538",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-b61960033723bf9b49ff",
+      "name": "Casa Madera",
+      "area": "West Hollywood",
+      "address": "8440 SUNSET BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.thecasamadera.com/locations/west-hollywood-california",
+      "windows": [
+        {
+          "days": [
+            4
+          ],
+          "start": "17:00",
+          "end": "21:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:30",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.thecasamadera.com/locations/west-hollywood-california",
+      "sourceUrl": "https://www.thecasamadera.com/locations/west-hollywood-california",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-eb7f21bd6782c3a0bfd5",
+      "name": "Shakey'S Pizza Parlor",
+      "area": "Monterey Park",
+      "address": "1955 S ATLANTIC BLVD, MONTEREY PARK, CA 91754",
+      "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "sourceUrl": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/9380969774",
+      "city": "Monterey Park",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-db77c28ba357cca36f15",
+      "name": "Sur Restaurant",
+      "area": "West Hollywood",
+      "address": "606-614 N ROBERTSON BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://www.surrestaurant.com/location/sur-restaurant/",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.surrestaurant.com/location/sur-restaurant/",
+      "sourceUrl": "https://www.surrestaurant.com/location/sur-restaurant/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-22721158de952bdc9d31",
+      "name": "EJ's Pub",
+      "area": "Long Beach",
+      "address": "4306 Atlantic Avenue, Long Beach, CA 90807",
+      "url": "https://ejspubbk.com/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://ejspubbk.com/",
+      "sourceUrl": "https://ejspubbk.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "way/397816611",
+      "city": "Long Beach",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-5c070e36965d07a496a0",
+      "name": "FYC Bar + Kitchen",
+      "area": "Burbank",
+      "address": "322 North Pass Avenue, Burbank, CA 91505",
+      "url": "https://www.hotelamarano.com/dining/fyc-bar-and-kitchen/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "17:30"
+        }
+      ],
+      "menuUrl": "https://www.hotelamarano.com/dining/fyc-bar-and-kitchen/",
+      "sourceUrl": "https://www.hotelamarano.com/dining/fyc-bar-and-kitchen/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/12241005173",
+      "city": "Burbank",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-b4061cac91486e320b20",
+      "name": "The Cheesecake Factory",
+      "area": "Arcadia",
+      "address": "400 S BALDWIN AVE STE #903, ARCADIA, CA 91007",
+      "url": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "sourceUrl": "https://locations.thecheesecakefactory.com/ca/arcadia-124.html",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/3479569280",
+      "city": "Arcadia",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-fc59f55c806cf2263d0a",
+      "name": "Formosa Cafe",
+      "area": "West Hollywood",
+      "address": "7156 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90046",
+      "url": "https://theformosacafe.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://theformosacafe.com/menu",
+      "sourceUrl": "https://theformosacafe.com/menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-a0ba64749769457aa0f3",
+      "name": "Jinya Ramen Bar",
+      "area": "Downtown LA",
+      "address": "700 WILSHIRE BLVD UNIT B, LOS ANGELES, CA 90017",
+      "url": "https://www.jinyaramenbar.com/locations/downtown-la/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://www.jinyaramenbar.com/locations/downtown-la/",
+      "sourceUrl": "https://www.jinyaramenbar.com/locations/downtown-la/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13115718822",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "excludedLocations": [
