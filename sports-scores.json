@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "teams": {
+    "chargers": {
+      "apiId": 17,
+      "checkedAt": "2026-12-21T03:16:15Z",
+      "last": {
+        "date": "2026-12-18T01:15:00Z",
+        "day": "2026-12-17",
+        "home": true,
+        "id": 1392424,
+        "opponent": "San Francisco 49ers",
+        "opponentAbbr": "SF",
+        "opponentScore": 31,
+        "score": 21,
+        "state": "final"
+      },
+      "live": null,
+      "next": {
+        "date": "2026-12-27T18:00:00Z",
+        "day": "2026-12-27",
+        "home": false,
+        "id": 1392448,
+        "opponent": "Miami Dolphins",
+        "opponentAbbr": "MIA",
+        "state": "scheduled"
+      }
+    },
+    "clippers": {
+      "apiId": 13,
+      "checkedAt": "2026-12-21T03:16:15Z",
+      "last": {
+        "date": "2026-12-19T01:00:00Z",
+        "day": "2026-12-18",
+        "home": false,
+        "id": 21718295,
+        "opponent": "Miami Heat",
+        "opponentAbbr": "MIA",
+        "opponentScore": 117,
+        "score": 106,
+        "state": "final"
+      },
+      "live": {
+        "date": "2026-12-21T03:00:00Z",
+        "day": "2026-12-20",
+        "home": true,
+        "id": 21718320,
+        "opponent": "Indiana Pacers",
+        "opponentAbbr": "IND",
+        "opponentScore": 12,
+        "score": 12,
+        "state": "in_progress"
+      },
+      "next": {
+        "date": "2026-12-22T03:30:00Z",
+        "day": "2026-12-21",
+        "home": true,
+        "id": 21718331,
+        "opponent": "Denver Nuggets",
+        "opponentAbbr": "DEN",
+        "state": "scheduled"
+      }
+    },
+    "dodgers": {
+      "apiId": 14,
+      "checkedAt": "2026-12-21T03:16:15Z",
+      "last": {
+        "date": "2026-10-16T00:00:00Z",
+        "day": "2026-10-15",
+        "home": true,
+        "id": 15467424,
+        "opponent": "Milwaukee Brewers",
+        "opponentAbbr": "MIL",
+        "opponentScore": 6,
+        "score": 4,
+        "state": "final"
+      },
+      "live": null,
+      "next": null
+    },
+    "lakers": {
+      "apiId": 14,
+      "checkedAt": "2026-12-21T03:16:15Z",
+      "last": {
+        "date": "2026-12-20T02:00:00Z",
+        "day": "2026-12-19",
+        "home": false,
+        "id": 21718310,
+        "opponent": "Denver Nuggets",
+        "opponentAbbr": "DEN",
+        "opponentScore": 106,
+        "score": 114,
+        "state": "final"
+      },
+      "live": null,
+      "next": {
+        "date": "2026-12-22T03:00:00Z",
+        "day": "2026-12-21",
+        "home": true,
+        "id": 21718330,
+        "opponent": "Indiana Pacers",
+        "opponentAbbr": "IND",
+        "state": "scheduled"
+      }
+    },
+    "rams": {
+      "apiId": 32,
+      "checkedAt": "2026-12-21T03:16:15Z",
+      "last": {
+        "date": "2026-12-20T21:25:00Z",
+        "day": "2026-12-20",
+        "home": true,
+        "id": 1392437,
+        "opponent": "Dallas Cowboys",
+        "opponentAbbr": "DAL",
+        "opponentScore": 23,
+        "score": 30,
+        "state": "final"
+      },
+      "live": null,
+      "next": {
+        "date": "2026-12-26T01:15:00Z",
+        "day": "2026-12-25",
+        "home": false,
+        "id": 1392443,
+        "opponent": "Seattle Seahawks",
+        "opponentAbbr": "SEA",
+        "state": "scheduled"
+      }
+    }
+  }
+}
