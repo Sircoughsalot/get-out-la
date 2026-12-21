@@ -57,7 +57,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertFalse(v.extract_schedule("Sunset Hour\nPhoto sessions\nMon-Fri 3pm-6pm")[0])
         config=json.loads((v.HERE/"happy_hours_sources_v2.json").read_text())
         self.assertEqual(len(config["chains"]),14)
-        self.assertEqual(len(config["directories"]),9)
+        self.assertEqual(len(config["directories"]),10)
         self.assertNotIn("google",json.dumps(config).lower())
     def test_seed(self):
         data=json.loads((v.HERE/"happy_hours_seed.json").read_text())

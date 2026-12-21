@@ -68,16 +68,18 @@
         "/restaurants/",
         "/things-to-do/"
       ],
-      "days": 7
+      "days": 7,
+      "batch": 28
     },
     {
-      "name": "Old Pasadena",
-      "url": "https://www.oldpasadena.org/visit/directory/",
+      "name": "Visit Pasadena (Old Pasadena replacement)",
+      "url": "https://www.visitpasadena.com/food-drink/",
       "paths": [
-        "/visit/directory/",
-        "/business-listing/"
+        "/directory/"
       ],
-      "days": 7
+      "days": 7,
+      "area": "Pasadena",
+      "batch": 22
     },
     {
       "name": "Visit Burbank",
@@ -92,24 +94,26 @@
     },
     {
       "name": "Downtown Culver City",
-      "url": "https://downtownculvercity.com/downtown-culver-city-business-listing/?_member_categories=dine_drink",
+      "url": "https://downtownculvercity.com/downtown-culver-city-business-listing/",
       "paths": [
         "/business/",
-        "/member/",
-        "/downtown-culver-city-business-listing/"
+        "/member/"
       ],
-      "days": 7
+      "days": 7,
+      "area": "Culver City",
+      "batch": 10
     },
     {
       "name": "Visit West Hollywood",
-      "url": "https://www.visitwesthollywood.com/restaurants/",
+      "url": "https://www.visitwesthollywood.com/culinary-cocktails/",
       "paths": [
+        "/stories/",
         "/restaurants/",
-        "/restaurant/",
-        "/food-drink/",
-        "/eat-drink/"
+        "/restaurant/"
       ],
-      "days": 7
+      "days": 7,
+      "area": "West Hollywood",
+      "batch": 16
     },
     {
       "name": "Discover Los Angeles dining",
@@ -120,6 +124,16 @@
         "/things-to-do/"
       ],
       "days": 7
+    },
+    {
+      "name": "Hollywood Partnership dining",
+      "url": "https://hollywoodpartnership.com/experience-hollywood/business-directory/dining",
+      "paths": [
+        "/go/"
+      ],
+      "area": "Hollywood",
+      "days": 7,
+      "batch": 28
     }
   ],
   "manualDiscovery": [
@@ -178,12 +192,15 @@
     },
     {
       "name": "Yard House",
-      "url": "https://www.yardhouse.com/locations/location-search",
+      "url": "https://www.yardhouse.com/site-map",
       "paths": [
-        "/locations/"
+        "/locations/ca/"
       ],
       "days": 7,
-      "branchPages": []
+      "branchPages": [
+        "https://www.yardhouse.com/locations/ca/burbank/burbank-downtown-burbank/8369",
+        "https://www.yardhouse.com/locations/ca/los-angeles/los-angeles-la-live/8321"
+      ]
     },
     {
       "name": "Bacari",
@@ -208,10 +225,14 @@
       "paths": [
         "/locations/",
         "/location/",
-        "/restaurant/"
+        "/restaurant/",
+        "/directory/"
       ],
       "days": 7,
-      "branchPages": []
+      "branchPages": [],
+      "roots": [
+        "https://www.cpk.com/locations/29550"
+      ]
     },
     {
       "name": "Black Angus",
@@ -286,13 +307,17 @@
     },
     {
       "name": "Katsuya",
-      "url": "https://www.katsuyarestaurant.com/locations/",
+      "url": "https://www.sbe.com/restaurants/katsuya/",
       "paths": [
-        "/locations/",
-        "/location/"
+        "/restaurants/katsuya/"
       ],
       "days": 7,
-      "branchPages": []
+      "branchPages": [
+        "https://www.sbe.com/restaurants/katsuya/brentwood/"
+      ],
+      "hosts": [
+        "sbe.com"
+      ]
     },
     {
       "name": "Wood Ranch",

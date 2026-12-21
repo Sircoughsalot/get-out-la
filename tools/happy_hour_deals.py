@@ -228,11 +228,14 @@ def read_media(url,web):
         base=Path(tmp);images=[]
         if buf.startswith(b"%PDF"):
             p=base/"menu.pdf";p.write_bytes(buf)
-            raw=v2.run_command(["pdftotext","-f","1","-l","8","-layout",str(p),"-"])
+            raw=v2.run_command(["pdftotext","-f","1","-l","12","-layout",str(p),"-"])
             deals=extract_menu_details(raw)
             if deals:return deals,raw,final,"PDF text"
-            v2.run_command(["pdftoppm","-f","1","-l","2","-scale-to","1600","-png",str(p),str(base/"menu")],timeout=20)
-            images=sorted(base.glob("menu-*.png"))[:2]
+            alternate=v2.run_command(["pdftotext","-f","1","-l","12","-raw",str(p),"-"])
+            deals=extract_menu_details(alternate)
+            if deals:return deals,alternate,final,"PDF raw text"
+            v2.run_command(["pdftoppm","-f","1","-l","4","-scale-to","2000","-png",str(p),str(base/"menu")],timeout=20)
+            images=sorted(base.glob("menu-*.png"))[:4]
         elif len(buf)<=v2.LIMITS["image"] and (buf.startswith((b"\x89PNG\r\n\x1a\n",b"\xff\xd8\xff")) or (buf[:4]==b"RIFF" and buf[8:12]==b"WEBP")):
             p=base/"menu.image";p.write_bytes(buf);images=[p]
         result=[];proof=[]
@@ -261,7 +264,7 @@ def linked_media(page):
         elif menu_page and not re.search(r"logo|icon|hero|banner|social|sprite|thumbnail",hint,re.I):rank=2
         else:continue
         ranked.append((rank,u))
-    return list(dict.fromkeys(u for _,u in sorted(ranked,key=lambda x:x[0])))[:5]
+    return list(dict.fromkeys([u for _,u in sorted(ranked,key=lambda x:x[0])]+v2.d4.menu_media(page,v2)))[:8]
 def el_torito_tiers(text):
     """Official chain menu has explicit dollar tier headings and item lists.
     Read only between its food/drink heading and location-hour exceptions."""
@@ -399,17 +402,17 @@ def enrich(v,web,shared=False,extra_urls=()):
             links.extend(u for u in official_media if u not in links)
     except h.PageError:pass
     evidence=[];seen=set();pages=0;media=0
-    while links and pages<8:
+    while links and pages<10:
         u=links.pop(0)
         if u in seen:continue
         seen.add(u);pages+=1
         try:
-            if v2.MEDIA_EXT.search(u):
-                if media>=3 or not corroborated:continue
+            if v2.MEDIA_EXT.search(u) or u in official_media:
+                if media>=4 or not corroborated:continue
                 media+=1;items,raw,final,method=read_media(u,web)
                 if shared and not v2.matches_page(v,type("Page",(),{"text":raw})()):continue
             else:
-                p=web.fetch(u);raw=p.text;final=p.url;method="official HTML"
+                p=web.fetch(u);raw=p.text;final=p.url;method="official structured menu" if getattr(p,"structured_menu",False) else "official HTML"
                 if not allowed_menu(p.url,host):continue
                 identified=v2.matches_page(v,p)
                 if not identified and (shared or not corroborated):continue
@@ -467,8 +470,8 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",required=True,type=Path)
     p.add_argument("--seed",type=Path,default=v2.HERE/"happy_hours_seed.json")
-    p.add_argument("--max-checks",type=int,default=120)
-    p.add_argument("--minutes",type=int,default=8)
+    p.add_argument("--max-checks",type=int,default=160)
+    p.add_argument("--minutes",type=int,default=12)
     p.add_argument("--offline",action="store_true")
     p.add_argument("--search-budget",type=int,default=0,choices=range(21),metavar="0–20")
     a=p.parse_args();data=h.read(a.output,{})
@@ -486,7 +489,7 @@ def main():
     current_ids={v["id"] for v in venues};checks={k:x for k,x in checks.items() if k in current_ids and isinstance(x,dict)}
     domains=Counter(origin(v.get("url","")) for v in venues)
     # Missing prices first, oldest attempt next, with retry cooldown.
-    pending=[v for v in venues if v.get("activeEligible") is not False and age(checks.get(v["id"],{}).get("attempted")) >= (21 if priced(v) else 5)]
+    pending=[v for v in venues if v.get("activeEligible") is not False and age(checks.get(v["id"],{}).get("attempted")) >= (21 if priced(v) else 3)]
     pending.sort(key=lambda v:(checks.get(v["id"],{}).get("attempted",""),v["id"]))
     # Reserve one slot per five for existing priced menus, so retries of
     # missing prices don't starve previously verified menus.
@@ -510,10 +513,10 @@ def main():
             return None,"menu check failed: "+type(e).__name__
     if not a.offline:
         pending=pending[:max(0,a.max_checks)]
-        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-            for offset in range(0,len(pending),5):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+            for offset in range(0,len(pending),6):
                 if time.monotonic()>deadline-(min(120,max(1,a.minutes)*15) if search_key and a.search_budget else 0):break
-                batch=pending[offset:offset+5]
+                batch=pending[offset:offset+6]
                 for v,(specials,status) in zip(batch,pool.map(task,batch)):
                     checks[v["id"]]={"attempted":TODAY,"status":status}
                     outcome[status]+=1
