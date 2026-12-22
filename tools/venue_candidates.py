@@ -30,10 +30,23 @@ NOT_A_VENUE_SITE = {
     "squarespace.com", "wixsite.com", "weebly.com", "business.site", "godaddysites.com", "square.site", "toasttab.com",
     "mapquest.com", "foursquare.com", "wikipedia.org", "linkin.bio", "carrd.co", "beacons.ai",
 }
-THIN_CATEGORIES = re.compile(
-    r"(music_venue|jazz_and_blues|comedy_club|night_club|nightclub|dance_club|performing_arts|theat(er|re)|"
-    r"brewery|bar$|^bar|pub|cocktail|karaoke|arts_and_entertainment|cinema|movie_theater|gallery|art_gallery|museum|"
-    r"community_center|cultural_center|library|winery|distillery)", re.I)
+# Exact Overture category names that are real event venues. Loose word-matching was removed on purpose:
+# it let "public_service" (pub) and "barber_shop" (bar) through.
+THIN_EXACT = {
+    "music_venue", "jazz_and_blues", "comedy_club", "night_club", "nightclub", "dance_club", "performing_arts",
+    "performing_arts_venue", "theatre", "theater", "brewery", "brewpub", "bar", "pub", "cocktail_bar", "wine_bar", "beer_bar",
+    "beer_garden", "sports_bar", "dive_bar", "gastropub", "irish_pub", "lounge", "karaoke", "art_gallery", "gallery", "museum",
+    "cinema", "movie_theater", "community_center", "cultural_center", "library", "winery", "distillery", "concert_hall",
+    "opera_house", "amphitheater", "arts_and_entertainment",
+}
+THIN_SUFFIX = ("_bar", "_pub", "_theater", "_theatre", "_gallery", "_museum", "_music_venue", "_brewery")
+
+
+def is_thin_category(c):
+    c = str(c or "").strip().lower()
+    return c in THIN_EXACT or c.endswith(THIN_SUFFIX)
+
+
 STOP = {"the", "a", "an", "of", "and", "&", "inc", "llc", "la", "los", "angeles", "theatre", "theater", "company", "co", "center", "centre"}
 SUFFIX = re.compile(r"\b(inc|llc|ltd|nonprofit|foundation)\b\.?", re.I)
 
@@ -142,7 +155,7 @@ def build(seeds, places, roster_hosts):
     extra = 0
     for p in places:
         h = host_of(p["site"])
-        if h in seen or not THIN_CATEGORIES.search(str(p["category"] or "")):
+        if h in seen or not is_thin_category(p["category"]):
             continue
         if p["confidence"] is not None and float(p["confidence"]) < 0.7:
             continue
