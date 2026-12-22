@@ -29,6 +29,11 @@ class Pure(unittest.TestCase):
         self.assertEqual(vc.usable_site("http://www.Example.com/events?x=1"), "https://example.com")
         for bad in ("https://www.facebook.com/x", "https://linktr.ee/x", "", None, "notaurl", "https://x.business.site/a"):
             self.assertEqual(vc.usable_site(bad), "")
+    def test_category_filter_is_exact_not_word_fragments(self):
+        for good in ("music_venue", "comedy_club", "cocktail_bar", "brewery", "Wine_Bar", "tiki_bar"):
+            self.assertTrue(vc.is_thin_category(good), good)
+        for bad in ("barber_shop", "public_service", "publisher", "bartending_service", "notary_public", "pub_crawl_tour", "cafe", "", None, "golf_club"):
+            self.assertFalse(vc.is_thin_category(bad), bad)
     def test_match_requires_same_city_and_never_guesses(self):
         P = [{"name": "The Smell", "city": "Los Angeles", "site": "https://thesmell.org", "category": "", "confidence": 1,
               "name_n": vc.norm("The Smell"), "core_n": vc.core("The Smell"), "city_n": vc.norm("Los Angeles")}]
