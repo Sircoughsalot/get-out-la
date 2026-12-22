@@ -2,52 +2,29 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 25,
-  "websiteResolutionTotal": 709,
+  "websitesResolved": 14,
+  "websiteResolutionTotal": 884,
   "targetedCandidateChecks": 10,
   "generatedAt": "2026-12-22",
   "trackedLocations": 288,
   "eligibleLocations": 269,
-  "newLocations": 7,
+  "newLocations": 0,
   "rechecked": 0,
-  "candidateChecks": 154,
+  "candidateChecks": 14,
   "candidatePool": 34806,
-  "withoutWebsite": 32581,
-  "withWebsite": 2225,
+  "withoutWebsite": 32567,
+  "withWebsite": 2239,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 4,
   "results": {
-    "PDF schedule not unambiguously extracted": 7,
-    "no explicit recurring happy-hour schedule": 36,
-    "conflicting or multiple schedules": 2,
-    "OCR ambiguous; manual review": 23,
-    "schedule confirmed": 7,
-    "HTTP 404": 8,
-    "DNS unavailable": 6,
-    "robots unavailable or restricted": 19,
-    "cross-site redirect; review manually": 3,
-    "website/address not corroborated": 30,
-    "explicitly suspended": 2,
-    "HTTP 403": 6,
-    "empty or unsupported page": 3,
-    "venue check failed: InvalidURL": 1,
-    "robots disallows": 1
+    "OCR ambiguous; manual review": 3,
+    "PDF schedule not unambiguously extracted": 4,
+    "no explicit recurring happy-hour schedule": 6,
+    "conflicting linked schedules; review": 1
   },
   "sourceRuns": {
-    "Chain: Bacari": {
-      "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T12:07:15.126311+00:00",
-      "version": 4,
-      "pages": 4,
-      "linked": 2,
-      "totalLinks": 25,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
-    },
     "Chain: Fogo de Chão": {
       "updated": "2026-12-21",
       "lastAttempt": "2026-12-21T21:22:54.346904+00:00",
@@ -59,18 +36,6 @@
       "more": false,
       "failed": 0,
       "status": "cached"
-    },
-    "Santa Monica Travel & Tourism Happy Hour Guide": {
-      "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T12:07:21.219343+00:00",
-      "version": 4,
-      "pages": 24,
-      "linked": 11,
-      "websiteHints": 11,
-      "cursor": 0,
-      "totalLinks": 51,
-      "more": false,
-      "status": "refreshed"
     },
     "Visit Pasadena (Old Pasadena replacement)": {
       "updated": "2026-12-21",
@@ -196,13 +161,6 @@
       "failed": 8,
       "status": "cached"
     },
-    "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-22T12:08:16.019252+00:00",
-      "lastFailure": "2026-12-22",
-      "version": 4,
-      "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
-    },
     "Chain: Black Angus": {
       "updated": "2026-12-21",
       "lastAttempt": "2026-12-22T03:30:16.842475+00:00",
@@ -287,14 +245,45 @@
       "failed": 0,
       "status": "cached"
     },
+    "Chain: Bacari": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:07:15.126311+00:00",
+      "version": 4,
+      "pages": 4,
+      "linked": 2,
+      "totalLinks": 25,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Santa Monica Travel & Tourism Happy Hour Guide": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:07:21.219343+00:00",
+      "version": 4,
+      "pages": 24,
+      "linked": 11,
+      "websiteHints": 11,
+      "cursor": 0,
+      "totalLinks": 51,
+      "more": false,
+      "status": "cached"
+    },
+    "Chain: California Pizza Kitchen": {
+      "lastAttempt": "2026-12-22T12:08:16.019252+00:00",
+      "lastFailure": "2026-12-22",
+      "version": 4,
+      "detail": "PageError: official locator unavailable",
+      "status": "retry tomorrow"
+    },
     "Hollywood Partnership dining": {
       "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T12:08:16.817108+00:00",
+      "lastAttempt": "2026-12-22T19:38:55.905715+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 13,
-      "websiteHints": 13,
-      "cursor": 112,
+      "linked": 12,
+      "websiteHints": 12,
+      "cursor": 140,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
@@ -309,7 +298,7 @@
       "cursor": 0,
       "totalLinks": 29,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Dine LA": {
       "updated": "2026-12-21",
@@ -323,16 +312,16 @@
       "more": true,
       "lastFailure": "2026-12-22",
       "detail": "PageError: request unavailable",
-      "status": "unavailable"
+      "status": "retry tomorrow"
     },
     "Visit Burbank": {
       "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T12:09:54.273056+00:00",
+      "lastAttempt": "2026-12-22T19:39:51.693674+00:00",
       "version": 4,
       "pages": 17,
-      "linked": 6,
-      "websiteHints": 6,
-      "cursor": 72,
+      "linked": 8,
+      "websiteHints": 8,
+      "cursor": 88,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -347,19 +336,19 @@
       "cursor": 0,
       "totalLinks": 27,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Discover Los Angeles dining": {
       "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T12:10:59.752798+00:00",
+      "lastAttempt": "2026-12-22T19:40:35.688306+00:00",
       "version": 4,
-      "pages": 17,
-      "linked": 153,
-      "websiteHints": 153,
-      "cursor": 24,
+      "pages": 2,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
       "totalLinks": 25,
-      "more": true,
-      "status": "partial; more next run"
+      "more": false,
+      "status": "no corroborated links"
     }
   },
   "neighborhoods": {
@@ -383,11 +372,11 @@
     },
     "Agua Dulce": {
       "candidates": 7,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 6,
-      "candidateChecked": 1,
+      "awaitingWebsite": 5,
+      "candidateChecked": 2,
       "review": 0
     },
     "Alhambra": {
@@ -572,11 +561,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 88,
+      "hasWebsite": 89,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 518,
-      "candidateChecked": 84,
+      "awaitingWebsite": 517,
+      "candidateChecked": 85,
       "review": 0
     },
     "Burkbank": {
@@ -590,11 +579,11 @@
     },
     "Calabasas": {
       "candidates": 92,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 86,
-      "candidateChecked": 6,
+      "awaitingWebsite": 85,
+      "candidateChecked": 7,
       "review": 0
     },
     "Canoga Park": {
@@ -833,11 +822,11 @@
     },
     "Culver City": {
       "candidates": 383,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 365,
-      "candidateChecked": 17,
+      "awaitingWebsite": 364,
+      "candidateChecked": 18,
       "review": 0
     },
     "Delthome": {
@@ -923,11 +912,11 @@
     },
     "Downtown LA / Chinatown": {
       "candidates": 408,
-      "hasWebsite": 91,
+      "hasWebsite": 92,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 317,
-      "candidateChecked": 89,
+      "awaitingWebsite": 316,
+      "candidateChecked": 90,
       "review": 0
     },
     "Downtown Lancaster": {
@@ -1112,11 +1101,11 @@
     },
     "Glendale": {
       "candidates": 700,
-      "hasWebsite": 33,
+      "hasWebsite": 34,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 667,
-      "candidateChecked": 31,
+      "awaitingWebsite": 666,
+      "candidateChecked": 32,
       "review": 0
     },
     "Glendora": {
@@ -1247,11 +1236,11 @@
     },
     "Hollywood": {
       "candidates": 485,
-      "hasWebsite": 35,
+      "hasWebsite": 37,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 450,
-      "candidateChecked": 35,
+      "awaitingWebsite": 448,
+      "candidateChecked": 37,
       "review": 0
     },
     "Huntington Park": {
@@ -1283,11 +1272,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 336,
-      "candidateChecked": 4,
+      "awaitingWebsite": 335,
+      "candidateChecked": 5,
       "review": 0
     },
     "Irwindale": {
@@ -1922,11 +1911,11 @@
     },
     "Palos Verdes Estates": {
       "candidates": 16,
-      "hasWebsite": 0,
+      "hasWebsite": 1,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 16,
-      "candidateChecked": 0,
+      "awaitingWebsite": 15,
+      "candidateChecked": 1,
       "review": 0
     },
     "Panorama City": {
@@ -2426,20 +2415,20 @@
     },
     "Tarzana": {
       "candidates": 131,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 128,
-      "candidateChecked": 3,
+      "awaitingWebsite": 127,
+      "candidateChecked": 4,
       "review": 0
     },
     "Temple City": {
       "candidates": 118,
-      "hasWebsite": 12,
+      "hasWebsite": 13,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 106,
-      "candidateChecked": 12,
+      "awaitingWebsite": 105,
+      "candidateChecked": 13,
       "review": 0
     },
     "Terminal Island": {
@@ -2561,11 +2550,11 @@
     },
     "Venice": {
       "candidates": 238,
-      "hasWebsite": 25,
+      "hasWebsite": 26,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 213,
-      "candidateChecked": 25,
+      "awaitingWebsite": 212,
+      "candidateChecked": 26,
       "review": 0
     },
     "Venice Beach": {
@@ -2642,11 +2631,11 @@
     },
     "West Adams": {
       "candidates": 117,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 108,
-      "candidateChecked": 9,
+      "awaitingWebsite": 107,
+      "candidateChecked": 10,
       "review": 0
     },
     "West Covina": {
@@ -26680,20 +26669,171 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://www.fortunehousechinesecuisine.com/"
+    },
+    {
+      "id": "hh-v2-2c98aa1b8f7e3f133c37",
+      "name": "Badmaash",
+      "area": "Downtown LA / Chinatown",
+      "url": "https://badmaashla.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://badmaashla.com/"
+    },
+    {
+      "id": "hh-v2-7d00d99a4bdcf36ab805",
+      "name": "Fuego Bar & Grill",
+      "area": "Tarzana",
+      "url": "https://fuegobargrill.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://fuegobargrill.com/"
+    },
+    {
+      "id": "hh-v2-218b38dc0e681f07d717",
+      "name": "Hangang Korean Restaurant",
+      "area": "Temple City",
+      "url": "https://hangangkoreanrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://hangangkoreanrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-ee5a6bd738b44de6d45a",
+      "name": "Reyes Winery",
+      "area": "Agua Dulce",
+      "url": "https://reyeswinery.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://reyeswinery.com/"
+    },
+    {
+      "id": "hh-v2-638c5c5fb807052d21ac",
+      "name": "Blvd Steak Calabasas",
+      "area": "Calabasas",
+      "url": "https://www.blvdsteak.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.blvdsteak.com/"
+    },
+    {
+      "id": "hh-v2-25ba06732d94c3ebe9fe",
+      "name": "Lucky Strike Hollywood",
+      "area": "Hollywood",
+      "url": "https://www.luckystrikeent.com/location/lucky-strike-hollywood",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.luckystrikeent.com/location/lucky-strike-hollywood"
+    },
+    {
+      "id": "hh-v2-40a44a4d7c454dcbc5c4",
+      "name": "Chulita",
+      "area": "West Adams",
+      "url": "https://www.chulita.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.chulita.com/"
+    },
+    {
+      "id": "hh-v2-16781e022e4bf2f0472c",
+      "name": "Carousel Restaurant",
+      "area": "Glendale",
+      "url": "https://carouselrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://carouselrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-11e32ca8eb002384e58e",
+      "name": "Lounge 1888",
+      "area": "Inglewood",
+      "url": "https://lounge1888.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://lounge1888.com/"
+    },
+    {
+      "id": "hh-v2-c9399038de2a45d94cad",
+      "name": "Salsa Verdes",
+      "area": "Palos Verdes Estates",
+      "url": "https://salsaverdes.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://salsaverdes.com/"
+    },
+    {
+      "id": "hh-v2-37443e87dbe52f720968",
+      "name": "Laurel Grill",
+      "area": "Culver City",
+      "url": "https://laurelgrill.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://laurelgrill.com/"
+    },
+    {
+      "id": "hh-v2-2b45c7946049a16c78d7",
+      "name": "Baja Cantina",
+      "area": "Venice",
+      "url": "https://bajacantina.com/",
+      "attempted": "2026-12-22",
+      "status": "conflicting linked schedules; review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bajacantina.com/"
+    },
+    {
+      "id": "hh-v2-f744c1cc9fffc2e329ad",
+      "name": "The Aster",
+      "area": "Hollywood",
+      "url": "https://www.lemongrovela.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.lemongrovela.com/"
+    },
+    {
+      "id": "hh-v2-389727a7b5b7991fc2bb",
+      "name": "Flavor Of India",
+      "area": "Burbank",
+      "url": "https://flavorofindia.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://flavorofindia.com/"
     }
   ],
-  "candidateCheckTotal": 2162,
+  "candidateCheckTotal": 2176,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 84,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 691,
-  "menuChecks": 7,
+  "menuChecks": 0,
   "menuChecksTotal": 271,
   "locationsWithDeals": 97,
   "verifiedDealItems": 1006,
-  "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 6,
-    "conflicting menus; review": 1
-  }
+  "menuResults": {}
 }

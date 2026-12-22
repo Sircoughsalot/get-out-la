@@ -2105,7 +2105,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6585413182",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-f8c90138ae05f07bd3b6",
@@ -2135,7 +2139,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "PDF raw text",
       "osm": "node/13477910035",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-ee319bcee2f99ef9f685",
@@ -2176,7 +2184,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5459585679",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-f91f4a33d09fa7133eba",
@@ -2208,7 +2220,16 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/8756620432",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "specials": {
+        "status": "review",
+        "checked": "2026-12-22",
+        "items": []
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "conflicting menus; review"
+      }
     }
   ],
   "leads": [
