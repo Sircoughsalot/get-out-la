@@ -10,6 +10,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 import re
 from adapters import ADAPTERS
 from lib import Result
+import theatre_sources
 
 MAX_DETAILS = 6
 DETAIL = re.compile(r"/(?:events?|shows?|productions?|performances?|whats-on|what-s-on|calendar|tickets-shows|on-stage|tickets|season|[0-9]{4}[-/][0-9]{4}-season)/(?:[^/?#]+)", re.I)
@@ -40,6 +41,8 @@ def find_links(html, base):
         except ValueError:continue
     return ranked
 def run(src, cfg, ctx):
+    if src.get("id") in theatre_sources.SOURCES:
+        return theatre_sources.run(src, ctx)
     base=cfg.get("url") or src["url"]
     collect=ADAPTERS["jsonld"]
     first=collect(src,{"url":base},ctx)

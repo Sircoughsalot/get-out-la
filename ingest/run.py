@@ -18,6 +18,7 @@ import bar_nights
 import nightlife
 import foraging
 import performing_arts
+import theatre_sources
 from discovery import discover
 from sources import DISCOVERY
 from health import retain, health
@@ -115,16 +116,29 @@ def main(argv=None, http=None, now=None):
     # ---- live adapters ----
     targets = [s for s in sources if (not a.only or s["id"] in a.only) and s["id"] not in SKIP]
     live, report, cancellations = [], [], []
+    theatre_candidates = []
     stamp_s = stamp.strftime("%Y-%m-%d %H:%M %Z")
+    prior_report = load(a.previous_report) if a.previous_report else {}
+    prior_sources = {r["id"]:r for r in prior_report.get("sources",[]) if "id" in r}
+    theatre_candidates.extend(prior_report.get("theaterVenueCandidates",[]))
+    def fetch_source(src):
+        sid=src["id"]
+        if not a.only and a.previous and a.previous.exists() and not theatre_sources.due(sid, prior_sources.get(sid), stamp):
+            return Result([], "not-checked", "Theater source not due yet; previously verified events may be retained.")
+        return run_source(src, ctx)
     with ThreadPoolExecutor(max_workers=a.workers) as pool:
-        for src, res in zip(targets, pool.map(lambda s: run_source(s, ctx), targets)):
+        for src, res in zip(targets, pool.map(fetch_source, targets)):
             for e in res.events:
                 e.update(ingestSource=src["id"], lastVerified=stamp.isoformat(), retained=False)
             live.extend(res.events)
+            theatre_candidates.extend(getattr(res, "venue_candidates", []))
             cancellations.extend(getattr(res, "cancellations", []))
             audit[src["id"]] = {"id": src["id"], "status": res.status if res.status in STATUSES else "partial",
                                 "detail": f"{stamp_s} · window {start}..{end} · {res.detail}"}
             report.append({"id": src["id"], "status": res.status, "events": len(res.events), "detail": res.detail})
+            if src["id"] in theatre_sources.SOURCES:
+                due_skip = res.detail.startswith("Theater source not due yet")
+                report[-1]["theaterLastAttempt"] = (prior_sources.get(src["id"],{}).get("theaterLastAttempt") if due_skip else stamp.isoformat())
             print(f"{src['id']:<34}{res.status:<13}{len(res.events):>4}", flush=True)
     for m in mandatory:  # a source-level run is never promoted to a venue-level "checked"
         s = audit.get(m["id"], {})
@@ -158,8 +172,10 @@ def main(argv=None, http=None, now=None):
                 seen[k] = e
                 if bk: bar_seen.add(bk)
                 out.append(e)
-            elif force_dj(e):
-                seen[k].update(category=EL, djSourceOverride=True)
+            else:
+                theatre_sources.merge_event(seen[k], e)
+                if force_dj(e):
+                    seen[k].update(category=EL, djSourceOverride=True)
     # Retained, manual and base events skip make_event: sort them with the same rules (existing categories only).
     for e in out:
         if e.get("category") in cats:
@@ -190,7 +206,8 @@ def main(argv=None, http=None, now=None):
     (a.out / "ingest-report.json").write_text(json.dumps(
         {"run": stamp.isoformat(timespec="minutes"), "window": [lo, hi], "sources": report,
          "dropped": dropped, "counts": counts, "events": len(out),
-         "categories": category_counts, "marketsBySource": market_top}, indent=1), encoding="utf-8")
+         "categories": category_counts, "marketsBySource": market_top,
+         "theaterVenueCandidates": theatre_sources.review_candidates(theatre_candidates, sources)}, indent=1), encoding="utf-8")
     print(f"Categories: {category_counts}")
     print(f"Still in the catch-all ({MARKET_CAT}): {sum(market_sources.values())}; top sources: {market_top}")
     print(f"Wrote {len(out)} events ({len(dropped)} invalid dropped). Status counts: {counts}")

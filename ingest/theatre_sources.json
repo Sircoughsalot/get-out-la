@@ -1,0 +1,241 @@
+{
+  "sources": [
+    {
+      "id": "theatreinla.com",
+      "name": "Theatre in LA",
+      "urls": [
+        "https://www.theatreinla.com/nowplaying.php",
+        "https://www.theatreinla.com/comingsoon.php"
+      ],
+      "mode": "events",
+      "access": "enabled",
+      "accessNote": "Public listings; no general terms restriction located; runtime robots check required.",
+      "maxPages": 40,
+      "intervalHours": 3
+    },
+    {
+      "id": "stageraw.com",
+      "name": "Stage Raw",
+      "urls": [
+        "https://stageraw.com/stage-listings/"
+      ],
+      "mode": "events",
+      "access": "permission-required",
+      "accessNote": "Terms require prior written permission for republication: https://stageraw.com/terms-and-condition/",
+      "maxPages": 1,
+      "intervalHours": 24
+    },
+    {
+      "id": "hollywoodfringe.org",
+      "name": "Hollywood Fringe Festival",
+      "urls": [
+        "https://www.hollywoodfringe.org/projects"
+      ],
+      "mode": "events",
+      "access": "enabled",
+      "accessNote": "Public festival program; runtime robots check required; seasonal.",
+      "maxPages": 30,
+      "seasonal": true,
+      "intervalHours": 24
+    },
+    {
+      "id": "nohoartsdistrict.com",
+      "name": "NoHo Arts District",
+      "urls": [
+        "https://nohoartsdistrict.com/theatre/"
+      ],
+      "mode": "events",
+      "access": "permission-required",
+      "accessNote": "Terms restrict redistribution and personal use: https://nohoartsdistrict.com/terms-and-conditions/",
+      "maxPages": 25,
+      "intervalHours": 24
+    },
+    {
+      "id": "broadwayworld.com",
+      "name": "BroadwayWorld Los Angeles",
+      "urls": [
+        "https://www.broadwayworld.com/los-angeles/regionalshows_/",
+        "https://www.broadwayworld.com/los-angeles/regionaltheatres/"
+      ],
+      "mode": "events",
+      "access": "enabled",
+      "accessNote": "Public robots rules allow general crawlers; runtime robots check required. Facts only.",
+      "maxPages": 35,
+      "intervalHours": 3
+    },
+    {
+      "id": "theatre-map.com",
+      "name": "LA Theatre Map",
+      "urls": [
+        "https://theatre-map.com/venues"
+      ],
+      "mode": "events",
+      "access": "enabled",
+      "accessNote": "Public venue and production metadata; runtime robots check required.",
+      "maxPages": 40,
+      "intervalHours": 24
+    },
+    {
+      "id": "artsforla.org",
+      "name": "Arts for LA Cultural Asset Map",
+      "urls": [
+        "https://www.artsforla.org/cultural-asset-map/"
+      ],
+      "mode": "directory",
+      "access": "enabled",
+      "accessNote": "Public organization directory; review candidates only, runtime robots check required.",
+      "maxPages": 10,
+      "intervalHours": 720
+    },
+    {
+      "id": "culture.lacity.gov",
+      "name": "LA Department of Cultural Affairs",
+      "urls": [
+        "https://culture.lacity.gov/events?category=386"
+      ],
+      "mode": "events",
+      "access": "enabled",
+      "accessNote": "Indexed public calendar; browser retrieval failed; runtime robots and access check required.",
+      "maxPages": 20,
+      "intervalHours": 24
+    },
+    {
+      "id": "curatingla.com",
+      "name": "Curating Los Angeles",
+      "urls": [
+        "https://curatingla.com/cla/theater/"
+      ],
+      "mode": "directory",
+      "access": "enabled",
+      "accessNote": "Directory may be stale; candidate review only, runtime robots check required.",
+      "maxPages": 1,
+      "intervalHours": 720
+    },
+    {
+      "id": "la.teentix.org",
+      "name": "TeenTix LA",
+      "urls": [
+        "https://www.teentix.org/la/calendar/events/"
+      ],
+      "mode": "events",
+      "access": "permission-required",
+      "accessNote": "Terms limit use of site content to personal/noncommercial purposes: https://la.teentix.org/terms/",
+      "maxPages": 30,
+      "intervalHours": 3
+    }
+  ],
+  "reviewCandidates": [
+    {
+      "label": "Chromolume Theatre",
+      "url": "https://chrtheatre.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Conundrum Theatre Company",
+      "url": "https://www.conundrumtheatreco.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Culver City Public Theatre",
+      "url": "https://www.ccpt.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Deaf West Theatre",
+      "url": "https://www.deafwest.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "El Portal Theatre",
+      "url": "https://www.elportaltheatre.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Electric Lodge",
+      "url": "https://www.electriclodge.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "IAMA Theatre Company",
+      "url": "https://www.iamatheatre.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "LACAE Theatre",
+      "url": "https://www.lac-ae.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Little Fish Theatre",
+      "url": "https://www.littlefishtheatre.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Long Beach Landmark Theatre",
+      "url": "https://lblandmark.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Moving Arts",
+      "url": "https://movingarts.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Musical Theatre Guild",
+      "url": "https://www.musicaltheatreguild.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Pacific Resident Theatre",
+      "url": "https://pacificresidenttheatre.org",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "Phantom Projects Theatre",
+      "url": "https://phantomprojects.com",
+      "foundAt": "https://theatre-map.com/venues",
+      "source": "theatre-map.com",
+      "status": "review-required"
+    },
+    {
+      "label": "The Realm Company",
+      "url": "https://www.therealmcompany.org",
+      "foundAt": "https://www.teentix.org/la/calendar/event/krampus/",
+      "source": "la.teentix.org",
+      "status": "review-required"
+    },
+    {
+      "label": "A Room To Create (ARC) Pasadena",
+      "url": "https://www.arcpasadena.org",
+      "foundAt": "https://www.artsforla.org/locations/a-room-to-create-arc-pasadena/",
+      "source": "artsforla.org",
+      "status": "review-required"
+    }
+  ]
+}
