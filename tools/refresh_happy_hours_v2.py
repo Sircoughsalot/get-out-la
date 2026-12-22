@@ -36,7 +36,7 @@ ALIAS=re.compile(r"\b(?:reverse happy hours?|late[- ]night happy hours?|happy ho
 OFFER=re.compile(r"\b(?:specials?|discounts?|deals?|prices?|cocktails?|drinks?|wine|oysters?|beer|bites?|menu|appetizers?)\b|\$\s*\d",re.I)
 STREET_MAP=dict(street="st",avenue="ave",boulevard="blvd",drive="dr",road="rd",place="pl",highway="hwy",parkway="pkwy",north="n",south="s",west="w",east="e",suite="ste",court="ct",lane="ln")
 SKIP_DOMAINS={"facebook.com","instagram.com","yelp.com","tripadvisor.com","doordash.com","ubereats.com","grubhub.com","toasttab.com","opentable.com","maps.google.com","google.com","linktr.ee","tiktok.com","twitter.com","x.com","youtube.com","linkedin.com","pinterest.com","everyhappyhour.com","hourhound.app","goldenbuzz.social","eventbrite.com","resy.com","tock.com","visitlongbeach.com","downtownla.com","santamonica.com","downtownsm.com","netlify.com","apple.com","play.google.com","abc.ca.gov"}
-SKIP_DOMAINS.update({"hollywoodpartnership.com","visitpasadena.com","explorehollywood.com","discoverlosangeles.com","oldpasadena.org","visitburbank.com","downtownculvercity.com","visitwesthollywood.com"})
+SKIP_DOMAINS.update({"10spot.app","spotd.biz","hollywoodpartnership.com","visitpasadena.com","explorehollywood.com","discoverlosangeles.com","oldpasadena.org","visitburbank.com","downtownculvercity.com","visitwesthollywood.com"})
 MEDIA_EXT=re.compile(r"\.(pdf|png|jpe?g|webp)(?:$|[?#])",re.I)
 LIMITS={"pdf":12_000_000,"image":6_000_000}
 MAX_QUEUE=65000
@@ -77,8 +77,14 @@ def name_key(v):
     if area and name.endswith(" "+area):name=name[:-(len(area)+1)]
     return re.sub(r"\b(?:llc|inc|corp|corporation|ltd)\b","",name).strip()
 
+MANUAL_ALIASES={NORMAL(alias):NORMAL(name) for names in [
+    ("Club Tee Gee","Tee Gee"),("Backstage Bar & Grill","Backstage Bar","Backstage Bar and Grill","Backstage"),
+    ("FIG Restaurant","FIG"),("The Brixton","Brixton"),("The Chestnut Club","Chestnut Club"),
+    ("The Upper West","Upper West"),("Tiato Kitchen & Venue","Tiato","Tiato Kitchen and Venue")
+] for name in names[:1] for alias in names}
+
 def same_name(a,b):
-    x,y=name_key(a),name_key(b)
+    x,y=(MANUAL_ALIASES.get(k,k) for k in (name_key(a),name_key(b)))
     if not x or not y:return False
     if x==y or x.replace(" ","")==y.replace(" ",""):return True
     # Permit a short, unmistakable brand + venue descriptor; no fuzzy
@@ -723,12 +729,18 @@ def main():
         prior=venues.get(v["id"]) or next((x for x in venues.values() if same_place(x,v)),None)
         if prior is None:venues[v["id"]]=v
         else:
-            chosen={**v,"id":prior["id"]} if v.get("checked","")>=prior.get("checked","") else dict(prior)
+            prior_rank=(prior.get("checked",""),prior.get("manualRevision",""))
+            incoming_rank=(v.get("checked",""),v.get("manualRevision",""))
+            chosen={**v,"id":prior["id"]} if incoming_rank>=prior_rank else dict(prior)
+            manual_wins=prior_rank>incoming_rank and prior.get("checked","")==v.get("checked","") and bool(prior.get("manualRevision"))
             # Deal verification dates are independent from schedule dates.
             options=[x.get("specials") for x in (v,prior) if isinstance(x.get("specials"),dict)]
-            if options:chosen["specials"]=max(options,key=lambda x:(x.get("checked",""),x.get("status")=="review"))
+            if options and (not manual_wins or (not prior.get("specials") and prior.get("activeEligible") is not False) or any(x.get("checked","")>prior.get("checked","") for x in options)):
+                chosen["specials"]=max(options,key=lambda x:(x.get("checked",""),x.get("status")=="review"))
             if prior.get("brandName") and not chosen.get("brandName"):chosen["brandName"]=prior["brandName"]
-            chosen=merge_schedule_review(merge_schedule_review(chosen,prior),v)
+            chosen=merge_schedule_review(chosen,prior)
+            if not manual_wins or v.get("scheduleReview",{}).get("checked","")>prior.get("checked",""):
+                chosen=merge_schedule_review(chosen,v)
             venues[prior["id"]]=chosen
     previous=h.read(audit_file,{})
     last={r["id"]:r for r in previous.get("checks",[]) if isinstance(r,dict) and "id" in r}

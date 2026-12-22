@@ -31,6 +31,17 @@
   },
   "directories": [
     {
+      "name": "Santa Monica Travel & Tourism Happy Hour Guide",
+      "url": "https://www.santamonica.com/restaurants/happy-hour/",
+      "paths": [
+        "/restaurants/",
+        "/hotels/"
+      ],
+      "days": 7,
+      "area": "Santa Monica",
+      "batch": 28
+    },
+    {
       "name": "Downtown LA Happy Hour Finder",
       "url": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
       "paths": [
@@ -351,6 +362,14 @@
       "city": "Burbank",
       "zip": "91502",
       "url": "https://barneysbeanery.com/locations/"
+    },
+    {
+      "name": "Kasai Records",
+      "street": "1332 Hermosa Ave Ste 1",
+      "city": "Hermosa Beach",
+      "zip": "90254",
+      "url": "https://kasairecords.com/home.dc.html",
+      "area": "Hermosa Beach"
     }
   ]
 }
