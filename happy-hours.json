@@ -412,38 +412,44 @@
           "end": "19:00"
         }
       ],
-      "deal": "$9 classic cocktails; additional drink specials.",
+      "deal": "$7 wells; $9 classic cocktails; beer/cider and wine discounts.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17",
+      "checked": "2026-12-21",
       "specials": {
         "status": "verified",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "sourceUrl": "https://www.thefable.la/happy-hour",
-        "method": "official HTML",
+        "method": "manual official menu review",
         "items": [
           {
-            "name": "ALL GLASSES OF WINE",
-            "kind": "wine",
-            "discountCents": 300
-          },
-          {
-            "name": "WELL DRINKS or SHOTS",
+            "name": "Well drinks or shots",
             "kind": "cocktail",
             "priceCents": 700
           },
           {
-            "name": "CLASSIC COCKTAILS",
+            "name": "Classic cocktails",
             "kind": "cocktail",
             "priceCents": 900
           },
           {
-            "name": "SHIT SHOTS",
-            "kind": "cocktail",
+            "name": "Beer, cider, seltzer and kombucha",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "discountCents": 300
+          },
+          {
+            "name": "Select shots",
+            "kind": "drink",
             "priceCents": 800
           }
         ]
       },
+      "manualRevision": "2026-12-21-manual2",
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
@@ -6106,8 +6112,212 @@
       "area": "Melrose",
       "address": "7229 Melrose Ave, Los Angeles, CA 90046",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy hour; Monday all-day drinks.",
+      "note": "Monday: happy-hour drink specials from opening to closing. Food happy hour remains Mon–Fri 3–6 PM.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-21",
+      "sourceUrl": "https://www.lalasgrill.com/faq.html",
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "3 oz filet mignon",
+            "kind": "food",
+            "priceCents": 1000,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      },
+      "manualRevision": "2026-12-21-manual2",
+      "foodWindows": [
         {
           "days": [
             1,
@@ -6119,60 +6329,7 @@
           "start": "15:00",
           "end": "18:00"
         }
-      ],
-      "deal": "Weekday happy-hour specials.",
-      "note": "Additional Monday drink specials; check venue.",
-      "closedDates": [],
-      "checked": "2026-12-20",
-      "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official",
-      "specials": {
-        "status": "verified",
-        "checked": "2026-12-20",
-        "sourceUrl": "https://lalasgrill.com/menu.html",
-        "method": "official HTML",
-        "items": [
-          {
-            "name": "BITES",
-            "kind": "food",
-            "priceCents": 350
-          },
-          {
-            "name": "draft beer",
-            "kind": "beer",
-            "priceCents": 3800
-          },
-          {
-            "name": "(Argentina)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Peru)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Mexico)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(California)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "Corkage Fee",
-            "kind": "wine",
-            "priceCents": 1500
-          }
-        ]
-      },
-      "menuCheck": {
-        "attempted": "2026-12-20",
-        "status": "confirmed"
-      }
+      ]
     },
     {
       "id": "hh-lala-s-argentine-grill-studio-city",
@@ -6180,8 +6337,212 @@
       "area": "Studio City",
       "address": "11935 Ventura Blvd, Studio City, CA 91604",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy hour; Monday all-day drinks.",
+      "note": "Monday: happy-hour drink specials from opening to closing. Food happy hour remains Mon–Fri 3–6 PM.",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "checked": "2026-12-21",
+      "sourceUrl": "https://www.lalasgrill.com/faq.html",
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "3 oz filet mignon",
+            "kind": "food",
+            "priceCents": 1000,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      },
+      "manualRevision": "2026-12-21-manual2",
+      "foodWindows": [
         {
           "days": [
             1,
@@ -6193,60 +6554,7 @@
           "start": "15:00",
           "end": "18:00"
         }
-      ],
-      "deal": "Weekday happy-hour specials.",
-      "note": "Additional Monday drink specials; check venue.",
-      "closedDates": [],
-      "checked": "2026-12-20",
-      "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official",
-      "specials": {
-        "status": "verified",
-        "checked": "2026-12-20",
-        "sourceUrl": "https://lalasgrill.com/menu.html",
-        "method": "official HTML",
-        "items": [
-          {
-            "name": "BITES",
-            "kind": "food",
-            "priceCents": 350
-          },
-          {
-            "name": "draft beer",
-            "kind": "beer",
-            "priceCents": 3800
-          },
-          {
-            "name": "(Argentina)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Peru)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Mexico)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(California)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "Corkage Fee",
-            "kind": "wine",
-            "priceCents": 1500
-          }
-        ]
-      },
-      "menuCheck": {
-        "attempted": "2026-12-20",
-        "status": "confirmed"
-      }
+      ]
     },
     {
       "id": "hh-lala-s-argentine-grill-downtown",
@@ -6254,8 +6562,213 @@
       "area": "Downtown",
       "address": "105 W 9th St, Los Angeles, CA 90015",
       "url": "https://lalasgrill.com/",
-      "menuUrl": "https://lalasgrill.com/",
+      "menuUrl": "https://lalasgrill.com/menu.html",
       "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "11:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy hour; Monday all-day drinks.",
+      "note": "Monday: happy-hour drink specials from opening to closing. Food happy hour remains Mon–Fri 3–6 PM.",
+      "closedDates": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "checked": "2026-12-21",
+      "sourceUrl": "https://www.lalasgrill.com/faq.html",
+      "sourceType": "official",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://lalasgrill.com/menu.html",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Draft beers",
+            "kind": "beer",
+            "priceCents": 700,
+            "note": "Selection varies by location"
+          },
+          {
+            "name": "Wines & sangria",
+            "kind": "wine",
+            "priceCents": 800,
+            "priceMaxCents": 895
+          },
+          {
+            "name": "Chorizo",
+            "kind": "food",
+            "priceCents": 450,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Empanada",
+            "kind": "food",
+            "priceCents": 350,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Provoleta",
+            "kind": "food",
+            "priceCents": 800,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Potato quiche",
+            "kind": "food",
+            "priceCents": 495,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 475,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Croquettes",
+            "kind": "food",
+            "priceCents": 600,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Sautéed mushrooms",
+            "kind": "food",
+            "priceCents": 700,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "3 oz filet mignon",
+            "kind": "food",
+            "priceCents": 1000,
+            "note": "Weekdays 3–6 PM",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "15:00",
+                "end": "18:00"
+              }
+            ]
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-20",
+        "status": "confirmed"
+      },
+      "manualRevision": "2026-12-21-manual2",
+      "foodWindows": [
         {
           "days": [
             1,
@@ -6267,60 +6780,7 @@
           "start": "15:00",
           "end": "18:00"
         }
-      ],
-      "deal": "Weekday happy-hour specials.",
-      "note": "Additional Monday drink specials; check venue.",
-      "closedDates": [],
-      "checked": "2026-12-20",
-      "sourceUrl": "https://lalasgrill.com/",
-      "sourceType": "official",
-      "specials": {
-        "status": "verified",
-        "checked": "2026-12-20",
-        "sourceUrl": "https://lalasgrill.com/menu.html",
-        "method": "official HTML",
-        "items": [
-          {
-            "name": "BITES",
-            "kind": "food",
-            "priceCents": 350
-          },
-          {
-            "name": "draft beer",
-            "kind": "beer",
-            "priceCents": 3800
-          },
-          {
-            "name": "(Argentina)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Peru)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(Mexico)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "(California)",
-            "kind": "beer",
-            "priceCents": 800
-          },
-          {
-            "name": "Corkage Fee",
-            "kind": "wine",
-            "priceCents": 1500
-          }
-        ]
-      },
-      "menuCheck": {
-        "attempted": "2026-12-20",
-        "status": "confirmed"
-      }
+      ]
     },
     {
       "id": "hh-rock-brews-el-segundo",
@@ -11549,6 +12009,1079 @@
       }
     },
     {
+      "id": "hh-reviewed-4b7c3daf20b19e1b39e8",
+      "name": "Club Tee Gee",
+      "area": "Atwater Village",
+      "address": "3210 Glendale Blvd, Los Angeles, CA 90039",
+      "url": "https://widget.10spot.app/p/club-tee-gee",
+      "menuUrl": "https://widget.10spot.app/p/club-tee-gee",
+      "sourceUrl": "https://widget.10spot.app/p/club-tee-gee",
+      "sourceType": "moderated",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "$6 martini (community reported).",
+      "note": "Reported $6 martini; price is not confirmed by a current venue menu. Directory reports 4–7 PM daily; confirm in person.",
+      "closedDates": [],
+      "verificationMethod": "community report; reconfirmation required",
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-21",
+        "reason": "Community-reported offer; confirm hours and price with the venue.",
+        "sourceUrl": "https://widget.10spot.app/p/club-tee-gee"
+      }
+    },
+    {
+      "id": "hh-reviewed-4aca4c5f7b4fe0b730d1",
+      "name": "Idle Hour",
+      "area": "North Hollywood",
+      "address": "4824 Vineland Ave, Los Angeles, CA 91601",
+      "url": "https://www.idlehourbar.com/",
+      "menuUrl": "https://static1.squarespace.com/static/5bd22a55ab1a6211caddf499/t/6a455393ea2e297426e6009c/1782928275715/Idle%2BH.H%2B06.30.26.pdf.pdf",
+      "sourceUrl": "https://www.idlehourbar.com/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "13:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$8 wells, cocktails, wines and bites; $2 off beer.",
+      "note": "Community report says $7 wells; the June 30, 2026 published menu lists $8. Confirm with venue.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://static1.squarespace.com/static/5bd22a55ab1a6211caddf499/t/6a455393ea2e297426e6009c/1782928275715/Idle%2BH.H%2B06.30.26.pdf.pdf",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "All beer",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "Pretzel",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Flatbread pizza",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chips with queso or salsa",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chicken bites",
+            "kind": "food",
+            "priceCents": 800
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-a50317732cbaee2b4d85",
+      "name": "La Cuevita",
+      "area": "Highland Park",
+      "address": "5922 N Figueroa St, Los Angeles, CA 90042",
+      "url": "https://www.lacuevitabar.com/",
+      "menuUrl": "https://www.lacuevitabar.com/",
+      "sourceUrl": "https://www.lacuevitabar.com/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "$7 select cocktails (community reported).",
+      "note": "Reported $7 select cocktails. The bar confirms happy hour until 8 PM, opening at 5 PM weekdays and 3 PM weekends. Confirm price.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-61480bad5f1583527276",
+      "name": "Backstage Bar & Grill",
+      "area": "Culver City",
+      "address": "10400 Culver Blvd, Culver City, CA 90232",
+      "url": "https://backstageculvercity.com/",
+      "menuUrl": "https://backstageculvercity.com/pdf/MenuDrink.pdf",
+      "sourceUrl": "https://backstageculvercity.com/WhatHappens.php",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "20:00"
+        }
+      ],
+      "deal": "Daily food and drink specials.",
+      "note": "Karaoke Thu–Sat from 8 PM. Food prices from https://backstageculvercity.com/pdf/MenuFood.pdf",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://backstageculvercity.com/pdf/MenuDrink.pdf",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Domestic bottled beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Three sliders",
+            "kind": "food",
+            "priceCents": 1100
+          },
+          {
+            "name": "Cheese quesadilla",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "Three soft tacos",
+            "kind": "food",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-842d326ca019b102a2d5",
+      "name": "Palihouse West Hollywood",
+      "area": "West Hollywood",
+      "address": "8384 W 3rd St, Los Angeles, CA 90048",
+      "url": "https://www.palisociety.com/hotels/west-hollywood/dining-events",
+      "menuUrl": "https://www.palisociety.com/hotels/west-hollywood/dining-events",
+      "sourceUrl": "https://www.palisociety.com/hotels/west-hollywood/dining-events",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Lobby Lounge Café & Bar happy hour.",
+      "note": "Current hotel site posts 3–6 PM daily. Community report: 4–6 PM except Monday, Tuesday 3–11 PM; those extended hours could not be corroborated. Confirm holiday exceptions.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-0f12e468e50e3d1fd27e",
+      "name": "Little Dom’s",
+      "area": "Los Feliz",
+      "address": "2128 Hillhurst Ave, Los Angeles, CA 90027",
+      "url": "https://www.littledoms.com/",
+      "menuUrl": "https://www.littledoms.com/pandomic3course",
+      "sourceUrl": "https://www.littledoms.com/pandomic3course",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "17:00",
+          "end": "22:00"
+        }
+      ],
+      "deal": "Monday supper add-ons: $25 house wine bottle and $5 house beer.",
+      "note": "Monday dinner hours; prices from previously posted Monday supper and community report. Menu changes weekly; confirm terms and current availability.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.littledoms.com/pandomic3course",
+        "method": "previous published Monday supper and supplied report; confirm weekly",
+        "items": [
+          {
+            "name": "House red or white bottle",
+            "kind": "wine",
+            "priceCents": 2500,
+            "note": "Monday supper add-on"
+          },
+          {
+            "name": "House beer",
+            "kind": "beer",
+            "priceCents": 500,
+            "note": "Monday supper add-on"
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-ebffdeee9a4c28953a5b",
+      "name": "Gilbert’s El Indio",
+      "area": "Santa Monica",
+      "address": "2526 Pico Blvd, Santa Monica, CA 90405",
+      "url": "https://gilbertselindio.com/specials/",
+      "menuUrl": "https://gilbertselindio.com/specials/",
+      "sourceUrl": "https://gilbertselindio.com/specials/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Drinks 3–6 PM and food 4–6 PM Mon–Thu.",
+      "note": "Food special starts at 4 PM. No substitutions.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://gilbertselindio.com/specials/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Two crispy tacos",
+            "kind": "food",
+            "priceCents": 950,
+            "note": "4–6 PM only",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Three mini chimichangas",
+            "kind": "food",
+            "priceCents": 950,
+            "note": "4–6 PM only",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Four taquitos",
+            "kind": "food",
+            "priceCents": 950,
+            "note": "4–6 PM only",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Quesadilla",
+            "kind": "food",
+            "priceCents": 950,
+            "note": "4–6 PM only",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "Mini nachos",
+            "kind": "food",
+            "priceCents": 950,
+            "note": "4–6 PM only",
+            "offerWindows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ]
+          },
+          {
+            "name": "House margarita",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Beer",
+            "kind": "beer",
+            "priceCents": 400
+          },
+          {
+            "name": "Michelada",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Piña colada",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Tequila sunrise",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Margarita pitcher",
+            "kind": "cocktail",
+            "priceCents": 2000
+          },
+          {
+            "name": "Tequila seltzer",
+            "kind": "drink",
+            "priceCents": 500
+          }
+        ]
+      },
+      "foodWindows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-1d0d4d77d7402611ea0f",
+      "name": "FIG Restaurant",
+      "area": "Santa Monica",
+      "address": "101 Wilshire Blvd, Santa Monica, CA 90401",
+      "url": "https://www.figsantamonica.com/happenings/",
+      "menuUrl": "https://www.figsantamonica.com/happenings/",
+      "sourceUrl": "https://www.figsantamonica.com/happenings/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "50% off the happy-hour menu.",
+      "note": "FIG at 5; 90-minute dining limit.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.figsantamonica.com/happenings/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Happy-hour food",
+            "kind": "food",
+            "discountPercent": 50
+          },
+          {
+            "name": "Happy-hour wine",
+            "kind": "wine",
+            "discountPercent": 50
+          },
+          {
+            "name": "Happy-hour beer",
+            "kind": "beer",
+            "discountPercent": 50
+          },
+          {
+            "name": "Happy-hour cocktails",
+            "kind": "cocktail",
+            "discountPercent": 50
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-093f4c2134e1b0565929",
+      "name": "The Chestnut Club",
+      "area": "Santa Monica",
+      "address": "1348 14th St, Santa Monica, CA 90404",
+      "url": "https://thechestnutclubsm.com/menus/",
+      "menuUrl": "https://thechestnutclubsm.com/menus/",
+      "sourceUrl": "https://thechestnutclubsm.com/menus/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Food and drinks on happy-hour menu.",
+      "note": "",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://thechestnutclubsm.com/menus/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Deviled eggs",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Soft pretzel",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chips and guacamole",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Sliders",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Seasonal wines",
+            "kind": "wine",
+            "priceCents": 1000
+          },
+          {
+            "name": "Blonde ale",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Well spirits",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Select cocktails",
+            "kind": "cocktail",
+            "priceCents": 1200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-294e829283446317d8d7",
+      "name": "The Surfing Fox",
+      "area": "Santa Monica",
+      "address": "120 Colorado Ave, Santa Monica, CA 90401",
+      "url": "https://www.thesurfingfoxsm.com/",
+      "menuUrl": "https://www.thesurfingfoxsm.com/",
+      "sourceUrl": "https://www.thesurfingfoxsm.com/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Sunset Hour food and drinks.",
+      "note": "Bar and patio only.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.thesurfingfoxsm.com/",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Fox fries",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Guacamole",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Shishito peppers",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Crispy Brussels sprouts",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Kale salad",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Margarita",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Pacifico draft",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "White wine",
+            "kind": "wine",
+            "priceCents": 1300
+          },
+          {
+            "name": "Red wine",
+            "kind": "wine",
+            "priceCents": 1400
+          },
+          {
+            "name": "Select spritzes",
+            "kind": "cocktail",
+            "priceCents": 1200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-cab103a4b30837ff3f6f",
+      "name": "Blue Plate Taco",
+      "area": "Santa Monica",
+      "address": "1515 Ocean Ave, Santa Monica, CA 90401",
+      "url": "https://www.blueplatetaco.com/location/blue-plate-tacos/",
+      "menuUrl": "https://www.blueplatetaco.com/location/blue-plate-tacos/",
+      "sourceUrl": "https://www.blueplatetaco.com/location/blue-plate-tacos/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour tacos, appetizers and drinks; check current menu.",
+      "note": "",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-12962eef9a34bdaca8da",
+      "name": "The Upper West",
+      "area": "Santa Monica",
+      "address": "3321 Pico Blvd, Santa Monica, CA 90405",
+      "url": "https://theupperwest.com/contact-us/",
+      "menuUrl": "https://www.santamonica.com/restaurants/happy-hour/",
+      "sourceUrl": "https://theupperwest.com/contact-us/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:30",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Drinks-only happy hour.",
+      "note": "40% discounts reported by Santa Monica Travel & Tourism; confirm pricing.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.santamonica.com/restaurants/happy-hour/",
+        "method": "official hours and tourism guide pricing",
+        "items": [
+          {
+            "name": "Select specialty cocktails",
+            "kind": "cocktail",
+            "discountPercent": 40
+          },
+          {
+            "name": "Select wines by the glass",
+            "kind": "wine",
+            "discountPercent": 40
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-60f190f46002a8f88e20",
+      "name": "Citrin",
+      "area": "Santa Monica",
+      "address": "1104 Wilshire Blvd, Santa Monica, CA 90401",
+      "url": "https://www.citrinandmelisse.com/hours-and-location",
+      "menuUrl": "https://www.citrinandmelisse.com/hours-and-location",
+      "sourceUrl": "https://www.citrinandmelisse.com/hours-and-location",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:30",
+          "end": "19:00"
+        }
+      ],
+      "deal": "Evening Glass Off happy hour; check menu.",
+      "note": "Walk-in bar seating only.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-9be7f6070a34b81b2995",
+      "name": "Crudo e Nudo",
+      "area": "Santa Monica",
+      "address": "2724 Main St, Santa Monica, CA 90405",
+      "url": "https://www.crudoenudo.com/menu",
+      "menuUrl": "https://www.crudoenudo.com/menu",
+      "sourceUrl": "https://www.crudoenudo.com/menu",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Daily seafood and wine specials.",
+      "note": "Tourism guide reports $10 glasses of wine; confirm rotating menu.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-1f6258248cd906f8aae9",
+      "name": "La Puglia",
+      "area": "Santa Monica",
+      "address": "1621 Wilshire Blvd, Santa Monica, CA 90403",
+      "url": "https://lapuglia.us/full-menu",
+      "menuUrl": "https://lapuglia.us/full-menu",
+      "sourceUrl": "https://lapuglia.us/full-menu",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "13:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Happy-hour Italian bites and selected wine.",
+      "note": "Official menu lists 1–5 PM; closed Mondays.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://lapuglia.us/full-menu",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Pizza",
+            "kind": "food",
+            "priceCents": 1600
+          },
+          {
+            "name": "Bruschetta",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Panzerotto",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Salad",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "priceCents": 1200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-126ff09385563f282fac",
+      "name": "Ashland Hill",
+      "area": "Santa Monica",
+      "address": "2807 Main St, Santa Monica, CA 90405",
+      "url": "https://www.ashlandhill.com/",
+      "menuUrl": "https://www.ashlandhill.com/",
+      "sourceUrl": "https://www.ashlandhill.com/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Social Hour food and drink specials.",
+      "note": "Official website lists Mon–Fri but also shows Tuesday closed. Confirm current menu.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-152dcbbb045da807410a",
+      "name": "The Brixton",
+      "area": "Santa Monica",
+      "address": "2827 Pico Blvd, Santa Monica, CA 90404",
+      "url": "https://thebrixtonsm.com/",
+      "menuUrl": "https://thebrixtonsm.com/food-menu?menu_id=1473098",
+      "sourceUrl": "https://thebrixtonsm.com/events",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:30",
+          "end": "19:30"
+        }
+      ],
+      "deal": "Discounted select food and drinks.",
+      "note": "Check current drink menu for additional discounts.",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://thebrixtonsm.com/food-menu?menu_id=1473098",
+        "method": "manual official menu review",
+        "items": [
+          {
+            "name": "Marked house classics",
+            "kind": "food",
+            "discountCents": 400
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-reviewed-2ba5e055b0a6f11328da",
+      "name": "Tiato Kitchen & Venue",
+      "area": "Santa Monica",
+      "address": "2700 Colorado Ave, Santa Monica, CA 90404",
+      "url": "https://www.tiato.com/",
+      "menuUrl": "https://www.tiato.com/",
+      "sourceUrl": "https://www.tiato.com/",
+      "sourceType": "official-manual",
+      "checked": "2026-12-21",
+      "manualRevision": "2026-12-21-manual2",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5
+          ],
+          "start": "16:30",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Golden Hour; check current food and drink menu.",
+      "note": "",
+      "closedDates": [],
+      "verificationMethod": "manual review",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
       "id": "hh-v2-57004ccda63d89c84fce",
       "name": "Wildcrust",
       "area": "Highland Park",
@@ -13948,6 +15481,436 @@
         "attempted": "2026-12-21",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-0104d8a6a473fdc14f27",
+      "name": "The Library Alehouse",
+      "area": "Santa Monica",
+      "address": "2911 MAIN ST, SANTA MONICA, CA 90405",
+      "url": "https://www.libraryalehouse.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.libraryalehouse.com/happy-hour",
+      "sourceUrl": "https://www.libraryalehouse.com/happy-hour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-226ea89bba04e7ef1f8b",
+      "name": "Solidarity",
+      "area": "Santa Monica",
+      "address": "1414 LINCOLN BLVD, SANTA MONICA, CA 90401",
+      "url": "https://www.solidarityla.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.solidarityla.com/",
+      "sourceUrl": "https://www.solidarityla.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-404cd6f4ef6fe61e5612",
+      "name": "Manchego",
+      "area": "Santa Monica",
+      "address": "2518 MAIN ST, SANTA MONICA, CA 90405",
+      "url": "https://www.manchegosm.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.manchegosm.com/menu",
+      "sourceUrl": "https://www.manchegosm.com/menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-330fd1f916dc1674cd08",
+      "name": "White Rabbit Sky Lounge",
+      "area": "West Hollywood",
+      "address": "8440 Sunset Boulevard, West Hollywood, CA 90069",
+      "url": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "sourceUrl": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5167064027",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-f151fd35b6f613001763",
+      "name": "The Gaslite",
+      "area": "Santa Monica",
+      "address": "2030 WILSHIRE BLVD, SANTA MONICA, CA 90403",
+      "url": "https://thegaslite.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://thegaslite.com/drink-specials/",
+      "sourceUrl": "https://thegaslite.com/drink-specials/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6107947447",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-fdb6f7a7a43450f442a4",
+      "name": "Super Peach",
+      "area": "Los Angeles",
+      "address": "10250 SANTA MONICA BLVD STE 1025, LOS ANGELES, CA 90067",
+      "url": "https://www.momofuku.com/restaurants/super-peach",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.momofuku.com/restaurants/super-peach",
+      "sourceUrl": "https://www.momofuku.com/restaurants/super-peach",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/14253590778",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-6600c17c78d56e276712",
+      "name": "Bar Celona",
+      "area": "Pasadena",
+      "address": "38 East Colorado Boulevard, Pasadena, CA 91105",
+      "url": "https://www.barcelonapasadena.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://barcelonapasadena.com/happy-hour/",
+      "sourceUrl": "https://barcelonapasadena.com/happy-hour/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6296928948",
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-ecd4a489c2a49c879ee7",
+      "name": "Zpizza",
+      "area": "West Hollywood",
+      "address": "8943 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://zpizzaweho.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.zpizzaweho.com/",
+      "sourceUrl": "https://www.zpizzaweho.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5211100936",
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-6c131f9d507990801aca",
+      "name": "Mercado",
+      "area": "Pasadena",
+      "address": "140 South Lake Avenue, Pasadena, CA 91101",
+      "url": "https://www.cocinasycalaveras.com/mercado-ps",
+      "windows": [
+        {
+          "days": [
+            0,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.cocinasycalaveras.com/mercado-ps",
+      "sourceUrl": "https://www.cocinasycalaveras.com/mercado-ps",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/7387109285",
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-6fe2342c5dbdf4eeaec1",
+      "name": "Mijares",
+      "area": "Pasadena",
+      "address": "145 Palmetto Drive, Pasadena, CA 91105",
+      "url": "https://www.mijaresrestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.mijaresrestaurant.com/",
+      "sourceUrl": "https://www.mijaresrestaurant.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13481166632",
+      "city": "Pasadena",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.mijaresrestaurant.com/_files/ugd/4f0d19_54f4b4ada3244c0a98f783dfbb9efd46.pdf",
+        "method": "PDF text",
+        "items": [
+          {
+            "name": "ESQUITES",
+            "kind": "food",
+            "priceCents": 1095
+          },
+          {
+            "name": "NACHITOS ESPECIALES",
+            "kind": "food",
+            "priceCents": 1250
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-598f64af9b520fa19ace",
+      "name": "Jay's Bar",
+      "area": "Los Angeles",
+      "address": "4321 Sunset Boulevard, Los Angeles, CA 90029",
+      "url": "https://jaysbarla.com/",
+      "windows": [
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "22:00"
+        }
+      ],
+      "menuUrl": "https://jaysbarla.com/",
+      "sourceUrl": "https://jaysbarla.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/4092055892",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-d0c422091edfd53597a5",
+      "name": "Hawg Heaven BBQ",
+      "area": "Pasadena",
+      "address": "119 East Colorado Boulevard, Pasadena, CA 91105",
+      "url": "https://hawgheavenbbq.com/",
+      "windows": [
+        {
+          "days": [
+            5
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://hawgheavenbbq.com/",
+      "sourceUrl": "https://hawgheavenbbq.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/4588406497",
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "excludedLocations": [
@@ -13959,6 +15922,33 @@
       "checked": "2026-12-20",
       "reason": "Permanent closure announced for September 27, 2026.",
       "sourceUrl": "https://wehotimes.com/employees-only-will-say-goodbye-with-final-industry-night-and-staff-benefit-auction/"
+    },
+    {
+      "name": "The Misfit",
+      "area": "Santa Monica",
+      "address": "225 Santa Monica Blvd, Santa Monica, CA 90401",
+      "url": "https://www.themisfitbar.com/",
+      "sourceUrl": "https://www.themisfitbar.com/",
+      "checked": "2026-12-21",
+      "reason": "Closed April 18, 2026; the same happy hour is now available at Diner Antonette."
+    },
+    {
+      "name": "Decadence",
+      "area": "Hermosa Beach",
+      "address": "1332 Hermosa Ave, Hermosa Beach, CA 90254",
+      "url": "http://decadencebar.com/",
+      "sourceUrl": "https://hartleyforhomes.com/blog/pier-avenues-newest-tenants-are-moving-into-its-oldest-rooms",
+      "checked": "2026-12-21",
+      "reason": "Replaced by Kasai Records; previous offer no longer confirmed."
+    },
+    {
+      "name": "Decadence Bar",
+      "area": "Hermosa Beach",
+      "address": "1332 Hermosa Ave, Hermosa Beach, CA 90254",
+      "url": "http://decadencebar.com/",
+      "sourceUrl": "https://hartleyforhomes.com/blog/pier-avenues-newest-tenants-are-moving-into-its-oldest-rooms",
+      "checked": "2026-12-21",
+      "reason": "Replaced by Kasai Records."
     }
   ],
   "discoveryAttribution": "Venue leads from © OpenStreetMap contributors (ODbL), California ABC and County of Los Angeles; schedules from linked sources."

@@ -1413,7 +1413,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/589123058",
-      "city": "South Pasadena"
+      "city": "South Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-efc2bfa92d77bcdac030",
@@ -1457,7 +1461,49 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5640830025",
-      "city": "Long Beach"
+      "city": "Long Beach",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.portcitytavernlb.com/happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Domestic Beers",
+            "kind": "beer",
+            "priceCents": 300
+          },
+          {
+            "name": "Draft Beers",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "Well Drinks",
+            "kind": "cocktail",
+            "priceCents": 500
+          },
+          {
+            "name": "Glasses of Wine",
+            "kind": "wine",
+            "priceCents": 500
+          },
+          {
+            "name": "Boilermakers",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Craft Cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-574e6bf7a7d4e4123ee1",
@@ -1487,7 +1533,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official structured menu",
       "osm": "node/9947878289",
-      "city": "Arcadia"
+      "city": "Arcadia",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-595c1a68d0473ad3e7ff",
@@ -1517,7 +1567,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/902322538",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-eb7f21bd6782c3a0bfd5",
@@ -1547,7 +1601,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/9380969774",
-      "city": "Monterey Park"
+      "city": "Monterey Park",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-22721158de952bdc9d31",
@@ -1573,7 +1631,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "way/397816611",
-      "city": "Long Beach"
+      "city": "Long Beach",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-5c070e36965d07a496a0",
@@ -1605,7 +1667,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/12241005173",
-      "city": "Burbank"
+      "city": "Burbank",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-b4061cac91486e320b20",
@@ -1635,7 +1701,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/3479569280",
-      "city": "Arcadia"
+      "city": "Arcadia",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-a0ba64749769457aa0f3",
@@ -1667,7 +1737,282 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/13115718822",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-330fd1f916dc1674cd08",
+      "name": "White Rabbit Sky Lounge",
+      "area": "West Hollywood",
+      "address": "8440 Sunset Boulevard, West Hollywood, CA 90069",
+      "url": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "19:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "sourceUrl": "https://www.valorianhotel.com/dine-drinks/white-rabbit/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5167064027",
+      "city": "West Hollywood"
+    },
+    {
+      "id": "hh-v2-f151fd35b6f613001763",
+      "name": "The Gaslite",
+      "area": "Santa Monica",
+      "address": "2030 WILSHIRE BLVD, SANTA MONICA, CA 90403",
+      "url": "https://thegaslite.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "06:00",
+          "end": "21:00"
+        }
+      ],
+      "menuUrl": "https://thegaslite.com/drink-specials/",
+      "sourceUrl": "https://thegaslite.com/drink-specials/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6107947447",
+      "city": "Santa Monica"
+    },
+    {
+      "id": "hh-v2-fdb6f7a7a43450f442a4",
+      "name": "Super Peach",
+      "area": "Los Angeles",
+      "address": "10250 SANTA MONICA BLVD STE 1025, LOS ANGELES, CA 90067",
+      "url": "https://www.momofuku.com/restaurants/super-peach",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.momofuku.com/restaurants/super-peach",
+      "sourceUrl": "https://www.momofuku.com/restaurants/super-peach",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/14253590778",
       "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-6600c17c78d56e276712",
+      "name": "Bar Celona",
+      "area": "Pasadena",
+      "address": "38 East Colorado Boulevard, Pasadena, CA 91105",
+      "url": "https://www.barcelonapasadena.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://barcelonapasadena.com/happy-hour/",
+      "sourceUrl": "https://barcelonapasadena.com/happy-hour/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6296928948",
+      "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-ecd4a489c2a49c879ee7",
+      "name": "Zpizza",
+      "area": "West Hollywood",
+      "address": "8943 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90069",
+      "url": "https://zpizzaweho.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "11:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://www.zpizzaweho.com/",
+      "sourceUrl": "https://www.zpizzaweho.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5211100936",
+      "city": "West Hollywood"
+    },
+    {
+      "id": "hh-v2-6c131f9d507990801aca",
+      "name": "Mercado",
+      "area": "Pasadena",
+      "address": "140 South Lake Avenue, Pasadena, CA 91101",
+      "url": "https://www.cocinasycalaveras.com/mercado-ps",
+      "windows": [
+        {
+          "days": [
+            0,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.cocinasycalaveras.com/mercado-ps",
+      "sourceUrl": "https://www.cocinasycalaveras.com/mercado-ps",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/7387109285",
+      "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-6fe2342c5dbdf4eeaec1",
+      "name": "Mijares",
+      "area": "Pasadena",
+      "address": "145 Palmetto Drive, Pasadena, CA 91105",
+      "url": "https://www.mijaresrestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.mijaresrestaurant.com/",
+      "sourceUrl": "https://www.mijaresrestaurant.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/13481166632",
+      "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-598f64af9b520fa19ace",
+      "name": "Jay's Bar",
+      "area": "Los Angeles",
+      "address": "4321 Sunset Boulevard, Los Angeles, CA 90029",
+      "url": "https://jaysbarla.com/",
+      "windows": [
+        {
+          "days": [
+            6
+          ],
+          "start": "17:00",
+          "end": "22:00"
+        }
+      ],
+      "menuUrl": "https://jaysbarla.com/",
+      "sourceUrl": "https://jaysbarla.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/4092055892",
+      "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-d0c422091edfd53597a5",
+      "name": "Hawg Heaven BBQ",
+      "area": "Pasadena",
+      "address": "119 East Colorado Boulevard, Pasadena, CA 91105",
+      "url": "https://hawgheavenbbq.com/",
+      "windows": [
+        {
+          "days": [
+            5
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://hawgheavenbbq.com/",
+      "sourceUrl": "https://hawgheavenbbq.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-21",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/4588406497",
+      "city": "Pasadena"
     }
   ],
   "leads": [
@@ -2249,6 +2594,21 @@
       "priority": 4,
       "id": "hh-v2-710e976464fa35e0fb4a",
       "osm": "way/1337662219"
+    },
+    {
+      "name": "Geoffreys",
+      "area": "Malibu",
+      "city": "Malibu",
+      "address": "27400 PACIFIC COAST HWY, MALIBU, CA 90265",
+      "url": "https://www.geoffreysmalibu.com/",
+      "sources": [
+        "abc",
+        "county",
+        "osm"
+      ],
+      "priority": 5,
+      "id": "hh-v2-953b9741eda61122f3c3",
+      "osm": "way/388592581"
     },
     {
       "name": "Delhi Belly",
@@ -4580,6 +4940,31 @@
       "osm": "node/3834396902"
     },
     {
+      "name": "Yeogiyo",
+      "area": "Koreatown",
+      "city": "Los Angeles",
+      "address": "3450 W 6TH ST STE 105, LOS ANGELES, CA 90020",
+      "url": "",
+      "sources": [
+        "abc",
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-9669c12738eced482735",
+      "websiteHints": [
+        "https://yeogiyo.net/"
+      ],
+      "osm": "node/13955080238",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://yeogiyo.net/"
+        ]
+      }
+    },
+    {
       "name": "Makin Vegan Sushi",
       "area": "Agoura Hills",
       "city": "Agoura Hills",
@@ -4901,6 +5286,21 @@
       "priority": 5,
       "id": "hh-v2-1ed3b0696da6b3d6d8c8",
       "osm": "node/10982033312"
+    },
+    {
+      "name": "Dal Rae Restaurant",
+      "area": "Pico Rivera",
+      "city": "Pico Rivera",
+      "address": "9023 WASHINGTON BLVD, PICO RIVERA, CA 90660",
+      "url": "https://www.dalrae.com/",
+      "sources": [
+        "abc",
+        "county",
+        "osm"
+      ],
+      "priority": 5,
+      "id": "hh-v2-7a3212757761af92f95a",
+      "osm": "way/449918777"
     },
     {
       "name": "Manpuku",
@@ -6725,6 +7125,31 @@
       "osm": "node/10102394317"
     },
     {
+      "name": "Little Sister Redondo Beach",
+      "area": "Redondo Beach",
+      "city": "Redondo Beach",
+      "address": "247 AVENIDA DEL NORTE, REDONDO BEACH, CA 90277",
+      "url": "",
+      "sources": [
+        "abc",
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-310f1232ed7059436abf",
+      "websiteHints": [
+        "https://www.dinelittlesister.com/"
+      ],
+      "osm": "node/6231546697",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.dinelittlesister.com/"
+        ]
+      }
+    },
+    {
       "name": "Carousel Restaurant",
       "area": "Los Feliz",
       "city": "Los Angeles",
@@ -7386,6 +7811,31 @@
       "priority": 4,
       "id": "hh-v2-a1ce9a6c6f447f31ed19",
       "osm": "node/6622747029"
+    },
+    {
+      "name": "Sushi Ai Los Feliz",
+      "area": "Los Feliz",
+      "city": "Los Angeles",
+      "address": "1972 HILLHURST AVE, LOS ANGELES, CA 90027",
+      "url": "",
+      "sources": [
+        "abc",
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-22333d35a1240009bdec",
+      "websiteHints": [
+        "https://sushiailosfeliz.com/"
+      ],
+      "osm": "node/911479202",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://sushiailosfeliz.com/"
+        ]
+      }
     },
     {
       "name": "Pigya",
@@ -8592,6 +9042,31 @@
       "osm": "node/7590847685"
     },
     {
+      "name": "Wolf Creek Restaurant & Brewing Co.",
+      "area": "Santa Clarita",
+      "city": "Santa Clarita",
+      "address": "27746 MCBEAN PKWY, SANTA CLARITA, CA 91354",
+      "url": "",
+      "sources": [
+        "abc",
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-038a7e352417fac3d027",
+      "websiteHints": [
+        "https://wolfcreekbrewery.com/"
+      ],
+      "osm": "node/13369290501",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://wolfcreekbrewery.com/"
+        ]
+      }
+    },
+    {
       "name": "Bluewater Avalon",
       "area": "Avalon",
       "city": "Avalon",
@@ -9245,6 +9720,31 @@
       "priority": 4,
       "id": "hh-v2-19804521ccc332d266a3",
       "osm": "node/2970140081"
+    },
+    {
+      "name": "Kotosh",
+      "area": "Lomita",
+      "city": "Lomita",
+      "address": "2408 LOMITA BLVD STE C, LOMITA, CA 90717",
+      "url": "",
+      "sources": [
+        "abc",
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-3ad8188d351800cf8e1a",
+      "websiteHints": [
+        "https://www.kotosh-restaurant.com/"
+      ],
+      "osm": "node/10767220465",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.kotosh-restaurant.com/"
+        ]
+      }
     },
     {
       "name": "Granville",
@@ -11676,6 +12176,31 @@
       "osm": "node/13629091301"
     },
     {
+      "name": "Slay Steak & Fish House",
+      "area": "Manhattan Beach",
+      "city": "Manhattan Beach",
+      "address": "1141 MANHATTAN AVE, MANHATTAN BEACH, CA 90266",
+      "url": "https://www.slaysteakandfishhouse.com/",
+      "sources": [
+        "county",
+        "official-website-v4",
+        "osm-website-hint"
+      ],
+      "priority": 7,
+      "id": "hh-v2-45280aa9e5e6652e3478",
+      "websiteHints": [
+        "https://www.slaysteakandfishhouse.com/"
+      ],
+      "osm": "node/7881991885",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.slaysteakandfishhouse.com/"
+        ]
+      }
+    },
+    {
       "name": "Shiso Sushi Bar",
       "area": "North Hollywood",
       "city": "North Hollywood",
@@ -12136,6 +12661,20 @@
       "priority": 4,
       "id": "hh-v2-550a1d418bf3a9f7bdb3",
       "osm": "node/4985436567"
+    },
+    {
+      "name": "Fig Restaurant",
+      "area": "Santa Monica",
+      "city": "Santa Monica",
+      "address": "101 WILSHIRE BLVD, SANTA MONICA, CA 90401",
+      "url": "https://www.figsantamonica.com/",
+      "sources": [
+        "county",
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-facfb75a3b4e13372fce",
+      "osm": "node/6100016226"
     },
     {
       "name": "Denny'S #8151",
@@ -14190,6 +14729,30 @@
       "osm": "node/13459217571"
     },
     {
+      "name": "Wana Iguana",
+      "area": "Valencia",
+      "city": "Valencia",
+      "address": "27750 MCBEAN PKWY, VALENCIA, CA 91354",
+      "url": "",
+      "sources": [
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 5,
+      "id": "hh-v2-3820fa31642298eece9a",
+      "websiteHints": [
+        "https://wagaiguana.com/"
+      ],
+      "osm": "node/13369290301",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://wagaiguana.com/"
+        ]
+      }
+    },
+    {
       "name": "Tatsu Ramen",
       "area": "Los Angeles",
       "city": "Los Angeles",
@@ -14230,6 +14793,31 @@
       "priority": 4,
       "id": "hh-v2-f031cdb0da791bec9db1",
       "osm": "node/10779037275"
+    },
+    {
+      "name": "Ubon Thai Kitchen",
+      "area": "Torrance",
+      "city": "Torrance",
+      "address": "24631 CRENSHAW BLVD STE J, TORRANCE, CA 90505",
+      "url": "https://www.ubonthaikitchen.com/",
+      "sources": [
+        "county",
+        "official-website-v4",
+        "osm-website-hint"
+      ],
+      "priority": 7,
+      "id": "hh-v2-49114d2373925345e6c5",
+      "websiteHints": [
+        "https://www.ubonthaikitchen.com/"
+      ],
+      "osm": "node/11047386424",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.ubonthaikitchen.com/"
+        ]
+      }
     },
     {
       "name": "Borneo Kalimantan Cuisine",
@@ -15130,6 +15718,32 @@
       "priority": 4,
       "id": "hh-v2-db064d1c2a4d7defb654",
       "osm": "node/4659235567"
+    },
+    {
+      "name": "Brews Brothers Brewpub",
+      "area": "Burbank",
+      "city": "Burbank",
+      "address": "3000 W OLIVE AVE, BURBANK, CA 91505",
+      "url": "",
+      "sources": [
+        "county",
+        "osm-website-hint"
+      ],
+      "priority": 6,
+      "id": "hh-v2-0533384fe981b696038a",
+      "websiteHints": [
+        "https://brewsbrotherscraftbeer.com/",
+        "https://www.brewsbrotherscraftbeer.com/burbank"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://brewsbrotherscraftbeer.com/",
+          "https://www.brewsbrotherscraftbeer.com/burbank"
+        ]
+      },
+      "osm": "way/471964152"
     },
     {
       "name": "Rock & Brews El Segundo",
@@ -16722,6 +17336,20 @@
       "osm": "node/12846468101"
     },
     {
+      "name": "Homestate Atwater Village",
+      "area": "Atwater Village",
+      "city": "Los Angeles",
+      "address": "3170 GLENDALE BLVD, LOS ANGELES, CA 90039",
+      "url": "https://www.myhomestate.com/",
+      "sources": [
+        "county",
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-56f20d6843ed672e84dc",
+      "osm": "node/11552940769"
+    },
+    {
       "name": "Urbane Cafe",
       "area": "Agoura Hills",
       "city": "Agoura Hills",
@@ -17566,6 +18194,31 @@
       "osm": "node/14434445768"
     },
     {
+      "name": "Pho Hue Oi",
+      "area": "Redondo Beach",
+      "city": "Redondo Beach",
+      "address": "4051 INGLEWOOD AVE # 101, REDONDO BEACH, CA 90278",
+      "url": "https://www.hueoivietnamesecuisine.com/",
+      "sources": [
+        "county",
+        "official-website-v4",
+        "osm-website-hint"
+      ],
+      "priority": 7,
+      "id": "hh-v2-bb42c732f86fdeb488ea",
+      "websiteHints": [
+        "https://www.hueoivietnamesecuisine.com/"
+      ],
+      "osm": "node/9045709103",
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.hueoivietnamesecuisine.com/"
+        ]
+      }
+    },
+    {
       "name": "Big Boi By B Sweet",
       "area": "Los Angeles",
       "city": "Los Angeles",
@@ -17666,6 +18319,20 @@
       "priority": 4,
       "id": "hh-v2-ceadfd44bcfbce79332f",
       "osm": "node/13465022168"
+    },
+    {
+      "name": "Wanya Thai Restaurant",
+      "area": "Canyon Country",
+      "city": "Canyon Country",
+      "address": "16507 SOLEDAD CANYON RD # G, CANYON COUNTRY, CA 91387",
+      "url": "https://www.wanyathai.com/",
+      "sources": [
+        "county",
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-0ffc3426e30035fac018",
+      "osm": "node/13762167580"
     },
     {
       "name": "La Hot Duck",
@@ -21724,19 +22391,6 @@
       "priority": 4,
       "id": "hh-v2-7d58edabc53abfdfeb62",
       "osm": "node/6099996319"
-    },
-    {
-      "name": "Fig",
-      "area": "Santa Monica",
-      "city": "Santa Monica",
-      "address": "101 Wilshire Boulevard, Santa Monica, CA 90401",
-      "url": "https://www.figsantamonica.com/",
-      "sources": [
-        "osm"
-      ],
-      "priority": 4,
-      "id": "hh-v2-4d6cbfa6e1f455544721",
-      "osm": "node/6100016226"
     },
     {
       "name": "El Borrego De Oro Restaurant",
@@ -29246,6 +29900,94 @@
       "priority": 4,
       "id": "hh-v2-a233e5343ecff82da38c",
       "osm": "relation/17426943"
+    },
+    {
+      "name": "Komal",
+      "area": "University Park / West Adams",
+      "city": "Los Angeles",
+      "address": "3655 S. Grand Ave, Los Angeles, CA 90007",
+      "url": "https://komal.toast.site/",
+      "sources": [
+        "district",
+        "osm"
+      ],
+      "priority": 5,
+      "id": "hh-v2-d0c34af6c6f90c34b9cd",
+      "websiteHints": [
+        "https://komal.toast.site/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://komal.toast.site/"
+        ]
+      },
+      "osm": "node/12981847101"
+    },
+    {
+      "name": "Crossroads Kitchen",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "8284 Melrose Ave, Los Angeles, CA 90046",
+      "url": "https://www.crossroadskitchen.com/los-angeles",
+      "sources": [
+        "district",
+        "official-website-v4",
+        "osm"
+      ],
+      "priority": 7,
+      "id": "hh-v2-caeafeacc833dcb5ff21",
+      "websiteHints": [
+        "https://www.crossroadskitchen.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-21",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.crossroadskitchen.com/"
+        ]
+      },
+      "osm": "node/5287806624"
+    },
+    {
+      "name": "Monterey Hill Steakhouse",
+      "area": "Monterey Park",
+      "city": "Monterey Park",
+      "address": "3700 Ramona Boulevard, Monterey Park, CA 91754",
+      "url": "https://www.montereyhillrestaurant.com/montereyhill/",
+      "sources": [
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-bec9260f500814bdc7cc",
+      "osm": "node/1211580279"
+    },
+    {
+      "name": "Luminarias",
+      "area": "Monterey Park",
+      "city": "Monterey Park",
+      "address": "3500 Ramona Boulevard, Monterey Park, CA 91754",
+      "url": "https://www.luminariasrestaurant.com/luminarias/",
+      "sources": [
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-cfcb5ca4c21cdbb2097e",
+      "osm": "node/1222766164"
+    },
+    {
+      "name": "Roscoe's House of Chicken and Waffles",
+      "area": "Los Angeles",
+      "city": "Los Angeles",
+      "address": "106 West Manchester Avenue, Los Angeles, CA 90003",
+      "url": "https://www.roscoeschickenandwaffles.com/",
+      "sources": [
+        "osm"
+      ],
+      "priority": 4,
+      "id": "hh-v2-e4c7ad3d37d2fe93b343",
+      "osm": "way/407589741"
     }
   ]
 }
