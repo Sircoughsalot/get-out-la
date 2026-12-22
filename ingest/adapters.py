@@ -34,7 +34,9 @@ AREAS = {"los angeles", "hollywood", "west hollywood", "santa monica", "pasadena
     "santa clarita", "san pedro", "whittier", "alhambra", "san gabriel", "monterey park",
     "arcadia", "south pasadena", "altadena", "lakewood", "carson", "compton", "gardena",
     "huntington beach", "irvine", "agoura hills", "claremont", "pomona", "west covina",
-    "santa fe springs", "la cañada flintridge", "la canada flintridge", "commerce", "bellflower", "cerritos", "universal city", "rowland heights"}
+    "santa fe springs", "la cañada flintridge", "la canada flintridge", "commerce", "bellflower", "cerritos", "universal city", "rowland heights",
+    # LA County cities and neighborhoods added Dec 22 2026 (events there were being dropped as "outside LA area")
+    "lomita", "highland park", "eagle rock", "atwater village", "los feliz", "boyle heights", "mid-city", "mid-wilshire", "fairfax", "leimert park", "south los angeles", "watts", "mar vista", "palms", "brentwood", "pacific palisades", "playa del rey", "playa vista", "marina del rey", "westchester", "sunland", "tujunga", "sylmar", "pacoima", "san fernando", "reseda", "tarzana", "encino", "canoga park", "chatsworth", "granada hills", "porter ranch", "west hills", "valley village", "toluca lake", "sun valley", "panorama city", "arleta", "mission hills", "winnetka", "calabasas", "topanga", "hawthorne", "lawndale", "wilmington", "harbor city", "signal hill", "monrovia", "sierra madre", "duarte", "azusa", "glendora", "la verne", "san dimas", "covina", "baldwin park", "el monte", "rosemead", "temple city", "san marino", "la crescenta", "montrose", "pico rivera", "norwalk", "paramount", "bell", "bell gardens", "huntington park", "south gate", "maywood", "vernon", "cudahy", "montebello", "lancaster", "palmdale", "diamond bar", "walnut", "la puente", "hacienda heights", "hawaiian gardens", "artesia"}
 
 
 def clean(x):

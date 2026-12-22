@@ -31,6 +31,9 @@ SPECIFIC = {
     "lazoo.org": dict(adapter="jsonld", url="https://www.lazoo.org/events/", venue="Los Angeles Zoo", area="Los Angeles", budget=10),
     # Probe (Dec 2026) found ~150 JSON-LD events on /events but the home-page crawl reached none: start on the listing itself.
     "discoverlosangeles.com": dict(adapter="jsonld", url="https://www.discoverlosangeles.com/events", budget=12),
+    # Probe + ingest report (Dec 22 2026): 8 itk.la events were dropped only because their JSON-LD location has a venue name but no city.
+    # area fills ONLY a missing city; the venue name still comes from the event itself.
+    "itk.la": dict(adapter="jsonld", url="https://itk.la", area="Los Angeles", budget=10),
     # ICS candidates go here once a real .ics URL is verified, e.g.:
     # "example.com": dict(adapter="ics", url="https://example.com/events.ics", venue="...", area="...",
     #                     category="Concerts & live music"),
@@ -38,6 +41,7 @@ SPECIFIC = {
 SKIP = {
     "eventticketscenter.com": "National ticket reseller (resale prices, events nationwide); not a primary LA listing source.",
     "eventsynoptic.com": "Loaded live in the browser by assets/synoptic.js; excluded here to avoid duplicate rows.",
+    "expositionpark.ca.gov": "Site answers HTTP 403 to automated readers (seen Dec 22 2026); not retrieved. Re-check later; never worked around.",
     "griffith-planetarium": "Permanent planetarium schedule lives in directory.json (astronomy); not a dated event feed.",
     "griffith-star-parties": "Handled client-side by assets/astronomy.js.",
     "starpartysl.com": "Handled client-side by assets/astronomy.js.",
