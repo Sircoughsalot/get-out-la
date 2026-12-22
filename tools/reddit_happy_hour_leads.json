@@ -1,0 +1,885 @@
+{
+  "checked": "2026-12-22",
+  "purpose": "Reddit discovery audit, NOT publishable schedule data. Only confirmed additions were merged into seed. Review rows are not ingested automatically.",
+  "threads": [
+    "https://www.reddit.com/r/FoodLosAngeles/comments/1mzzeeh/hey_yall_whats_your_guys_best_happy_hours_in/",
+    "https://www.reddit.com/r/AskLosAngeles/comments/1qfnzsf/where_to_find_happy_hour_oysters_in_la/",
+    "https://www.reddit.com/r/AskLosAngeles/comments/1aea8ve/best_happy_hour_in_the_los_felizsilverlakeecho/",
+    "https://www.reddit.com/r/FoodLosAngeles/comments/1kh3zxt/found_some_great_happy_hour_brunch_deals_across/",
+    "https://www.reddit.com/r/FoodLosAngeles/comments/1djxh8o/best_happy_hour_downtown_la/",
+    "https://www.reddit.com/r/FoodLosAngeles/comments/1d4klak/best_happy_hours_in_la/",
+    "https://www.reddit.com/r/AskLosAngeles/comments/1rq36s6/other_interesting_things_to_do_in_lacma_area/",
+    "https://www.reddit.com/r/AskLosAngeles/comments/1um2i42/favorite_friday_happy_hour_near_lacmathe_grove/"
+  ],
+  "not_accessible": [
+    "https://www.reddit.com/search/?q=Top+happy+hour+food+options+in+Los+Angeles&type=ai_search&answersSource=PDP"
+  ],
+  "added": [
+    {
+      "name": "Far Bar",
+      "address": "347 E 1st St, Los Angeles, CA 90012",
+      "sourceUrl": "https://www.farbarla.com/contact",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-far-bar"
+    },
+    {
+      "name": "Cassell’s Hamburgers Chinatown",
+      "address": "1021 Alpine St, Los Angeles, CA 90012",
+      "sourceUrl": "https://www.cassellshamburgers.com/",
+      "windows": [
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-cassell-s-hamburgers-chinatown"
+    },
+    {
+      "name": "Baar Baar",
+      "address": "705 W 9th St, Los Angeles, CA 90015",
+      "sourceUrl": "https://www.baarbaarla.com/cocktails",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "id": "hh-reddit-baar-baar"
+    },
+    {
+      "name": "Lowboy",
+      "address": "1540 Sunset Blvd, Los Angeles, CA 90026",
+      "sourceUrl": "https://lowboybar.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-lowboy"
+    },
+    {
+      "name": "Cha Cha Lounge",
+      "address": "2375 Glendale Blvd, Los Angeles, CA 90039",
+      "sourceUrl": "https://www.chachalounge.com/menu-la.php",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "21:00"
+        }
+      ],
+      "id": "hh-reddit-cha-cha-lounge"
+    },
+    {
+      "name": "The Semi-Tropic",
+      "address": "1412 Glendale Blvd, Los Angeles, CA 90026",
+      "sourceUrl": "https://thesemitropic.com/los-angeles-echo-park-the-semi-tropic-information",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-the-semi-tropic"
+    },
+    {
+      "name": "Relentless Brewing & Spirits",
+      "address": "2133 Colorado Blvd, Los Angeles, CA 90041",
+      "sourceUrl": "https://www.relentlessbrewingandspirits.com/spirits",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-relentless-brewing-spirits"
+    },
+    {
+      "name": "Descanso",
+      "address": "5773 Wilshire Blvd, Los Angeles, CA 90036",
+      "sourceUrl": "https://www.descansorestaurantla.com/happyhour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-descanso"
+    },
+    {
+      "name": "Monsieur Marcel Bistro",
+      "address": "6333 W 3rd St Stall 150, Los Angeles, CA 90036",
+      "sourceUrl": "https://www.mrmarcel.com/pages/restaurants",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-monsieur-marcel-bistro"
+    },
+    {
+      "name": "Robata JINYA",
+      "address": "8050 W 3rd St, Los Angeles, CA 90048",
+      "sourceUrl": "https://www.robatajinya.com/location/los-angeles/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-robata-jinya"
+    },
+    {
+      "name": "Dear Jane’s",
+      "address": "13950 Panay Way, Marina del Rey, CA 90292",
+      "sourceUrl": "https://www.dearjanesla.com/happy-hour",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:30",
+          "end": "19:00"
+        }
+      ],
+      "id": "hh-reddit-dear-jane-s"
+    },
+    {
+      "name": "Rocco’s Tavern",
+      "address": "3843 Main St, Culver City, CA 90232",
+      "sourceUrl": "https://www.roccostavern.com/locations/culver-city",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "22:00",
+          "end": "01:30"
+        }
+      ],
+      "id": "hh-reddit-rocco-s-tavern"
+    },
+    {
+      "name": "The Carvery",
+      "address": "201 Pine Ave, Long Beach, CA 90802",
+      "sourceUrl": "https://www.thecarvery.shannonscorner.com/",
+      "windows": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        },
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "22:00"
+        }
+      ],
+      "id": "hh-reddit-the-carvery"
+    },
+    {
+      "name": "SUGO Social",
+      "address": "550 Deep Valley Dr #265, Rolling Hills Estates, CA 90274",
+      "sourceUrl": "https://www.sugopv.com/sugo-happy-hour",
+      "windows": [
+        {
+          "days": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:30"
+        }
+      ],
+      "id": "hh-reddit-sugo-social"
+    },
+    {
+      "name": "The Dive Oyster Bar",
+      "address": "5708 Rosemead Blvd #100, Temple City, CA 91780",
+      "sourceUrl": "https://www.diveoysterbar.com/hours-locations",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:30",
+          "end": "23:00"
+        }
+      ],
+      "id": "hh-reddit-the-dive-oyster-bar"
+    },
+    {
+      "name": "Nick + Stef’s Steakhouse",
+      "address": "330 S Hope St, Los Angeles, CA 90071",
+      "sourceUrl": "https://www.nickandstefs.com/menu",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "id": "hh-reddit-nick-stef-s-steakhouse"
+    },
+    {
+      "name": "Takami Sushi Rooftop Restaurant",
+      "address": "811 Wilshire Blvd #2100, Los Angeles, CA 90017",
+      "sourceUrl": "https://takamisushi.com/los-angeles-rooftop-dtla-takami-sushi-rooftop-restaurant-happy-hour-menu",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "id": "hh-reddit-takami-sushi-rooftop-restaurant"
+    },
+    {
+      "name": "Caña Rum Bar",
+      "address": "714 W Olympic Blvd, Los Angeles, CA 90015",
+      "sourceUrl": "https://www.canarumbarla.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "start": "20:00",
+          "end": "21:00"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "18:00",
+          "end": "21:00"
+        }
+      ],
+      "id": "hh-reddit-ca-a-rum-bar"
+    },
+    {
+      "name": "Mrs Fish",
+      "address": "448 S Hill St, Los Angeles, CA 90013",
+      "sourceUrl": "https://www.mrsfish.com/menu",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-mrs-fish"
+    },
+    {
+      "name": "LouLou",
+      "address": "395 Santa Monica Place #300, Santa Monica, CA 90401",
+      "sourceUrl": "https://www.loulousantamonica.com/contact",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-loulou"
+    },
+    {
+      "name": "Bigfoot West",
+      "address": "10939 Venice Blvd, Los Angeles, CA 90034",
+      "sourceUrl": "https://www.bigfootwest.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "id": "hh-reddit-bigfoot-west"
+    },
+    {
+      "name": "Bluewater Grill",
+      "address": "665 N Harbor Dr, Redondo Beach, CA 90277",
+      "sourceUrl": "https://www.bluewatergrill.com/redondo-beach-menu/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-bluewater-grill"
+    },
+    {
+      "name": "Fanny’s",
+      "address": "6067 Wilshire Blvd, Los Angeles, CA 90036",
+      "sourceUrl": "https://preprod.academymuseum.org/en/visit",
+      "windows": [
+        {
+          "days": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "id": "hh-reddit-fanny-s"
+    },
+    {
+      "name": "Phorage WeHo",
+      "address": "7326 Santa Monica Blvd #10, Los Angeles, CA 90046",
+      "sourceUrl": "https://www.sevenrooms.com/explore/phorageweho/reservations/create/search/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "id": "hh-reddit-phorage-weho"
+    },
+    {
+      "name": "Wood & Water",
+      "address": "13359 Ventura Blvd, Sherman Oaks, CA 91423",
+      "sourceUrl": "https://woodandwaterla.com/page/happy-hour",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "22:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "23:00"
+        }
+      ],
+      "id": "hh-reddit-wood-water"
+    },
+    {
+      "name": "OlivA Trattoria",
+      "address": "4449 Van Nuys Blvd, Sherman Oaks, CA 91403",
+      "sourceUrl": "https://www.olivarestaurant.com/happy-hour-tapas-1",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "21:00"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "22:00"
+        }
+      ],
+      "id": "hh-reddit-oliva-trattoria"
+    }
+  ],
+  "existing_not_duplicated": [
+    "Wolf & Crane",
+    "The Mermaid",
+    "Fogo de Chão",
+    "Rappahannock Oyster Bar",
+    "The High Low",
+    "The Black Cat",
+    "Edendale",
+    "Hi Tops",
+    "The Fable",
+    "La Cuevita",
+    "Zarape",
+    "Coucou",
+    "JOEY DTLA",
+    "Yuko Kitchen",
+    "33 Taps",
+    "Propaganda Wine Bar",
+    "Kombu Sushi",
+    "Tabula Rasa Bar",
+    "Perch",
+    "District on the Bloc",
+    "Islands",
+    "Simonette",
+    "Sol Agave",
+    "Bacari"
+  ],
+  "review": [
+    {
+      "name": "HATCH",
+      "url": "https://www.hatchyalater.com/",
+      "reason": "Venue says closed until further notice; recheck before publication.",
+      "status": "review"
+    },
+    {
+      "name": "Cassell’s Hamburgers Koreatown",
+      "url": "https://www.cassellshamburgers.com/",
+      "reason": "Happy hour is explicitly published only for Chinatown; Chinatown added instead.",
+      "status": "review"
+    },
+    {
+      "name": "American Beauty The Grove",
+      "url": "https://thegrovela.com/offers/burger-hour-at-american-beauty-steakhouse/",
+      "reason": "Confirmed 4:30–5:30pm daily, 50% off burgers, $10 martinis through December 31, 2026 only. Recurring schedule does not support an expiry, so hold for renewal.",
+      "status": "review"
+    },
+    {
+      "name": "Escala",
+      "url": "https://escalaktown.com/",
+      "reason": "Third-party happy-hour schedule not confirmed on venue website.",
+      "status": "review"
+    },
+    {
+      "name": "Messhall Kitchen",
+      "url": "https://messhallkitchen.com/los-angeles-messhall-happy-hours-specials",
+      "reason": "Current official page only lists brunch; conflicting aggregator schedule.",
+      "status": "review"
+    },
+    {
+      "name": "Pez Cantina",
+      "url": "https://www.pezcantina.com/locations",
+      "reason": "Current operating hours conflict with historical happy-hour claim.",
+      "status": "review"
+    },
+    {
+      "name": "Maple Block Grand Central Market",
+      "url": "https://mapleblockmeat.com/grand-central-market/",
+      "reason": "No recurring happy-hour schedule found on official source.",
+      "status": "review"
+    },
+    {
+      "name": "Bar Amá / le dräQ",
+      "url": "https://www.bar-ama.com/",
+      "reason": "New concept advertises nightly bar special but no exact time.",
+      "status": "review"
+    },
+    {
+      "name": "Redbird",
+      "url": "https://redbird.la/restaurant-lounge/",
+      "reason": "Third-party hours conflict; official page does not list happy-hour hours.",
+      "status": "review"
+    },
+    {
+      "name": "Figaro Bistrot",
+      "url": "https://figarobistrot.com/",
+      "reason": "Current official schedule not confirmed.",
+      "status": "review"
+    },
+    {
+      "name": "Thirsty Crow",
+      "url": "https://www.thirstycrowbar.com/",
+      "reason": "Official opening hours present, not exact happy-hour schedule.",
+      "status": "review"
+    },
+    {
+      "name": "Tu Madre Los Feliz",
+      "url": "https://www.tumadre.com/los-feliz",
+      "reason": "No location-specific happy-hour schedule confirmed.",
+      "status": "review"
+    },
+    {
+      "name": "The Douglas",
+      "url": "http://www.thedouglasla.com/",
+      "reason": "Game-day deals not independently verified; no recurring schedule.",
+      "status": "review"
+    },
+    {
+      "name": "Big Bar / Alcove",
+      "url": "https://alcovecafe.com/",
+      "reason": "Reports of weekdays 2–7pm but official schedule not confirmed.",
+      "status": "review"
+    },
+    {
+      "name": "Bar Flores",
+      "url": "https://www.barflores.com/",
+      "reason": "No official happy-hour hours found.",
+      "status": "review"
+    },
+    {
+      "name": "La Poubelle",
+      "url": "",
+      "reason": "Conflicting third-party schedules, no current official source.",
+      "status": "review"
+    },
+    {
+      "name": "The Barkley",
+      "url": "https://www.thebarkleyrestaurant.com/menu/",
+      "reason": "No verified happy-hour schedule.",
+      "status": "review"
+    },
+    {
+      "name": "Añejo Cantina",
+      "url": "https://anejola.com/",
+      "reason": "Third-party schedule only; check current menu.",
+      "status": "review"
+    },
+    {
+      "name": "Jalapeño Pete’s",
+      "url": "",
+      "reason": "Existing third-party offers not confirmed on current official source.",
+      "status": "review"
+    },
+    {
+      "name": "All Season Brewing",
+      "url": "https://www.allseasonbrewing.com/location",
+      "reason": "Third-party schedule not confirmed on current venue page.",
+      "status": "review"
+    },
+    {
+      "name": "Tom Bergin’s",
+      "url": "https://tombergins.com/visit/",
+      "reason": "Conflicting times from third parties.",
+      "status": "review"
+    },
+    {
+      "name": "El Carmen",
+      "url": "https://www.elcarmenla.com/menu/happy-hour",
+      "reason": "Official happy-hour menu exists as an image; schedule not extracted.",
+      "status": "review"
+    },
+    {
+      "name": "Whiskey Red’s",
+      "url": "https://www.whiskeyreds.com/menus/happy-hour?location=marina-del-rey",
+      "reason": "Menu available; days/time missing.",
+      "status": "review"
+    },
+    {
+      "name": "Meet in Paris",
+      "url": "",
+      "reason": "Third-party menu times available; current official schedule not independently checked.",
+      "status": "review"
+    },
+    {
+      "name": "Santa Monica Whaler",
+      "url": "https://whalerbeachbar.com/santa-monica-location/",
+      "reason": "Official menu link exists but current days/time not independently extracted.",
+      "status": "review"
+    },
+    {
+      "name": "Santa Monica Seafood",
+      "url": "https://smseafoodmarket.com/contact-us/",
+      "reason": "Thursday taco deal needs current official confirmation.",
+      "status": "review"
+    },
+    {
+      "name": "Ellie’s",
+      "url": "https://ellieslbc.com/",
+      "reason": "Oyster hour exact days/time not on official site.",
+      "status": "review"
+    },
+    {
+      "name": "El Metate",
+      "url": "https://elmetate-cafe.com/",
+      "reason": "Third-party schedule not confirmed on official site.",
+      "status": "review"
+    },
+    {
+      "name": "Yard House LA Live",
+      "url": "https://www.yardhouse.com/",
+      "reason": "Conflicting late-night schedules; event exceptions need location confirmation.",
+      "status": "review"
+    },
+    {
+      "name": "Cap’t Loui",
+      "url": "https://captloui.com/los-angeles-koreatown-ca",
+      "reason": "Reddit oyster deal needs current official price and schedule.",
+      "status": "review"
+    },
+    {
+      "name": "Greyhound Highland Park",
+      "url": "",
+      "reason": "Official ordering menu lists happy hour but no independently verified time.",
+      "status": "review"
+    },
+    {
+      "name": "Whole Foods Market",
+      "url": "",
+      "reason": "Retail grocery special, not a bar or restaurant happy hour; not added.",
+      "status": "review"
+    },
+    {
+      "name": "Blue Plate Oysterette",
+      "url": "",
+      "reason": "Reported closed; not included.",
+      "status": "review"
+    },
+    {
+      "name": "The Escondite",
+      "url": "",
+      "reason": "Reported closed; not included.",
+      "status": "review"
+    },
+    {
+      "name": "HLAY",
+      "url": "",
+      "reason": "Reported closed; exact location needs confirmation.",
+      "status": "review"
+    },
+    {
+      "name": "Cole’s",
+      "url": "",
+      "reason": "Reopening not confirmed; hold.",
+      "status": "review"
+    },
+    {
+      "name": "Think Prime",
+      "url": "",
+      "reason": "Search returned a different venue; do not conflate.",
+      "status": "review"
+    }
+  ],
+  "permanent_closure_exclusions": [
+    {
+      "name": "Everson Royce Bar",
+      "area": "Arts District",
+      "address": "1936 E 7th St, Los Angeles, CA 90021",
+      "url": "https://www.erbla.com/",
+      "sourceUrl": "https://whatnow.com/los-angeles/restaurants/an-arts-district-restaurant-and-bar-will-close-after-11-years/",
+      "checked": "2026-12-22",
+      "reason": "Permanent closure announced for Dec 20, 2026."
+    },
+    {
+      "name": "Soulmate",
+      "area": "West Hollywood",
+      "address": "631 N Robertson Blvd, West Hollywood, CA 90069",
+      "url": "https://www.soulmateweho.com/",
+      "sourceUrl": "https://wehotimes.com/soulmate-weho-restaurant-closes-after-3-years/",
+      "checked": "2026-12-22",
+      "reason": "Closed in September 2024."
+    },
+    {
+      "name": "Hudson House Sunset",
+      "area": "West Hollywood",
+      "address": "9255 W Sunset Blvd #100, West Hollywood, CA 90069",
+      "url": "https://www.hudsonhouse.com/",
+      "sourceUrl": "https://wehotimes.com/hudson-house-restaurant-closes-in-west-hollywood-after-three-years/",
+      "checked": "2026-12-22",
+      "reason": "Sunset location closed March 19, 2025; unrelated Redondo Beach business not excluded."
+    },
+    {
+      "name": "Smoke City Char Bar",
+      "area": "Arts District",
+      "address": "899 Traction Ave, Los Angeles, CA 90013",
+      "url": "https://smokecitycharbar.com/",
+      "sourceUrl": "https://la.eater.com/venue/86307/smoke-city-char-bar",
+      "checked": "2026-12-22",
+      "reason": "Permanently closed."
+    },
+    {
+      "name": "Nossa Caipirinha Bar",
+      "area": "Los Feliz",
+      "address": "1966 Hillhurst Ave, Los Angeles, CA 90027",
+      "url": "https://www.nossala.com/",
+      "sourceUrl": "https://www.theinfatuation.com/los-angeles/reviews/nossa",
+      "checked": "2026-12-22",
+      "reason": "Permanently closed."
+    }
+  ]
+}
