@@ -1,0 +1,28 @@
+name: Find venue websites
+# Read-only. Contacts NO venue website: it only reads the free Overture Maps places data and writes lists.
+# Results: the run's Summary tab, plus a downloadable "venue-websites" file (kept 30 days). Nothing is published.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install duckdb
+        run: pip install duckdb
+      - name: Unit tests
+        run: python -m unittest tests.test_venue_candidates
+      - name: Find websites
+        run: python tools/venue_candidates.py --out venue-out
+      - name: Show report in the run summary
+        run: cat venue-out/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: venue-websites
+          path: venue-out
+          retention-days: 30
