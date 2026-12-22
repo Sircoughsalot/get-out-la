@@ -2,27 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 14,
-  "websiteResolutionTotal": 884,
-  "targetedCandidateChecks": 10,
+  "websitesResolved": 18,
+  "websiteResolutionTotal": 1059,
+  "targetedCandidateChecks": 12,
   "generatedAt": "2026-12-22",
-  "trackedLocations": 288,
-  "eligibleLocations": 269,
+  "trackedLocations": 335,
+  "eligibleLocations": 316,
   "newLocations": 0,
   "rechecked": 0,
-  "candidateChecks": 14,
+  "candidateChecks": 18,
   "candidatePool": 34806,
-  "withoutWebsite": 32567,
-  "withWebsite": 2239,
+  "withoutWebsite": 32549,
+  "withWebsite": 2257,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
-  "knownClosedLocations": 4,
+  "knownClosedLocations": 9,
   "results": {
-    "OCR ambiguous; manual review": 3,
-    "PDF schedule not unambiguously extracted": 4,
-    "no explicit recurring happy-hour schedule": 6,
-    "conflicting linked schedules; review": 1
+    "no explicit recurring happy-hour schedule": 9,
+    "OCR ambiguous; manual review": 7,
+    "conflicting linked schedules; review": 1,
+    "PDF schedule not unambiguously extracted": 1
   },
   "sourceRuns": {
     "Chain: Fogo de Chão": {
@@ -276,18 +276,6 @@
       "detail": "PageError: official locator unavailable",
       "status": "retry tomorrow"
     },
-    "Hollywood Partnership dining": {
-      "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T19:38:55.905715+00:00",
-      "version": 4,
-      "pages": 29,
-      "linked": 12,
-      "websiteHints": 12,
-      "cursor": 140,
-      "totalLinks": 224,
-      "more": true,
-      "status": "partial; more next run"
-    },
     "Visit Santa Monica business specials": {
       "updated": "2026-12-22",
       "lastAttempt": "2026-12-22T12:09:10.002069+00:00",
@@ -314,18 +302,6 @@
       "detail": "PageError: request unavailable",
       "status": "retry tomorrow"
     },
-    "Visit Burbank": {
-      "updated": "2026-12-22",
-      "lastAttempt": "2026-12-22T19:39:51.693674+00:00",
-      "version": 4,
-      "pages": 17,
-      "linked": 8,
-      "websiteHints": 8,
-      "cursor": 88,
-      "totalLinks": 229,
-      "more": true,
-      "status": "partial; more next run"
-    },
     "Visit West Hollywood": {
       "updated": "2026-12-22",
       "lastAttempt": "2026-12-22T12:10:35.456099+00:00",
@@ -338,6 +314,30 @@
       "more": false,
       "status": "cached"
     },
+    "Hollywood Partnership dining": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T20:57:19.055314+00:00",
+      "version": 4,
+      "pages": 29,
+      "linked": 7,
+      "websiteHints": 7,
+      "cursor": 168,
+      "totalLinks": 224,
+      "more": true,
+      "status": "partial; more next run"
+    },
+    "Visit Burbank": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T20:58:09.675356+00:00",
+      "version": 4,
+      "pages": 17,
+      "linked": 6,
+      "websiteHints": 6,
+      "cursor": 104,
+      "totalLinks": 229,
+      "more": true,
+      "status": "partial; more next run"
+    },
     "Discover Los Angeles dining": {
       "updated": "2026-12-22",
       "lastAttempt": "2026-12-22T19:40:35.688306+00:00",
@@ -348,7 +348,7 @@
       "cursor": 0,
       "totalLinks": 25,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     }
   },
   "neighborhoods": {
@@ -390,11 +390,11 @@
     },
     "Altadena": {
       "candidates": 38,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 37,
-      "candidateChecked": 1,
+      "awaitingWebsite": 36,
+      "candidateChecked": 2,
       "review": 0
     },
     "Arcadia": {
@@ -561,11 +561,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 89,
-      "tracked": 8,
-      "eligible": 8,
-      "awaitingWebsite": 517,
-      "candidateChecked": 85,
+      "hasWebsite": 90,
+      "tracked": 11,
+      "eligible": 11,
+      "awaitingWebsite": 516,
+      "candidateChecked": 86,
       "review": 0
     },
     "Burkbank": {
@@ -715,8 +715,8 @@
     "Chinatown": {
       "candidates": 2,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
+      "tracked": 1,
+      "eligible": 1,
       "awaitingWebsite": 2,
       "candidateChecked": 0,
       "review": 0
@@ -823,8 +823,8 @@
     "Culver City": {
       "candidates": 383,
       "hasWebsite": 19,
-      "tracked": 4,
-      "eligible": 4,
+      "tracked": 6,
+      "eligible": 6,
       "awaitingWebsite": 364,
       "candidateChecked": 18,
       "review": 0
@@ -904,19 +904,19 @@
     "Downtown LA": {
       "candidates": 908,
       "hasWebsite": 54,
-      "tracked": 9,
-      "eligible": 8,
+      "tracked": 15,
+      "eligible": 14,
       "awaitingWebsite": 854,
       "candidateChecked": 51,
       "review": 1
     },
     "Downtown LA / Chinatown": {
       "candidates": 408,
-      "hasWebsite": 92,
+      "hasWebsite": 93,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 316,
-      "candidateChecked": 90,
+      "awaitingWebsite": 315,
+      "candidateChecked": 91,
       "review": 0
     },
     "Downtown Lancaster": {
@@ -976,8 +976,8 @@
     "Eagle Rock": {
       "candidates": 7,
       "hasWebsite": 2,
-      "tracked": 1,
-      "eligible": 1,
+      "tracked": 2,
+      "eligible": 2,
       "awaitingWebsite": 5,
       "candidateChecked": 2,
       "review": 0
@@ -1012,8 +1012,8 @@
     "Echo Park": {
       "candidates": 1,
       "hasWebsite": 0,
-      "tracked": 1,
-      "eligible": 1,
+      "tracked": 3,
+      "eligible": 3,
       "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
@@ -1066,8 +1066,8 @@
     "Fairfax": {
       "candidates": 0,
       "hasWebsite": 0,
-      "tracked": 1,
-      "eligible": 1,
+      "tracked": 2,
+      "eligible": 2,
       "awaitingWebsite": 0,
       "candidateChecked": 0,
       "review": 0
@@ -1083,11 +1083,11 @@
     },
     "Gardena": {
       "candidates": 427,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 418,
-      "candidateChecked": 9,
+      "awaitingWebsite": 417,
+      "candidateChecked": 10,
       "review": 0
     },
     "Glassell Park": {
@@ -1218,11 +1218,11 @@
     },
     "Highland Park": {
       "candidates": 171,
-      "hasWebsite": 17,
-      "tracked": 3,
-      "eligible": 3,
-      "awaitingWebsite": 154,
-      "candidateChecked": 17,
+      "hasWebsite": 18,
+      "tracked": 5,
+      "eligible": 5,
+      "awaitingWebsite": 153,
+      "candidateChecked": 18,
       "review": 0
     },
     "Historic Cultural": {
@@ -1236,11 +1236,11 @@
     },
     "Hollywood": {
       "candidates": 485,
-      "hasWebsite": 37,
-      "tracked": 1,
-      "eligible": 1,
-      "awaitingWebsite": 448,
-      "candidateChecked": 37,
+      "hasWebsite": 38,
+      "tracked": 3,
+      "eligible": 3,
+      "awaitingWebsite": 447,
+      "candidateChecked": 38,
       "review": 0
     },
     "Huntington Park": {
@@ -1272,11 +1272,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 5,
+      "hasWebsite": 6,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 335,
-      "candidateChecked": 5,
+      "awaitingWebsite": 334,
+      "candidateChecked": 6,
       "review": 0
     },
     "Irwindale": {
@@ -1291,8 +1291,8 @@
     "Koreatown": {
       "candidates": 644,
       "hasWebsite": 47,
-      "tracked": 2,
-      "eligible": 2,
+      "tracked": 3,
+      "eligible": 3,
       "awaitingWebsite": 597,
       "candidateChecked": 47,
       "review": 0
@@ -1480,8 +1480,8 @@
     "Little Tokyo": {
       "candidates": 0,
       "hasWebsite": 0,
-      "tracked": 5,
-      "eligible": 5,
+      "tracked": 6,
+      "eligible": 6,
       "awaitingWebsite": 0,
       "candidateChecked": 0,
       "review": 0
@@ -1516,8 +1516,8 @@
     "Long Beach": {
       "candidates": 595,
       "hasWebsite": 91,
-      "tracked": 12,
-      "eligible": 11,
+      "tracked": 14,
+      "eligible": 13,
       "awaitingWebsite": 504,
       "candidateChecked": 90,
       "review": 1
@@ -1543,19 +1543,19 @@
     "Los Feliz": {
       "candidates": 300,
       "hasWebsite": 60,
-      "tracked": 3,
-      "eligible": 2,
+      "tracked": 6,
+      "eligible": 5,
       "awaitingWebsite": 240,
       "candidateChecked": 58,
       "review": 1
     },
     "Lynwood": {
       "candidates": 173,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 170,
-      "candidateChecked": 3,
+      "awaitingWebsite": 169,
+      "candidateChecked": 4,
       "review": 0
     },
     "Malibu": {
@@ -1569,11 +1569,11 @@
     },
     "Manhattan Beach": {
       "candidates": 214,
-      "hasWebsite": 14,
-      "tracked": 4,
-      "eligible": 4,
-      "awaitingWebsite": 200,
-      "candidateChecked": 12,
+      "hasWebsite": 15,
+      "tracked": 5,
+      "eligible": 5,
+      "awaitingWebsite": 199,
+      "candidateChecked": 13,
       "review": 0
     },
     "Mar Vista": {
@@ -1597,8 +1597,8 @@
     "Marina del Rey": {
       "candidates": 10,
       "hasWebsite": 1,
-      "tracked": 3,
-      "eligible": 3,
+      "tracked": 4,
+      "eligible": 4,
       "awaitingWebsite": 9,
       "candidateChecked": 1,
       "review": 0
@@ -1660,8 +1660,8 @@
     "Mid-Wilshire": {
       "candidates": 1,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
+      "tracked": 2,
+      "eligible": 2,
       "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
@@ -1686,11 +1686,11 @@
     },
     "Monrovia": {
       "candidates": 192,
-      "hasWebsite": 27,
+      "hasWebsite": 28,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 165,
-      "candidateChecked": 27,
+      "awaitingWebsite": 164,
+      "candidateChecked": 28,
       "review": 0
     },
     "Montebello": {
@@ -1948,8 +1948,8 @@
     "Pasadena": {
       "candidates": 438,
       "hasWebsite": 196,
-      "tracked": 25,
-      "eligible": 23,
+      "tracked": 26,
+      "eligible": 24,
       "awaitingWebsite": 242,
       "candidateChecked": 184,
       "review": 2
@@ -1974,20 +1974,20 @@
     },
     "Pico Rivera": {
       "candidates": 206,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 204,
-      "candidateChecked": 2,
+      "awaitingWebsite": 203,
+      "candidateChecked": 3,
       "review": 0
     },
     "Playa Del Rey": {
       "candidates": 39,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 32,
-      "candidateChecked": 6,
+      "awaitingWebsite": 31,
+      "candidateChecked": 7,
       "review": 0
     },
     "Playa Vista": {
@@ -2010,11 +2010,11 @@
     },
     "Pomona": {
       "candidates": 363,
-      "hasWebsite": 13,
+      "hasWebsite": 15,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 350,
-      "candidateChecked": 13,
+      "awaitingWebsite": 348,
+      "candidateChecked": 15,
       "review": 0
     },
     "Porter Ranch": {
@@ -2065,8 +2065,8 @@
     "Redondo Beach": {
       "candidates": 391,
       "hasWebsite": 11,
-      "tracked": 5,
-      "eligible": 4,
+      "tracked": 6,
+      "eligible": 5,
       "awaitingWebsite": 380,
       "candidateChecked": 11,
       "review": 1
@@ -2101,19 +2101,19 @@
     "Rolling Hills Estates": {
       "candidates": 56,
       "hasWebsite": 0,
-      "tracked": 0,
-      "eligible": 0,
+      "tracked": 1,
+      "eligible": 1,
       "awaitingWebsite": 56,
       "candidateChecked": 0,
       "review": 0
     },
     "Rosemead": {
       "candidates": 203,
-      "hasWebsite": 19,
+      "hasWebsite": 20,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 184,
-      "candidateChecked": 19,
+      "awaitingWebsite": 183,
+      "candidateChecked": 20,
       "review": 0
     },
     "Rossmoyne Mountain": {
@@ -2209,8 +2209,8 @@
     "Santa Monica": {
       "candidates": 691,
       "hasWebsite": 75,
-      "tracked": 33,
-      "eligible": 31,
+      "tracked": 34,
+      "eligible": 32,
       "awaitingWebsite": 616,
       "candidateChecked": 70,
       "review": 2
@@ -2245,8 +2245,8 @@
     "Sherman Oaks": {
       "candidates": 332,
       "hasWebsite": 28,
-      "tracked": 6,
-      "eligible": 6,
+      "tracked": 10,
+      "eligible": 10,
       "awaitingWebsite": 304,
       "candidateChecked": 27,
       "review": 0
@@ -2281,8 +2281,8 @@
     "Silver Lake": {
       "candidates": 1,
       "hasWebsite": 0,
-      "tracked": 7,
-      "eligible": 7,
+      "tracked": 10,
+      "eligible": 10,
       "awaitingWebsite": 1,
       "candidateChecked": 0,
       "review": 0
@@ -2406,11 +2406,11 @@
     },
     "Sylmar": {
       "candidates": 120,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 119,
-      "candidateChecked": 1,
+      "awaitingWebsite": 118,
+      "candidateChecked": 2,
       "review": 0
     },
     "Tarzana": {
@@ -2425,8 +2425,8 @@
     "Temple City": {
       "candidates": 118,
       "hasWebsite": 13,
-      "tracked": 0,
-      "eligible": 0,
+      "tracked": 1,
+      "eligible": 1,
       "awaitingWebsite": 105,
       "candidateChecked": 13,
       "review": 0
@@ -2623,19 +2623,19 @@
     "West 3rd": {
       "candidates": 0,
       "hasWebsite": 0,
-      "tracked": 1,
-      "eligible": 1,
+      "tracked": 2,
+      "eligible": 2,
       "awaitingWebsite": 0,
       "candidateChecked": 0,
       "review": 0
     },
     "West Adams": {
       "candidates": 117,
-      "hasWebsite": 10,
+      "hasWebsite": 11,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 107,
-      "candidateChecked": 10,
+      "awaitingWebsite": 106,
+      "candidateChecked": 11,
       "review": 0
     },
     "West Covina": {
@@ -2659,8 +2659,8 @@
     "West Hollywood": {
       "candidates": 458,
       "hasWebsite": 104,
-      "tracked": 21,
-      "eligible": 19,
+      "tracked": 24,
+      "eligible": 22,
       "awaitingWebsite": 354,
       "candidateChecked": 100,
       "review": 2
@@ -2775,11 +2775,11 @@
     },
     "Woodland Hills": {
       "candidates": 315,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 297,
-      "candidateChecked": 16,
+      "awaitingWebsite": 296,
+      "candidateChecked": 17,
       "review": 0
     },
     "Wrightwood": {
@@ -26823,17 +26823,218 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://flavorofindia.com/"
+    },
+    {
+      "id": "hh-v2-5e842a8361a58867872e",
+      "name": "Mood Ring",
+      "area": "Downtown LA / Chinatown",
+      "url": "https://www.moodringla.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.moodringla.com/"
+    },
+    {
+      "id": "hh-v2-99c530d476e50549cbc1",
+      "name": "Hustler Casino",
+      "area": "Gardena",
+      "url": "https://www.hustlercasino.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.hustlercasino.com/"
+    },
+    {
+      "id": "hh-v2-46586e05441718059f2b",
+      "name": "Carnitas Al Estilo Michoacan",
+      "area": "Pomona",
+      "url": "https://carnitasalestilomichoacan.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://carnitasalestilomichoacan.com/"
+    },
+    {
+      "id": "hh-v2-9c775c769fda69242d7c",
+      "name": "Good Neighbor Bar",
+      "area": "Altadena",
+      "url": "https://www.goodneighborbar.com/location-1",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.goodneighborbar.com/location-1"
+    },
+    {
+      "id": "hh-v2-1c02e32e94205fd8d809",
+      "name": "Coni' Seafood",
+      "area": "Inglewood",
+      "url": "https://coniseafood.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://coniseafood.com/"
+    },
+    {
+      "id": "hh-v2-1d08acb437fd2bf4c960",
+      "name": "Tantawan Thai Kitchen",
+      "area": "Rosemead",
+      "url": "https://tantawanthaikitchen.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://tantawanthaikitchen.com/"
+    },
+    {
+      "id": "hh-v2-500343cca781ea1c2f02",
+      "name": "Salerno Beach",
+      "area": "Playa Del Rey",
+      "url": "https://salernobeach.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://salernobeach.com/"
+    },
+    {
+      "id": "hh-v2-7dbf632669bae10f9a20",
+      "name": "Damn I Miss Paris",
+      "area": "West Adams",
+      "url": "https://www.damnimissparis.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.damnimissparis.com/"
+    },
+    {
+      "id": "hh-v2-68cf13c770b60c6733b7",
+      "name": "Real De Oaxaca",
+      "area": "Lynwood",
+      "url": "https://realdeoaxaca.com/",
+      "attempted": "2026-12-22",
+      "status": "conflicting linked schedules; review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://realdeoaxaca.com/"
+    },
+    {
+      "id": "hh-v2-18d393a4741096a86a3c",
+      "name": "Bbq Blues",
+      "area": "Monrovia",
+      "url": "https://www.bbqbluesmonrovia.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.bbqbluesmonrovia.com/"
+    },
+    {
+      "id": "hh-v2-658b85dc707d8c576666",
+      "name": "Pizza Worx",
+      "area": "Hollywood",
+      "url": "https://www.pizzaworxhollywood.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.pizzaworxhollywood.com/"
+    },
+    {
+      "id": "hh-v2-a206fb2d742e6f67c8bf",
+      "name": "Hermon'S",
+      "area": "Highland Park",
+      "url": "https://www.hermonsla.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.hermonsla.com/"
+    },
+    {
+      "id": "hh-v2-339af64623d9b6ce2f07",
+      "name": "900 Manhattan",
+      "area": "Manhattan Beach",
+      "url": "https://900manhattan.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://900manhattan.com/"
+    },
+    {
+      "id": "hh-v2-2b23a731b48f456eda68",
+      "name": "Fiesta Hall",
+      "area": "Pico Rivera",
+      "url": "https://fiestahall.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://fiestahall.com/"
+    },
+    {
+      "id": "hh-v2-81c5eaf66371526b255c",
+      "name": "Maria De Mis Amores",
+      "area": "Sylmar",
+      "url": "https://mariademisamores.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://mariademisamores.com/"
+    },
+    {
+      "id": "hh-v2-3439a82ec17b22b62d75",
+      "name": "Shirin Restaurant",
+      "area": "Woodland Hills",
+      "url": "https://shirinrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://shirinrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-5989b10d39e9663fe051",
+      "name": "The Cathedral",
+      "area": "Pomona",
+      "url": "https://thecathedralpomona.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://thecathedralpomona.com/"
+    },
+    {
+      "id": "hh-v2-8df19197b85cae5fd07f",
+      "name": "Hank'S Bagels",
+      "area": "Burbank",
+      "url": "https://www.hanksbagels.com/locations",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.hanksbagels.com/locations"
     }
   ],
-  "candidateCheckTotal": 2176,
+  "candidateCheckTotal": 2194,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
-  "locationsWithPrices": 84,
+  "locationsWithPrices": 110,
   "locationsWithUnpricedItemsOnly": 13,
-  "verifiedPricedItems": 691,
-  "menuChecks": 0,
-  "menuChecksTotal": 271,
-  "locationsWithDeals": 97,
-  "verifiedDealItems": 1006,
-  "menuResults": {}
+  "verifiedPricedItems": 825,
+  "menuChecks": 49,
+  "menuChecksTotal": 318,
+  "locationsWithDeals": 123,
+  "verifiedDealItems": 1140,
+  "menuResults": {
+    "menu missing, ambiguous, or inaccessible": 44,
+    "confirmed": 5
+  }
 }
