@@ -1,81 +1,86 @@
 {
-  "trackedLocations": 124,
-  "specials": 201,
-  "everydayItems": 1142,
-  "verifiedLocations": 124,
+  "trackedLocations": 136,
+  "specials": 205,
+  "everydayItems": 1333,
+  "verifiedLocations": 136,
   "needsReconfirmation": 0,
-  "candidatePool": 37205,
+  "candidatePool": 37208,
   "candidateChecks": 500,
-  "websiteReadyCandidates": 416,
-  "websiteReadyChecks": 58,
+  "websiteReadyCandidates": 499,
+  "websiteReadyChecks": 78,
   "newLocations": 12,
   "searchRequests": 0,
   "coverage": {
-    "Santa Monica": 5,
-    "Sawtelle": 1,
-    "West Hollywood": 3,
-    "Downtown LA": 7,
-    "North Hollywood": 5,
+    "Mar Vista": 1,
+    "Glendale": 1,
+    "Fairfax": 2,
     "Los Feliz": 2,
-    "Westwood": 1,
+    "Montebello": 1,
+    "Downtown LA": 8,
     "Hollywood": 4,
+    "Playa Del Rey": 2,
+    "Venice": 2,
+    "Culver City": 4,
+    "Encino": 2,
     "Long Beach": 7,
-    "Little Tokyo": 1,
+    "Pasadena": 7,
+    "Studio City": 5,
+    "Beverly Hills": 1,
+    "Hermosa Beach": 1,
+    "Hollywood / Sunset Blvd": 1,
+    "San Gabriel": 1,
+    "East Hollywood": 2,
     "Mid City": 2,
-    "Koreatown": 2,
-    "Culver City": 3,
+    "Claremont": 1,
+    "Alhambra": 2,
+    "West LA": 3,
+    "North Hills": 1,
+    "Los Angeles": 3,
+    "Marina Del Rey": 1,
+    "Sylmar": 1,
+    "Atwater Village": 4,
+    "Sun Valley": 1,
+    "University Park / West Adams": 1,
+    "West Hollywood": 3,
+    "Torrance": 1,
+    "Lawndale": 1,
+    "Tujunga": 1,
+    "Santa Monica": 5,
+    "Little Tokyo": 1,
+    "West Los Angeles": 1,
+    "Signal Hill": 2,
+    "South Pasadena": 1,
+    "Arts District": 1,
+    "Sherman Oaks": 2,
+    "Lincoln Heights": 1,
+    "Sawtelle": 1,
+    "Eagle Rock": 1,
+    "North Hollywood": 5,
+    "El Segundo": 3,
+    "Rolling Hills": 1,
+    "Toluca Lake": 2,
+    "Redondo Beach": 1,
+    "Westwood": 1,
     "Burbank": 4,
     "Northridge": 2,
-    "Westchester": 1,
-    "Sherman Oaks": 2,
+    "Koreatown": 2,
     "Altadena": 1,
-    "Sun Valley": 1,
-    "West Covina": 2,
-    "Marina Del Rey": 1,
-    "West LA": 3,
-    "Signal Hill": 1,
-    "Rolling Hills": 1,
-    "Encino": 2,
-    "Valley Village": 1,
-    "Pasadena": 7,
-    "South Pasadena": 1,
-    "University Park / West Adams": 1,
-    "El Segundo": 3,
-    "Atwater Village": 4,
-    "East Hollywood": 2,
-    "Studio City": 5,
-    "Marina del Rey": 1,
-    "Mar Vista": 1,
-    "Redondo Beach": 1,
-    "Fairfax": 2,
-    "Playa Del Rey": 1,
-    "Alhambra": 2,
-    "San Pedro": 1,
-    "Sylmar": 1,
-    "Toluca Lake": 2,
-    "Glendale": 1,
-    "Monrovia": 1,
-    "University Park": 1,
-    "Venice": 1,
-    "Woodland Hills": 2,
-    "North Hills": 1,
-    "Montebello": 1,
-    "Lincoln Heights": 1,
-    "Hollywood / Sunset Blvd": 1,
+    "San Dimas": 1,
+    "Chatsworth": 1,
     "Silver Lake": 1,
-    "Melrose": 1,
-    "Eagle Rock": 1,
-    "Beverly Hills": 1,
-    "Manhattan Beach": 1,
-    "West Los Angeles": 1,
-    "Los Angeles": 1,
-    "Claremont": 1,
-    "Van Nuys": 1,
+    "West Covina": 2,
+    "Woodland Hills": 2,
+    "Westchester": 1,
     "Saugus": 1,
-    "Arts District": 1,
-    "Tujunga": 1,
-    "Torrance": 1,
-    "San Gabriel": 1
+    "University Park": 1,
+    "Valley Village": 1,
+    "Monrovia": 1,
+    "Manhattan Beach": 1,
+    "Melrose": 1,
+    "San Pedro": 1,
+    "Marina del Rey": 1,
+    "Van Nuys": 1,
+    "Mission Hills": 1
   },
   "sourceRuns": {
     "Happy Hours reuse": {
@@ -86,7 +91,7 @@
     },
     "OpenStreetMap website leads": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "HTTP 502"
     },
     "Downtown Long Beach lunch leads": {
@@ -111,31 +116,31 @@
     },
     "Eater LA": {
       "status": "ok",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "pages": 4,
-      "linked": 7,
-      "websiteHints": 7,
-      "cursor": 6,
+      "linked": 17,
+      "websiteHints": 17,
+      "cursor": 9,
       "totalLinks": 23,
       "more": true
     },
     "The Infatuation": {
       "status": "ok",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "pages": 6,
-      "linked": 6,
-      "websiteHints": 6,
-      "cursor": 10,
+      "linked": 1,
+      "websiteHints": 1,
+      "cursor": 15,
       "totalLinks": 35,
       "more": true
     },
     "Dine LA": {
       "status": "ok",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "pages": 7,
-      "linked": 10,
-      "websiteHints": 10,
-      "cursor": 12,
+      "linked": 7,
+      "websiteHints": 7,
+      "cursor": 18,
       "totalLinks": 522,
       "more": true
     },
@@ -181,13 +186,13 @@
     },
     "Visit Santa Monica": {
       "status": "ok",
-      "checked": "2026-12-21",
-      "pages": 6,
+      "checked": "2026-12-22",
+      "pages": 4,
       "linked": 1,
       "websiteHints": 1,
-      "cursor": 10,
+      "cursor": 0,
       "totalLinks": 13,
-      "more": true
+      "more": false
     },
     "Chain: Sonoratown": {
       "status": "ok",
@@ -201,27 +206,27 @@
     },
     "Chain: Shakey’s Pizza Parlor": {
       "status": "ok",
-      "checked": "2026-12-21",
-      "pages": 25,
+      "checked": "2026-12-22",
+      "pages": 24,
       "linked": 0,
       "totalLinks": 24,
-      "cursor": 16,
-      "more": true,
+      "cursor": 0,
+      "more": false,
       "failed": 0
     },
     "Chain: Del Taco": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "official locator unavailable"
     },
     "Chain: Panda Express": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "official locator unavailable"
     },
     "Chain: The Great White Hut": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "official locator unavailable"
     },
     "Chain: Flavor of India": {
@@ -286,12 +291,12 @@
     },
     "Chain: Daniel's Tacos": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "official locator unavailable"
     },
     "Chain: Trejo's Tacos": {
       "status": "error",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "detail": "official locator unavailable"
     },
     "County restaurant permits": {
@@ -310,10 +315,10 @@
     }
   },
   "checkResults": {
-    "shared brand menu requires branch review": 11,
-    "no unambiguous food prices": 14,
-    "website not confirmed": 425,
-    "verified menu items": 50
+    "no unambiguous food prices": 17,
+    "website not confirmed": 418,
+    "shared brand menu requires branch review": 32,
+    "verified menu items": 33
   },
   "reviewQueue": [
     {
@@ -1607,6 +1612,12 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "World Famous Grill",
+      "address": "4143 E FLORENCE AVE, BELL, CA 90201",
+      "url": "https://worldfamousgrill.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Froyo Life",
       "address": "2301 HONOLULU AVE, MONTROSE, CA 91020",
       "url": "https://www.froyolife.com/",
@@ -1619,10 +1630,22 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Inn Of The Seventh Ray",
+      "address": "128 OLD TOPANGA CANYON RD, TOPANGA, CA 90290",
+      "url": "https://www.innoftheseventhray.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Joselito'S",
       "address": "2345 HONOLULU AVE, MONTROSE, CA 91020",
       "url": "https://joselitosmontrose.com/",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sloopy'S Beach Cafe",
+      "address": "3416 HIGHLAND AVE, MANHATTAN BEACH, CA 90266",
+      "url": "https://sloopysbeachcafe.com/",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "Little Belize Restaurant",
@@ -1643,6 +1666,18 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Waikiki Hawaiian Grill",
+      "address": "2851 W 120TH ST STE #A, HAWTHORNE, CA 90250",
+      "url": "https://www.waikikihawaiiangrill.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Yuko Kitchen",
+      "address": "5484 WILSHIRE BLVD, LOS ANGELES, CA 90036",
+      "url": "https://www.yukokitchen.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Shakey'S Pizza Parlor",
       "address": "2234 W VALLEY BLVD, ALHAMBRA, CA 91803",
       "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
@@ -1653,6 +1688,12 @@
       "address": "3622 W JEFFERSON BLVD, LOS ANGELES, CA 90016",
       "url": "https://www.thekobblerking.com/contact",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Stand",
+      "address": "5780 CANOGA AVE STE D, WOODLAND HILLS, CA 91364",
+      "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
     },
     {
       "name": "Shakey'S Pizza Parlor",
@@ -1667,10 +1708,34 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "The Stand",
+      "address": "2000 AVENUE OF THE STARS # A15, LOS ANGELES, CA 90067",
+      "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Verdugo Pines Bible Camp",
+      "address": "22400 BIG PINES HWY, WRIGHTWOOD, CA 92397",
+      "url": "https://www.verdugopinesbiblecamp.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Hotel Erwin",
       "address": "1697 PACIFIC AVE, VENICE, CA 90291",
       "url": "https://www.hotelerwin.com/",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "9202 LAKEWOOD BLVD, DOWNEY, CA 90240",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "The Stand",
+      "address": "19600 PLUMMER ST # 700, NORTHRIDGE, CA 91324",
+      "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
     },
     {
       "name": "Sushi Stop",
@@ -1685,9 +1750,21 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Maison Rafi",
+      "address": "1791 E ROUTE 66, GLENDORA, CA 91740",
+      "url": "https://maisonrafi.com/contact-us/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Holbox",
       "address": "3655 S GRAND AVE # C9, LOS ANGELES, CA 90007",
       "url": "https://www.holboxla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Open Face Food Shop",
+      "address": "5577 W ADAMS BLVD, LOS ANGELES, CA 90016",
+      "url": "https://openfacefoodshop.com/",
       "reason": "no unambiguous food prices"
     },
     {
@@ -1697,9 +1774,27 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Movita Juice Bar",
+      "address": "8860 APOLLO WAY, DOWNEY, CA 90242",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "The Stand/ Calabasas",
       "address": "23683 CALABASAS RD, CALABASAS, CA 91302",
       "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Monaco Encino",
+      "address": "16610 VENTURA BLVD, ENCINO, CA 91436",
+      "url": "https://www.monacoencino.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Chicken Koop",
+      "address": "101 W MAIN ST # C, ALHAMBRA, CA 91801",
+      "url": "https://thechickenkoop.com/",
       "reason": "shared brand menu requires branch review"
     },
     {
@@ -1709,9 +1804,39 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Amara Kitchen",
+      "address": "519 N AVENUE 64, LOS ANGELES, CA 90042",
+      "url": "https://www.amarakitchen.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Deja Vu Cakes",
+      "address": "4820 LAUREL CANYON BLVD, VALLEY VILLAGE, CA 91607",
+      "url": "https://dejavucakes.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Yang'S Kitchen",
       "address": "112 W MAIN ST, ALHAMBRA, CA 91801",
       "url": "https://www.yangskitchenla.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sweetgreen Studio City",
+      "address": "13003 VENTURA BLVD, STUDIO CITY, CA 91604",
+      "url": "https://www.sweetgreen.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Silverlake Ramen",
+      "address": "3465 W 6TH ST # 160, LOS ANGELES, CA 90020",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Lucky 7 Coffee",
+      "address": "1112 HERMOSA AVE, HERMOSA BEACH, CA 90254",
+      "url": "https://www.lucky7coffee.com/",
       "reason": "no unambiguous food prices"
     },
     {
@@ -1733,14 +1858,50 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "The Stand Llc",
+      "address": "6150 LAUREL CANYON BLVD # 140, NORTH HOLLYWOOD, CA 91606",
+      "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Broadway Cuisine",
+      "address": "913 N BROADWAY, LOS ANGELES, CA 90012",
+      "url": "https://broadwaycuisinels.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "8616 GARFIELD AVE # 103, SOUTH GATE, CA 90280",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "The Real Juicery",
+      "address": "7212 REMMET AVE, CANOGA PARK, CA 91303",
+      "url": "https://therealjuicery.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Kalaveras",
       "address": "1418 S AZUSA AVE, INDUSTRY, CA 91748",
       "url": "https://kalaveras.com/",
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Chao Wei Ju",
+      "address": "401 W VALLEY BLVD, SAN GABRIEL, CA 91776",
+      "url": "https://www.chaoweiju.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Silverlake Ramen",
       "address": "20065 RINALDI ST # 160, PORTER RANCH, CA 91326",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Silverlake Ramen",
+      "address": "175 E PALM AVE, BURBANK, CA 91502",
       "url": "https://silverlakeramen.com/location.php",
       "reason": "shared brand menu requires branch review"
     },
@@ -1757,6 +1918,66 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Silverlake Ramen",
+      "address": "10392 SEPULVEDA BLVD, MISSION HILLS, CA 91345",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "18645 DEVONSHIRE ST, NORTHRIDGE, CA 91324",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Silverlake Ramen",
+      "address": "1105 FAIR OAKS AVE, SOUTH PASADENA, CA 91030",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Silverlake Ramen",
+      "address": "2170 S ATLANTIC BLVD, MONTEREY PARK, CA 91754",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "801 S HOPE ST STE D, LOS ANGELES, CA 90017",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "10934 MAGNOLIA BLVD, NORTH HOLLYWOOD, CA 91605",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sweetfin",
+      "address": "8900 VENICE BLVD, CULVER CITY, CA 90069",
+      "url": "https://www.sweetfin.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "12417 NORWALK BLVD, NORWALK, CA 90650",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Laalaapan",
+      "address": "19948 VENTURA BLVD, WOODLAND HILLS, CA 91364",
+      "url": "https://www.laalaapan.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "The Chicken Bowl",
+      "address": "725 WASHINGTON BLVD, MONTEBELLO, CA 90640",
+      "url": "https://www.thechickenbowl.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Zinque",
       "address": "23841 MALIBU RD UNIT 21, MALIBU, CA 90265",
       "url": "https://lezinque.com/century-city",
@@ -1769,9 +1990,21 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Movita Juice Bar",
+      "address": "8614 FIRESTONE BLVD, DOWNEY, CA 90241",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Cactus Taqueria Encino",
       "address": "16060 VENTURA BLVD 103, ENCINO, CA 91436",
       "url": "https://cactustaqueriainc.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "The Stand Llc",
+      "address": "13815 WHITTIER BLVD, WHITTIER, CA 90605",
+      "url": "https://www.thestand.com/",
       "reason": "shared brand menu requires branch review"
     },
     {
@@ -1785,6 +2018,12 @@
       "address": "3069 1/2 W 8TH ST, LOS ANGELES, CA 90005",
       "url": "https://staggercoffee.com/",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Silverlake Ramen",
+      "address": "8428 FIRESTONE BLVD, DOWNEY, CA 90241",
+      "url": "https://silverlakeramen.com/location.php",
+      "reason": "shared brand menu requires branch review"
     },
     {
       "name": "Fika Fika Coffee Temple City",
@@ -1817,9 +2056,57 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Canyon Creek Summer Camp",
+      "address": "18651 PINE CANYON RD, LAKE HUGHES, CA 93532",
+      "url": "https://canyoncreeksummercamp.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Mao'S Kitchen",
+      "address": "7318 SANTA MONICA BLVD # 60, WEST HOLLYWOOD, CA 90046",
+      "url": "https://www.maoskitchen.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "15074 ROSECRANS AVE, LA MIRADA, CA 90638",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Movita Juice Bar",
       "address": "7126 EASTERN AVE B, BELL GARDENS, CA 90201",
       "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Movita Juice Bar - Lakewood",
+      "address": "4073 HARDWICK ST, LAKEWOOD, CA 90712",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Old Town Patio",
+      "address": "115 RICHMOND ST, EL SEGUNDO, CA 90245",
+      "url": "https://www.oldtownpatio.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Maydan Market",
+      "address": "4301 W JEFFERSON BLVD, LOS ANGELES, CA 90016",
+      "url": "https://www.maydanmarket.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Movita Juice Bar",
+      "address": "2567 VIA CAMPO, MONTEBELLO, CA 90640",
+      "url": "https://movitajuicebar.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chung Chou City",
+      "address": "132 W VALLEY BLVD, SAN GABRIEL, CA 91776",
+      "url": "https://chungchoucity.com/pages/contact-us",
       "reason": "shared brand menu requires branch review"
     },
     {
@@ -1833,7 +2120,19 @@
       "address": "316 N Brand Blvd, Glendale, CA 91203",
       "url": "https://www.allindiacafe.com/",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "All India Cafe - Pasadena",
+      "address": "39 S. Fair Oaks Ave., Pasadena, CA 91105",
+      "url": "https://www.allindiacafe.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Alta Adams",
+      "address": "5359 West Adams Boulevard, Los Angeles, CA 90016",
+      "url": "https://www.altaadams.com/",
+      "reason": "no unambiguous food prices"
     }
   ],
-  "reviewCount": 253
+  "reviewCount": 302
 }
