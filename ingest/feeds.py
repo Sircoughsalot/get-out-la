@@ -9,7 +9,8 @@ Sources are switched to them in ingest/feeds.json (no Python edit needed):
 
 Config keys:  adapter (ics | tribe | squarespace), url, category (must be one of the site's categories; default is the
 "Markets, festivals..." category), venue (default: the source name), area, venue_from ("config" | "event"),
-page_url (link used when an event has no URL of its own), api (tribe only: override the REST endpoint).
+page_url (link used when an event has no URL of its own), api (tribe only: override the REST endpoint),
+skip_titles (list of case-insensitive title fragments for non-public entries such as "Private Event"; never published).
 
 Honesty rules: cancelled events are skipped; recurring ICS series with rules this module cannot expand are counted and
 reported (status becomes "partial"), never guessed at.
@@ -310,8 +311,13 @@ class Builder:
         self.category = _category(cfg, ctx)
         self.page = cfg.get('page_url') or cfg.get('url') or src.get('url') or ''
         self.events, self.skipped, self.last_error = {}, 0, ''
+        self.filtered = 0
+        self.skip_titles = [str(t).lower() for t in (cfg.get('skip_titles') or []) if str(t).strip()]
 
     def add(self, title, d, at, venue, address='', price_text='', url='', description='', area=None):
+        if any(t in (title or '').lower() for t in self.skip_titles):
+            self.filtered += 1   # config-listed non-public entries (e.g. "Private Event"); counted, never published
+            return
         when = parse_time(clock(*at)) if at else None
         price, label = price_of(price_text)
         link = _http_url(url, self.page)
@@ -330,6 +336,8 @@ class Builder:
 
 def _result(b, label, found, extra, complete):
     detail = f"{label}: {found} in-window listings parsed; {len(b.events)} published"
+    if b.filtered:
+        detail += f"; {b.filtered} non-public entries filtered by config"
     if b.skipped:
         detail += f"; {b.skipped} could not be built (last error: {b.last_error})"
     if extra:
