@@ -2,54 +2,75 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 32,
-  "websiteResolutionTotal": 534,
-  "targetedCandidateChecks": 113,
-  "generatedAt": "2026-12-21",
-  "trackedLocations": 281,
-  "eligibleLocations": 262,
-  "newLocations": 12,
+  "websitesResolved": 25,
+  "websiteResolutionTotal": 709,
+  "targetedCandidateChecks": 10,
+  "generatedAt": "2026-12-22",
+  "trackedLocations": 288,
+  "eligibleLocations": 269,
+  "newLocations": 7,
   "rechecked": 0,
-  "candidateChecks": 500,
-  "candidatePool": 34810,
-  "withoutWebsite": 32610,
-  "withWebsite": 2200,
+  "candidateChecks": 154,
+  "candidatePool": 34806,
+  "withoutWebsite": 32581,
+  "withWebsite": 2225,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 4,
   "results": {
-    "no explicit recurring happy-hour schedule": 102,
-    "robots unavailable or restricted": 70,
-    "OCR ambiguous; manual review": 66,
-    "HTTP 404": 27,
-    "website/address not corroborated": 142,
-    "HTTP 403": 18,
-    "PDF schedule not unambiguously extracted": 5,
-    "empty or unsupported page": 16,
-    "non-public website": 1,
-    "schedule confirmed": 12,
-    "DNS unavailable": 21,
-    "request unavailable": 1,
-    "non-HTTPS redirect": 1,
-    "robots disallows": 6,
+    "PDF schedule not unambiguously extracted": 7,
+    "no explicit recurring happy-hour schedule": 36,
     "conflicting or multiple schedules": 2,
-    "cross-site redirect; review manually": 8,
-    "crawl delay exceeds budget": 1,
-    "HTTP 500": 1
+    "OCR ambiguous; manual review": 23,
+    "schedule confirmed": 7,
+    "HTTP 404": 8,
+    "DNS unavailable": 6,
+    "robots unavailable or restricted": 19,
+    "cross-site redirect; review manually": 3,
+    "website/address not corroborated": 30,
+    "explicitly suspended": 2,
+    "HTTP 403": 6,
+    "empty or unsupported page": 3,
+    "venue check failed: InvalidURL": 1,
+    "robots disallows": 1
   },
   "sourceRuns": {
-    "Santa Monica Travel & Tourism Happy Hour Guide": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:25:05.545885+00:00",
+    "Chain: Bacari": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:07:15.126311+00:00",
       "version": 4,
-      "pages": 29,
+      "pages": 4,
+      "linked": 2,
+      "totalLinks": 25,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "refreshed"
+    },
+    "Chain: Fogo de Chão": {
+      "updated": "2026-12-21",
+      "lastAttempt": "2026-12-21T21:22:54.346904+00:00",
+      "version": 4,
+      "pages": 8,
+      "linked": 7,
+      "totalLinks": 7,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Santa Monica Travel & Tourism Happy Hour Guide": {
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:07:21.219343+00:00",
+      "version": 4,
+      "pages": 24,
       "linked": 11,
       "websiteHints": 11,
-      "cursor": 28,
+      "cursor": 0,
       "totalLinks": 51,
-      "more": true,
-      "status": "partial; more next run"
+      "more": false,
+      "status": "refreshed"
     },
     "Visit Pasadena (Old Pasadena replacement)": {
       "updated": "2026-12-21",
@@ -61,7 +82,7 @@
       "cursor": 0,
       "totalLinks": 0,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "abc": {
       "updated": "2026-12-21",
@@ -70,7 +91,7 @@
       "records": 129542,
       "malformedLines": 1,
       "leads": 10743,
-      "status": "refreshed"
+      "status": "cached"
     },
     "county": {
       "updated": "2026-12-21",
@@ -79,7 +100,7 @@
       "records": 30354,
       "lastObjectId": 30354,
       "leads": 30354,
-      "status": "refreshed"
+      "status": "cached"
     },
     "osm": {
       "updated": "2026-12-21",
@@ -89,7 +110,7 @@
       "unresolvedCity": 346,
       "addresslessWebsiteHints": 10,
       "leads": 2003,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Downtown LA Happy Hour Finder": {
       "updated": "2026-12-21",
@@ -101,7 +122,7 @@
       "cursor": 0,
       "totalLinks": 2,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Visit Long Beach dining": {
       "updated": "2026-12-21",
@@ -113,7 +134,7 @@
       "cursor": 0,
       "totalLinks": 14,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Downtown Culver City": {
       "updated": "2026-12-21",
@@ -125,7 +146,7 @@
       "cursor": 0,
       "totalLinks": 0,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: Granville": {
       "updated": "2026-12-21",
@@ -137,7 +158,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: Barney’s Beanery": {
       "updated": "2026-12-21",
@@ -149,7 +170,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: Eureka!": {
       "updated": "2026-12-21",
@@ -161,7 +182,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Chain: Yard House": {
       "updated": "2026-12-21",
@@ -173,11 +194,11 @@
       "cursor": 0,
       "more": false,
       "failed": 8,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-22T03:30:15.997989+00:00",
-      "lastFailure": "2026-12-21",
+      "lastAttempt": "2026-12-22T12:08:16.019252+00:00",
+      "lastFailure": "2026-12-22",
       "version": 4,
       "detail": "PageError: official locator unavailable",
       "status": "unavailable"
@@ -192,7 +213,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: P.F. Chang’s": {
       "updated": "2026-12-21",
@@ -204,7 +225,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Chain: Morton’s The Steakhouse": {
       "updated": "2026-12-21",
@@ -216,7 +237,7 @@
       "cursor": 0,
       "more": false,
       "failed": 1,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Chain: Fleming’s Prime Steakhouse": {
       "updated": "2026-12-21",
@@ -228,7 +249,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Chain: Sushi Roku": {
       "updated": "2026-12-21",
@@ -240,7 +261,7 @@
       "cursor": 0,
       "more": false,
       "failed": 1,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Chain: Katsuya": {
       "updated": "2026-12-21",
@@ -252,7 +273,7 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Chain: Wood Ranch": {
       "updated": "2026-12-21",
@@ -264,35 +285,35 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Hollywood Partnership dining": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:31:57.495501+00:00",
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:08:16.817108+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 12,
-      "websiteHints": 12,
-      "cursor": 84,
+      "linked": 13,
+      "websiteHints": 13,
+      "cursor": 112,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
     },
     "Visit Santa Monica business specials": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:32:51.043699+00:00",
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:09:10.002069+00:00",
       "version": 4,
-      "pages": 17,
+      "pages": 14,
       "linked": 0,
       "websiteHints": 0,
-      "cursor": 16,
+      "cursor": 0,
       "totalLinks": 29,
-      "more": true,
-      "status": "partial; more next run"
+      "more": false,
+      "status": "no corroborated links"
     },
     "Dine LA": {
       "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:33:20.635289+00:00",
+      "lastAttempt": "2026-12-22T12:09:37.690685+00:00",
       "version": 4,
       "pages": 29,
       "linked": 37,
@@ -300,69 +321,45 @@
       "cursor": 56,
       "totalLinks": 522,
       "more": true,
-      "lastFailure": "2026-12-21",
+      "lastFailure": "2026-12-22",
       "detail": "PageError: request unavailable",
       "status": "unavailable"
     },
     "Visit Burbank": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:33:37.217544+00:00",
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:09:54.273056+00:00",
       "version": 4,
       "pages": 17,
-      "linked": 8,
-      "websiteHints": 8,
-      "cursor": 56,
+      "linked": 6,
+      "websiteHints": 6,
+      "cursor": 72,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
     },
     "Visit West Hollywood": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:34:18.844163+00:00",
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:10:35.456099+00:00",
       "version": 4,
-      "pages": 17,
+      "pages": 12,
       "linked": 0,
       "websiteHints": 0,
-      "cursor": 16,
+      "cursor": 0,
       "totalLinks": 27,
-      "more": true,
-      "status": "partial; more next run"
+      "more": false,
+      "status": "no corroborated links"
     },
     "Discover Los Angeles dining": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-22T03:34:54.700085+00:00",
+      "updated": "2026-12-22",
+      "lastAttempt": "2026-12-22T12:10:59.752798+00:00",
       "version": 4,
-      "pages": 9,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 8,
+      "pages": 17,
+      "linked": 153,
+      "websiteHints": 153,
+      "cursor": 24,
       "totalLinks": 25,
       "more": true,
       "status": "partial; more next run"
-    },
-    "Chain: Bacari": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T21:22:36.467558+00:00",
-      "version": 4,
-      "pages": 25,
-      "linked": 16,
-      "totalLinks": 25,
-      "cursor": 24,
-      "more": true,
-      "failed": 0,
-      "status": "deferred (next run)"
-    },
-    "Chain: Fogo de Chão": {
-      "updated": "2026-12-21",
-      "lastAttempt": "2026-12-21T21:22:54.346904+00:00",
-      "version": 4,
-      "pages": 8,
-      "linked": 7,
-      "totalLinks": 7,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "deferred (next run)"
     }
   },
   "neighborhoods": {
@@ -521,11 +518,11 @@
     },
     "Bellflower": {
       "candidates": 203,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 200,
-      "candidateChecked": 3,
+      "awaitingWebsite": 199,
+      "candidateChecked": 4,
       "review": 0
     },
     "Beverly Hills": {
@@ -575,11 +572,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 86,
+      "hasWebsite": 88,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 520,
-      "candidateChecked": 82,
+      "awaitingWebsite": 518,
+      "candidateChecked": 84,
       "review": 0
     },
     "Burkbank": {
@@ -593,11 +590,11 @@
     },
     "Calabasas": {
       "candidates": 92,
-      "hasWebsite": 5,
+      "hasWebsite": 6,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 87,
-      "candidateChecked": 5,
+      "awaitingWebsite": 86,
+      "candidateChecked": 6,
       "review": 0
     },
     "Canoga Park": {
@@ -899,11 +896,11 @@
     },
     "Downtown Glendale": {
       "candidates": 22,
-      "hasWebsite": 0,
+      "hasWebsite": 1,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 22,
-      "candidateChecked": 0,
+      "awaitingWebsite": 21,
+      "candidateChecked": 1,
       "review": 0
     },
     "Downtown Inglewood": {
@@ -916,11 +913,11 @@
       "review": 0
     },
     "Downtown LA": {
-      "candidates": 909,
+      "candidates": 908,
       "hasWebsite": 54,
       "tracked": 9,
       "eligible": 8,
-      "awaitingWebsite": 855,
+      "awaitingWebsite": 854,
       "candidateChecked": 51,
       "review": 1
     },
@@ -1052,11 +1049,11 @@
     },
     "El Segundo": {
       "candidates": 248,
-      "hasWebsite": 12,
+      "hasWebsite": 13,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 236,
-      "candidateChecked": 9,
+      "awaitingWebsite": 235,
+      "candidateChecked": 10,
       "review": 0
     },
     "El Sereno": {
@@ -1115,11 +1112,11 @@
     },
     "Glendale": {
       "candidates": 700,
-      "hasWebsite": 32,
+      "hasWebsite": 33,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 668,
-      "candidateChecked": 30,
+      "awaitingWebsite": 667,
+      "candidateChecked": 31,
       "review": 0
     },
     "Glendora": {
@@ -1231,11 +1228,11 @@
       "review": 0
     },
     "Highland Park": {
-      "candidates": 172,
+      "candidates": 171,
       "hasWebsite": 17,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 155,
+      "awaitingWebsite": 154,
       "candidateChecked": 17,
       "review": 0
     },
@@ -1249,12 +1246,12 @@
       "review": 0
     },
     "Hollywood": {
-      "candidates": 486,
-      "hasWebsite": 32,
+      "candidates": 485,
+      "hasWebsite": 35,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 454,
-      "candidateChecked": 32,
+      "awaitingWebsite": 450,
+      "candidateChecked": 35,
       "review": 0
     },
     "Huntington Park": {
@@ -1322,11 +1319,11 @@
     },
     "La Canada Flintridge": {
       "candidates": 86,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 84,
-      "candidateChecked": 2,
+      "awaitingWebsite": 83,
+      "candidateChecked": 3,
       "review": 0
     },
     "La Crescenta": {
@@ -1376,11 +1373,11 @@
     },
     "La Verne": {
       "candidates": 141,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 140,
-      "candidateChecked": 1,
+      "awaitingWebsite": 139,
+      "candidateChecked": 2,
       "review": 0
     },
     "Lake Balboa": {
@@ -1548,10 +1545,10 @@
     "Los Angeles": {
       "candidates": 4973,
       "hasWebsite": 273,
-      "tracked": 2,
-      "eligible": 2,
+      "tracked": 4,
+      "eligible": 4,
       "awaitingWebsite": 4700,
-      "candidateChecked": 165,
+      "candidateChecked": 271,
       "review": 0
     },
     "Los Feliz": {
@@ -1574,11 +1571,11 @@
     },
     "Malibu": {
       "candidates": 102,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 96,
-      "candidateChecked": 6,
+      "awaitingWebsite": 95,
+      "candidateChecked": 7,
       "review": 0
     },
     "Manhattan Beach": {
@@ -1853,11 +1850,11 @@
     },
     "Norwalk": {
       "candidates": 239,
-      "hasWebsite": 1,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 238,
-      "candidateChecked": 1,
+      "hasWebsite": 2,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 237,
+      "candidateChecked": 2,
       "review": 0
     },
     "Ocean Park": {
@@ -1962,10 +1959,10 @@
     "Pasadena": {
       "candidates": 438,
       "hasWebsite": 196,
-      "tracked": 23,
-      "eligible": 21,
+      "tracked": 25,
+      "eligible": 23,
       "awaitingWebsite": 242,
-      "candidateChecked": 161,
+      "candidateChecked": 184,
       "review": 2
     },
     "Pearblossom": {
@@ -2078,20 +2075,20 @@
     },
     "Redondo Beach": {
       "candidates": 391,
-      "hasWebsite": 10,
+      "hasWebsite": 11,
       "tracked": 5,
       "eligible": 4,
-      "awaitingWebsite": 381,
-      "candidateChecked": 10,
+      "awaitingWebsite": 380,
+      "candidateChecked": 11,
       "review": 1
     },
     "Reseda": {
       "candidates": 146,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 142,
-      "candidateChecked": 4,
+      "awaitingWebsite": 141,
+      "candidateChecked": 5,
       "review": 0
     },
     "Riviera": {
@@ -2222,11 +2219,11 @@
     },
     "Santa Monica": {
       "candidates": 691,
-      "hasWebsite": 67,
-      "tracked": 31,
-      "eligible": 29,
-      "awaitingWebsite": 624,
-      "candidateChecked": 62,
+      "hasWebsite": 75,
+      "tracked": 33,
+      "eligible": 31,
+      "awaitingWebsite": 616,
+      "candidateChecked": 70,
       "review": 2
     },
     "Saugus": {
@@ -2519,11 +2516,11 @@
     },
     "University Park / West Adams": {
       "candidates": 166,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 159,
-      "candidateChecked": 6,
+      "awaitingWebsite": 158,
+      "candidateChecked": 7,
       "review": 0
     },
     "Valencia": {
@@ -2725,11 +2722,11 @@
       "review": 0
     },
     "Westwood": {
-      "candidates": 180,
+      "candidates": 179,
       "hasWebsite": 18,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 162,
+      "awaitingWebsite": 161,
       "candidateChecked": 17,
       "review": 0
     },
@@ -25059,20 +25056,1644 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://www.seasaltpoke.com/"
+    },
+    {
+      "id": "hh-v2-1262278b12022afa9a32",
+      "name": "Pho 999 Reseda Llc",
+      "area": "Reseda",
+      "url": "https://pho999reseda.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://pho999reseda.com/"
+    },
+    {
+      "id": "hh-v2-19cf5943860b730c892b",
+      "name": "Shrine Auditorium",
+      "area": "University Park / West Adams",
+      "url": "https://shrineauditorium.com/contact-us/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://shrineauditorium.com/contact-us/"
+    },
+    {
+      "id": "hh-v2-0b2e505f15b353e84f44",
+      "name": "La Popular Hollywood",
+      "area": "Hollywood",
+      "url": "https://www.lapopularcdmx.com/locations/hollywood",
+      "attempted": "2026-12-22",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.lapopularcdmx.com/locations/hollywood"
+    },
+    {
+      "id": "hh-v2-8c17f10d2f9ea4517008",
+      "name": "Kalaveras",
+      "area": "Bellflower",
+      "url": "https://kalaveras.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://kalaveras.com/"
+    },
+    {
+      "id": "hh-v2-62a2c6f05ad8f83c6086",
+      "name": "Rosti Tuscan Kitchen",
+      "area": "Calabasas",
+      "url": "https://www.rostituscankitchen.com/",
+      "attempted": "2026-12-22",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.rostituscankitchen.com/happy-hour/"
+    },
+    {
+      "id": "hh-v2-093839f4c6f16d1d1187",
+      "name": "L'Avenue",
+      "area": "Glendale",
+      "url": "https://www.lavenueglendale.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.lavenueglendale.com/"
+    },
+    {
+      "id": "hh-v2-12cf09d8b1c4fb9b72ad",
+      "name": "Redondo Beach Historic Library",
+      "area": "Redondo Beach",
+      "url": "https://redondobeachhistoriclibrary.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://redondobeachhistoriclibrary.com/"
+    },
+    {
+      "id": "hh-v2-10ebbdbc611ce41c15c3",
+      "name": "Old Town Patio",
+      "area": "El Segundo",
+      "url": "https://www.oldtownpatio.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.oldtownpatio.com/"
+    },
+    {
+      "id": "hh-v2-492f21ec37f8398a6452",
+      "name": "Le Pain Quotidien",
+      "area": "Downtown Glendale",
+      "url": "https://www.lepainquotidien.com/us/en/stores",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.lepainquotidien.com/us/en/stores"
+    },
+    {
+      "id": "hh-v2-65ff88f017d248758923",
+      "name": "Los Gringos Locos",
+      "area": "La Canada Flintridge",
+      "url": "https://losgringoslocos.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://losgringoslocos.com/"
+    },
+    {
+      "id": "hh-v2-26efd7c3c4737da49de4",
+      "name": "La Monarca Bakery",
+      "area": "Hollywood",
+      "url": "https://lamonarcabakery.com/pages/locations",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://lamonarcabakery.com/pages/locations"
+    },
+    {
+      "id": "hh-v2-c7e9031a6272d42f7650",
+      "name": "Koza Hollywood",
+      "area": "Hollywood",
+      "url": "https://kozahollywood.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://kozahollywood.com/"
+    },
+    {
+      "id": "hh-v2-19bc577ff4529d9b0d7b",
+      "name": "La Paloma Inc",
+      "area": "La Verne",
+      "url": "https://lapalomalaverne.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://lapalomalaverne.com/"
+    },
+    {
+      "id": "hh-v2-17f76eb90e447aa71479",
+      "name": "Paradise Cove",
+      "area": "Malibu",
+      "url": "https://paradisecovemalibu.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://paradisecovemalibu.com/"
+    },
+    {
+      "id": "hh-v2-1e6ad2ab4e6dc35ee6ff",
+      "name": "Los Compadres Restaurant",
+      "area": "Norwalk",
+      "url": "https://loscompadresrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://loscompadresrestaurant.com/happy-hour/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-7c8de4d50449105107bb",
+      "name": "N/Naka",
+      "area": "Los Angeles",
+      "url": "https://n-naka.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://n-naka.com/"
+    },
+    {
+      "id": "hh-v2-345f5e4467c511ed7695",
+      "name": "Donut Prince",
+      "area": "Burbank",
+      "url": "https://www.restaurantji.com/ca/burbank/donut-prince-/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.restaurantji.com/ca/burbank/donut-prince-/"
+    },
+    {
+      "id": "hh-v2-dea6cc4eb5bad1b8ee8d",
+      "name": "Kulturas Latin Kitchen & Cantina",
+      "area": "Pasadena",
+      "url": "https://kulturas.us/store/kulturas-pasadena/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-186f4cd9e1f277ce98cf",
+      "name": "Cha Cha Chicken",
+      "area": "Santa Monica",
+      "url": "https://chachachicken.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://chachachicken.com/"
+    },
+    {
+      "id": "hh-v2-7ceb969f40b05f9f32e9",
+      "name": "Bulan Thai Vegetarian Kitchen",
+      "area": "Los Angeles",
+      "url": "https://bulanthaikitchen.com by/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-a88f0ec2ff8e711092f5",
+      "name": "Egg Tuck",
+      "area": "Burbank",
+      "url": "https://locations.eggtuck.com/ll/us/ca/burbank/521-n-hollywood-way/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://locations.eggtuck.com/ll/us/ca/burbank/521-n-hollywood-way/"
+    },
+    {
+      "id": "hh-v2-e1f448513d51c05f8cee",
+      "name": "Daily Catch",
+      "area": "Pasadena",
+      "url": "https://thedailycatch.com/location/pasadena/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://thedailycatch.com/location/pasadena/"
+    },
+    {
+      "id": "hh-v2-1bfdd306799a298d6627",
+      "name": "The Courtyard Kitchen",
+      "area": "Santa Monica",
+      "url": "https://www.courtyardkitchenla.com/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.courtyardkitchenla.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-7d866fcd115bff4c5e10",
+      "name": "Pho Legend Inc.",
+      "area": "Los Angeles",
+      "url": "https://www.pholegendnoodleandgrill.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e3731c84f9da9790a0bb",
+      "name": "Craft By Smoke And Fire",
+      "area": "Pasadena",
+      "url": "https://www.craftbysmokeandfire.com/pasadena-location",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-52b2f0873168df48f850",
+      "name": "Melisse",
+      "area": "Santa Monica",
+      "url": "https://www.citrinandmelisse.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.citrinandmelisse.com/"
+    },
+    {
+      "id": "hh-v2-8177a9090f44e28fbef1",
+      "name": "Din Tai Fung",
+      "area": "Los Angeles",
+      "url": "https://dtf.com/en-us/locations/los-angeles",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://dtf.com/en-us/locations/los-angeles"
+    },
+    {
+      "id": "hh-v2-e40e95e4a102c83670a3",
+      "name": "Fleming's",
+      "area": "Pasadena",
+      "url": "https://www.flemingssteakhouse.com/locations/ca/pasadena",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.flemingssteakhouse.com/locations/ca/pasadena"
+    },
+    {
+      "id": "hh-v2-6945b7ac430ac0881cfc",
+      "name": "Society Kitchen",
+      "area": "Santa Monica",
+      "url": "https://www.societykitchenla.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.societykitchenla.com/"
+    },
+    {
+      "id": "hh-v2-81ea5009dc7a24b625d8",
+      "name": "Doomie's NextMex",
+      "area": "Los Angeles",
+      "url": "https://doomies.com/",
+      "attempted": "2026-12-22",
+      "status": "cross-site redirect; review manually",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e5872291379e6e2b5f21",
+      "name": "Russell'S",
+      "area": "Pasadena",
+      "url": "https://www.russellspasadena.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-8f9eb3b1bc780ee4f9ec",
+      "name": "Forma",
+      "area": "Santa Monica",
+      "url": "https://formarestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://formarestaurant.com/santa-monica-forma-restaurant-santa-monica-food-26225",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-834a51338678c7386392",
+      "name": "Osteria Mamma",
+      "area": "Los Angeles",
+      "url": "https://www.osteriamamma.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.osteriamamma.com/"
+    },
+    {
+      "id": "hh-v2-e6b3b097c5c7baf9ef1b",
+      "name": "Houston's",
+      "area": "Pasadena",
+      "url": "https://www.houstons.com/locations/pasadena/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-a5c62c125f54f3715cc2",
+      "name": "Proper Hotel",
+      "area": "Santa Monica",
+      "url": "https://www.properhotel.com/santa-monica/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.properhotel.com/santa-monica/"
+    },
+    {
+      "id": "hh-v2-83f59c948493b1c60f0c",
+      "name": "Pizza Hut #26200",
+      "area": "Los Angeles",
+      "url": "https://locations.pizzahut.com/ca/los-angeles/4329-n-figueroa-st",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e6da19ff958f40bfff49",
+      "name": "Lucky Baldwins",
+      "area": "Pasadena",
+      "url": "https://luckybaldwins.com/old-town/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://luckybaldwins.com/old-town/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-e9e8e98c1411f6688ebe",
+      "name": "Pacific Catch",
+      "area": "Santa Monica",
+      "url": "https://www.pacificcatch.com/location/santa-monica/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.pacificcatch.com/location/santa-monica/"
+    },
+    {
+      "id": "hh-v2-856f640660e4ac702106",
+      "name": "Casa Dani",
+      "area": "Los Angeles",
+      "url": "https://www.sbe.com/restaurants/casa-dani/casa-dani-century-city/",
+      "attempted": "2026-12-22",
+      "status": "explicitly suspended",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.sbe.com/restaurants/casa-dani/casa-dani-century-city/"
+    },
+    {
+      "id": "hh-v2-e75b15760ba5d4f49904",
+      "name": "The Kitchen",
+      "area": "Pasadena",
+      "url": "https://www.thekitchenpasadena.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-f0924511b187750594ea",
+      "name": "Trip",
+      "area": "Santa Monica",
+      "url": "https://www.tripsantamonica.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tripsantamonica.com/"
+    },
+    {
+      "id": "hh-v2-89a74006c2661b01bc62",
+      "name": "King Taco #109",
+      "area": "Los Angeles",
+      "url": "https://kingtaco.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e966f2f0fc0a3b896687",
+      "name": "Lucille's Smokehouse BBQ",
+      "area": "Pasadena",
+      "url": "https://www.lucillesbbq.com/locations/pasadena",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-89b589f563ce313ab87f",
+      "name": "Everson Royce Bar",
+      "area": "Los Angeles",
+      "url": "https://rbla.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e99b7df27eca0bf6a21e",
+      "name": "Mama M Sushi",
+      "area": "Pasadena",
+      "url": "https://www.japaneserestaurantpasadena.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.japaneserestaurantpasadena.com/"
+    },
+    {
+      "id": "hh-v2-8adf537dbf7c90ccca1b",
+      "name": "Denny'S #2125",
+      "area": "Los Angeles",
+      "url": "https://locations.dennys.com/CA/LOS-ANGELES/202125",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e9cbc378cd2dc68ac3d6",
+      "name": "Stone Brewery Tap Room",
+      "area": "Pasadena",
+      "url": "https://www.stonebrewing.com/visit/outposts/pasadena",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-8ae842bb381d2c6ea919",
+      "name": "Buna Ethiopian Restaurant & Market",
+      "area": "Los Angeles",
+      "url": "https://bunaethiopianmarket.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bunaethiopianmarket.com/"
+    },
+    {
+      "id": "hh-v2-ea21e834bf26fa13b1bf",
+      "name": "Fresh Bites",
+      "area": "Pasadena",
+      "url": "https://www.freshbitespasadena.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-8d680bd75ace3ccde206",
+      "name": "Pasta Sisters",
+      "area": "Los Angeles",
+      "url": "https://www.pastasisters.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ea4eb3b08d7b24d26581",
+      "name": "The Blind Donkey",
+      "area": "Pasadena",
+      "url": "https://www.theblinddonkey.com/pasadena",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-8e170510cfb9d13af6d7",
+      "name": "Sonoritas Prime Tacos",
+      "area": "Los Angeles",
+      "url": "https://sonoritasprimetacos.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ebade25b3a457fa683a9",
+      "name": "Gale's Restaurant",
+      "area": "Pasadena",
+      "url": "https://www.galesrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.galesrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-8e563e0506c7817c3d83",
+      "name": "Ruam Mitr",
+      "area": "Los Angeles",
+      "url": "https://bulanthai.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ec097573e2288ba51558",
+      "name": "Akinori Sushi",
+      "area": "Pasadena",
+      "url": "https://akinorisushi.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://akinorisushi.com/"
+    },
+    {
+      "id": "hh-v2-91f885eecc6bd5f19e02",
+      "name": "Bub And Grandma'S",
+      "area": "Los Angeles",
+      "url": "https://bubandgrandmas.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bubandgrandmas.com/"
+    },
+    {
+      "id": "hh-v2-ed06d68bf1cb7ca4de52",
+      "name": "Chris Korean BBQ",
+      "area": "Pasadena",
+      "url": "https://www.chriskbbq.com/",
+      "attempted": "2026-12-22",
+      "status": "empty or unsupported page",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-92ddd2ea0bda9b08d529",
+      "name": "Eleven City Deli LA",
+      "area": "Los Angeles",
+      "url": "https://www.elevencityla.com/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-ed57d44acf8b979f87af",
+      "name": "Yang Chow Restaurant",
+      "area": "Pasadena",
+      "url": "https://yangchow.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-9672e1368a8a48b033a4",
+      "name": "Shojin",
+      "area": "Los Angeles",
+      "url": "https://theshojin.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-eef7512ab98c88348393",
+      "name": "Perry's Joint",
+      "area": "Pasadena",
+      "url": "https://perrysjoint.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-9675426d495a7de0b4b4",
+      "name": "Qi Steam Kitchen",
+      "area": "Los Angeles",
+      "url": "https://www.qisteamkitchen.org/",
+      "attempted": "2026-12-22",
+      "status": "empty or unsupported page",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-f120c5cdda9fc91f0255",
+      "name": "Porta Via",
+      "area": "Pasadena",
+      "url": "https://www.portaviafoods.com/",
+      "attempted": "2026-12-22",
+      "status": "venue check failed: InvalidURL",
+      "candidate": true,
+      "retryDays": 3
+    },
+    {
+      "id": "hh-v2-96ef3ba1658213c29872",
+      "name": "Brooklyn Ave Pizza Co",
+      "area": "Los Angeles",
+      "url": "https://brooklynavepizzaco.com/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-f53a48074340a2eda646",
+      "name": "Pie N Burger",
+      "area": "Pasadena",
+      "url": "https://www.pienburger.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-9bfb78990cd173adf47e",
+      "name": "Loteria Grill",
+      "area": "Los Angeles",
+      "url": "https://loteriagrill.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-f6f1491f7d6bf759ea93",
+      "name": "Millie's Cafe",
+      "area": "Pasadena",
+      "url": "https://www.milliescafela.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.milliescafela.com/"
+    },
+    {
+      "id": "hh-v2-9f1ccc4867e9c6b8638f",
+      "name": "Charlie's Trio",
+      "area": "Los Angeles",
+      "url": "https://charliestrio.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://charliestrio.com/"
+    },
+    {
+      "id": "hh-v2-f8ba798e3fcf343d6fbe",
+      "name": "Dan Modern Chinese",
+      "area": "Pasadena",
+      "url": "https://danmodernchinese.com/pages/pasadena",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.danmodernchinese.com/pages/pasadena"
+    },
+    {
+      "id": "hh-v2-9f60c59703f3106721f6",
+      "name": "Dan Modern Chinese",
+      "area": "Los Angeles",
+      "url": "https://www.danmodernchinese.com/pages/sawtelle",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.danmodernchinese.com/pages/sawtelle"
+    },
+    {
+      "id": "hh-v2-f8c90138ae05f07bd3b6",
+      "name": "True Food Kitchen",
+      "area": "Pasadena",
+      "url": "https://www.truefoodkitchen.com/locations/pasadena/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-9-Summer.pdf",
+      "method": "PDF raw text"
+    },
+    {
+      "id": "hh-v2-9f9fb9877cce19fd2495",
+      "name": "Gloria'S Cafe",
+      "area": "Los Angeles",
+      "url": "https://www.glorias-cafe.com/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-a0ce728ed43a217c8702",
+      "name": "Simpang Asia",
+      "area": "Los Angeles",
+      "url": "https://www.simpangasia.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.simpangasia.com/"
+    },
+    {
+      "id": "hh-v2-a233e5343ecff82da38c",
+      "name": "Aladin Sweets & Market",
+      "area": "Los Angeles",
+      "url": "https://www.aladinla.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-a87ba8c129b47d6fbf20",
+      "name": "Tatsu Ramen",
+      "area": "Los Angeles",
+      "url": "https://www.tatsuramen.com/locations/sawtelle",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tatsuramen.com/locations/sawtelle"
+    },
+    {
+      "id": "hh-v2-a8f9dcba04512a326cae",
+      "name": "The Roger Room",
+      "area": "Los Angeles",
+      "url": "https://www.therogerroom.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ab5c9a273dec7ed03c51",
+      "name": "Zira Uzbek Kitchen",
+      "area": "Los Angeles",
+      "url": "https://www.ta-eemgrillinc.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-ab90fee7db81c193c45d",
+      "name": "Cava",
+      "area": "Los Angeles",
+      "url": "https://cava.com/locations/century-city-mall-2-ca",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-acf1ff8ba597383fdd7b",
+      "name": "Alley",
+      "area": "Los Angeles",
+      "url": "https://alleyloungela.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-aeb747ebadd727e49143",
+      "name": "The Mulberry",
+      "area": "Los Angeles",
+      "url": "https://www.themulberrylosangeles.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-b027509d63e8b293b5dc",
+      "name": "La Esperanza Restaurant",
+      "area": "Los Angeles",
+      "url": "https://www.laesperanzarestaurants.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.laesperanzarestaurants.com/"
+    },
+    {
+      "id": "hh-v2-b040086c8ff2aa86bb79",
+      "name": "M Spoon",
+      "area": "Los Angeles",
+      "url": "https://mspoon-la.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-b191f6c9284ac2a15af0",
+      "name": "Pizzanista",
+      "area": "Los Angeles",
+      "url": "https://pizzanista.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.pizzanista.com/"
+    },
+    {
+      "id": "hh-v2-b27d3e02ec7c495a4415",
+      "name": "The Airliner",
+      "area": "Los Angeles",
+      "url": "https://www.barairliner.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.barairliner.com/"
+    },
+    {
+      "id": "hh-v2-b2b8f844bb70239794da",
+      "name": "Meizhou Dongpo Restaurant",
+      "area": "Los Angeles",
+      "url": "https://www.mzdpusa.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-b423e96b308989bb3c1b",
+      "name": "Portobanco'S Grill",
+      "area": "Los Angeles",
+      "url": "https://www.portobancosrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-b5b0cbe195efa62d1aae",
+      "name": "Susuru",
+      "area": "Los Angeles",
+      "url": "https://www.susurula.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-b658be8b33704cae788e",
+      "name": "Killer Noodle Tsujita",
+      "area": "Los Angeles",
+      "url": "https://www.killernoodle.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-b676ce38d91ec48b380c",
+      "name": "El Compadre Restaurant",
+      "area": "Los Angeles",
+      "url": "https://www.elcompadrerestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-b6f2af23941053f5cc05",
+      "name": "Seoul House Of Tofu",
+      "area": "Los Angeles",
+      "url": "https://www.seoulhouseoftofu.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.seoulhouseoftofu.com/"
+    },
+    {
+      "id": "hh-v2-b8c6debaef247b27d4f2",
+      "name": "Kailey'S Restaurant",
+      "area": "Los Angeles",
+      "url": "https://kaileysrestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-b96274a2cc22a8ef698d",
+      "name": "Playa Provisions",
+      "area": "Los Angeles",
+      "url": "https://www.playaprovisions.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ba481d1ce1bd9db67735",
+      "name": "Wat Dong Moon Lek",
+      "area": "Los Angeles",
+      "url": "https://www.watdongmoonlek.net/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-bad5b5d39437d72fc1cd",
+      "name": "Pizza Man",
+      "area": "Los Angeles",
+      "url": "https://www.pizzamanpizzeria.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-baf22e5d2a0958d42ef1",
+      "name": "Ihop",
+      "area": "Los Angeles",
+      "url": "https://restaurants.ihop.com/en-us/ca/los-angeles/breakfast-12115-ohio-ave-3347",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://restaurants.ihop.com/en-us/ca/los-angeles/breakfast-12115-ohio-ave-3347"
+    },
+    {
+      "id": "hh-v2-bbfb490f57c989997d67",
+      "name": "Alibi Room",
+      "area": "Los Angeles",
+      "url": "https://www.alibiroomla.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-bf1079a50f15491f92da",
+      "name": "Sushi Hon",
+      "area": "Los Angeles",
+      "url": "https://losangelessushirolls.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://losangelessushirolls.com/"
+    },
+    {
+      "id": "hh-v2-c0a54de050ce77630eef",
+      "name": "Samosa House",
+      "area": "Los Angeles",
+      "url": "https://www.samosahouse.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c1da7a70273fca088295",
+      "name": "Happy Taco",
+      "area": "Los Angeles",
+      "url": "https://happytaco1.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-c1f44225541b3d1651b3",
+      "name": "Coco Ichibanya",
+      "area": "Los Angeles",
+      "url": "https://ichibanyausa.com/pages/sawtelle-ca",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c2f97df36f052ace3b4e",
+      "name": "Ecco Un Poco Llc",
+      "area": "Los Angeles",
+      "url": "https://www.eccounpoco.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c3efcb0fa4cccad7ac86",
+      "name": "Paradise Biryani Pointe Culver City",
+      "area": "Los Angeles",
+      "url": "https://laparadisebiryani.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c4b4475f3bea31ab78fa",
+      "name": "Osen Izakaya",
+      "area": "Los Angeles",
+      "url": "https://osenizakaya.com/",
+      "attempted": "2026-12-22",
+      "status": "robots disallows",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-c503089ea4a0351c70f3",
+      "name": "Ramenya",
+      "area": "Los Angeles",
+      "url": "https://www.ramenya-la.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-c565dd440c556b1ef138",
+      "name": "Pizza Hut #26152",
+      "area": "Los Angeles",
+      "url": "https://locations.pizzahut.com/ca/los-angeles/1851-w-slauson-ave",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c638c5c4278490e0dc09",
+      "name": "Tatsu Ramen",
+      "area": "Los Angeles",
+      "url": "https://www.tatsuramen.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tatsuramen.com/"
+    },
+    {
+      "id": "hh-v2-c726d489e7a958e267e4",
+      "name": "Phorage",
+      "area": "Los Angeles",
+      "url": "https://phoragela.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c8316a660b352ef98265",
+      "name": "Katsuya",
+      "area": "Los Angeles",
+      "url": "https://www.sbe.com/restaurants/katsuya/katsuya-century-city/",
+      "attempted": "2026-12-22",
+      "status": "explicitly suspended",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.sbe.com/restaurants/katsuya/katsuya-century-city/"
+    },
+    {
+      "id": "hh-v2-c8d8a0d51481e4f10552",
+      "name": "Weaf - West African Food",
+      "area": "Los Angeles",
+      "url": "https://weaf-restaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "empty or unsupported page",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-c94cb9a19ab088d38e64",
+      "name": "Soban",
+      "area": "Los Angeles",
+      "url": "https://www.sobanla.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.sobanla.com/"
+    },
+    {
+      "id": "hh-v2-cbb055bdaecc785568df",
+      "name": "Hamasaku",
+      "area": "Los Angeles",
+      "url": "https://www.hamasakula.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.hamasakula.com/"
+    },
+    {
+      "id": "hh-v2-cbed538e870111a664cc",
+      "name": "Singapore'S Banana Leaf",
+      "area": "Los Angeles",
+      "url": "https://www.singaporesbananaleaf.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.singaporesbananaleaf.com/"
+    },
+    {
+      "id": "hh-v2-ccbfaa2eddf80c1b3d41",
+      "name": "Jack's Family Kitchen",
+      "area": "Los Angeles",
+      "url": "https://www.jacksfamilykitchen.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-ce38a1f9eee588d5ecb2",
+      "name": "Ramen Nagi",
+      "area": "Los Angeles",
+      "url": "https://ramennagiusa.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-d2b86d27f8f05f3a60ee",
+      "name": "Mom Please",
+      "area": "Los Angeles",
+      "url": "https://cafe.mom-please.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-d30539f153bd70d403e2",
+      "name": "Natalee Thai",
+      "area": "Los Angeles",
+      "url": "https://nataleethai.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-d49a7db8025187a1d491",
+      "name": "Chifa",
+      "area": "Los Angeles",
+      "url": "https://www.chifa-la.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.chifa-la.com/"
+    },
+    {
+      "id": "hh-v2-d56a13f47d6fc5031438",
+      "name": "Maracas Cafe & Catering",
+      "area": "Los Angeles",
+      "url": "https://maracascatering.com/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-d709376c5a5718d8f17a",
+      "name": "Nagila Pizza",
+      "area": "Los Angeles",
+      "url": "https://nagilarestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://nagilarestaurant.com/"
+    },
+    {
+      "id": "hh-v2-d786db2bcd691c420e28",
+      "name": "My Vegan",
+      "area": "Los Angeles",
+      "url": "https://www.myveganeaglerock.com/home",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.myveganeaglerock.com/home"
+    },
+    {
+      "id": "hh-v2-d8067c4f5a1efa0319f2",
+      "name": "FuRaiBo",
+      "area": "Los Angeles",
+      "url": "https://www.furaibousa.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.furaibousa.com/"
+    },
+    {
+      "id": "hh-v2-d8a97dc729e68b7dac3a",
+      "name": "El Huarachito",
+      "area": "Los Angeles",
+      "url": "https://www.elhuarachito.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-d9226fa89a63e9dfdffd",
+      "name": "Kombu Sushi",
+      "area": "Los Angeles",
+      "url": "https://kombula.com/",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-d962bb97c71633e4cf31",
+      "name": "Sun Nong Dan",
+      "area": "Los Angeles",
+      "url": "https://sunnongdanusa.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-dcb7b4d221e8d57f45fd",
+      "name": "The Grant",
+      "area": "Los Angeles",
+      "url": "https://www.thegrantbarla.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thegrantbarla.com/"
+    },
+    {
+      "id": "hh-v2-dd71c3bf6cbcd8bd8847",
+      "name": "Tsujita Annex",
+      "area": "Los Angeles",
+      "url": "https://www.tsujita.com/annex",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tsujita.com/annex"
+    },
+    {
+      "id": "hh-v2-dfdb28f86fabded04c9d",
+      "name": "Hayato",
+      "area": "Los Angeles",
+      "url": "https://hayatorestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://hayatorestaurant.com/"
+    },
+    {
+      "id": "hh-v2-e0f87aa6d9feacfd49b6",
+      "name": "El Tepeyac (Manuel's)",
+      "area": "Los Angeles",
+      "url": "https://www.manuelseltepeyac.com/",
+      "attempted": "2026-12-22",
+      "status": "cross-site redirect; review manually",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e19958a97724fca2f26a",
+      "name": "Curry In Hurry",
+      "area": "Los Angeles",
+      "url": "https://curryinhurryonline.com/",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-e208d5d055a5d687aa99",
+      "name": "Hide Sushi",
+      "area": "Los Angeles",
+      "url": "https://hidesushi.com/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://hidesushi.com/"
+    },
+    {
+      "id": "hh-v2-e2aac1f3aa4aa2e8dbbf",
+      "name": "Pez Cantina",
+      "area": "Los Angeles",
+      "url": "https://www.pezcantina.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.pezcantina.com/"
+    },
+    {
+      "id": "hh-v2-e2bfaf0d9552f5785def",
+      "name": "The Vegan Joint",
+      "area": "Los Angeles",
+      "url": "https://theveganjoint.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e3f2023e3e39569e9101",
+      "name": "Saffy'S",
+      "area": "Los Angeles",
+      "url": "https://www.saffysla.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.saffysla.com/"
+    },
+    {
+      "id": "hh-v2-e4c7ad3d37d2fe93b343",
+      "name": "Roscoe's House of Chicken and Waffles",
+      "area": "Los Angeles",
+      "url": "https://www.roscoeschickenandwaffles.com/",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e52140401e93784e56f6",
+      "name": "The Chow Mein Guy - Food Truck",
+      "area": "Los Angeles",
+      "url": "https://order.online/store/the-chow-mein-guy-los-angeles-34924717/?hideModal=true&pickup=true&rwg_token=ACgRB3eXzgr1XL9BNefo3hEF5OpRCN0jk8WX3_93m_gMQGlcqHkj6FJjNQYnUmf0_tkcntmAk6T_LSCTGT_oTqQB44zznd7UNw==",
+      "attempted": "2026-12-22",
+      "status": "HTTP 403",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e56780c466d44916d8db",
+      "name": "Little Rodeo Mexican Restaurant",
+      "area": "Los Angeles",
+      "url": "https://www.rodeomexicangrill.com/order-online",
+      "attempted": "2026-12-22",
+      "status": "robots unavailable or restricted",
+      "candidate": true,
+      "retryDays": 30
+    },
+    {
+      "id": "hh-v2-e8f7a7b01484fb63c984",
+      "name": "Chateau Marmont",
+      "area": "Los Angeles",
+      "url": "https://www.chateaumarmont.com/therestaurant.php",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ed43e555f04089d0b37e",
+      "name": "Park Pizza",
+      "area": "Los Angeles",
+      "url": "https://www.parkpizza.la/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.parkpizza.la/"
+    },
+    {
+      "id": "hh-v2-ed7f027aa5742652c497",
+      "name": "Tsuri",
+      "area": "Los Angeles",
+      "url": "https://www.tsurila.com/",
+      "attempted": "2026-12-22",
+      "status": "DNS unavailable",
+      "candidate": true,
+      "retryDays": 45
+    },
+    {
+      "id": "hh-v2-edace53abfbbed9b1272",
+      "name": "Paco's Tacos",
+      "area": "Los Angeles",
+      "url": "https://pacoscantina.com/directions-%26-hours-1",
+      "attempted": "2026-12-22",
+      "status": "HTTP 404",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-ee319bcee2f99ef9f685",
+      "name": "Daikokuya",
+      "area": "Los Angeles",
+      "url": "https://group.bishamon-ten.com/daikokuya/sawtelle/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://group.bishamon-ten.com/daikokuya/sawtelle/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-ee642f8ed803c9823e8a",
+      "name": "dots/space",
+      "area": "Los Angeles",
+      "url": "https://dotsspacela.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://dotsspacela.com/"
+    },
+    {
+      "id": "hh-v2-ef29e4861c41bc688332",
+      "name": "Burger Bitch",
+      "area": "Los Angeles",
+      "url": "https://www.burgerbitch.net/",
+      "attempted": "2026-12-22",
+      "status": "cross-site redirect; review manually",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-eff64287a8818042faed",
+      "name": "Pizza Hut #26159",
+      "area": "Los Angeles",
+      "url": "https://locations.pizzahut.com/ca/los-angeles/1001-w-century-blvd",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-f0963e8e29432c355c9d",
+      "name": "Bowery Bungalow",
+      "area": "Los Angeles",
+      "url": "https://www.bowerybungalow.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.bowerybungalow.com/"
+    },
+    {
+      "id": "hh-v2-f0febfad63d76b0e4393",
+      "name": "Manpuku",
+      "area": "Los Angeles",
+      "url": "https://manpuku.takefiveusa.com/locations/west-la",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://manpuku.takefiveusa.com/locations/west-la"
+    },
+    {
+      "id": "hh-v2-f141f36fdd2049d8a3ce",
+      "name": "Oops Sushi",
+      "area": "Los Angeles",
+      "url": "https://oopssushi.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://oopssushi.com/"
+    },
+    {
+      "id": "hh-v2-f2a72445d3b442722a79",
+      "name": "Midoh",
+      "area": "Los Angeles",
+      "url": "https://group.bishamon-ten.com/midoh-locations/midoh2/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://group.bishamon-ten.com/midoh-locations/midoh2/"
+    },
+    {
+      "id": "hh-v2-f65b86ded0dcc3567509",
+      "name": "Pizza Hut #26158",
+      "area": "Los Angeles",
+      "url": "https://locations.pizzahut.com/ca/los-angeles/4356-leimert-blvd",
+      "attempted": "2026-12-22",
+      "status": "website/address not corroborated",
+      "candidate": true,
+      "retryDays": 14
+    },
+    {
+      "id": "hh-v2-f91f4a33d09fa7133eba",
+      "name": "Hermanito",
+      "area": "Los Angeles",
+      "url": "https://www.hermanitola.com/sawtelle",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.hermanitola.com/broadway-menu",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-fab984ddbe607fd3f8f8",
+      "name": "Pho Lala",
+      "area": "Los Angeles",
+      "url": "https://pholalarestaurant.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://pholalarestaurant.com/"
+    },
+    {
+      "id": "hh-v2-fc438e49e8c963eb0f4e",
+      "name": "Wirtshaus",
+      "area": "Los Angeles",
+      "url": "https://www.wirtshausla.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.wirtshausla.com/"
+    },
+    {
+      "id": "hh-v2-fc5fe320f715b859d471",
+      "name": "Organico",
+      "area": "Los Angeles",
+      "url": "https://www.organico.co/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.organico.co/"
+    },
+    {
+      "id": "hh-v2-ff084ea91ea723b7477d",
+      "name": "Fortune House",
+      "area": "Los Angeles",
+      "url": "https://www.fortunehousechinesecuisine.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.fortunehousechinesecuisine.com/"
     }
   ],
-  "candidateCheckTotal": 2008,
+  "candidateCheckTotal": 2162,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 84,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 691,
-  "menuChecks": 29,
-  "menuChecksTotal": 264,
+  "menuChecks": 7,
+  "menuChecksTotal": 271,
   "locationsWithDeals": 97,
   "verifiedDealItems": 1006,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 28,
-    "confirmed": 1
+    "menu missing, ambiguous, or inaccessible": 6,
+    "conflicting menus; review": 1
   }
 }

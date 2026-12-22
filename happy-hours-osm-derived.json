@@ -1771,7 +1771,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5167064027",
-      "city": "West Hollywood"
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-f151fd35b6f613001763",
@@ -1803,7 +1807,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6107947447",
-      "city": "Santa Monica"
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-fdb6f7a7a43450f442a4",
@@ -1833,7 +1841,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/14253590778",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-6600c17c78d56e276712",
@@ -1862,7 +1874,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6296928948",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-ecd4a489c2a49c879ee7",
@@ -1894,7 +1910,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/5211100936",
-      "city": "West Hollywood"
+      "city": "West Hollywood",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-6c131f9d507990801aca",
@@ -1932,7 +1952,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/7387109285",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-6fe2342c5dbdf4eeaec1",
@@ -1960,7 +1984,29 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/13481166632",
-      "city": "Pasadena"
+      "city": "Pasadena",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-21",
+        "sourceUrl": "https://www.mijaresrestaurant.com/_files/ugd/4f0d19_54f4b4ada3244c0a98f783dfbb9efd46.pdf",
+        "method": "PDF text",
+        "items": [
+          {
+            "name": "ESQUITES",
+            "kind": "food",
+            "priceCents": 1095
+          },
+          {
+            "name": "NACHITOS ESPECIALES",
+            "kind": "food",
+            "priceCents": 1250
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "confirmed"
+      }
     },
     {
       "id": "hh-v2-598f64af9b520fa19ace",
@@ -1986,7 +2032,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/4092055892",
-      "city": "Los Angeles"
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-d0c422091edfd53597a5",
@@ -2012,7 +2062,153 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/4588406497",
+      "city": "Pasadena",
+      "menuCheck": {
+        "attempted": "2026-12-21",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-e6da19ff958f40bfff49",
+      "name": "Lucky Baldwins",
+      "area": "Pasadena",
+      "address": "17 S RAYMOND AVE, PASADENA, CA 91105",
+      "url": "https://luckybaldwins.com/old-town/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "22:00",
+          "end": "01:30"
+        }
+      ],
+      "menuUrl": "https://luckybaldwins.com/old-town/",
+      "sourceUrl": "https://luckybaldwins.com/old-town/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6585413182",
       "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-f8c90138ae05f07bd3b6",
+      "name": "True Food Kitchen",
+      "area": "Pasadena",
+      "address": "168 West Colorado Boulevard, Pasadena, CA 91105",
+      "url": "https://www.truefoodkitchen.com/locations/pasadena/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-9-Summer.pdf",
+      "sourceUrl": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-9-Summer.pdf",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "PDF raw text",
+      "osm": "node/13477910035",
+      "city": "Pasadena"
+    },
+    {
+      "id": "hh-v2-ee319bcee2f99ef9f685",
+      "name": "Daikokuya",
+      "area": "Los Angeles",
+      "address": "2208 Sawtelle Boulevard, Los Angeles, CA 90025",
+      "url": "https://group.bishamon-ten.com/daikokuya/sawtelle/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://group.bishamon-ten.com/daikokuya/sawtelle/",
+      "sourceUrl": "https://group.bishamon-ten.com/daikokuya/sawtelle/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/5459585679",
+      "city": "Los Angeles"
+    },
+    {
+      "id": "hh-v2-f91f4a33d09fa7133eba",
+      "name": "Hermanito",
+      "area": "Los Angeles",
+      "address": "2024 SAWTELLE BLVD, LOS ANGELES, CA 90025",
+      "url": "https://www.hermanitola.com/sawtelle",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.hermanitola.com/broadway-menu",
+      "sourceUrl": "https://www.hermanitola.com/broadway-menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/8756620432",
+      "city": "Los Angeles"
     }
   ],
   "leads": [
