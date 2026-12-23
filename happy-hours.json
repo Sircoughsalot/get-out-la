@@ -15654,6 +15654,824 @@
       }
     },
     {
+      "id": "hh-user2-the-greyhound-bar-grill",
+      "name": "The Greyhound Bar & Grill",
+      "area": "Highland Park",
+      "address": "5570 N Figueroa St, Los Angeles, CA 90042",
+      "url": "https://the-greyhound.com/about",
+      "menuUrl": "https://the-greyhound.com/food-menu",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "$6.50 selected drafts, $10 smash burger, $9 quesadilla, $8.50 boneless wings.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://the-greyhound.com/food-menu",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://the-greyhound.com/food-menu",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Selected draft beers",
+            "kind": "beer",
+            "priceCents": 650
+          },
+          {
+            "name": "Well drinks",
+            "kind": "cocktail",
+            "discountCents": 200
+          },
+          {
+            "name": "Wine by the glass",
+            "kind": "wine",
+            "discountCents": 200
+          },
+          {
+            "name": "Classic cocktails",
+            "kind": "cocktail",
+            "discountCents": 200
+          },
+          {
+            "name": "Boneless wings (6)",
+            "kind": "food",
+            "priceCents": 850
+          },
+          {
+            "name": "Oklahoma onion smash burger",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Chicken or pork quesadilla",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Bone-in wings (6)",
+            "kind": "food",
+            "priceCents": 1050
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-twohey-s-restaurant",
+      "name": "Twohey’s Restaurant",
+      "area": "South Pasadena",
+      "address": "424 Fair Oaks Ave, South Pasadena, CA 91030",
+      "url": "https://www.twoheys.com/",
+      "menuUrl": "https://www.twoheys.com/bar-and-happy-hour",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$7 house wine and selected classic cocktails. Mug of draft beer for the price of a pint.",
+      "note": "Closed Tuesdays.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.twoheys.com/bar-and-happy-hour",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-22",
+        "sourceUrl": "https://www.twoheys.com/bar-and-happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "WINES",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "CLASSIC COCKTAILS",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Stone IPA",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Liquid Candy Hazy IPA",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Fremont Golden Pilsner",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "Stone Buenaveza Lager",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "MadeWest Pale Ale Light",
+            "kind": "beer",
+            "priceUnavailable": true
+          },
+          {
+            "name": "CRAFT BOTTLES & CANS",
+            "kind": "beer",
+            "priceUnavailable": true
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-user2-santa-monica-brew-works",
+      "name": "Santa Monica Brew Works",
+      "area": "Santa Monica",
+      "address": "1920 Colorado Ave Ste C, Santa Monica, CA 90404",
+      "url": "https://santamonicabrewworks.com/",
+      "menuUrl": "https://santamonicabrewworks.com/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "12:00",
+          "end": "23:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "Monday all-day and weekday afternoon happy hour.",
+      "note": "Official site advertises Sunday football happy hour after 5pm; omitted because seasonal/closing hours vary. Exact $5 price not confirmed.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://santamonicabrewworks.com/",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-the-penmar",
+      "name": "The Penmar",
+      "area": "Venice",
+      "address": "1233 Rose Ave, Venice, CA 90291",
+      "url": "https://thepenmar.com/",
+      "menuUrl": "https://thepenmar.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$5 burger and kids’ menu items; $9 selected bites.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://thepenmar.com/",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://thepenmar.com/",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Burger",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Kids menu items",
+            "kind": "food",
+            "priceCents": 500
+          },
+          {
+            "name": "Selected bites",
+            "kind": "food",
+            "priceCents": 900
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-the-brig",
+      "name": "The Brig",
+      "area": "Venice",
+      "address": "1515 Abbot Kinney Blvd, Venice, CA 90291",
+      "url": "https://thebrig.com/",
+      "menuUrl": "https://thebrig.com/venice-venice-the-brig-drink-menu",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        },
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "14:00",
+          "end": "19:00"
+        }
+      ],
+      "deal": "$4 Miller High Life, $7 wells, $9 selected cocktails.",
+      "note": "Sunday homepage says 1pm; menu says 2pm. Conservative overlap used.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://thebrig.com/venice-venice-the-brig-drink-menu",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://thebrig.com/venice-venice-the-brig-drink-menu",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Miller High Life",
+            "kind": "beer",
+            "priceCents": 400
+          },
+          {
+            "name": "Well spirits",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Selected cocktails",
+            "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "Sauvignon blanc",
+            "kind": "wine",
+            "priceCents": 800
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-library-alehouse",
+      "name": "Library Alehouse",
+      "area": "Santa Monica",
+      "address": "2911 Main St, Santa Monica, CA 90405",
+      "url": "https://www.libraryalehouse.com/",
+      "menuUrl": "https://www.libraryalehouse.com/happy-hour",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Happy-hour food and drinks; see menu for current prices.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.libraryalehouse.com/happy-hour",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-the-attic",
+      "name": "The Attic",
+      "area": "Long Beach",
+      "address": "3441 E Broadway, Long Beach, CA 90803",
+      "url": "https://www.theatticonbroadway.com/",
+      "menuUrl": "https://www.theatticonbroadway.com/menus/happy-hour-3-30pm-5-30pm",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:30",
+          "end": "17:30"
+        }
+      ],
+      "deal": "$2.50 oysters (minimum 3), $11 chicken sandwich, $6 highballs and $7 selected cocktails.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.theatticonbroadway.com/menus/happy-hour-3-30pm-5-30pm",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://www.theatticonbroadway.com/menus/happy-hour-3-30pm-5-30pm",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Oyster (minimum 3)",
+            "kind": "food",
+            "priceCents": 250
+          },
+          {
+            "name": "Biscuits",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chicken sandwich",
+            "kind": "food",
+            "priceCents": 1100
+          },
+          {
+            "name": "Frites",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Selected highballs",
+            "kind": "cocktail",
+            "priceCents": 600
+          },
+          {
+            "name": "Selected cocktails",
+            "kind": "cocktail",
+            "priceCents": 700
+          },
+          {
+            "name": "Red sangria",
+            "kind": "wine",
+            "priceCents": 600
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-kippered",
+      "name": "Kippered",
+      "area": "Downtown LA",
+      "address": "361 S Broadway, Los Angeles, CA 90013",
+      "url": "https://www.dtlacheese.com/about-4",
+      "menuUrl": "https://www.dtlacheese.com/about-4",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "18:30"
+        }
+      ],
+      "deal": "Daily wine and tinned-fish bar happy hour.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.dtlacheese.com/about-4",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-second-story",
+      "name": "Second Story",
+      "area": "Manhattan Beach",
+      "address": "3501 N Sepulveda Blvd, Manhattan Beach, CA 90266",
+      "url": "https://www.thebelamar.com/second-story-restaurant-manhattan-beach/",
+      "menuUrl": "https://www.thebelamar.com/second-story-restaurant-manhattan-beach/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Daily hotel restaurant happy hour; current prices not independently confirmed.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.thebelamar.com/second-story-restaurant-manhattan-beach/",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-gaucho-grill-pasadena",
+      "name": "Gaucho Grill Pasadena",
+      "area": "Pasadena",
+      "address": "455 S Lake Ave Suite 102, Pasadena, CA 91101",
+      "url": "https://www.gauchogrill.com/pasadena",
+      "menuUrl": "https://www.gauchogrill.com/menu/pasadena",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "deal": "$3 empanada, truffle fries or garlic cheese bread; $5 draft beer; $6 selected plates.",
+      "note": "Current location page and live menu say 3–5pm; older PDF lists 3–6pm.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.gauchogrill.com/menu/pasadena",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://www.gauchogrill.com/menu/pasadena",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Empanada of the day",
+            "kind": "food",
+            "priceCents": 300
+          },
+          {
+            "name": "Truffle fries",
+            "kind": "food",
+            "priceCents": 300
+          },
+          {
+            "name": "Garlic cheese bread",
+            "kind": "food",
+            "priceCents": 300
+          },
+          {
+            "name": "Papas bravas",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Filet mignon sliders",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Chicken milanesa with arugula salad",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 500
+          },
+          {
+            "name": "Selected cocktails",
+            "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 900
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-the-arbour",
+      "name": "The Arbour",
+      "area": "Pasadena",
+      "address": "527 S Lake Ave Suite 120, Pasadena, CA 91101",
+      "url": "https://www.thearbourpasadena.com/",
+      "menuUrl": "https://www.thearbourpasadena.com/_files/ugd/00f218_3b5b774c33b54f16b1e30f38c8b2d02b.pdf",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "17:30"
+        }
+      ],
+      "deal": "$11 burger, $6 garlic fries, $7 draft beer, $9 wine.",
+      "note": "Bar only.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.thearbourpasadena.com/_files/ugd/00f218_3b5b774c33b54f16b1e30f38c8b2d02b.pdf",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://www.thearbourpasadena.com/_files/ugd/00f218_3b5b774c33b54f16b1e30f38c8b2d02b.pdf",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Arbour burger",
+            "kind": "food",
+            "priceCents": 1100
+          },
+          {
+            "name": "Garlic fries",
+            "kind": "food",
+            "priceCents": 600
+          },
+          {
+            "name": "Mushroom soup",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Risotto",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Rigatoni alla vodka",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Draft beer",
+            "kind": "beer",
+            "priceCents": 700
+          },
+          {
+            "name": "Selected wine",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "Selected cocktails",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-magnolia-house",
+      "name": "Magnolia House",
+      "area": "Pasadena",
+      "address": "492 S Lake Ave, Pasadena, CA 91101",
+      "url": "https://www.themaghouse.com/",
+      "menuUrl": "https://www.themaghouse.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Weekday happy hour; confirm current menu prices.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.themaghouse.com/",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-cabrillo-at-downtown-l-a-proper",
+      "name": "Cabrillo at Downtown L.A. Proper",
+      "area": "Downtown LA",
+      "address": "1100 S Broadway, Los Angeles, CA 90015",
+      "url": "https://www.properhotel.com/downtown-la/restaurants-bars/cabrillo",
+      "menuUrl": "https://www.properhotel.com/downtown-la/compendium/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "Proper happy hour at the hotel bar.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://www.properhotel.com/downtown-la/compendium/",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-the-mint-la",
+      "name": "The Mint LA",
+      "area": "Mid-Wilshire",
+      "address": "6010 W Pico Blvd, Los Angeles, CA 90035",
+      "url": "https://themintla.com/menu/",
+      "menuUrl": "https://themintla.com/happyhourmenu/",
+      "windows": [
+        {
+          "days": [
+            1
+          ],
+          "start": "17:30",
+          "end": "20:00"
+        }
+      ],
+      "deal": "LIBRE Monday happy-hour specials.",
+      "note": "Dine-in only during LIBRE Mondays; seating purchase minimum may apply.",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://themintla.com/happyhourmenu/",
+      "manualRevision": "2026-12-22-user2",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-user2-messhall-kitchen",
+      "name": "Messhall Kitchen",
+      "area": "Los Feliz",
+      "address": "4500 Los Feliz Blvd, Los Angeles, CA 90027",
+      "url": "https://messhallkitchen.com/",
+      "menuUrl": "https://messhallkitchen.com/los-angeles-los-feliz-messhall-food-menu",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "deal": "$3 shrimp slider, $10 burger or wings, $6 draft beers, $8 house wine.",
+      "note": "",
+      "closedDates": [],
+      "checked": "2026-12-22",
+      "sourceUrl": "https://messhallkitchen.com/los-angeles-los-feliz-messhall-food-menu",
+      "manualRevision": "2026-12-22-user2",
+      "specials": {
+        "status": "verified",
+        "sourceUrl": "https://messhallkitchen.com/los-angeles-los-feliz-messhall-food-menu",
+        "checked": "2026-12-22",
+        "method": "official published menu reviewed",
+        "items": [
+          {
+            "name": "Blackened shrimp slider",
+            "kind": "food",
+            "priceCents": 300
+          },
+          {
+            "name": "Backyard burger",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Wings (5)",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Selected draft beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "House wine",
+            "kind": "wine",
+            "priceCents": 800
+          },
+          {
+            "name": "Gimlet",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Highball",
+            "kind": "cocktail",
+            "priceCents": 900
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
       "id": "hh-v2-57004ccda63d89c84fce",
       "name": "Wildcrust",
       "area": "Highland Park",
@@ -16065,90 +16883,6 @@
       "menuCheck": {
         "attempted": "2026-12-21",
         "status": "menu missing, ambiguous, or inaccessible"
-      }
-    },
-    {
-      "id": "hh-v2-bec5fd4ed9491e90dfd1",
-      "name": "Twohey'S Restaurant",
-      "area": "South Pasadena",
-      "address": "424 FAIR OAKS AVE, SOUTH PASADENA, CA 91030",
-      "url": "https://www.twoheys.com/",
-      "windows": [
-        {
-          "days": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
-          "start": "15:00",
-          "end": "17:00"
-        }
-      ],
-      "menuUrl": "https://www.twoheys.com/",
-      "sourceUrl": "https://www.twoheys.com/",
-      "sourceType": "official-v3",
-      "checked": "2026-12-21",
-      "closedDates": [],
-      "deal": "Happy-hour specials.",
-      "note": "Confirm holiday and location-specific changes with the venue.",
-      "verificationMethod": "official HTML",
-      "osm": "node/5821909194",
-      "city": "South Pasadena",
-      "specials": {
-        "status": "verified",
-        "checked": "2026-12-21",
-        "sourceUrl": "https://www.twoheys.com/bar-and-happy-hour",
-        "method": "official HTML",
-        "items": [
-          {
-            "name": "WINES",
-            "kind": "wine",
-            "priceCents": 700
-          },
-          {
-            "name": "CLASSIC COCKTAILS",
-            "kind": "cocktail",
-            "priceCents": 700
-          },
-          {
-            "name": "Stone IPA",
-            "kind": "beer",
-            "priceUnavailable": true
-          },
-          {
-            "name": "Liquid Candy Hazy IPA",
-            "kind": "beer",
-            "priceUnavailable": true
-          },
-          {
-            "name": "Fremont Golden Pilsner",
-            "kind": "beer",
-            "priceUnavailable": true
-          },
-          {
-            "name": "Stone Buenaveza Lager",
-            "kind": "beer",
-            "priceUnavailable": true
-          },
-          {
-            "name": "MadeWest Pale Ale Light",
-            "kind": "beer",
-            "priceUnavailable": true
-          },
-          {
-            "name": "CRAFT BOTTLES & CANS",
-            "kind": "beer",
-            "priceUnavailable": true
-          }
-        ]
-      },
-      "menuCheck": {
-        "attempted": "2026-12-21",
-        "status": "confirmed"
       }
     },
     {
@@ -18692,6 +19426,176 @@
       "menuCheck": {
         "attempted": "2026-12-22",
         "status": "conflicting menus; review"
+      }
+    },
+    {
+      "id": "hh-v2-92d42b179ec23e20c703",
+      "name": "Tutti Mangia",
+      "area": "Claremont",
+      "address": "102 HARVARD AVE, CLAREMONT, CA 91711",
+      "url": "https://tuttimangia.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://tuttimangia.com/",
+      "sourceUrl": "https://tuttimangia.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Claremont",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-4670a764a00d3a11a010",
+      "name": "Nano Cafe",
+      "area": "Sierra Madre",
+      "address": "322 W SIERRA MADRE BLVD, SIERRA MADRE, CA 91024",
+      "url": "https://www.nanocafesierramadre.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.nanocafesierramadre.com/",
+      "sourceUrl": "https://www.nanocafesierramadre.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Sierra Madre",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-21382cc11495c7bb9d55",
+      "name": "Ht Grill",
+      "area": "Redondo Beach",
+      "address": "1701 S CATALINA AVE, REDONDO BEACH, CA 90277",
+      "url": "https://www.htgrill.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.htgrill.com/happy-hour",
+      "sourceUrl": "https://www.htgrill.com/happy-hour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Redondo Beach",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-22",
+        "sourceUrl": "https://www.htgrill.com/happy-hour",
+        "method": "combined official menus",
+        "items": [
+          {
+            "name": "Cocktails",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "CLASSIC MARTINI",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "ALL DRAFTS",
+            "kind": "beer",
+            "discountCents": 200
+          },
+          {
+            "name": "SPECIALTY COCKTAILS",
+            "kind": "cocktail",
+            "priceCents": 1700
+          },
+          {
+            "name": "SALTED CARAMEL ESPRESSO MARTINI",
+            "kind": "cocktail",
+            "priceCents": 1500
+          },
+          {
+            "name": "FREE SPIRIT MOCKTAILS",
+            "kind": "cocktail",
+            "priceCents": 1600
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-c06328d40d9ee2fee714",
+      "name": "Hilton Garden Inn Burbank",
+      "area": "Burbank",
+      "address": "401 S SAN FERNANDO BLVD, BURBANK, CA 91502",
+      "url": "https://www.sanfernando.thekitchenandbar.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.sanfernando.thekitchenandbar.com/",
+      "sourceUrl": "https://www.sanfernando.thekitchenandbar.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-22",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Burbank",
+      "menuCheck": {
+        "attempted": "2026-12-22",
+        "status": "menu missing, ambiguous, or inaccessible"
       }
     }
   ],
