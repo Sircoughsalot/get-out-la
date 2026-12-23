@@ -2,26 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 22,
-  "websiteResolutionTotal": 1235,
-  "targetedCandidateChecks": 16,
+  "websitesResolved": 19,
+  "websiteResolutionTotal": 1409,
+  "targetedCandidateChecks": 14,
   "generatedAt": "2026-12-22",
-  "trackedLocations": 353,
-  "eligibleLocations": 334,
-  "newLocations": 4,
+  "trackedLocations": 354,
+  "eligibleLocations": 335,
+  "newLocations": 1,
   "rechecked": 0,
-  "candidateChecks": 22,
+  "candidateChecks": 19,
   "candidatePool": 34806,
-  "withoutWebsite": 32527,
-  "withWebsite": 2279,
+  "withoutWebsite": 32508,
+  "withWebsite": 2298,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "OCR ambiguous; manual review": 6,
-    "no explicit recurring happy-hour schedule": 11,
-    "schedule confirmed": 4,
+    "no explicit recurring happy-hour schedule": 13,
+    "OCR ambiguous; manual review": 3,
+    "schedule confirmed": 1,
+    "PDF schedule not unambiguously extracted": 1,
     "conflicting or multiple schedules": 1
   },
   "sourceRuns": {
@@ -328,24 +329,24 @@
     },
     "Hollywood Partnership dining": {
       "updated": "2026-12-22",
-      "lastAttempt": "2026-12-23T00:09:13.757299+00:00",
+      "lastAttempt": "2026-12-23T00:46:40.423904+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 8,
-      "websiteHints": 8,
-      "cursor": 196,
+      "linked": 13,
+      "websiteHints": 13,
+      "cursor": 0,
       "totalLinks": 224,
-      "more": true,
-      "status": "partial; more next run"
+      "more": false,
+      "status": "refreshed"
     },
     "Visit Burbank": {
       "updated": "2026-12-22",
-      "lastAttempt": "2026-12-23T00:10:01.046988+00:00",
+      "lastAttempt": "2026-12-23T00:47:36.143840+00:00",
       "version": 4,
       "pages": 17,
       "linked": 6,
       "websiteHints": 6,
-      "cursor": 120,
+      "cursor": 136,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -561,11 +562,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 91,
+      "hasWebsite": 94,
       "tracked": 12,
       "eligible": 12,
-      "awaitingWebsite": 515,
-      "candidateChecked": 87,
+      "awaitingWebsite": 512,
+      "candidateChecked": 90,
       "review": 0
     },
     "Burkbank": {
@@ -579,20 +580,20 @@
     },
     "Calabasas": {
       "candidates": 92,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 85,
-      "candidateChecked": 7,
+      "awaitingWebsite": 84,
+      "candidateChecked": 8,
       "review": 0
     },
     "Canoga Park": {
       "candidates": 264,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 257,
-      "candidateChecked": 7,
+      "awaitingWebsite": 256,
+      "candidateChecked": 8,
       "review": 0
     },
     "Canyon Country": {
@@ -687,11 +688,11 @@
     },
     "Chatsworth": {
       "candidates": 149,
-      "hasWebsite": 9,
+      "hasWebsite": 11,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 140,
-      "candidateChecked": 9,
+      "awaitingWebsite": 138,
+      "candidateChecked": 11,
       "review": 0
     },
     "Cheviot Hills": {
@@ -1110,11 +1111,11 @@
     },
     "Glendora": {
       "candidates": 199,
-      "hasWebsite": 0,
+      "hasWebsite": 1,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 199,
-      "candidateChecked": 0,
+      "awaitingWebsite": 198,
+      "candidateChecked": 1,
       "review": 0
     },
     "Gorman": {
@@ -1200,11 +1201,11 @@
     },
     "Hawthorne": {
       "candidates": 213,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 206,
-      "candidateChecked": 6,
+      "awaitingWebsite": 205,
+      "candidateChecked": 7,
       "review": 0
     },
     "Hermosa Beach": {
@@ -1236,11 +1237,11 @@
     },
     "Hollywood": {
       "candidates": 485,
-      "hasWebsite": 41,
+      "hasWebsite": 44,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 444,
-      "candidateChecked": 41,
+      "awaitingWebsite": 441,
+      "candidateChecked": 44,
       "review": 0
     },
     "Huntington Park": {
@@ -1425,11 +1426,11 @@
     },
     "Lancaster": {
       "candidates": 463,
-      "hasWebsite": 6,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 457,
-      "candidateChecked": 6,
+      "hasWebsite": 7,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 456,
+      "candidateChecked": 7,
       "review": 0
     },
     "Lawndale": {
@@ -1866,11 +1867,11 @@
     },
     "Pacific Palisades": {
       "candidates": 40,
-      "hasWebsite": 0,
+      "hasWebsite": 1,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 40,
-      "candidateChecked": 0,
+      "awaitingWebsite": 39,
+      "candidateChecked": 1,
       "review": 0
     },
     "Pacoima": {
@@ -2010,11 +2011,11 @@
     },
     "Pomona": {
       "candidates": 363,
-      "hasWebsite": 16,
+      "hasWebsite": 18,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 347,
-      "candidateChecked": 16,
+      "awaitingWebsite": 345,
+      "candidateChecked": 18,
       "review": 0
     },
     "Porter Ranch": {
@@ -2163,11 +2164,11 @@
     },
     "San Gabriel": {
       "candidates": 295,
-      "hasWebsite": 51,
+      "hasWebsite": 52,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 244,
-      "candidateChecked": 51,
+      "awaitingWebsite": 243,
+      "candidateChecked": 52,
       "review": 0
     },
     "San Marino": {
@@ -2406,11 +2407,11 @@
     },
     "Sylmar": {
       "candidates": 120,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 118,
-      "candidateChecked": 2,
+      "awaitingWebsite": 117,
+      "candidateChecked": 3,
       "review": 0
     },
     "Tarzana": {
@@ -2505,11 +2506,11 @@
     },
     "University Park / West Adams": {
       "candidates": 166,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 157,
-      "candidateChecked": 8,
+      "awaitingWebsite": 156,
+      "candidateChecked": 9,
       "review": 0
     },
     "Valencia": {
@@ -27267,20 +27268,229 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://locations.tacobell.com/ca/hollywood/6741-hollywood-blvd.html"
+    },
+    {
+      "id": "hh-v2-880863316b5faf5a5380",
+      "name": "Stonefire Grill",
+      "area": "Chatsworth",
+      "url": "https://www.stonefiregrill.com/locations/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.stonefiregrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-83346b40ecdb18c67f37",
+      "name": "Kellogg House",
+      "area": "Pomona",
+      "url": "https://www.kellogghouse.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.kellogghouse.com/"
+    },
+    {
+      "id": "hh-v2-2127c1bd34ae24dcaf27",
+      "name": "Happy Lamb Hot Pot",
+      "area": "San Gabriel",
+      "url": "https://happylambhotpot.com/locations/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://happylambhotpot.com/locations/"
+    },
+    {
+      "id": "hh-v2-731473c13c15fab4abd4",
+      "name": "Pedalers Fork",
+      "area": "Calabasas",
+      "url": "https://pedalersfork.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://pedalersfork.com/"
+    },
+    {
+      "id": "hh-v2-8616d3292824d52df857",
+      "name": "Our Place",
+      "area": "Glendora",
+      "url": "https://ourplaceglendora.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://ourplaceglendora.com/"
+    },
+    {
+      "id": "hh-v2-4d26203429f5edfaae37",
+      "name": "Thai By Trio",
+      "area": "University Park / West Adams",
+      "url": "https://thaibytrio.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://thaibytrio.com/"
+    },
+    {
+      "id": "hh-v2-30aa8b3f0d7ca0c6edad",
+      "name": "La Ale Works Llc",
+      "area": "Hawthorne",
+      "url": "https://www.laaleworks.com/visit/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.laaleworks.com/visit/"
+    },
+    {
+      "id": "hh-v2-a48e5636b267f3ec68c7",
+      "name": "Chubby Cattle",
+      "area": "Canoga Park",
+      "url": "https://chubbycattle.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://chubbycattle.com/"
+    },
+    {
+      "id": "hh-v2-0ec434a03ac10acdcfe1",
+      "name": "Cucos Cantina",
+      "area": "Lancaster",
+      "url": "https://cucoscantina.com/",
+      "attempted": "2026-12-22",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://cucoscantina.com/specials-%26-events",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-984c7dd79fe6a6c2d4d6",
+      "name": "Gladstones",
+      "area": "Pacific Palisades",
+      "url": "https://www.gladstones.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.gladstones.com/"
+    },
+    {
+      "id": "hh-v2-2877a56a2441f534961b",
+      "name": "W Hollywood",
+      "area": "Hollywood",
+      "url": "https://www.marriott.com/en-us/hotels/laxwh-w-hollywood/dining/",
+      "attempted": "2026-12-22",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.marriott.com/en-us/hotels/laxwh-w-hollywood/dining/"
+    },
+    {
+      "id": "hh-v2-912df64cd74719744b50",
+      "name": "Sazon Colombia",
+      "area": "Chatsworth",
+      "url": "https://sazoncolombia.com/",
+      "attempted": "2026-12-22",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://sazoncolombia.com/"
+    },
+    {
+      "id": "hh-v2-8f613a8f5fdd0ef083f1",
+      "name": "Thee Chateau Banquet Hall",
+      "area": "Pomona",
+      "url": "https://www.theechateaubanquethall.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.theechateaubanquethall.com/"
+    },
+    {
+      "id": "hh-v2-8d4b1aff8aa4f754ce0a",
+      "name": "Caruso'S Italian Kitchen",
+      "area": "Sylmar",
+      "url": "https://www.carusositaliankitchen.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.carusositaliankitchen.com/"
+    },
+    {
+      "id": "hh-v2-3e5a91c6d8cbc7b3cd81",
+      "name": "Costa Azul",
+      "area": "Burbank",
+      "url": "https://costaazulburbank.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://costaazulburbank.com/"
+    },
+    {
+      "id": "hh-v2-3f7af1818bb457f93d70",
+      "name": "Tiago Coffee Bar & Kitchen",
+      "area": "Hollywood",
+      "url": "https://www.tiagocoffee.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tiagocoffee.com/"
+    },
+    {
+      "id": "hh-v2-98c718c9e8e54e64a560",
+      "name": "Urban Masala",
+      "area": "Hollywood",
+      "url": "https://urbanmasalaonline.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://urbanmasalaonline.com/"
+    },
+    {
+      "id": "hh-v2-6e203ced8524b1fe40da",
+      "name": "Morrison",
+      "area": "Burbank",
+      "url": "https://morrisonburbank.com/",
+      "attempted": "2026-12-22",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://morrisonburbank.com/specials"
+    },
+    {
+      "id": "hh-v2-c599f0f359698bfb1fc7",
+      "name": "Niko Niko Sushi",
+      "area": "Burbank",
+      "url": "https://nikonikosushi.juisyfood.com/",
+      "attempted": "2026-12-22",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://nikonikosushi.juisyfood.com/"
     }
   ],
-  "candidateCheckTotal": 2216,
+  "candidateCheckTotal": 2235,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 118,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 877,
-  "menuChecks": 19,
-  "menuChecksTotal": 336,
+  "menuChecks": 1,
+  "menuChecksTotal": 337,
   "locationsWithDeals": 131,
   "verifiedDealItems": 1192,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 17,
-    "confirmed": 2
+    "menu missing, ambiguous, or inaccessible": 1
   }
 }
