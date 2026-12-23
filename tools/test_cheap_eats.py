@@ -48,11 +48,44 @@ selected=ce.choose_candidates(candidates,{}, {},10,{})
 assert len(selected)==10 and sum(ce.website_ready(v,{}) for v in selected)==8
 assert ce.candidate_from({"venue":"Outside CA","address":"5 Main St, Pasadena, TX 77501"}) is None
 assert all(ce.candidate_from(r) for r in ce.SEED["deals"]+ce.SEED["everyday"] if r.get("seedBatch"))
-assert len({ce.signature(x) for x in ce.SEED["deals"]+ce.SEED["everyday"]})==205
+# Keep the historical dataset floor as a truncation guard, not a fixed size.
+# New offers must not require editing this test.
+seed_rows = ce.SEED["deals"] + ce.SEED["everyday"]
+assert len(seed_rows) >= 205, "Cheap Eats seed fell below its historical 205-offer baseline"
+assert len({ce.signature(x) for x in seed_rows}) == len(seed_rows), "Duplicate seed offer signatures"
+assert len({x["id"] for x in seed_rows}) == len(seed_rows), "Duplicate seed offer IDs"
+assert all(x.get("kind") == "special" for x in ce.SEED["deals"])
+assert all(x.get("kind") == "everyday" for x in ce.SEED["everyday"])
+
+# The offline feed must preserve every eligible seed and approved offer.
+# Account for deliberate removals, expiry and approved replacements.
+approvals = json.loads((ce.HERE / "cheap_eats_approved.json").read_text())
+expected = {ce.signature(x): x for x in seed_rows}
+for row in approvals.get("listings", []):
+    if (all(isinstance(row.get(k), str) and row[k] for k in
+            ("id", "venue", "title", "address", "area", "checked", "sourceUrl"))
+            and row["sourceUrl"].startswith(("https://", "http://"))
+            and isinstance(row.get("windows"), list)
+            and row.get("kind") in {"special", "everyday"}):
+        expected[ce.signature(row)] = row
+excluded = set(approvals.get("removeIds", []))
+expected = {key: row for key, row in expected.items()
+            if row["id"] not in excluded and row.get("status") != "removed"
+            and (not row.get("validThrough") or row["validThrough"] >= str(ce.TODAY))}
 with tempfile.TemporaryDirectory() as d:
     path=Path(d)/"cheap-eats.json"
     subprocess.run([sys.executable,str(ce.HERE/"refresh_cheap_eats.py"),"--offline","--output",str(path)],check=True,stdout=subprocess.DEVNULL)
-    feed=json.loads(path.read_text());assert len(feed["deals"])==133 and len(feed["everyday"])==72
+    feed=json.loads(path.read_text())
+    published = feed["deals"] + feed["everyday"]
+    assert len({ce.signature(x) for x in published}) == len(published), "Duplicate published offers"
+    assert len({x["id"] for x in published}) == len(published), "Duplicate published offer IDs"
+    for section, kind in (("deals", "special"), ("everyday", "everyday")):
+        actual_keys = {ce.signature(x): x["id"] for x in feed[section]}
+        expected_keys = {key: row["id"] for key, row in expected.items() if row["kind"] == kind}
+        assert actual_keys == expected_keys, f"Offline {section} differs from eligible seed/approved offers"
     a=json.loads(path.with_name("cheap-eats-audit.json").read_text())
-    assert a["candidateChecks"]==0 and a["searchRequests"]==0 and a["trackedLocations"]==76
+    assert a["candidateChecks"] == 0 and a["searchRequests"] == 0
+    assert a["specials"] == len(feed["deals"]) and a["everydayItems"] == len(feed["everyday"])
+    assert a["trackedLocations"] == len({(row["venue"], row["address"]) for row in expected.values()})
+    print(f"Offline feed verified: {len(feed['deals'])} specials, {len(feed['everyday'])} everyday offers, {a['trackedLocations']} locations.")
 print("Cheap Eats ingestion: schedule, unknown hours, price ambiguity, conditional offers, separate branches, structured menus and offline feed passed.")
