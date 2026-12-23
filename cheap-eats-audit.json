@@ -1,86 +1,98 @@
 {
-  "trackedLocations": 136,
+  "trackedLocations": 164,
   "specials": 205,
-  "everydayItems": 1333,
-  "verifiedLocations": 136,
+  "everydayItems": 1622,
+  "verifiedLocations": 164,
   "needsReconfirmation": 0,
-  "candidatePool": 37208,
+  "candidatePool": 40901,
   "candidateChecks": 500,
-  "websiteReadyCandidates": 499,
-  "websiteReadyChecks": 78,
-  "newLocations": 12,
+  "websiteReadyCandidates": 9718,
+  "websiteReadyChecks": 400,
+  "newLocations": 28,
   "searchRequests": 0,
   "coverage": {
-    "Mar Vista": 1,
-    "Glendale": 1,
-    "Fairfax": 2,
-    "Los Feliz": 2,
-    "Montebello": 1,
-    "Downtown LA": 8,
-    "Hollywood": 4,
-    "Playa Del Rey": 2,
-    "Venice": 2,
-    "Culver City": 4,
-    "Encino": 2,
-    "Long Beach": 7,
-    "Pasadena": 7,
-    "Studio City": 5,
-    "Beverly Hills": 1,
-    "Hermosa Beach": 1,
-    "Hollywood / Sunset Blvd": 1,
-    "San Gabriel": 1,
-    "East Hollywood": 2,
-    "Mid City": 2,
-    "Claremont": 1,
-    "Alhambra": 2,
-    "West LA": 3,
-    "North Hills": 1,
     "Los Angeles": 3,
-    "Marina Del Rey": 1,
-    "Sylmar": 1,
-    "Atwater Village": 4,
-    "Sun Valley": 1,
-    "University Park / West Adams": 1,
-    "West Hollywood": 3,
-    "Torrance": 1,
-    "Lawndale": 1,
-    "Tujunga": 1,
-    "Santa Monica": 5,
-    "Little Tokyo": 1,
-    "West Los Angeles": 1,
-    "Signal Hill": 2,
-    "South Pasadena": 1,
-    "Arts District": 1,
-    "Sherman Oaks": 2,
-    "Lincoln Heights": 1,
-    "Sawtelle": 1,
-    "Eagle Rock": 1,
-    "North Hollywood": 5,
-    "El Segundo": 3,
-    "Rolling Hills": 1,
-    "Toluca Lake": 2,
-    "Redondo Beach": 1,
-    "Westwood": 1,
-    "Burbank": 4,
+    "Playa Del Rey": 5,
+    "Montebello": 1,
     "Northridge": 2,
-    "Koreatown": 2,
-    "Altadena": 1,
-    "San Dimas": 1,
-    "Chatsworth": 1,
     "Silver Lake": 1,
-    "West Covina": 2,
-    "Woodland Hills": 2,
-    "Westchester": 1,
-    "Saugus": 1,
-    "University Park": 1,
-    "Valley Village": 1,
+    "Downtown LA": 8,
+    "Compton": 1,
+    "Venice": 3,
+    "Mar Vista": 1,
+    "Culver City": 4,
+    "East Hollywood": 2,
+    "El Segundo": 3,
+    "Long Beach": 7,
+    "Hollywood": 4,
+    "Downtown LA / Chinatown": 1,
+    "Marina Del Rey": 1,
+    "Lawndale": 1,
+    "Sherman Oaks": 2,
     "Monrovia": 1,
+    "Atwater Village": 4,
     "Manhattan Beach": 1,
-    "Melrose": 1,
-    "San Pedro": 1,
+    "Sun Valley": 1,
+    "Little Tokyo": 1,
+    "Studio City": 5,
+    "San Gabriel": 3,
+    "Koreatown": 2,
+    "Winnetka": 1,
+    "Beverly Hills": 2,
+    "Woodland Hills": 2,
+    "Mission Hills": 1,
+    "North Hollywood": 5,
+    "West LA": 3,
+    "Glendale": 2,
+    "San Dimas": 1,
+    "Arts District": 1,
+    "West Hollywood": 4,
+    "Los Feliz": 2,
+    "Alhambra": 2,
+    "Porter Ranch": 1,
+    "North Hills": 1,
+    "South Pasadena": 1,
+    "Hawaiian Gardens": 1,
+    "Santa Monica": 6,
+    "University Park": 1,
+    "Boyle Heights": 1,
+    "Pasadena": 7,
+    "Torrance": 2,
+    "Tujunga": 1,
+    "Valley Village": 2,
+    "Reseda": 1,
+    "Rolling Hills": 1,
     "Marina del Rey": 1,
+    "West Covina": 2,
+    "Signal Hill": 2,
+    "Hermosa Beach": 2,
+    "Sawtelle": 1,
+    "Claremont": 1,
+    "Toluca Lake": 2,
+    "Encino": 2,
+    "Westchester": 1,
+    "Canyon Country": 1,
+    "Burbank": 4,
+    "San Pedro": 1,
+    "Mid City": 2,
+    "Redondo Beach": 1,
+    "Arleta": 1,
+    "Monterey Park": 3,
     "Van Nuys": 1,
-    "Mission Hills": 1
+    "Fairfax": 2,
+    "Pacific Palisades": 1,
+    "Altadena": 1,
+    "Hollywood / Sunset Blvd": 1,
+    "Silverlake": 1,
+    "Eagle Rock": 1,
+    "Chatsworth": 2,
+    "Westwood": 1,
+    "Saugus": 1,
+    "Melrose": 1,
+    "Sylmar": 1,
+    "University Park / West Adams": 1,
+    "West Los Angeles": 1,
+    "Lincoln Heights": 1
   },
   "sourceRuns": {
     "Happy Hours reuse": {
@@ -90,9 +102,9 @@
       "remoteStatus": "ok"
     },
     "OpenStreetMap website leads": {
-      "status": "error",
+      "status": "ok",
       "checked": "2026-12-22",
-      "detail": "HTTP 502"
+      "records": 6641
     },
     "Downtown Long Beach lunch leads": {
       "status": "ok",
@@ -118,9 +130,9 @@
       "status": "ok",
       "checked": "2026-12-22",
       "pages": 4,
-      "linked": 17,
-      "websiteHints": 17,
-      "cursor": 9,
+      "linked": 25,
+      "websiteHints": 25,
+      "cursor": 12,
       "totalLinks": 23,
       "more": true
     },
@@ -128,9 +140,9 @@
       "status": "ok",
       "checked": "2026-12-22",
       "pages": 6,
-      "linked": 1,
-      "websiteHints": 1,
-      "cursor": 15,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 20,
       "totalLinks": 35,
       "more": true
     },
@@ -140,8 +152,8 @@
       "pages": 7,
       "linked": 7,
       "websiteHints": 7,
-      "cursor": 18,
-      "totalLinks": 522,
+      "cursor": 24,
+      "totalLinks": 523,
       "more": true
     },
     "Visit Pasadena": {
@@ -315,10 +327,11 @@
     }
   },
   "checkResults": {
-    "no unambiguous food prices": 17,
-    "website not confirmed": 418,
-    "shared brand menu requires branch review": 32,
-    "verified menu items": 33
+    "shared brand menu requires branch review": 62,
+    "no unambiguous food prices": 63,
+    "website not confirmed": 346,
+    "verified menu items": 28,
+    "check error: URL can't contain control characters. '/assets/img/gallery/juansuperpollo (1).jpeg' (found at least ": 1
   },
   "reviewQueue": [
     {
@@ -1606,10 +1619,40 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Carl'S Jr",
+      "address": "2980 E WORKMAN AVE, WEST COVINA, CA 91791",
+      "url": "https://locations.carlsjr.com/ca/west-covina/2980-e-workman-avenue",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Barney'S Beanery",
       "address": "8447 SANTA MONICA BLVD, WEST HOLLYWOOD, CA 90069",
       "url": "https://barneysbeanery.com/locations/",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Casa Del Rey",
+      "address": "31 N BALDWIN AVE, SIERRA MADRE, CA 91024",
+      "url": "https://casadelreyrestaurant.com/contact/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Garduno'S Taco King",
+      "address": "14604 PACIFIC AVE, BALDWIN PARK, CA 91706",
+      "url": "https://gardunosbp.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Domino'S Pizza",
+      "address": "9874 DE SOTO AVE, CHATSWORTH, CA 91311",
+      "url": "https://pizza.dominos.com/california/chatsworth/9874-de-soto-ave",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "El Pollo Loco",
+      "address": "6929 EASTERN AVE, BELL GARDENS, CA 90201",
+      "url": "https://restaurants.elpolloloco.com/ca/bell-gardens/6929-eastern-ave",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "World Famous Grill",
@@ -1624,6 +1667,18 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Geoffrey'S",
+      "address": "27400 PACIFIC COAST HWY, MALIBU, CA 90265",
+      "url": "https://www.geoffreysmalibu.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Moo Moo Mia",
+      "address": "2323 HONOLULU AVE, MONTROSE, CA 91020",
+      "url": "https://moomoomia.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Pomona Valley Mining Co",
       "address": "1777 GILLETTE RD, POMONA, CA 91768",
       "url": "https://www.pomonavalleyminingco.com/",
@@ -1633,6 +1688,12 @@
       "name": "Inn Of The Seventh Ray",
       "address": "128 OLD TOPANGA CANYON RD, TOPANGA, CA 90290",
       "url": "https://www.innoftheseventhray.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "K&T Donuts",
+      "address": "15747 IMPERIAL HWY, LA MIRADA, CA 90638",
+      "url": "https://k-t-donuts.edan.io/",
       "reason": "no unambiguous food prices"
     },
     {
@@ -1654,6 +1715,12 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Super King Markets",
+      "address": "436 AUTO CENTER DR, CLAREMONT, CA 91711",
+      "url": "https://superkingmarkets.com/pages/grocery-store-claremont",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Sushi Stop",
       "address": "5917 FRANKLIN AVE, LOS ANGELES, CA 90028",
       "url": "https://sushistop.com/",
@@ -1672,15 +1739,45 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Wendy'S",
+      "address": "22611 VENTURA BLVD, WOODLAND HILLS, CA 91364",
+      "url": "https://locations.wendys.com/united-states/ca/woodland-hills/22611-ventura-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Yuko Kitchen",
       "address": "5484 WILSHIRE BLVD, LOS ANGELES, CA 90036",
       "url": "https://www.yukokitchen.com/",
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Pepe'S Finest Mexican Food",
+      "address": "5829 ROSEMEAD BLVD, TEMPLE CITY, CA 91780",
+      "url": "https://www.originalpepes.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Shakey'S Pizza Parlor",
       "address": "2234 W VALLEY BLVD, ALHAMBRA, CA 91803",
       "url": "https://www.shakeys.com/locations/los-angeles/monterey-park-pizza-restaurant/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sprouts Farmers Market",
+      "address": "835 W FOOTHILL BLVD, CLAREMONT, CA 91711",
+      "url": "https://www.sprouts.com/store/ca/claremont/w-foothill-blvd/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sprouts Farmers Market",
+      "address": "920 FOOTHILL BLVD, LA CANADA FLINTRIDGE, CA 91011",
+      "url": "https://www.sprouts.com/store/ca/la-canada-flintridge/foothill-blvd/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Taron Bakery",
+      "address": "1117 S GLENDALE AVE STE #D, GLENDALE, CA 91205",
+      "url": "https://taronbakeryinc.com/",
       "reason": "shared brand menu requires branch review"
     },
     {
@@ -1693,6 +1790,18 @@
       "name": "The Stand",
       "address": "5780 CANOGA AVE STE D, WOODLAND HILLS, CA 91364",
       "url": "https://www.thestand.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Domino'S Pizza",
+      "address": "17020 VENTURA BLVD, ENCINO, CA 91316",
+      "url": "https://pizza.dominos.com/california/encino/17020-ventura-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kfc",
+      "address": "542 N DIAMOND BAR BLVD, DIAMOND BAR, CA 91765",
+      "url": "https://locations.kfc.com/ca/diamond-bar/542-n-diamond-bar-blvd",
       "reason": "shared brand menu requires branch review"
     },
     {
@@ -1726,6 +1835,18 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Ubon Thai Kitchen",
+      "address": "24631 CRENSHAW BLVD STE J, TORRANCE, CA 90505",
+      "url": "https://www.ubonthaikitchen.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Kitchen Mouse",
+      "address": "5904 N FIGUEROA ST, LOS ANGELES, CA 90042",
+      "url": "https://www.kitchenmousela.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Movita Juice Bar",
       "address": "9202 LAKEWOOD BLVD, DOWNEY, CA 90240",
       "url": "https://movitajuicebar.com/locations/",
@@ -1756,6 +1877,24 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Carl'S Jr",
+      "address": "21703 S AVALON BLVD, CARSON, CA 90745",
+      "url": "https://locations.carlsjr.com/ca/carson/21703-s-avalon-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Sri Siam Cafe",
+      "address": "12843 VANOWEN ST, NORTH HOLLYWOOD, CA 91605",
+      "url": "https://www.srisiamcafe.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bar Uerukamu",
+      "address": "17633 SHERMAN WAY, LAKE BALBOA, CA 91406",
+      "url": "https://www.baruerukamu.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Holbox",
       "address": "3655 S GRAND AVE # C9, LOS ANGELES, CA 90007",
       "url": "https://www.holboxla.com/",
@@ -1768,10 +1907,28 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Pho Hue Oi",
+      "address": "4051 INGLEWOOD AVE # 101, REDONDO BEACH, CA 90278",
+      "url": "https://www.hueoivietnamesecuisine.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Black Bear Diner",
+      "address": "18355 VENTURA BLVD, TARZANA, CA 91356",
+      "url": "https://blackbeardiner.com/location/tarzana/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Flavor Of India",
       "address": "7950 SUNSET BLVD # 105, LOS ANGELES, CA 90046",
       "url": "https://flavorofindia.com/deals/",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Triple Beam Pizza",
+      "address": "5918 N FIGUEROA ST, LOS ANGELES, CA 90042",
+      "url": "https://www.triplebeampizza.com/location/highland-park/",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "Movita Juice Bar",
@@ -1786,6 +1943,24 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Bungalow 21",
+      "address": "5777 LAS VIRGENES RD # B, CALABASAS, CA 91302",
+      "url": "https://www.bungalow21.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Brothers Sushi",
+      "address": "21418 VENTURA BLVD, WOODLAND HILLS, CA 91364",
+      "url": "https://thebrotherssushi.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sushi Note",
+      "address": "13447 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "https://www.sushinotela.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Monaco Encino",
       "address": "16610 VENTURA BLVD, ENCINO, CA 91436",
       "url": "https://www.monacoencino.com/",
@@ -1798,10 +1973,34 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Tenju Tea House",
+      "address": "18311 COLIMA RD # B, ROWLAND HEIGHTS, CA 91748",
+      "url": "https://www.tenjuteahouse.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Slay Steak & Fish House",
+      "address": "1141 MANHATTAN AVE, MANHATTAN BEACH, CA 90266",
+      "url": "https://www.slaysteakandfishhouse.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Blue Bottle Coffee",
+      "address": "11962 VENTURA BLVD, STUDIO CITY, CA 91604",
+      "url": "https://bluebottlecoffee.com/us/eng/cafes/studio-city",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Zinque",
       "address": "939 S BROADWAY # 1, LOS ANGELES, CA 90015",
       "url": "https://lezinque.com/century-city",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Whole Foods Market",
+      "address": "20209 RINALDI ST, PORTER RANCH, CA 91326",
+      "url": "https://www.wholefoodsmarket.com/stores/porterranch",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "Amara Kitchen",
@@ -1822,6 +2021,12 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Chick-Fil-A",
+      "address": "17660 VENTURA BLVD, ENCINO, CA 91316",
+      "url": "https://www.chick-fil-a.com/locations/ca/white-oak-ventura",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Sweetgreen Studio City",
       "address": "13003 VENTURA BLVD, STUDIO CITY, CA 91604",
       "url": "https://www.sweetgreen.com/locations",
@@ -1834,10 +2039,22 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Chick-Fil-A",
+      "address": "200 S VINCENT AVE, WEST COVINA, CA 91790",
+      "url": "https://www.chick-fil-a.com/locations/ca/vincent-lake",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Lucky 7 Coffee",
       "address": "1112 HERMOSA AVE, HERMOSA BEACH, CA 90254",
       "url": "https://www.lucky7coffee.com/",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sanamluang Cafe",
+      "address": "5176 HOLLYWOOD BLVD, LOS ANGELES, CA 90027",
+      "url": "https://sanamluangcafe.com/",
+      "reason": "shared brand menu requires branch review"
     },
     {
       "name": "Sushi Stop",
@@ -1876,6 +2093,12 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Paris Baguette West Covina",
+      "address": "301 S GLENDORA AVE STE 20, WEST COVINA, CA 91790",
+      "url": "https://parisbaguette.com/locations/ca/west-covina/301-south-glendora-avenue/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "The Real Juicery",
       "address": "7212 REMMET AVE, CANOGA PARK, CA 91303",
       "url": "https://therealjuicery.com/",
@@ -1891,6 +2114,12 @@
       "name": "Chao Wei Ju",
       "address": "401 W VALLEY BLVD, SAN GABRIEL, CA 91776",
       "url": "https://www.chaoweiju.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Casa De Nati",
+      "address": "15456 DEVONSHIRE ST, MISSION HILLS, CA 91345",
+      "url": "https://www.casadenati.com/",
       "reason": "no unambiguous food prices"
     },
     {
@@ -1960,6 +2189,12 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "Chick-Fil-A",
+      "address": "3041 E GARVEY AVE N, WEST COVINA, CA 91791",
+      "url": "https://www.chick-fil-a.com/locations/ca/i-10-barranca",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
       "name": "Movita Juice Bar",
       "address": "12417 NORWALK BLVD, NORWALK, CA 90650",
       "url": "https://movitajuicebar.com/locations/",
@@ -1972,10 +2207,28 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Bafang Dumpling",
+      "address": "5728 ROSEMEAD BLVD #102, TEMPLE CITY, CA 91780",
+      "url": "https://bafangdumpling.com/temple-city/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "The Chicken Bowl",
       "address": "725 WASHINGTON BLVD, MONTEBELLO, CA 90640",
       "url": "https://www.thechickenbowl.com/",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chick-Fil-A",
+      "address": "13225 TELEGRAPH RD, SANTA FE SPRINGS, CA 90670",
+      "url": "https://www.chick-fil-a.com/locations/ca/telegraph-painter",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Slurp & Sip",
+      "address": "3448 WILSHIRE BLVD STE 100, LOS ANGELES, CA 90010",
+      "url": "https://slurpsip.com/",
+      "reason": "shared brand menu requires branch review"
     },
     {
       "name": "Zinque",
@@ -1996,6 +2249,12 @@
       "reason": "shared brand menu requires branch review"
     },
     {
+      "name": "La Popular",
+      "address": "235 N YALE AVE, CLAREMONT, CA 91711",
+      "url": "https://www.lapopularcdmx.com/locations/claremont",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Cactus Taqueria Encino",
       "address": "16060 VENTURA BLVD 103, ENCINO, CA 91436",
       "url": "https://cactustaqueriainc.com/contact/",
@@ -2014,6 +2273,12 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "Mandarin Kitchen",
+      "address": "2526 TORRANCE BLVD, TORRANCE, CA 90503",
+      "url": "https://www.mandarinkitchentorrance.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "Stagger Coffee",
       "address": "3069 1/2 W 8TH ST, LOS ANGELES, CA 90005",
       "url": "https://staggercoffee.com/",
@@ -2024,6 +2289,30 @@
       "address": "8428 FIRESTONE BLVD, DOWNEY, CA 90241",
       "url": "https://silverlakeramen.com/location.php",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Yellow Paper Burger",
+      "address": "1740 COLORADO BLVD, EAGLE ROCK, CA 90041",
+      "url": "https://www.yellowpaperburger.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Augustine Wine Bar",
+      "address": "13456 VENTURA BLVD, SHERMAN OAKS, CA 91423",
+      "url": "https://www.augustinewinebar.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Dinah'S Comfort Kitchen",
+      "address": "4130 SEPULVEDA BLVD STE G, CULVER CITY, CA 90230",
+      "url": "https://dinahscomfortkitchen.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Hao Sweet",
+      "address": "12208 LA MIRADA BLVD, LA MIRADA, CA 90638",
+      "url": "https://www.haosweetlamirada.com/",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "Fika Fika Coffee Temple City",
@@ -2054,6 +2343,12 @@
       "address": "18904 GALE AVE, ROWLAND HEIGHTS, CA 91748",
       "url": "https://www.bigwayhotpot.com/",
       "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Casa Leo",
+      "address": "4500 LOS FELIZ BLVD STE C, LOS ANGELES, CA 90027",
+      "url": "https://www.casaleola.com/",
+      "reason": "no unambiguous food prices"
     },
     {
       "name": "Canyon Creek Summer Camp",
@@ -2116,6 +2411,12 @@
       "reason": "no unambiguous food prices"
     },
     {
+      "name": "7-Eleven",
+      "address": "1516 LINCOLN BLVD, VENICE, CA 90291",
+      "url": "https://www.7-eleven.com/locations/ca/venice/1516-lincoln-blvd-18837",
+      "reason": "no unambiguous food prices"
+    },
+    {
       "name": "All India Cafe - Glendale",
       "address": "316 N Brand Blvd, Glendale, CA 91203",
       "url": "https://www.allindiacafe.com/",
@@ -2132,7 +2433,469 @@
       "address": "5359 West Adams Boulevard, Los Angeles, CA 90016",
       "url": "https://www.altaadams.com/",
       "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Ihop",
+      "address": "913 North San Fernando Boulevard, Burbank, CA 91504",
+      "url": "https://restaurants.ihop.com/en-us/ca/burbank/breakfast-913-n-san-fernando-blvd-728",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "5791 Obama Boulevard, Los Angeles, CA 90016",
+      "url": "https://www.7-eleven.com/locations/ca/los-angeles/5791-obama-blvd-25330",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "255 South Grand Avenue, Los Angeles, CA 90012",
+      "url": "https://locations.chipotle.com/ca/los-angeles/255-s-grand-ave",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Picky Hunan",
+      "address": "1308 East Valley Boulevard, Alhambra, CA 91801",
+      "url": "https://www.pickyhunanca.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "6915 Rosemead Boulevard, San Gabriel, CA 91775",
+      "url": "https://www.7-eleven.com/locations/ca/san-gabriel/6915-rosemead-blvd.-25481",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "3616 Rosemead Boulevard, Rosemead, CA 91770",
+      "url": "https://locations.chipotle.com/ca/rosemead/3616-rosemead-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Baskin-Robbins",
+      "address": "2611 Foothill Boulevard, La Crescenta, CA 91214",
+      "url": "https://locations.baskinrobbins.com/ca/la-crescenta/2611-foothill-blvd-337242-br",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "5120 ZELZAH, Encino, CA 91316",
+      "url": "https://www.7-eleven.com/locations/ca/encino/5120-zelzah-16464",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "18519 VICTORY, Reseda, CA 91335",
+      "url": "https://www.7-eleven.com/locations/ca/reseda/18519-victory-24198",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "21710 Valley Boulevard, Walnut, CA 91789",
+      "url": "https://locations.chipotle.com/ca/walnut/21710-valley-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Catalina Coffee & Cookie Co.",
+      "address": "205 Crescent Avenue, Avalon, CA 90704",
+      "url": "https://www.catcookieco.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Pizzaroni",
+      "address": "3909 Rosecrans Avenue, Hawthorne, CA 90250",
+      "url": "https://www.pizzaronihawthorne.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "2512 South Figueroa, Los Angeles, CA 90007",
+      "url": "https://www.7-eleven.com/locations/ca/los-angeles/2512-south-figueroa-24171",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "6150 West Slauson Avenue, Culver City, CA 90230",
+      "url": "https://locations.chipotle.com/ca/culver-city/6150-w-slauson-ave",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Ihop",
+      "address": "21716 Avalon Boulevard, Carson, CA 90745",
+      "url": "https://restaurants.ihop.com/en-us/ca/carson/breakfast-21716-avalon-blvd-772",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Wendy's",
+      "address": "42810 Frazier Mountain Park, Frazier Park, CA 93225",
+      "url": "https://locations.wendys.com/united-states/ca/frazier-park/42810-frazier-mountain-park",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Subway",
+      "address": "701 Cesar Chavez Avenue, Los Angeles, CA 90012",
+      "url": "https://restaurants.subway.com/united-states/ca/los-angeles/701-cesar-chavez-avenue",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "HomeState",
+      "address": "5611 North Figueroa Street, Los Angeles, CA 90042",
+      "url": "https://www.myhomestate.com/highland-park-los-angeles",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "860 East Alosta Avenue, Azusa, CA 91702",
+      "url": "https://locations.chipotle.com/ca/azusa/860-e-alosta-ave",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Ihop",
+      "address": "988 Hamilton Road, Duarte, CA 91010",
+      "url": "https://restaurants.ihop.com/en-us/ca/duarte/breakfast-988-hamilton-rd-3049",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Happy Together",
+      "address": "9920 Valley Boulevard, El Monte, CA 91731",
+      "url": "https://www.happytogetherca.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Musashi",
+      "address": "19713 Rinaldi Street, Porter Ranch, CA 91326",
+      "url": "https://www.musashirestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Jamba",
+      "address": "27061 McBean Parkway, Vacaville, CA 91355",
+      "url": "https://locations.jamba.com/ca/valencia/27061-mcbean-pkwy",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "El Pollo Loco",
+      "address": "14308 Ocean Gate Drive, Hawthorne, CA 90250",
+      "url": "https://restaurants.elpolloloco.com/ca/hawthorne/14308-ocean-gate-dr",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Sipp Coffee House",
+      "address": "1427 Westwood Boulevard, Los Angeles, CA 90024",
+      "url": "https://sipplacoffee.com/contact/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Shin-Sen-Gumi Yakitori Izakaya – West L.A.",
+      "address": "1601 Sawtelle Boulevard, West Los Angeles, CA 90025",
+      "url": "https://shinsengumigroup.com/restaurants/shin-sen-gumi-yakitori-west-l-a/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Whole Foods Market",
+      "address": "12746 West Jefferson Boulevard, Playa Vista, CA 90094",
+      "url": "https://www.wholefoodsmarket.com/stores/playavista",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Domino's",
+      "address": "12040 Foothill Boulevard, Lakeview Terrace, CA 91342",
+      "url": "https://pizza.dominos.com/california/lakeview-terrace/12040-foothill-blvd",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Woodcat",
+      "address": "1532 Sunset Boulevard, Los Angeles, CA 90026",
+      "url": "https://woodcatcoffee.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Seaside Creamery",
+      "address": "1785 Palo Verde Avenue, Lakewood, CA 90815",
+      "url": "https://www.seasidecreamery.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Chipotle",
+      "address": "400 South Baldwin Avenue, Arcadia, CA 91007",
+      "url": "https://locations.chipotle.com/ca/arcadia/400-s-baldwin-ave",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Domino's",
+      "address": "4561 North Peck Road, El Monte, CA 91732",
+      "url": "https://pizza.dominos.com/california/el-monte/4561-n-peck-road",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Kfc",
+      "address": "3814 North Peck Road, El Monte, CA 91732",
+      "url": "https://locations.kfc.com/ca/el-monte/3814-north-peck-road",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chipotle",
+      "address": "20111 Rinaldi Street, Porter Ranch, CA 91326",
+      "url": "https://locations.chipotle.com/ca/porter-ranch/20111-rinaldi-st",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Domino's",
+      "address": "7213 Foothill Boulevard, Tujunga, CA 91042",
+      "url": "https://pizza.dominos.com/california/tujunga/7213-foothill-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chipotle",
+      "address": "2595 South Hoover Street, Los Angeles, CA 90007",
+      "url": "https://locations.chipotle.com/ca/los-angeles/2595-s-hoover-st",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chipotle",
+      "address": "3939 Crenshaw Boulevard, Baldwin Hills, CA 90008",
+      "url": "https://locations.chipotle.com/ca/baldwin-hills/3939-crenshaw-blvd",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Domino's",
+      "address": "1381 West Sunset Boulevard, Los Angeles, CA 90026",
+      "url": "https://pizza.dominos.com/california/los-angeles/1381-w-sunset-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Jamba",
+      "address": "7903 Atlantic Avenue, Cudahy, CA 90201",
+      "url": "https://locations.jamba.com/ca/cudahy/7903-atlantic-ave",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Wendy's",
+      "address": "3520 North Peck Road, El Monte, CA 91731",
+      "url": "https://locations.wendys.com/united-states/ca/el-monte/3520-n-peck-rd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Jamba",
+      "address": "6600 Topanga Canyon Boulevard, Canoga Park, CA 91303",
+      "url": "https://locations.jamba.com/ca/canoga-park/6600-topanga-canyon-blvd",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Jamba",
+      "address": "168 East Carson Street, Carson, CA 90745",
+      "url": "https://locations.jamba.com/ca/carson/168-e-carson-st",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Einstein Bros. Bagels",
+      "address": "1 Loyola Marymount Drive, University Hall, CA 90045",
+      "url": "https://locations.einsteinbros.com/us/ca/los-angeles/1-loyola-marymount-drive",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Mashti Malone’s",
+      "address": "1529 Griffith Park Boulevard, Los Angeles, CA 90026",
+      "url": "https://mashtimalones.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Checker Hall",
+      "address": "104 N Avenue 56, Los Angeles, CA 90042",
+      "url": "https://www.checkerhall.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "California Sushi and Teriyaki (Fat Kitty)",
+      "address": "703 Pier Avenue, Hermosa Beach, CA 90254",
+      "url": "https://www.fatkitty.net/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bafang Dumpling",
+      "address": "400 South Baldwin Avenue, Arcadia, CA 91007",
+      "url": "https://bafangdumpling.com/arcadia/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Gram Cafe & Pancakes",
+      "address": "500 North Atlantic Boulevard, Monterey Park, CA 91754",
+      "url": "https://www.gramcafeusa.com/locations",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Medan Kitchen",
+      "address": "8518 Valley Boulevard, Rosemead, CA 91770",
+      "url": "https://medan-kitchen.eatat.us/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Pizza Hut",
+      "address": "121 East Foothill Boulevard, Arcadia, CA 91006",
+      "url": "https://locations.pizzahut.com/ca/arcadia/121-e-foothill-blvd",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Taco Bell",
+      "address": "2588 West Commonwealth Avenue, Alhambra, CA 91801",
+      "url": "https://locations.tacobell.com/ca/alhambra/2588-w--commonwealth-ave-.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Hibiki BBQ",
+      "address": "529 East Valley Boulevard, San Gabriel, CA 91776",
+      "url": "https://hibikibbq.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Albertsons",
+      "address": "298 East Live Oak Avenue, Arcadia, CA 91006",
+      "url": "https://local.albertsons.com/ca/arcadia/298-e-live-oak-ave.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Element Coffee & Food",
+      "address": "3801 West Temple Avenue, Pomona, CA 91768",
+      "url": "https://cppdining.com/dining-locations/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Mi Venezuela",
+      "address": "2518 South Alameda Street, Vernon, CA 90058",
+      "url": "https://www.mivenezuelarestaurant.com/",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Happy Lamb Hot Pot",
+      "address": "17603 Colima Road, City of Industry, CA 91748",
+      "url": "https://happylambhotpot.com/locations/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Vons",
+      "address": "5671 Kanan Road, Agoura, CA 91301",
+      "url": "https://local.vons.com/ca/agoura/5671-kanan-rd.html",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Vons",
+      "address": "550 East Baseline Road, Claremont, CA 91711",
+      "url": "https://local.vons.com/ca/claremont/550-e-baseline-rd.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Vons",
+      "address": "2122 South Hacienda Boulevard, Hacienda Heights, CA 91745",
+      "url": "https://local.vons.com/ca/hacienda-heights/2122-s-hacienda-blvd.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Vons",
+      "address": "26518 Bouquet Canyon Road, Saugus, CA 91350",
+      "url": "https://local.vons.com/ca/saugus/26518-bouquet-canyon-rd.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "In-N-Out Burger",
+      "address": "600 North Sepulveda Boulevard, El Segundo, CA 90245",
+      "url": "https://locations.in-n-out.com/309",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chipotle",
+      "address": "1439 Pacific Coast Highway, Hermosa Beach, CA 90254",
+      "url": "https://locations.chipotle.com/ca/hermosa-beach/1439-pacific-coast-hwy",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "In-N-Out Burger",
+      "address": "5820 Bellflower Boulevard, Lakewwod, CA 90712",
+      "url": "https://locations.in-n-out.com/40",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Domino's",
+      "address": "201 Pacific Coast Highway, Hermosa Beach, CA 90254",
+      "url": "https://pizza.dominos.com/california/hermosa-beach/201-pacific-coast-hwy",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Carl's Jr.",
+      "address": "1670 West Pacific Coast Highway, Long Beach, CA 90810",
+      "url": "https://locations.carlsjr.com/ca/long-beach/1670-w-pacific-coast-hwy",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Wendy's",
+      "address": "23750 Main Street, Carson, CA 90745",
+      "url": "https://locations.wendys.com/united-states/ca/carson/23750-main-st",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Chick-fil-A",
+      "address": "6750 West Sunset Boulevard, Los Angeles, CA 90028",
+      "url": "https://www.chick-fil-a.com/locations/ca/hollywood-drive-thru-only",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Bodega R-Ranch Market",
+      "address": "5212 West Adams Boulevard, Los Angeles, CA 90016",
+      "url": "https://www.rranchmarkets.com/pages/location",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Jack in the Box",
+      "address": "16945 San Fernando Mission, Granada Hills, CA 91344",
+      "url": "https://locations.jackinthebox.com/us/ca/granada-hills/16945-san-fernando-mission",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "17720 BURBANK, Encino, CA 91316",
+      "url": "https://www.7-eleven.com/locations/ca/encino/17720-burbank-13864",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Carl's Jr.",
+      "address": "3971 Artesia Boulevard, Torrance, CA 90503",
+      "url": "https://locations.carlsjr.com/ca/torrance/3971-artesia-blvd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Albertsons",
+      "address": "1735 West Artesia Boulevard, Gardena, CA 90248",
+      "url": "https://local.albertsons.com/ca/gardena/1735-w-artesia-blvd.html",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Jack in the Box",
+      "address": "26510 Agoura Road, Calabasas, CA 91302",
+      "url": "https://locations.jackinthebox.com/us/ca/calabasas/26510-agoura-rd",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "Domino's",
+      "address": "42056 50th Street West, Quartzhill, CA 93536",
+      "url": "https://pizza.dominos.com/california/quartzhill/42056-50th-st-w",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "7-Eleven",
+      "address": "3500 West Rosecrans Avenue, Hawthorne, CA 90250",
+      "url": "https://www.7-eleven.com/locations/ca/hawthorne/3500-w-rosecrans-ave-39286",
+      "reason": "no unambiguous food prices"
+    },
+    {
+      "name": "Green Valley Smokehouse",
+      "address": "15488 Spunky Canyon Road, Green Valley, CA 91390",
+      "url": "https://www.gvsmokehouse.com/",
+      "reason": "shared brand menu requires branch review"
+    },
+    {
+      "name": "House Roots Coffee",
+      "address": "18401 Nordhoff Street, Northridge, CA 91325",
+      "url": "https://houserootscoffee.com/",
+      "reason": "shared brand menu requires branch review"
     }
   ],
-  "reviewCount": 302
+  "reviewCount": 427
 }
