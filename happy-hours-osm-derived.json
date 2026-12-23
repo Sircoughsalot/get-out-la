@@ -9655,11 +9655,15 @@
       "url": "https://www.bonekettle.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-5c61ce36584f399d69ff",
-      "osm": "node/7392958686"
+      "osm": "node/7392958686",
+      "websiteHints": [
+        "https://bonekettle.com/"
+      ]
     },
     {
       "name": "Zinque",
@@ -9684,11 +9688,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-5047767471843d9c282b",
-      "osm": "node/470881995"
+      "osm": "node/470881995",
+      "websiteHints": [
+        "https://www.bottegalouie.com/"
+      ]
     },
     {
       "name": "Urban Pocha",
@@ -27160,11 +27168,15 @@
       "address": "64 West Union Street, Pasadena, CA 91103",
       "url": "https://cafesantorini.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-21c6c058ed70e5bd46ae",
-      "osm": "node/13477910083"
+      "osm": "node/13477910083",
+      "websiteHints": [
+        "https://www.cafesantorini.com/"
+      ]
     },
     {
       "name": "The Kitchen",
