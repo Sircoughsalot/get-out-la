@@ -2,28 +2,26 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 19,
-  "websiteResolutionTotal": 2125,
-  "targetedCandidateChecks": 10,
+  "websitesResolved": 21,
+  "websiteResolutionTotal": 2302,
+  "targetedCandidateChecks": 14,
   "generatedAt": "2026-12-24",
-  "trackedLocations": 366,
-  "eligibleLocations": 347,
-  "newLocations": 2,
+  "trackedLocations": 367,
+  "eligibleLocations": 348,
+  "newLocations": 1,
   "rechecked": 0,
-  "candidateChecks": 23,
-  "candidatePool": 34826,
-  "withoutWebsite": 32427,
-  "withWebsite": 2399,
+  "candidateChecks": 21,
+  "candidatePool": 34834,
+  "withoutWebsite": 32414,
+  "withWebsite": 2420,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "venue check failed: InvalidURL": 2,
-    "no explicit recurring happy-hour schedule": 9,
-    "OCR ambiguous; manual review": 9,
-    "schedule confirmed": 2,
-    "HTTP 500": 1
+    "no explicit recurring happy-hour schedule": 18,
+    "OCR ambiguous; manual review": 2,
+    "schedule confirmed": 1
   },
   "sourceRuns": {
     "Chain: Fogo de Chão": {
@@ -323,28 +321,28 @@
       "lastFailure": "2026-12-24",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
+      "status": "retry tomorrow"
     },
     "Dine LA": {
       "updated": "2026-12-24",
-      "lastAttempt": "2026-12-24T11:57:16.861277+00:00",
+      "lastAttempt": "2026-12-24T19:15:27.447534+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 39,
-      "websiteHints": 39,
-      "cursor": 168,
+      "linked": 42,
+      "websiteHints": 42,
+      "cursor": 196,
       "totalLinks": 526,
       "more": true,
       "status": "partial; more next run"
     },
     "Visit Burbank": {
       "updated": "2026-12-24",
-      "lastAttempt": "2026-12-24T11:58:51.941028+00:00",
+      "lastAttempt": "2026-12-24T19:17:23.870544+00:00",
       "version": 4,
       "pages": 17,
-      "linked": 7,
-      "websiteHints": 7,
-      "cursor": 200,
+      "linked": 8,
+      "websiteHints": 8,
+      "cursor": 216,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -362,11 +360,11 @@
     },
     "Agoura Hills": {
       "candidates": 84,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 76,
-      "candidateChecked": 8,
+      "awaitingWebsite": 75,
+      "candidateChecked": 9,
       "review": 0
     },
     "Agua Dulce": {
@@ -497,11 +495,11 @@
     },
     "Bell Gardens": {
       "candidates": 104,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 101,
-      "candidateChecked": 3,
+      "awaitingWebsite": 100,
+      "candidateChecked": 4,
       "review": 0
     },
     "Bellflower": {
@@ -514,11 +512,11 @@
       "review": 0
     },
     "Beverly Hills": {
-      "candidates": 334,
+      "candidates": 335,
       "hasWebsite": 38,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 296,
+      "awaitingWebsite": 297,
       "candidateChecked": 36,
       "review": 0
     },
@@ -560,11 +558,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 105,
+      "hasWebsite": 110,
       "tracked": 13,
       "eligible": 13,
-      "awaitingWebsite": 501,
-      "candidateChecked": 101,
+      "awaitingWebsite": 496,
+      "candidateChecked": 106,
       "review": 0
     },
     "Burkbank": {
@@ -587,11 +585,11 @@
     },
     "Canoga Park": {
       "candidates": 264,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 255,
-      "candidateChecked": 9,
+      "awaitingWebsite": 254,
+      "candidateChecked": 10,
       "review": 0
     },
     "Canyon Country": {
@@ -667,11 +665,11 @@
       "review": 0
     },
     "Cerritos": {
-      "candidates": 249,
+      "candidates": 250,
       "hasWebsite": 6,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 243,
+      "awaitingWebsite": 244,
       "candidateChecked": 5,
       "review": 0
     },
@@ -901,12 +899,12 @@
       "review": 0
     },
     "Downtown LA": {
-      "candidates": 908,
-      "hasWebsite": 56,
+      "candidates": 910,
+      "hasWebsite": 57,
       "tracked": 17,
       "eligible": 16,
-      "awaitingWebsite": 852,
-      "candidateChecked": 53,
+      "awaitingWebsite": 853,
+      "candidateChecked": 54,
       "review": 1
     },
     "Downtown LA / Chinatown": {
@@ -965,11 +963,11 @@
     },
     "Duarte": {
       "candidates": 83,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 80,
-      "candidateChecked": 3,
+      "awaitingWebsite": 79,
+      "candidateChecked": 4,
       "review": 0
     },
     "Eagle Rock": {
@@ -1019,11 +1017,11 @@
     },
     "Echo Park / Silver Lake": {
       "candidates": 287,
-      "hasWebsite": 42,
+      "hasWebsite": 43,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 245,
-      "candidateChecked": 40,
+      "awaitingWebsite": 244,
+      "candidateChecked": 41,
       "review": 0
     },
     "El Monte": {
@@ -1055,11 +1053,11 @@
     },
     "Encino": {
       "candidates": 179,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 172,
-      "candidateChecked": 7,
+      "awaitingWebsite": 171,
+      "candidateChecked": 8,
       "review": 0
     },
     "Fairfax": {
@@ -1217,11 +1215,11 @@
     },
     "Highland Park": {
       "candidates": 171,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 153,
-      "candidateChecked": 18,
+      "awaitingWebsite": 152,
+      "candidateChecked": 19,
       "review": 0
     },
     "Historic Cultural": {
@@ -1271,11 +1269,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 334,
-      "candidateChecked": 6,
+      "awaitingWebsite": 333,
+      "candidateChecked": 7,
       "review": 0
     },
     "Irwindale": {
@@ -1289,11 +1287,11 @@
     },
     "Koreatown": {
       "candidates": 644,
-      "hasWebsite": 48,
+      "hasWebsite": 49,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 596,
-      "candidateChecked": 48,
+      "awaitingWebsite": 595,
+      "candidateChecked": 49,
       "review": 0
     },
     "La Canada": {
@@ -1531,12 +1529,12 @@
       "review": 0
     },
     "Los Angeles": {
-      "candidates": 4978,
-      "hasWebsite": 280,
+      "candidates": 4979,
+      "hasWebsite": 281,
       "tracked": 5,
       "eligible": 5,
       "awaitingWebsite": 4698,
-      "candidateChecked": 278,
+      "candidateChecked": 279,
       "review": 0
     },
     "Los Feliz": {
@@ -1945,11 +1943,11 @@
       "review": 0
     },
     "Pasadena": {
-      "candidates": 438,
+      "candidates": 439,
       "hasWebsite": 197,
       "tracked": 29,
       "eligible": 27,
-      "awaitingWebsite": 241,
+      "awaitingWebsite": 242,
       "candidateChecked": 185,
       "review": 2
     },
@@ -2045,11 +2043,11 @@
     },
     "Rancho Palos Verdes": {
       "candidates": 57,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 55,
-      "candidateChecked": 2,
+      "awaitingWebsite": 54,
+      "candidateChecked": 3,
       "review": 0
     },
     "Rancho Park": {
@@ -2368,12 +2366,12 @@
       "review": 0
     },
     "Studio City": {
-      "candidates": 277,
-      "hasWebsite": 20,
-      "tracked": 3,
-      "eligible": 3,
-      "awaitingWebsite": 257,
-      "candidateChecked": 19,
+      "candidates": 278,
+      "hasWebsite": 22,
+      "tracked": 4,
+      "eligible": 4,
+      "awaitingWebsite": 256,
+      "candidateChecked": 21,
       "review": 0
     },
     "Sun Valley": {
@@ -2414,11 +2412,11 @@
     },
     "Tarzana": {
       "candidates": 131,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 124,
-      "candidateChecked": 7,
+      "awaitingWebsite": 123,
+      "candidateChecked": 8,
       "review": 0
     },
     "Temple City": {
@@ -2467,11 +2465,11 @@
       "review": 0
     },
     "Torrance": {
-      "candidates": 793,
+      "candidates": 794,
       "hasWebsite": 23,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 770,
+      "awaitingWebsite": 771,
       "candidateChecked": 23,
       "review": 0
     },
@@ -2630,11 +2628,11 @@
     },
     "West Adams": {
       "candidates": 117,
-      "hasWebsite": 11,
+      "hasWebsite": 12,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 106,
-      "candidateChecked": 11,
+      "awaitingWebsite": 105,
+      "candidateChecked": 12,
       "review": 0
     },
     "West Covina": {
@@ -28601,19 +28599,251 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://www.sweetgreen.com/locations"
+    },
+    {
+      "id": "hh-v2-1b209ea0c60a768019c8",
+      "name": "Triple Beam Pizza",
+      "area": "Echo Park / Silver Lake",
+      "url": "https://www.triplebeampizza.com/location/echo-park/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.triplebeampizza.com/location/echo-park/"
+    },
+    {
+      "id": "hh-v2-3e1b7dfcc02bf42553a9",
+      "name": "Le Pain Quotidien",
+      "area": "Encino",
+      "url": "https://www.lepainquotidien.com/us/en/stores",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.lepainquotidien.com/us/en/stores"
+    },
+    {
+      "id": "hh-v2-80b227fb6034e63967a9",
+      "name": "Coconut Thai Cuisine",
+      "area": "Tarzana",
+      "url": "https://www.coconutthaicuisine.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.coconutthaicuisine.com/"
+    },
+    {
+      "id": "hh-v2-6ef5c556ee50c7a6cb76",
+      "name": "El Asadero Prime Taqueria",
+      "area": "Bell Gardens",
+      "url": "https://elasaderoprimetaqueria.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://elasaderoprimetaqueria.com/"
+    },
+    {
+      "id": "hh-v2-5ceb6938035eaf87318e",
+      "name": "California Skewers",
+      "area": "Duarte",
+      "url": "https://californiaskewers.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://californiaskewers.com/"
+    },
+    {
+      "id": "hh-v2-8000d6b9b2cff1e62511",
+      "name": "Highly Likely",
+      "area": "West Adams",
+      "url": "https://www.itshighlylikely.com/location/west-adams",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.itshighlylikely.com/location/west-adams"
+    },
+    {
+      "id": "hh-v2-0ea0093abc2c3e65fda2",
+      "name": "Osborne Pizza Kitchen",
+      "area": "Canoga Park",
+      "url": "https://www.osbornepizzakitchen.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.osbornepizzakitchen.com/"
+    },
+    {
+      "id": "hh-v2-8fab9a3ae14247997e3a",
+      "name": "Baja'S Grill",
+      "area": "Koreatown",
+      "url": "https://bajasgrill.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://bajasgrill.com/"
+    },
+    {
+      "id": "hh-v2-c32edff5906d44b86e90",
+      "name": "Hilltop Coffee & Kitchen",
+      "area": "Inglewood",
+      "url": "https://www.findyourhilltop.com/locations",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.findyourhilltop.com/locations"
+    },
+    {
+      "id": "hh-v2-1792628b88b94900c006",
+      "name": "Sushi Akito",
+      "area": "Rancho Palos Verdes",
+      "url": "https://sushiakito.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sushiakito.com/"
+    },
+    {
+      "id": "hh-v2-0696b007891bb8ac2c08",
+      "name": "Highly Likely",
+      "area": "Studio City",
+      "url": "https://www.itshighlylikely.com/location/studio-city",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.itshighlylikely.com/location/studio-city"
+    },
+    {
+      "id": "hh-v2-05e9604fb5895faae298",
+      "name": "Highly Likely",
+      "area": "Highland Park",
+      "url": "https://www.itshighlylikely.com/location/highland-park",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.itshighlylikely.com/location/highland-park"
+    },
+    {
+      "id": "hh-v2-a668958a77692b917fac",
+      "name": "The Last Canteen",
+      "area": "Studio City",
+      "url": "https://www.thelastcanteen.com/",
+      "attempted": "2026-12-24",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thelastcanteen.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-8acc961d670d7d8b2033",
+      "name": "Adobe Cantina",
+      "area": "Agoura Hills",
+      "url": "https://www.adobecantina.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.adobecantina.com/"
+    },
+    {
+      "id": "hh-v2-2b7e7e67eb31dd4ddec0",
+      "name": "Hato Sushi",
+      "area": "Los Angeles",
+      "url": "https://www.hato-sushi.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.hato-sushi.com/"
+    },
+    {
+      "id": "hh-v2-0e25d53997abc5effe83",
+      "name": "Ubatuba Acai",
+      "area": "Burbank",
+      "url": "https://www.ubatubaacai.com/locations",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.ubatubaacai.com/locations"
+    },
+    {
+      "id": "hh-v2-f6b1cf19f84618c1fec6",
+      "name": "Grand Central Market",
+      "area": "Downtown LA",
+      "url": "https://grandcentralmarket.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://grandcentralmarket.com/"
+    },
+    {
+      "id": "hh-v2-7459e1acd6940f390d5d",
+      "name": "Tonir Cafe",
+      "area": "Burbank",
+      "url": "https://tonircafe.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://tonircafe.com/"
+    },
+    {
+      "id": "hh-v2-9c1e0fb3a80540570028",
+      "name": "The Ugly Mug Coffee House",
+      "area": "Burbank",
+      "url": "https://www.theuglymugcoffeehouseburbank.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.theuglymugcoffeehouseburbank.com/"
+    },
+    {
+      "id": "hh-v2-a76f5bbe9c7675a08dc2",
+      "name": "Toro Sushi & Poke House",
+      "area": "Burbank",
+      "url": "https://torosushipokehouse.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://torosushipokehouse.com/"
+    },
+    {
+      "id": "hh-v2-ca3fee8a296581c88be4",
+      "name": "Tokyoya Sushi",
+      "area": "Burbank",
+      "url": "https://tokyoyasushi.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://tokyoyasushi.com/"
     }
   ],
-  "candidateCheckTotal": 2336,
+  "candidateCheckTotal": 2357,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 121,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 914,
-  "menuChecks": 77,
-  "menuChecksTotal": 349,
+  "menuChecks": 1,
+  "menuChecksTotal": 350,
   "locationsWithDeals": 134,
   "verifiedDealItems": 1229,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 77
+    "menu missing, ambiguous, or inaccessible": 1
   }
 }
