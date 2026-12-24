@@ -20,6 +20,9 @@ PATHS = {"mlb": "/mlb/v1", "nba": "/v1", "nfl": "/nfl/v1"}
 LA = ZoneInfo("America/Los_Angeles")
 SCHEMA = 1
 HEARTBEAT = timedelta(hours=2)
+RECORD_REFRESH = timedelta(hours=6)
+RECORD_RETRY = timedelta(minutes=30)
+GAME_LIMITS = {"mlb": 162, "nba": 82, "nfl": 17}
 
 
 def utcstamp(dt):
@@ -166,6 +169,75 @@ def league_season(league, today):
     return today.year - (today.month < threshold)
 
 
+def record_season(league, today):
+    # Preseason belongs to the coming season, not last year's record.
+    return today.year - (league != "mlb" and today.month < 7)
+
+
+def regular_season_games(client, league, ids, season):
+    params = {"team_ids[]": list(ids.values()), "seasons[]": [season]}
+    if league == "nfl":
+        return client.list(league, "games", {**params, "season_types[]": [2]})
+    rows = client.list(league, "games", {**params, "season_type": "regular"})
+    if league == "nba":
+        # The NBA Cup counts except its championship. Some providers return
+        # Cup games under both filters; season_record deduplicates game IDs.
+        cup = client.list(league, "games", {**params, "season_type": "ist"})
+        for game in cup:
+            stage = game.get("ist_stage")
+            if not isinstance(stage, str) or not stage:
+                if game_state(game) == "final":
+                    raise ValueError("Final NBA Cup stage unavailable")
+                continue
+            if stage.casefold() != "championship":
+                rows.append(game)
+    return rows
+
+
+def season_record(games, league, team_id, season, now):
+    seen = set()
+    wins = losses = ties = 0
+    has_schedule = False
+    for game in games:
+        if game.get("season", season) != season:
+            continue
+        phase = game.get("season_type")
+        if league == "nfl" and phase not in (None, 2, "2", "regular"):
+            continue
+        if league == "mlb" and phase not in (None, "regular"):
+            continue
+        if league == "nba" and phase not in (None, "regular", "ist"):
+            continue
+        if game.get("postseason") is True or str(game.get("ist_stage") or "").casefold() == "championship":
+            continue
+        home = game.get("home_team") or {}
+        away = game.get("away_team" if league == "mlb" else "visitor_team") or {}
+        if team_id not in (home.get("id"), away.get("id")):
+            continue
+        has_schedule = True
+        if game_state(game) != "final":
+            continue
+        row = normalized(game, league, team_id, now)
+        if not row:
+            # Don't silently undercount a completed game.
+            raise ValueError("Unusable finalized game in season record")
+        if row["id"] in seen:
+            continue
+        seen.add(row["id"])
+        if row["score"] > row["opponentScore"]:
+            wins += 1
+        elif row["score"] < row["opponentScore"]:
+            losses += 1
+        elif league == "nfl":
+            ties += 1
+        else:
+            raise ValueError("Unexpected tied final")
+    if not has_schedule or wins + losses + ties > GAME_LIMITS[league]:
+        return None
+    return {"season": season, "wins": wins, "losses": losses, "ties": ties,
+            "checkedAt": utcstamp(now)}
+
+
 def find_ids(client, league, known):
     needed = TEAMS[league]
     ids = {slug: known.get(slug, {}).get("apiId") for slug in needed}
@@ -220,6 +292,9 @@ def refresh(client, previous, now):
                 # Full-season fallback
                 # can return the entire next schedule, which is still useful.
                 entry = {"apiId": id_, **picked}
+                for field in ("record", "recordAttemptAt"):
+                    if field in old:
+                        entry[field] = old[field]
                 old_data = {k: v for k, v in old.items() if k != "checkedAt"}
                 check = parse_time(old.get("checkedAt"))
                 # Avoid unnecessary commits off-game: refresh heartbeat every two
@@ -228,6 +303,41 @@ def refresh(client, previous, now):
                     now - check >= HEARTBEAT or entry["live"]) else old["checkedAt"]
                 updated[slug] = entry
                 successful += 1
+            # Batch a season-wide records refresh on new finals or periodically
+            # to avoid spending the Games API quota on every ticker poll.
+            rec_season = record_season(league, today)
+            due = []
+            for slug in ids:
+                old, entry = known.get(slug, {}), updated[slug]
+                record = entry.get("record") or {}
+                checked = parse_time(record.get("checkedAt"))
+                attempt = parse_time(old.get("recordAttemptAt"))
+                changed_final = record.get("lastFinalId") != (entry.get("last") or {}).get("id")
+                if record.get("season") != rec_season:
+                    entry.pop("record", None)
+                retry_ok = not attempt or not checked or attempt <= checked or now - attempt >= RECORD_RETRY
+                if not checked and attempt and now - attempt < RECORD_RETRY:
+                    retry_ok = False
+                if retry_ok and (record.get("season") != rec_season or not checked or
+                                 now - checked >= RECORD_REFRESH or changed_final):
+                    due.append(slug)
+            if due:
+                for slug in due:
+                    updated[slug]["recordAttemptAt"] = utcstamp(now)
+                    updated[slug]["checkedAt"] = utcstamp(now)
+                try:
+                    season_games = regular_season_games(client, league, {slug: ids[slug] for slug in due}, rec_season)
+                    for slug in due:
+                        value = season_record(season_games, league, ids[slug], rec_season, now)
+                        prior = updated[slug].get("record") or {}
+                        if value and (prior.get("season") != rec_season or
+                                      sum(value[k] for k in ("wins","losses","ties")) >=
+                                      sum(prior.get(k,0) for k in ("wins","losses","ties"))):
+                            value["lastFinalId"] = (updated[slug].get("last") or {}).get("id")
+                            updated[slug]["record"] = value
+                except Exception as exc:
+                    errors.append(f"{league} records: {type(exc).__name__}" +
+                                  (f" HTTP {exc.code}" if hasattr(exc, "code") else ""))
         except Exception as exc:
             # Never log request headers, token, or response body.
             errors.append(f"{league}: {type(exc).__name__}" + (f" HTTP {exc.code}" if hasattr(exc, "code") else ""))
