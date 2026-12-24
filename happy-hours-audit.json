@@ -2,27 +2,28 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 25,
-  "websiteResolutionTotal": 1946,
-  "targetedCandidateChecks": 13,
-  "generatedAt": "2026-12-23",
-  "trackedLocations": 364,
-  "eligibleLocations": 345,
-  "newLocations": 3,
+  "websitesResolved": 19,
+  "websiteResolutionTotal": 2125,
+  "targetedCandidateChecks": 10,
+  "generatedAt": "2026-12-24",
+  "trackedLocations": 366,
+  "eligibleLocations": 347,
+  "newLocations": 2,
   "rechecked": 0,
-  "candidateChecks": 25,
-  "candidatePool": 34823,
-  "withoutWebsite": 32443,
-  "withWebsite": 2380,
+  "candidateChecks": 23,
+  "candidatePool": 34826,
+  "withoutWebsite": 32427,
+  "withWebsite": 2399,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "no explicit recurring happy-hour schedule": 8,
-    "OCR ambiguous; manual review": 13,
-    "conflicting or multiple schedules": 1,
-    "schedule confirmed": 3
+    "venue check failed: InvalidURL": 2,
+    "no explicit recurring happy-hour schedule": 9,
+    "OCR ambiguous; manual review": 9,
+    "schedule confirmed": 2,
+    "HTTP 500": 1
   },
   "sourceRuns": {
     "Chain: Fogo de Chão": {
@@ -318,32 +319,32 @@
       "status": "cached"
     },
     "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-23T11:50:47.443288+00:00",
-      "lastFailure": "2026-12-23",
+      "lastAttempt": "2026-12-24T11:57:16.190579+00:00",
+      "lastFailure": "2026-12-24",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "retry tomorrow"
+      "status": "unavailable"
     },
     "Dine LA": {
-      "updated": "2026-12-23",
-      "lastAttempt": "2026-12-24T00:50:30.291865+00:00",
+      "updated": "2026-12-24",
+      "lastAttempt": "2026-12-24T11:57:16.861277+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 35,
-      "websiteHints": 35,
-      "cursor": 140,
+      "linked": 39,
+      "websiteHints": 39,
+      "cursor": 168,
       "totalLinks": 526,
       "more": true,
       "status": "partial; more next run"
     },
     "Visit Burbank": {
-      "updated": "2026-12-23",
-      "lastAttempt": "2026-12-24T00:52:24.262922+00:00",
+      "updated": "2026-12-24",
+      "lastAttempt": "2026-12-24T11:58:51.941028+00:00",
       "version": 4,
-      "pages": 14,
-      "linked": 5,
-      "websiteHints": 5,
-      "cursor": 184,
+      "pages": 17,
+      "linked": 7,
+      "websiteHints": 7,
+      "cursor": 200,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -559,11 +560,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 101,
+      "hasWebsite": 105,
       "tracked": 13,
       "eligible": 13,
-      "awaitingWebsite": 505,
-      "candidateChecked": 97,
+      "awaitingWebsite": 501,
+      "candidateChecked": 101,
       "review": 0
     },
     "Burkbank": {
@@ -586,11 +587,11 @@
     },
     "Canoga Park": {
       "candidates": 264,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 256,
-      "candidateChecked": 8,
+      "awaitingWebsite": 255,
+      "candidateChecked": 9,
       "review": 0
     },
     "Canyon Country": {
@@ -793,11 +794,11 @@
     },
     "Covina": {
       "candidates": 245,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 242,
-      "candidateChecked": 3,
+      "awaitingWebsite": 241,
+      "candidateChecked": 4,
       "review": 0
     },
     "Crenshaw": {
@@ -847,11 +848,11 @@
     },
     "Downey": {
       "candidates": 406,
-      "hasWebsite": 11,
-      "tracked": 2,
-      "eligible": 2,
-      "awaitingWebsite": 395,
-      "candidateChecked": 11,
+      "hasWebsite": 12,
+      "tracked": 3,
+      "eligible": 3,
+      "awaitingWebsite": 394,
+      "candidateChecked": 12,
       "review": 0
     },
     "Downtown": {
@@ -901,11 +902,11 @@
     },
     "Downtown LA": {
       "candidates": 908,
-      "hasWebsite": 55,
+      "hasWebsite": 56,
       "tracked": 17,
       "eligible": 16,
-      "awaitingWebsite": 853,
-      "candidateChecked": 52,
+      "awaitingWebsite": 852,
+      "candidateChecked": 53,
       "review": 1
     },
     "Downtown LA / Chinatown": {
@@ -1027,11 +1028,11 @@
     },
     "El Monte": {
       "candidates": 275,
-      "hasWebsite": 3,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 272,
-      "candidateChecked": 3,
+      "awaitingWebsite": 270,
+      "candidateChecked": 5,
       "review": 0
     },
     "El Segundo": {
@@ -1108,11 +1109,11 @@
     },
     "Glendora": {
       "candidates": 199,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 197,
-      "candidateChecked": 2,
+      "awaitingWebsite": 196,
+      "candidateChecked": 3,
       "review": 0
     },
     "Gorman": {
@@ -1530,12 +1531,12 @@
       "review": 0
     },
     "Los Angeles": {
-      "candidates": 4977,
-      "hasWebsite": 278,
+      "candidates": 4978,
+      "hasWebsite": 280,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 4699,
-      "candidateChecked": 276,
+      "awaitingWebsite": 4698,
+      "candidateChecked": 278,
       "review": 0
     },
     "Los Feliz": {
@@ -1567,11 +1568,11 @@
     },
     "Manhattan Beach": {
       "candidates": 214,
-      "hasWebsite": 17,
+      "hasWebsite": 18,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 197,
-      "candidateChecked": 15,
+      "awaitingWebsite": 196,
+      "candidateChecked": 16,
       "review": 0
     },
     "Mar Vista": {
@@ -1675,11 +1676,11 @@
     },
     "Mission Hills": {
       "candidates": 48,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 44,
-      "candidateChecked": 4,
+      "awaitingWebsite": 43,
+      "candidateChecked": 5,
       "review": 0
     },
     "Monrovia": {
@@ -1792,11 +1793,11 @@
     },
     "Northridge": {
       "candidates": 388,
-      "hasWebsite": 14,
-      "tracked": 4,
-      "eligible": 3,
-      "awaitingWebsite": 374,
-      "candidateChecked": 12,
+      "hasWebsite": 15,
+      "tracked": 5,
+      "eligible": 4,
+      "awaitingWebsite": 373,
+      "candidateChecked": 13,
       "review": 1
     },
     "Northridge East": {
@@ -1873,11 +1874,11 @@
     },
     "Pacoima": {
       "candidates": 119,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 117,
-      "candidateChecked": 2,
+      "awaitingWebsite": 116,
+      "candidateChecked": 3,
       "review": 0
     },
     "Paldmale": {
@@ -2205,12 +2206,12 @@
       "review": 0
     },
     "Santa Monica": {
-      "candidates": 693,
-      "hasWebsite": 78,
+      "candidates": 694,
+      "hasWebsite": 80,
       "tracked": 37,
       "eligible": 35,
-      "awaitingWebsite": 615,
-      "candidateChecked": 73,
+      "awaitingWebsite": 614,
+      "candidateChecked": 75,
       "review": 2
     },
     "Saugus": {
@@ -2709,11 +2710,11 @@
       "review": 0
     },
     "Westwood": {
-      "candidates": 179,
+      "candidates": 180,
       "hasWebsite": 18,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 161,
+      "awaitingWebsite": 162,
       "candidateChecked": 17,
       "review": 0
     },
@@ -10384,7 +10385,7 @@
       "name": "K's Bistro by Kanpai",
       "area": "Westchester",
       "url": "https://kanpai-sushi.net/",
-      "attempted": "2026-12-21",
+      "attempted": "2026-12-24",
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
@@ -17452,7 +17453,7 @@
       "name": "Ootoro",
       "area": "Downtown LA / Chinatown",
       "url": "https://www.ootorosushi.com/online_order.php?store=3",
-      "attempted": "2026-12-21",
+      "attempted": "2026-12-24",
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
@@ -20519,10 +20520,11 @@
       "name": "Rainbow Bar & Grill",
       "area": "West Hollywood",
       "url": "https://www.rainbowbarandgrill.com/",
-      "attempted": "2026-12-21",
-      "status": "request unavailable",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
       "candidate": true,
-      "retryDays": 3
+      "retryDays": 45,
+      "source": "https://www.rainbowbarandgrill.com/"
     },
     {
       "id": "hh-v2-bb86d95f9fe4a09e41da",
@@ -24987,7 +24989,7 @@
       "name": "Sorriso Ristorante & Bar",
       "area": "Pasadena",
       "url": "https://www.sorrisopasadena.com/",
-      "attempted": "2026-12-21",
+      "attempted": "2026-12-24",
       "status": "HTTP 500",
       "candidate": true,
       "retryDays": 3
@@ -28388,19 +28390,230 @@
       "retryDays": 45,
       "source": "https://www.descansorestaurantla.com/happyhour",
       "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-782b2c3b25962881fa48",
+      "name": "Action Lanes",
+      "area": "El Monte",
+      "url": "https://actionlanes.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://actionlanes.com/"
+    },
+    {
+      "id": "hh-v2-06afce6358e7944c2e0c",
+      "name": "Szechwan Inn",
+      "area": "Canoga Park",
+      "url": "https://szechwaninn.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://szechwaninn.com/"
+    },
+    {
+      "id": "hh-v2-8560224aa6daf5564ef0",
+      "name": "Rosalie",
+      "area": "Covina",
+      "url": "https://www.rosaliecovina.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.rosaliecovina.com/"
+    },
+    {
+      "id": "hh-v2-5ad729fc361ff6352c62",
+      "name": "Gabacho",
+      "area": "Glendora",
+      "url": "https://gabachoglendora.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://gabachoglendora.com/"
+    },
+    {
+      "id": "hh-v2-d8f392f95fffe5c8b534",
+      "name": "Ay Mi Pa Northridge",
+      "area": "Northridge",
+      "url": "https://aymipa.com/contact-us/",
+      "attempted": "2026-12-24",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://aymipa.com/happy-hour/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-312b225906df0630f790",
+      "name": "Fishing With Dynamite",
+      "area": "Manhattan Beach",
+      "url": "https://eatfwd.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://eatfwd.com/"
+    },
+    {
+      "id": "hh-v2-92d919a127a823e747ee",
+      "name": "Little Skewers",
+      "area": "El Monte",
+      "url": "https://www.littleskewers.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.littleskewers.com/"
+    },
+    {
+      "id": "hh-v2-e35fbb17a925f9c549ca",
+      "name": "Mandarin Island",
+      "area": "Mission Hills",
+      "url": "https://www.mandarinislandmissionhills.com/",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.mandarinislandmissionhills.com/"
+    },
+    {
+      "id": "hh-v2-6588f4af801314922f46",
+      "name": "Myke'S Cafe Inc",
+      "area": "Pacoima",
+      "url": "https://mykescafe.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://mykescafe.com/"
+    },
+    {
+      "id": "hh-v2-8df7b52b1a6b0e3291c8",
+      "name": "Gaucho Grill",
+      "area": "Downey",
+      "url": "https://www.gauchogrill.com/",
+      "attempted": "2026-12-24",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.gauchogrill.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-1a6f4f8b77a212eb4e13",
+      "name": "Esterel",
+      "area": "Los Angeles",
+      "url": "https://sofitel.accor.com/en/hotels/0937.html",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sofitel.accor.com/en/hotels/0937.html"
+    },
+    {
+      "id": "hh-v2-2f0f62a318db66f05d4a",
+      "name": "Tallyrand",
+      "area": "Burbank",
+      "url": "https://www.thetallyrand.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.thetallyrand.com/"
+    },
+    {
+      "id": "hh-v2-b8ffaecd526bd133f0e3",
+      "name": "Hotel Figueroa",
+      "area": "Downtown LA",
+      "url": "https://www.hotelfigueroa.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.hotelfigueroa.com/"
+    },
+    {
+      "id": "hh-v2-480a51a80cae23dba983",
+      "name": "Fia Steak",
+      "area": "Santa Monica",
+      "url": "https://www.fiasteak.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.fiasteak.com/"
+    },
+    {
+      "id": "hh-v2-6ab40d76ea6c8ea4008f",
+      "name": "Sofitel Los Angeles",
+      "area": "Los Angeles",
+      "url": "https://sofitel.accor.com/en/hotels/0937.html",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sofitel.accor.com/en/hotels/0937.html"
+    },
+    {
+      "id": "hh-v2-2f746e9e69eca94d771a",
+      "name": "Sweetfin",
+      "area": "Burbank",
+      "url": "https://www.sweetfin.com/locations",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.sweetfin.com/locations"
+    },
+    {
+      "id": "hh-v2-a040574ac1ddc21f60c9",
+      "name": "Fia Restaurant",
+      "area": "Santa Monica",
+      "url": "https://www.fiarestaurant.com/",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.fiarestaurant.com/"
+    },
+    {
+      "id": "hh-v2-42c9f20bc8a141b6d01f",
+      "name": "Supreme Crab",
+      "area": "Burbank",
+      "url": "https://www.supremecrabayce.com/locations",
+      "attempted": "2026-12-24",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.supremecrabayce.com/locations"
+    },
+    {
+      "id": "hh-v2-557a8ccfb8af1c1c257d",
+      "name": "Sweetgreen",
+      "area": "Burbank",
+      "url": "https://www.sweetgreen.com/locations",
+      "attempted": "2026-12-24",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.sweetgreen.com/locations"
     }
   ],
-  "candidateCheckTotal": 2317,
+  "candidateCheckTotal": 2336,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 121,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 914,
-  "menuChecks": 3,
-  "menuChecksTotal": 347,
+  "menuChecks": 77,
+  "menuChecksTotal": 349,
   "locationsWithDeals": 134,
   "verifiedDealItems": 1229,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 3
+    "menu missing, ambiguous, or inaccessible": 77
   }
 }
