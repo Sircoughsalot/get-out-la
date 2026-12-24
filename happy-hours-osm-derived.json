@@ -25,7 +25,11 @@
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
-      "osm": "node/13124016847"
+      "osm": "node/13124016847",
+      "menuCheck": {
+        "attempted": "2026-12-23",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-b6a6241b708fb18e421d",
@@ -53,7 +57,11 @@
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
-      "osm": "node/13653823690"
+      "osm": "node/13653823690",
+      "menuCheck": {
+        "attempted": "2026-12-23",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-2b414e574888ca6a9598",
@@ -89,7 +97,11 @@
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
-      "osm": "way/461862619"
+      "osm": "way/461862619",
+      "menuCheck": {
+        "attempted": "2026-12-23",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-429992e057609fa2be9b",
@@ -125,7 +137,11 @@
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
-      "osm": "way/1264391993"
+      "osm": "way/1264391993",
+      "menuCheck": {
+        "attempted": "2026-12-23",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     },
     {
       "id": "hh-v2-5bf31d1544729228766e",
@@ -156,8 +172,136 @@
       "verificationMethod": "official HTML",
       "osm": "node/11671344249",
       "menuCheck": {
-        "attempted": "2026-12-20",
-        "status": "menu missing, ambiguous, or inaccessible"
+        "attempted": "2026-12-23",
+        "status": "confirmed"
+      },
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-23",
+        "sourceUrl": "https://www.plantarestaurants.com/washington-dc-location/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "PRETTY IN BRINE | WATERMELON ‘TINI",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "LYCHEE KEEN | LYCHEE ‘TINI",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "TOFFEE NOIR | CLASSIC ESPRESSO ‘TINI",
+            "kind": "drink",
+            "priceCents": 1200
+          },
+          {
+            "name": "HUGO SPRITZ",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "APEROL SPRITZ",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "NO SIN & TONIC | NON-ALCOHOLIC",
+            "kind": "drink",
+            "priceCents": 900
+          },
+          {
+            "name": "SELECT WINES",
+            "kind": "wine",
+            "priceCents": 900
+          },
+          {
+            "name": "SELECT BEERS",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "SPICY TUNA MAKI ROLL",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "CRISPY RICE",
+            "kind": "drink",
+            "priceCents": 900
+          },
+          {
+            "name": "KIMCHI BAOS",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "STEAMED EDAMAME DUMPLINGS",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "CHICK’N FRIED MUSHROOMS",
+            "kind": "food",
+            "priceCents": 700
+          },
+          {
+            "name": "JAPANESE SWEET POTATO",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "THE GOLDEN TRINITY",
+            "kind": "food",
+            "priceCents": 5000
+          },
+          {
+            "name": "MIDNIGHT RESERVE",
+            "kind": "food",
+            "priceCents": 4800
+          },
+          {
+            "name": "PRETTY IN BRINE | WATERMELON MARTINI",
+            "kind": "cocktail",
+            "priceCents": 2000
+          },
+          {
+            "name": "LYCHEE KEEN | LYCHEE MARTINI",
+            "kind": "cocktail",
+            "priceCents": 2000
+          },
+          {
+            "name": "TOFFEE NOIR | CLASSIC ESPRESSO MARTINI",
+            "kind": "cocktail",
+            "priceCents": 2200
+          },
+          {
+            "name": "TOKYO BLOSSOM | JAPANESE SPRITZ",
+            "kind": "cocktail",
+            "priceCents": 2000
+          },
+          {
+            "name": "CHERRY SMOKESHOW | SIDECAR",
+            "kind": "cocktail",
+            "priceCents": 1900
+          },
+          {
+            "name": "RIO PASSION PROJECT | CAIPIRINHA",
+            "kind": "cocktail",
+            "priceCents": 1800
+          },
+          {
+            "name": "GUAVA GOOD TIME | DARK & STORMY",
+            "kind": "cocktail",
+            "priceCents": 1900
+          },
+          {
+            "name": "VELVET ROPE | BOULEVARDIER",
+            "kind": "cocktail",
+            "priceCents": 2000
+          }
+        ]
       }
     },
     {

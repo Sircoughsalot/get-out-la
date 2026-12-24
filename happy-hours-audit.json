@@ -2,26 +2,26 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 23,
-  "websiteResolutionTotal": 1767,
-  "targetedCandidateChecks": 12,
+  "websitesResolved": 25,
+  "websiteResolutionTotal": 1946,
+  "targetedCandidateChecks": 13,
   "generatedAt": "2026-12-23",
-  "trackedLocations": 361,
-  "eligibleLocations": 342,
+  "trackedLocations": 364,
+  "eligibleLocations": 345,
   "newLocations": 3,
   "rechecked": 0,
-  "candidateChecks": 23,
-  "candidatePool": 34819,
-  "withoutWebsite": 32464,
-  "withWebsite": 2355,
+  "candidateChecks": 25,
+  "candidatePool": 34823,
+  "withoutWebsite": 32443,
+  "withWebsite": 2380,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
+    "no explicit recurring happy-hour schedule": 8,
+    "OCR ambiguous; manual review": 13,
     "conflicting or multiple schedules": 1,
-    "OCR ambiguous; manual review": 10,
-    "no explicit recurring happy-hour schedule": 9,
     "schedule confirmed": 3
   },
   "sourceRuns": {
@@ -326,24 +326,24 @@
     },
     "Dine LA": {
       "updated": "2026-12-23",
-      "lastAttempt": "2026-12-23T19:19:10.427551+00:00",
+      "lastAttempt": "2026-12-24T00:50:30.291865+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 41,
-      "websiteHints": 41,
-      "cursor": 112,
-      "totalLinks": 525,
+      "linked": 35,
+      "websiteHints": 35,
+      "cursor": 140,
+      "totalLinks": 526,
       "more": true,
       "status": "partial; more next run"
     },
     "Visit Burbank": {
       "updated": "2026-12-23",
-      "lastAttempt": "2026-12-23T19:20:57.746050+00:00",
+      "lastAttempt": "2026-12-24T00:52:24.262922+00:00",
       "version": 4,
-      "pages": 17,
-      "linked": 7,
-      "websiteHints": 7,
-      "cursor": 168,
+      "pages": 14,
+      "linked": 5,
+      "websiteHints": 5,
+      "cursor": 184,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -379,20 +379,20 @@
     },
     "Alhambra": {
       "candidates": 308,
-      "hasWebsite": 61,
+      "hasWebsite": 62,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 247,
-      "candidateChecked": 61,
+      "awaitingWebsite": 246,
+      "candidateChecked": 62,
       "review": 0
     },
     "Altadena": {
       "candidates": 38,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 36,
-      "candidateChecked": 2,
+      "awaitingWebsite": 35,
+      "candidateChecked": 3,
       "review": 0
     },
     "Arcadia": {
@@ -514,11 +514,11 @@
     },
     "Beverly Hills": {
       "candidates": 334,
-      "hasWebsite": 37,
+      "hasWebsite": 38,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 297,
-      "candidateChecked": 35,
+      "awaitingWebsite": 296,
+      "candidateChecked": 36,
       "review": 0
     },
     "Big Pines": {
@@ -559,11 +559,11 @@
     },
     "Burbank": {
       "candidates": 606,
-      "hasWebsite": 99,
-      "tracked": 12,
-      "eligible": 12,
-      "awaitingWebsite": 507,
-      "candidateChecked": 95,
+      "hasWebsite": 101,
+      "tracked": 13,
+      "eligible": 13,
+      "awaitingWebsite": 505,
+      "candidateChecked": 97,
       "review": 0
     },
     "Burkbank": {
@@ -604,11 +604,11 @@
     },
     "Carson": {
       "candidates": 303,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 299,
-      "candidateChecked": 4,
+      "awaitingWebsite": 298,
+      "candidateChecked": 5,
       "review": 0
     },
     "Castaic": {
@@ -757,11 +757,11 @@
     },
     "Commerce": {
       "candidates": 105,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 104,
-      "candidateChecked": 1,
+      "awaitingWebsite": 103,
+      "candidateChecked": 2,
       "review": 0
     },
     "Compton": {
@@ -820,11 +820,11 @@
     },
     "Culver City": {
       "candidates": 384,
-      "hasWebsite": 20,
+      "hasWebsite": 21,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 364,
-      "candidateChecked": 19,
+      "awaitingWebsite": 363,
+      "candidateChecked": 20,
       "review": 0
     },
     "Delthome": {
@@ -910,11 +910,11 @@
     },
     "Downtown LA / Chinatown": {
       "candidates": 408,
-      "hasWebsite": 95,
+      "hasWebsite": 96,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 313,
-      "candidateChecked": 93,
+      "awaitingWebsite": 312,
+      "candidateChecked": 94,
       "review": 0
     },
     "Downtown Lancaster": {
@@ -1108,11 +1108,11 @@
     },
     "Glendora": {
       "candidates": 199,
-      "hasWebsite": 1,
+      "hasWebsite": 2,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 198,
-      "candidateChecked": 1,
+      "awaitingWebsite": 197,
+      "candidateChecked": 2,
       "review": 0
     },
     "Gorman": {
@@ -1207,11 +1207,11 @@
     },
     "Hermosa Beach": {
       "candidates": 153,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 135,
-      "candidateChecked": 17,
+      "awaitingWebsite": 134,
+      "candidateChecked": 18,
       "review": 0
     },
     "Highland Park": {
@@ -1414,11 +1414,11 @@
     },
     "Lakewood": {
       "candidates": 256,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 249,
-      "candidateChecked": 7,
+      "awaitingWebsite": 248,
+      "candidateChecked": 8,
       "review": 0
     },
     "Lancaster": {
@@ -1530,12 +1530,12 @@
       "review": 0
     },
     "Los Angeles": {
-      "candidates": 4974,
-      "hasWebsite": 274,
-      "tracked": 4,
-      "eligible": 4,
-      "awaitingWebsite": 4700,
-      "candidateChecked": 272,
+      "candidates": 4977,
+      "hasWebsite": 278,
+      "tracked": 5,
+      "eligible": 5,
+      "awaitingWebsite": 4699,
+      "candidateChecked": 276,
       "review": 0
     },
     "Los Feliz": {
@@ -1603,11 +1603,11 @@
     },
     "Maywood": {
       "candidates": 76,
-      "hasWebsite": 0,
+      "hasWebsite": 1,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 76,
-      "candidateChecked": 0,
+      "awaitingWebsite": 75,
+      "candidateChecked": 1,
       "review": 0
     },
     "McManus": {
@@ -1971,12 +1971,12 @@
       "review": 0
     },
     "Pico Rivera": {
-      "candidates": 207,
-      "hasWebsite": 3,
+      "candidates": 208,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
       "awaitingWebsite": 204,
-      "candidateChecked": 3,
+      "candidateChecked": 4,
       "review": 0
     },
     "Playa Del Rey": {
@@ -2062,11 +2062,11 @@
     },
     "Redondo Beach": {
       "candidates": 391,
-      "hasWebsite": 13,
+      "hasWebsite": 14,
       "tracked": 7,
       "eligible": 6,
-      "awaitingWebsite": 378,
-      "candidateChecked": 13,
+      "awaitingWebsite": 377,
+      "candidateChecked": 14,
       "review": 1
     },
     "Reseda": {
@@ -2179,11 +2179,11 @@
     },
     "San Pedro": {
       "candidates": 218,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 1,
       "eligible": 0,
-      "awaitingWebsite": 200,
-      "candidateChecked": 18,
+      "awaitingWebsite": 199,
+      "candidateChecked": 19,
       "review": 1
     },
     "Santa Clarita": {
@@ -2368,11 +2368,11 @@
     },
     "Studio City": {
       "candidates": 277,
-      "hasWebsite": 19,
+      "hasWebsite": 20,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 258,
-      "candidateChecked": 18,
+      "awaitingWebsite": 257,
+      "candidateChecked": 19,
       "review": 0
     },
     "Sun Valley": {
@@ -2413,20 +2413,20 @@
     },
     "Tarzana": {
       "candidates": 131,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 125,
-      "candidateChecked": 6,
+      "awaitingWebsite": 124,
+      "candidateChecked": 7,
       "review": 0
     },
     "Temple City": {
       "candidates": 118,
-      "hasWebsite": 14,
+      "hasWebsite": 15,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 104,
-      "candidateChecked": 14,
+      "awaitingWebsite": 103,
+      "candidateChecked": 15,
       "review": 0
     },
     "Terminal Island": {
@@ -2656,11 +2656,11 @@
     },
     "West Hollywood": {
       "candidates": 460,
-      "hasWebsite": 106,
-      "tracked": 24,
-      "eligible": 22,
-      "awaitingWebsite": 354,
-      "candidateChecked": 102,
+      "hasWebsite": 107,
+      "tracked": 25,
+      "eligible": 23,
+      "awaitingWebsite": 353,
+      "candidateChecked": 103,
       "review": 2
     },
     "West LA": {
@@ -2773,11 +2773,11 @@
     },
     "Woodland Hills": {
       "candidates": 315,
-      "hasWebsite": 19,
+      "hasWebsite": 20,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 296,
-      "candidateChecked": 17,
+      "awaitingWebsite": 295,
+      "candidateChecked": 18,
       "review": 0
     },
     "Wrightwood": {
@@ -28110,21 +28110,297 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://primepizza.com/locations"
+    },
+    {
+      "id": "hh-v2-379b2151b952a76a25bb",
+      "name": "Student Days Rice Noodles Bbq",
+      "area": "Alhambra",
+      "url": "https://studentdaysricenoodlesbbq.com/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://studentdaysricenoodlesbbq.com/"
+    },
+    {
+      "id": "hh-v2-5438a3b1bb76a480cee7",
+      "name": "Lucky Star Cafe",
+      "area": "Carson",
+      "url": "https://luckystarcafe.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://luckystarcafe.com/"
+    },
+    {
+      "id": "hh-v2-a57783e9d51b4addfa89",
+      "name": "Cargo Snack Shack",
+      "area": "Downtown LA / Chinatown",
+      "url": "https://cargosnackshack.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://cargosnackshack.com/"
+    },
+    {
+      "id": "hh-v2-acd46ce23fd4d949eceb",
+      "name": "Prime Pizza",
+      "area": "Altadena",
+      "url": "https://primepizza.com/locations",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://primepizza.com/locations"
+    },
+    {
+      "id": "hh-v2-4179f0404e9d0e34e8a9",
+      "name": "El Taco Buchon",
+      "area": "Commerce",
+      "url": "https://eltacobuchon.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://eltacobuchon.com/"
+    },
+    {
+      "id": "hh-v2-1e67de76a500f3590896",
+      "name": "Jasmine Hana Sushi & Thai",
+      "area": "San Pedro",
+      "url": "https://jasminehanasushithai.com/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://jasminehanasushithai.com/"
+    },
+    {
+      "id": "hh-v2-540d08aa1d14a1fc2fe1",
+      "name": "Cho Cho San",
+      "area": "Tarzana",
+      "url": "https://www.chochosan.com/location",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.chochosan.com/location"
+    },
+    {
+      "id": "hh-v2-b47fc55697b2cce9cbf7",
+      "name": "Mikiya",
+      "area": "Temple City",
+      "url": "https://mikiyatemplecity.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://mikiyatemplecity.com/"
+    },
+    {
+      "id": "hh-v2-98c9d42455dd2b0177fb",
+      "name": "Glendora Continental",
+      "area": "Glendora",
+      "url": "https://www.glendoracontinental.com/",
+      "attempted": "2026-12-23",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.glendoracontinental.com/bar-specials"
+    },
+    {
+      "id": "hh-v2-7bcd527616a83a03f2a4",
+      "name": "Mariscos El Vago",
+      "area": "Maywood",
+      "url": "https://www.mariscoselvago.com/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.mariscoselvago.com/"
+    },
+    {
+      "id": "hh-v2-d8afb5dd42ba254b98d0",
+      "name": "Hermosa Saloon",
+      "area": "Hermosa Beach",
+      "url": "https://hermosasaloon.com/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://hermosasaloon.com/"
+    },
+    {
+      "id": "hh-v2-8d72eff1d1c91500eac5",
+      "name": "The Starlight Cabaret",
+      "area": "Studio City",
+      "url": "https://thestarlightcabaret.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://thestarlightcabaret.com/"
+    },
+    {
+      "id": "hh-v2-809ec76e096016e88246",
+      "name": "Deux Bistro",
+      "area": "Woodland Hills",
+      "url": "https://deuxbistrowh.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://deuxbistrowh.com/"
+    },
+    {
+      "id": "hh-v2-25d18e152bdd343e2716",
+      "name": "Dal Rae",
+      "area": "Pico Rivera",
+      "url": "https://www.dalrae.com/location/dal-rae-restaurant/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.dalrae.com/location/dal-rae-restaurant/"
+    },
+    {
+      "id": "hh-v2-094343b559598f8387e7",
+      "name": "George'S Greek Cafe",
+      "area": "Lakewood",
+      "url": "https://www.georgesgreekcafelakewood.com/",
+      "attempted": "2026-12-23",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.georgesgreekcafelakewood.com/"
+    },
+    {
+      "id": "hh-v2-d7b54300c0891a0b7167",
+      "name": "Dear John'S",
+      "area": "Culver City",
+      "url": "https://www.dearjohnsbar.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.dearjohnsbar.com/"
+    },
+    {
+      "id": "hh-v2-eb7e93a3b76293b922a1",
+      "name": "Confections By Kirari West",
+      "area": "Redondo Beach",
+      "url": "https://confectionskw.com/pages/contact",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://confectionskw.com/pages/contact"
+    },
+    {
+      "id": "hh-v2-52b86bdcc601dbba8499",
+      "name": "The Maybourne Beverly Hills",
+      "area": "Beverly Hills",
+      "url": "https://www.dantebeverlyhills.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.dantebeverlyhills.com/"
+    },
+    {
+      "id": "hh-v2-53061c2bfac7746a4bbc",
+      "name": "Four Seasons Hotel Los Angeles",
+      "area": "Los Angeles",
+      "url": "https://www.culinarestaurant.com/location/four-seasons-los-angeles-culina/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.culinarestaurant.com/location/four-seasons-los-angeles-culina/"
+    },
+    {
+      "id": "hh-v2-21cd38f77d8016f97f1b",
+      "name": "Sotta",
+      "area": "Burbank",
+      "url": "https://sottala.com/location/sotta/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://sottala.com/location/sotta/"
+    },
+    {
+      "id": "hh-v2-07d18778d82252f3b8e6",
+      "name": "Darling By Sean Brock",
+      "area": "West Hollywood",
+      "url": "https://www.darling.la/",
+      "attempted": "2026-12-23",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.darling.la/menu/happy-hour",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-553140d3c1db09ab26b6",
+      "name": "The Delphi",
+      "area": "Los Angeles",
+      "url": "https://www.denaesdiner.com/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.denaesdiner.com/"
+    },
+    {
+      "id": "hh-v2-8e6309355fe386d6f1b3",
+      "name": "The Smoke House",
+      "area": "Burbank",
+      "url": "https://www.smokehouse1946.com/",
+      "attempted": "2026-12-23",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.smokehouse1946.com/specials",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-6139cb451809b8156fbe",
+      "name": "Culina",
+      "area": "Los Angeles",
+      "url": "https://www.culinarestaurant.com/location/four-seasons-los-angeles-culina/",
+      "attempted": "2026-12-23",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.culinarestaurant.com/location/four-seasons-los-angeles-culina/"
+    },
+    {
+      "id": "hh-v2-e6a6457ccf7fcb03347f",
+      "name": "Descanso Restaurant",
+      "area": "Los Angeles",
+      "url": "https://www.descansorestaurantla.com/",
+      "attempted": "2026-12-23",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.descansorestaurantla.com/happyhour",
+      "method": "official HTML"
     }
   ],
-  "candidateCheckTotal": 2292,
+  "candidateCheckTotal": 2317,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 121,
   "locationsWithUnpricedItemsOnly": 13,
   "verifiedPricedItems": 914,
-  "menuChecks": 55,
-  "menuChecksTotal": 344,
+  "menuChecks": 3,
+  "menuChecksTotal": 347,
   "locationsWithDeals": 134,
   "verifiedDealItems": 1229,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 40,
-    "confirmed": 2,
-    "official website unavailable": 13
+    "menu missing, ambiguous, or inaccessible": 3
   }
 }
