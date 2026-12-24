@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone, timedelta
 from tools.refresh_sports_scores import (
-    Client, refresh, normalized, pick_games, league_season, utcstamp
+    Client, refresh, normalized, pick_games, league_season, utcstamp, season_record, regular_season_games
 )
 
 NOW = datetime(2026, 12, 20, 20, tzinfo=timezone.utc)
@@ -18,7 +18,7 @@ def game(id_, league, team, day, state, own=10, opp=8, home=True):
     if league == "mlb":
         g.update(away_team=a, home_team_data={"runs":hs}, away_team_data={"runs":vs}, season_type="regular")
     else:
-        g.update(visitor_team=a, home_team_score=hs, visitor_team_score=vs)
+        g.update(visitor_team=a, home_team_score=hs, visitor_team_score=vs, season_type=2 if league=="nfl" else "regular")
     return g
 
 class API:
@@ -39,7 +39,14 @@ class API:
         if league in self.fail: raise OSError("fixture outage")
         if resource=="teams": return self.teams[league]
         rows=self.games[league]
-        return [g for g in rows if g["date"][:10] in params.get("dates[]",[]) or "seasons[]" in params]
+        rows=[g for g in rows if g["date"][:10] in params.get("dates[]",[]) or "seasons[]" in params]
+        if "season_type" in params:
+            rows=[g for g in rows if g.get("season_type")==params["season_type"]]
+        if "season_types[]" in params:
+            rows=[g for g in rows if g.get("season_type") in params["season_types[]"]]
+        if "team_ids[]" in params:
+            rows=[g for g in rows if any(g.get(k,{}).get("id") in params["team_ids[]"] for k in ("home_team","visitor_team","away_team"))]
+        return rows
 
 class TestScores(unittest.TestCase):
     def test_mlb_away_and_la_date(self):
@@ -95,6 +102,26 @@ class TestScores(unittest.TestCase):
         c.request=fake
         self.assertEqual(c.list("nba","games",{"team_ids[]":[15,13]}),[{"id":1},{"id":2}])
         self.assertEqual(calls[1]["cursor"],8)
+    def test_record_counts_completed_regular_games_once(self):
+        api=API()
+        out,errors,count=refresh(api,{},NOW)
+        self.assertEqual((errors,count),([],5))
+        self.assertEqual(out["teams"]["lakers"]["record"]["wins"],1)
+        self.assertEqual(out["teams"]["clippers"]["record"]["losses"],1)
+        self.assertEqual(out["teams"]["chargers"]["record"]["ties"],1)
+        win=game(100,"nba",LAKERS,"2026-12-01T19:00:00Z","final",100,90)
+        cup={**win,"id":101,"season_type":"ist","ist_stage":"West Quarterfinal"}
+        champ={**cup,"id":102,"ist_stage":"Championship"}
+        playoff={**win,"id":103,"season_type":"playoffs"}
+        record=season_record([win,win,cup,champ,playoff],"nba",15,2026,NOW)
+        self.assertEqual((record["wins"],record["losses"],record["ties"]),(2,0,0))
+    def test_record_refresh_after_new_final(self):
+        api=API();old,_,_=refresh(api,{},NOW)
+        api.games["nba"].append(game(41,"nba",LAKERS,"2026-12-20T19:30:00Z","final",120,111))
+        new,errors,count=refresh(api,old,NOW+timedelta(minutes=5))
+        self.assertEqual((errors,count),([],5))
+        self.assertEqual(new["teams"]["lakers"]["record"]["wins"],2)
+        self.assertEqual(new["teams"]["clippers"]["record"],old["teams"]["clippers"]["record"])
     def test_preseason_excluded(self):
         g=game(1,"mlb",DODGERS,"2026-03-01T21:00:00Z","final")
         g["season_type"]="spring_training"
