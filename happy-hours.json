@@ -20625,6 +20625,91 @@
         "attempted": "2026-12-24",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-b327cff65d1ba40f403a",
+      "name": "Jaime Taqueria",
+      "area": "El Segundo",
+      "address": "450 MAIN ST, EL SEGUNDO, CA 90245",
+      "url": "https://jaimetaqueria.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://jaimetaqueria.com/",
+      "sourceUrl": "https://jaimetaqueria.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-24",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "El Segundo",
+      "menuCheck": {
+        "attempted": "2026-12-24",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-166690029994c1c9cf56",
+      "name": "Hojokban",
+      "area": "Downtown LA",
+      "address": "734 E 3RD ST, LOS ANGELES, CA 90013",
+      "url": "https://hojokban.com/los-angeles/home",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://hojokban.com/los-angeles/menus",
+      "sourceUrl": "https://hojokban.com/los-angeles/menus",
+      "sourceType": "official-v4",
+      "checked": "2026-12-24",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-24",
+        "sourceUrl": "https://hojokban.com/los-angeles/menus",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "FRIED CHICKEN",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "LITTLE GEM-CILANTRO SALAD",
+            "kind": "food",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-24",
+        "status": "confirmed"
+      }
     }
   ],
   "excludedLocations": [
