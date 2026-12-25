@@ -2133,7 +2133,7 @@
       "osm": "node/6585413182",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-22",
+        "attempted": "2026-12-25",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -2167,7 +2167,7 @@
       "osm": "node/13477910035",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-22",
+        "attempted": "2026-12-25",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -2212,7 +2212,7 @@
       "osm": "node/5459585679",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-22",
+        "attempted": "2026-12-25",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -2249,13 +2249,43 @@
       "city": "Los Angeles",
       "specials": {
         "status": "review",
-        "checked": "2026-12-22",
+        "checked": "2026-12-25",
         "items": []
       },
       "menuCheck": {
-        "attempted": "2026-12-22",
+        "attempted": "2026-12-25",
         "status": "conflicting menus; review"
       }
+    },
+    {
+      "id": "hh-v2-310f1232ed7059436abf",
+      "name": "Little Sister Redondo Beach",
+      "area": "Redondo Beach",
+      "address": "247 AVENIDA DEL NORTE, REDONDO BEACH, CA 90277",
+      "url": "https://www.dinelittlesister.com/location/redondo-beach/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.dinelittlesister.com/location/redondo-beach/",
+      "sourceUrl": "https://www.dinelittlesister.com/location/redondo-beach/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-25",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "osm": "node/6231546697",
+      "city": "Redondo Beach"
     }
   ],
   "leads": [
@@ -7400,23 +7430,27 @@
       "area": "Redondo Beach",
       "city": "Redondo Beach",
       "address": "247 AVENIDA DEL NORTE, REDONDO BEACH, CA 90277",
-      "url": "",
+      "url": "https://www.dinelittlesister.com/location/redondo-beach/",
       "sources": [
         "abc",
         "county",
+        "district",
+        "official-website-v4",
         "osm-website-hint"
       ],
-      "priority": 5,
+      "priority": 7,
       "id": "hh-v2-310f1232ed7059436abf",
       "websiteHints": [
-        "https://www.dinelittlesister.com/"
+        "https://www.dinelittlesister.com/",
+        "https://www.dinelittlesister.com/location/redondo-beach/"
       ],
       "osm": "node/6231546697",
       "websiteAttempt": {
-        "attempted": "2026-12-21",
-        "status": "no corroborated official website",
+        "attempted": "2026-12-25",
+        "status": "corroborated official website",
         "hints": [
-          "https://www.dinelittlesister.com/"
+          "https://www.dinelittlesister.com/",
+          "https://www.dinelittlesister.com/location/redondo-beach/"
         ]
       }
     },
@@ -9789,11 +9823,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-6c67a9bbad6a4ab36129",
-      "osm": "way/427942822"
+      "osm": "way/427942822",
+      "websiteHints": [
+        "https://maccheronirepublic.com/"
+      ]
     },
     {
       "name": "Union",
@@ -30273,11 +30311,15 @@
       "address": "3500 Ramona Boulevard, Monterey Park, CA 91754",
       "url": "https://www.luminariasrestaurant.com/luminarias/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-cfcb5ca4c21cdbb2097e",
-      "osm": "node/1222766164"
+      "osm": "node/1222766164",
+      "websiteHints": [
+        "https://www.luminariasrestaurant.com/"
+      ]
     },
     {
       "name": "Roscoe's House of Chicken and Waffles",
