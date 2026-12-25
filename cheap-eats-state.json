@@ -13160,12 +13160,16 @@
       "url": "https://www.blueplatesantamonica.com/",
       "sources": [
         "county restaurant inventory",
+        "district",
         "existing-directory",
         "osm"
       ],
       "priority": 9,
       "id": "hh-v2-4bd413fd575c74934a72",
-      "osm": "node/5458174065"
+      "osm": "node/5458174065",
+      "websiteHints": [
+        "https://blueplatetaco.com/"
+      ]
     },
     {
       "name": "Boba Time",
@@ -48793,11 +48797,15 @@
       "url": "https://restaurants.subway.com/united-states/ca/santa-clarita/23790-newhall-ave",
       "sources": [
         "county restaurant inventory",
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-91930d8ea877a27ca5d8",
-      "osm": "node/1881521882"
+      "osm": "node/1881521882",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/santa-clarita/23790-newhall-ave"
+      ]
     },
     {
       "name": "Subway",
@@ -81379,7 +81387,7 @@
       "area": "Commerce",
       "city": "Commerce",
       "address": "5243 E WASHINGTON BLVD, COMMERCE, CA 90040",
-      "url": "",
+      "url": "https://www.xrisburgers.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -82695,10 +82703,14 @@
       "address": "800 YALE ST, LOS ANGELES, CA 90012",
       "url": "https://zenmeibistro.com/",
       "sources": [
-        "county restaurant inventory"
+        "county restaurant inventory",
+        "existing-directory"
       ],
-      "priority": 1,
-      "id": "hh-v2-1824f050852818ffcbd5"
+      "priority": 9,
+      "id": "hh-v2-1824f050852818ffcbd5",
+      "websiteHints": [
+        "https://zenmeibistro.com/menu/"
+      ]
     },
     {
       "name": "Zendejas Mexican Rest",
@@ -83639,7 +83651,7 @@
       "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5703 N FIGUEROA ST, LOS ANGELES, CA 90042",
-      "url": "",
+      "url": "https://www.antiguabread.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -84180,14 +84192,17 @@
       "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2442 HYPERION AVE, LOS ANGELES, CA 90027",
-      "url": "https://www.barbrix.com/home",
+      "url": "https://www.barbrix.com/",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-5db42e27bfe22fc9157d",
-      "osm": "node/5436468642"
+      "osm": "node/5436468642",
+      "websiteHints": [
+        "https://www.barbrix.com/home"
+      ]
     },
     {
       "name": "Baskin Robbins #70",
@@ -90394,7 +90409,7 @@
       "area": "Sunland",
       "city": "Sunland",
       "address": "8728 FOOTHILL BLVD, SUNLAND, CA 91040",
-      "url": "",
+      "url": "https://www.giamelas.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -103599,11 +103614,15 @@
       "url": "https://restaurants.subway.com/united-states/ca/van-nuys/17224-saticoy-st",
       "sources": [
         "county restaurant inventory",
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-98d57169edb8a9a10f63",
-      "osm": "node/1579014846"
+      "osm": "node/1579014846",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/van-nuys/17224-saticoy-st"
+      ]
     },
     {
       "name": "Subway",
@@ -111775,7 +111794,7 @@
       "area": "Toluca Lake",
       "city": "Toluca Lake",
       "address": "10139 1/2 RIVERSIDE DR, TOLUCA LAKE, CA 91602",
-      "url": "",
+      "url": "https://www.spinthebottlewines.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -125039,8 +125058,11 @@
       "sources": [
         "county restaurant inventory"
       ],
-      "priority": 1,
-      "id": "hh-v2-84163d38e880a09889a7"
+      "priority": 6,
+      "id": "hh-v2-84163d38e880a09889a7",
+      "websiteHints": [
+        "https://blueplatetaco.com/"
+      ]
     },
     {
       "name": "Happy Diner #2",
@@ -125935,7 +125957,8 @@
       "osm": "node/3643484594",
       "websiteHints": [
         "https://www.phosaigon1.info/",
-        "https://phosaigon1chatsworth.com/food"
+        "https://phosaigon1chatsworth.com/food",
+        "https://phosaigon1chatsworth.com/food/"
       ]
     },
     {
@@ -132740,10 +132763,14 @@
       "address": "189 THE GROVE DR # 0-10, LOS ANGELES, CA 90036",
       "url": "",
       "sources": [
-        "county restaurant inventory"
+        "county restaurant inventory",
+        "district"
       ],
-      "priority": 1,
-      "id": "hh-v2-c1a4e49a9f441b698702"
+      "priority": 6,
+      "id": "hh-v2-c1a4e49a9f441b698702",
+      "websiteHints": [
+        "https://www.brsushigrove.com/"
+      ]
     },
     {
       "name": "Carl'S Jr 144",
@@ -152221,14 +152248,17 @@
       "area": "Carson",
       "city": "Carson",
       "address": "18415 S AVALON BLVD, CARSON, CA 90746",
-      "url": "https://www.chinollo.com/",
+      "url": "https://www.chinollo.com/locations-2",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-efb1396e528f73b46f40",
-      "osm": "node/13329689401"
+      "osm": "node/13329689401",
+      "websiteHints": [
+        "https://www.chinollo.com/"
+      ]
     },
     {
       "name": "Shade Hotel Redondo Beach",
@@ -158667,7 +158697,7 @@
       "area": "Canoga Park",
       "city": "Canoga Park",
       "address": "7553 TOPANGA CANYON BLVD, CANOGA PARK, CA 91303",
-      "url": "",
+      "url": "https://www.nyc-gyro.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -167833,7 +167863,7 @@
       "area": "Canoga Park",
       "city": "Canoga Park",
       "address": "22323 SHERMAN WAY UNIT 18, CANOGA PARK, CA 91303",
-      "url": "",
+      "url": "https://szechwaninn.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -175553,7 +175583,7 @@
       "area": "Chatsworth",
       "city": "Chatsworth",
       "address": "20519 DEVONSHIRE ST, CHATSWORTH, CA 91311",
-      "url": "",
+      "url": "https://www.roundtablepizzachatsworth.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -188665,7 +188695,7 @@
       "area": "University Park / West Adams",
       "city": "Los Angeles",
       "address": "2700 S FIGUEROA ST, LOS ANGELES, CA 90007",
-      "url": "",
+      "url": "https://thaibytrio.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -206789,14 +206819,17 @@
       "area": "Arcadia",
       "city": "Arcadia",
       "address": "400 S BALDWIN AVE # M10, ARCADIA, CA 91007",
-      "url": "https://noodlestusa.com/",
+      "url": "https://noodlestusa.com/locations/",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-66ae17940664b2b8d5e8",
-      "osm": "node/13297028294"
+      "osm": "node/13297028294",
+      "websiteHints": [
+        "https://noodlestusa.com/"
+      ]
     },
     {
       "name": "Jersey Mike'S Subs",
@@ -211466,7 +211499,7 @@
       "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5049 YORK BLVD, LOS ANGELES, CA 90042",
-      "url": "",
+      "url": "https://magpiessoftserve.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -230138,14 +230171,17 @@
       "area": "Rosemead",
       "city": "Rosemead",
       "address": "3642 ROSEMEAD BLVD, ROSEMEAD, CA 91770",
-      "url": "https://restaurants.daveshotchicken.com/ca/rosemead/hot-chicken-rosemead-blvd/",
+      "url": "https://restaurants.daveshotchicken.com/ca/rosemead/3642-rosemead-blvd.-1010",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-ee7aead9471a5bf13ed0",
-      "osm": "node/12583153659"
+      "osm": "node/12583153659",
+      "websiteHints": [
+        "https://restaurants.daveshotchicken.com/ca/rosemead/hot-chicken-rosemead-blvd/"
+      ]
     },
     {
       "name": "Lobster And Beer",
@@ -295935,7 +295971,7 @@
       "area": "West Covina",
       "city": "West Covina",
       "address": "1200 S SUNSET AVE 3, WEST COVINA, CA 91790",
-      "url": "",
+      "url": "https://jjsdonuts.com/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -304890,11 +304926,15 @@
       "url": "https://labellapizza-la.com/",
       "sources": [
         "county restaurant inventory",
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-9c2ff4ddd80e8131141e",
-      "osm": "node/12908980927"
+      "osm": "node/12908980927",
+      "websiteHints": [
+        "https://labellapizza-la.com/food-menu"
+      ]
     },
     {
       "name": "Aromas Coffee Co.",
@@ -307749,14 +307789,17 @@
       "area": "Artesia",
       "city": "Artesia",
       "address": "18158 PIONEER BLVD, ARTESIA, CA 90701",
-      "url": "https://www.laparadisebiryani.com/",
+      "url": "https://paradisebiryanipointe.com/locations.php",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-f9af917c0be4046857a3",
-      "osm": "way/349919243"
+      "osm": "way/349919243",
+      "websiteHints": [
+        "https://www.laparadisebiryani.com/"
+      ]
     },
     {
       "name": "Monday To Sunday & Jaws Topokki",
@@ -308303,7 +308346,7 @@
       "area": "Claremont",
       "city": "Claremont",
       "address": "330 W BONITA AVE, CLAREMONT, CA 91711",
-      "url": "",
+      "url": "https://philzcoffee.com/locations",
       "sources": [
         "county restaurant inventory"
       ],
@@ -311681,7 +311724,7 @@
       "area": "Torrance",
       "city": "Torrance",
       "address": "3665 PACIFIC COAST HWY, TORRANCE, CA 90505",
-      "url": "https://tokyocentral.com/tpchtorrance",
+      "url": "https://tokyocentral.com/locations",
       "sources": [
         "county market inventory",
         "county restaurant inventory",
@@ -311689,7 +311732,10 @@
       ],
       "priority": 4,
       "id": "hh-v2-568cfdd74623e72c3a82",
-      "osm": "way/295310768"
+      "osm": "way/295310768",
+      "websiteHints": [
+        "https://tokyocentral.com/tpchtorrance"
+      ]
     },
     {
       "name": "Fonda La Capital",
@@ -321183,7 +321229,7 @@
       "area": "Studio City",
       "city": "Studio City",
       "address": "11277 VENTURA BLVD, STUDIO CITY, CA 91604",
-      "url": "",
+      "url": "https://urbanecafe.com/locations/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -325957,7 +326003,7 @@
       "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5815 N FIGUEROA ST, LOS ANGELES, CA 90042",
-      "url": "",
+      "url": "https://locations.alfred.la/",
       "sources": [
         "county restaurant inventory"
       ],
@@ -326635,12 +326681,15 @@
       "area": "Arcadia",
       "city": "Arcadia",
       "address": "41 W HUNTINGTON DR, ARCADIA, CA 91007",
-      "url": "",
+      "url": "https://bmagpie.com/",
       "sources": [
         "county restaurant inventory"
       ],
-      "priority": 1,
-      "id": "hh-v2-404d01aa9b0724a6583f"
+      "priority": 6,
+      "id": "hh-v2-404d01aa9b0724a6583f",
+      "websiteHints": [
+        "https://www.bmagpie.com/"
+      ]
     },
     {
       "name": "Tamale Man Original",
@@ -332190,12 +332239,15 @@
       "area": "Calabasas",
       "city": "Calabasas",
       "address": "4776 COMMONS WAY UNIT A, CALABASAS, CA 91302",
-      "url": "",
+      "url": "https://www.blvdsteak.com/",
       "sources": [
         "county restaurant inventory"
       ],
-      "priority": 1,
-      "id": "hh-v2-27ea354f12fb500b931c"
+      "priority": 6,
+      "id": "hh-v2-27ea354f12fb500b931c",
+      "websiteHints": [
+        "https://www.blvdsteak.com/"
+      ]
     },
     {
       "name": "Tak Bakery",
@@ -335030,7 +335082,7 @@
       "area": "Highland Park",
       "city": "Los Angeles",
       "address": "5801 N FIGUEROA ST, LOS ANGELES, CA 90042",
-      "url": "",
+      "url": "https://www.forthewinla.com/locations",
       "sources": [
         "county restaurant inventory"
       ],
@@ -340267,14 +340319,17 @@
       "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "360 E 2ND ST UNIT 362, LOS ANGELES, CA 90012",
-      "url": "https://www.partea-nyc.com/locations/little-tokyo-los-angeles-ca",
+      "url": "https://partea-nyc.com/locations",
       "sources": [
         "county restaurant inventory",
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-6c88ed7c5f92b20248ab",
-      "osm": "node/13991392259"
+      "osm": "node/13991392259",
+      "websiteHints": [
+        "https://www.partea-nyc.com/locations/little-tokyo-los-angeles-ca"
+      ]
     },
     {
       "name": "Chainsaw",
@@ -345141,11 +345196,16 @@
       "url": "https://ramenofyork.com/",
       "sources": [
         "county restaurant inventory",
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-e17e28290168cb0a506b",
-      "osm": "node/5398200187"
+      "osm": "node/5398200187",
+      "websiteHints": [
+        "https://ramenofyork.com/menu/38525",
+        "https://ramenofyork.com/menu"
+      ]
     },
     {
       "name": "The House Fund Association Of California Gamma, Pi Beta Pi",
@@ -457612,11 +457672,15 @@
       "address": "10610 Ventura Boulevard, Studio City, CA 91604",
       "url": "https://restaurants.subway.com/united-states/ca/studio-city/10610-ventura-blvd",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-fe74c014db7fe4258e95",
-      "osm": "node/1830197763"
+      "osm": "node/1830197763",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/studio-city/10610-ventura-blvd"
+      ]
     },
     {
       "name": "Jamba",
@@ -459746,11 +459810,15 @@
       "address": "15209 Hawthorne Boulevard, Lawndale, CA 90260",
       "url": "https://restaurants.subway.com/united-states/ca/lawndale/15209-hawthorne-blvd",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-7dbadadca436b38dbfd0",
-      "osm": "node/3137664450"
+      "osm": "node/3137664450",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/lawndale/15209-hawthorne-blvd"
+      ]
     },
     {
       "name": "Starbucks",
@@ -462504,13 +462572,16 @@
       "area": "Commerce",
       "city": "Commerce",
       "address": "5142 Triggs Street, Commerce, CA",
-      "url": "https://locations.dennys.com/CA/CITY-OF-COMMERCE/246826",
+      "url": "https://locations.dennys.com/ca/city-of-commerce/246826",
       "sources": [
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-7efa88bd7233c098cf59",
-      "osm": "node/4422265492"
+      "osm": "node/4422265492",
+      "websiteHints": [
+        "https://locations.dennys.com/CA/CITY-OF-COMMERCE/246826"
+      ]
     },
     {
       "name": "Catalina Coffee & Cookie Co.",
@@ -470059,11 +470130,15 @@
       "address": "130 West Grand Avenue, El Segundo, CA 90245",
       "url": "https://www.thesliceandpint.com/",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-d3f35b1c76cf5e40141b",
-      "osm": "node/7179582540"
+      "osm": "node/7179582540",
+      "websiteHints": [
+        "https://www.thesliceandpint.com/menu/"
+      ]
     },
     {
       "name": "Jimmy John's",
@@ -471933,11 +472008,15 @@
       "address": "23705 West Malibu Road, Malibu, CA 90265",
       "url": "https://restaurants.subway.com/united-states/ca/malibu/23705-w-malibu-rd",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-7358c609d295f0677fab",
-      "osm": "node/8515804752"
+      "osm": "node/8515804752",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/malibu/23705-w-malibu-rd"
+      ]
     },
     {
       "name": "Caffe Luxxe",
@@ -472740,14 +472819,17 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "1920 Colorado Avenue, Santa Monica, CA 90404",
-      "url": "https://www.santamonicabrewworks.com/",
+      "url": "https://santamonicabrewworks.com/",
       "sources": [
         "existing-directory",
         "osm"
       ],
       "priority": 9,
       "id": "hh-v2-23b1232e52ce981a70d5",
-      "osm": "node/8958963550"
+      "osm": "node/8958963550",
+      "websiteHints": [
+        "https://www.santamonicabrewworks.com/"
+      ]
     },
     {
       "name": "Trejo‘s Tacos",
@@ -473613,11 +473695,15 @@
       "address": "1554 West Artesia Boulevard, Gardena, CA 90248",
       "url": "https://restaurants.subway.com/united-states/ca/gardena/1554-w-artesia-blvd",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-c672dd5c9e37482009d5",
-      "osm": "node/9362872039"
+      "osm": "node/9362872039",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/gardena/1554-w-artesia-blvd"
+      ]
     },
     {
       "name": "Starbucks",
@@ -474241,11 +474327,15 @@
       "address": "15076 Rosecrans Avenue, La Mirada, CA 90638",
       "url": "https://restaurants.subway.com/united-states/ca/la-mirada/15076-rosecrans-avenue",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-683e9d4695054873543e",
-      "osm": "node/9630329770"
+      "osm": "node/9630329770",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/la-mirada/15076-rosecrans-avenue"
+      ]
     },
     {
       "name": "Church's Chicken",
@@ -476252,11 +476342,15 @@
       "address": "11808 Hawthorne Boulevard, Hawthorne, CA 90250",
       "url": "https://restaurants.subway.com/united-states/ca/hawthorne/11808-hawthorne-blvd",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-fb78c1b609723f28599f",
-      "osm": "node/10538673081"
+      "osm": "node/10538673081",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/hawthorne/11808-hawthorne-blvd"
+      ]
     },
     {
       "name": "Popeyes",
@@ -485200,11 +485294,15 @@
       "address": "4939 York Boulevard, Los Angeles, CA 90042",
       "url": "https://www.kiezla.com/",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-eb9abc27b65a21b9e36d",
-      "osm": "node/13124016848"
+      "osm": "node/13124016848",
+      "websiteHints": [
+        "https://www.kiezla.com/menu/food?location_id=2759"
+      ]
     },
     {
       "name": "yala",
@@ -490200,11 +490298,15 @@
       "address": "101 West Garvey Avenue, Monterey Park, CA 91754",
       "url": "https://nandaohe.com/",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-a9d3264ac33be93d606c",
-      "osm": "node/14251145496"
+      "osm": "node/14251145496",
+      "websiteHints": [
+        "https://nandaohe.com/"
+      ]
     },
     {
       "name": "Venchi Chocolate & Gelato",
@@ -500386,13 +500488,16 @@
       "area": "San Dimas",
       "city": "San Dimas",
       "address": "1160 Via Verde Avenue, San Dimas, CA 91773",
-      "url": "https://local.vons.com/ca/san-dimas-2125.html",
+      "url": "https://local.vons.com/ca/glendora/435-w-foothill-blvd.html",
       "sources": [
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-6c2f8a2a874463f136bb",
-      "osm": "way/470544420"
+      "osm": "way/470544420",
+      "websiteHints": [
+        "https://local.vons.com/ca/san-dimas-2125.html"
+      ]
     },
     {
       "name": "Panera Bread",
@@ -502198,11 +502303,15 @@
       "address": "2648 East Workman Avenue, West Covina, CA 91791",
       "url": "https://restaurants.subway.com/united-states/ca/west-covina/2648-e-workman-ave",
       "sources": [
+        "existing-directory",
         "osm"
       ],
-      "priority": 4,
+      "priority": 9,
       "id": "hh-v2-b1b40e9fa803b6da52b1",
-      "osm": "way/790312459"
+      "osm": "way/790312459",
+      "websiteHints": [
+        "https://restaurants.subway.com/united-states/ca/west-covina/2648-e-workman-ave"
+      ]
     },
     {
       "name": "Starbucks",
@@ -503045,13 +503154,16 @@
       "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5759 Hollywood Boulevard, Los Angeles, CA 90028",
-      "url": "https://natalieperuvianla.com/",
+      "url": "https://natalieperuvianseafood.com/locations",
       "sources": [
         "osm"
       ],
       "priority": 4,
       "id": "hh-v2-8302cc04bd73f2af1a12",
-      "osm": "way/1258954052"
+      "osm": "way/1258954052",
+      "websiteHints": [
+        "https://natalieperuvianla.com/"
+      ]
     },
     {
       "name": "พี่ใหญ่ ห้องอาหาร Yai Restaurant",
@@ -510356,9 +510468,11 @@
       "evidence": []
     },
     "hh-v2-09b4d9dd92e4625870e0": {
-      "attempted": "2026-12-22",
+      "attempted": "2026-12-25",
       "status": "website not confirmed",
-      "evidence": []
+      "evidence": [
+        "https://www.chick-fil-a.com/locations/ca/usc-in-line"
+      ]
     },
     "hh-v2-2cb73fc34cd61770cb0c": {
       "attempted": "2026-12-22",
@@ -512553,6 +512667,7 @@
       "evidence": [
         "https://phosaigon1chatsworth.com/",
         "https://phosaigon1chatsworth.com/food",
+        "https://phosaigon1chatsworth.com/food/",
         "https://www.phosaigon1.info/"
       ]
     },
@@ -514745,10 +514860,12 @@
       ]
     },
     "hh-v2-091bda5a8c053809ee1d": {
-      "attempted": "2026-12-22",
+      "attempted": "2026-12-25",
       "status": "verified menu items",
       "evidence": [
-        "https://thepizzeriafactory.la/"
+        "https://thepizzeriafactory.la/",
+        "https://thepizzeriafactory.la/menu/",
+        "https://thepizzeriafactory.la/order/?item=w5GJPwaLNhgXc5XZi0jy"
       ]
     },
     "hh-v2-10f428cdfeb45cc0559d": {
@@ -523053,9 +523170,11 @@
       ]
     },
     "hh-v2-18086cdde76c430434a4": {
-      "attempted": "2026-12-23",
-      "status": "website not confirmed",
-      "evidence": []
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://centralkitchenla.com/"
+      ]
     },
     "hh-v2-9d77c2916b8302d364c1": {
       "attempted": "2026-12-23",
@@ -524078,10 +524197,11 @@
       ]
     },
     "hh-v2-b78f9713a4bdd0c8408e": {
-      "attempted": "2026-12-23",
+      "attempted": "2026-12-25",
       "status": "verified menu items",
       "evidence": [
         "https://alamirbakery.net/",
+        "https://alamirbakery.net/alamir_menu/",
         "https://alamirbakery.net/locations/"
       ]
     },
@@ -525222,10 +525342,11 @@
       ]
     },
     "hh-v2-dd94656de4352b865d07": {
-      "attempted": "2026-12-23",
+      "attempted": "2026-12-25",
       "status": "verified menu items",
       "evidence": [
-        "https://dineatbuca.com/locations/claremont/"
+        "https://dineatbuca.com/locations/claremont/",
+        "https://dineatbuca.com/locations/claremont/menu/"
       ]
     },
     "hh-v2-21b5da6c6dee5ab16706": {
@@ -535017,6 +535138,3126 @@
       "attempted": "2026-12-25",
       "status": "website not confirmed",
       "evidence": []
+    },
+    "hh-v2-8f9c9a153a0d9eba4cc2": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.eatstickyrice.com/spirithouse"
+      ]
+    },
+    "hh-v2-404d01aa9b0724a6583f": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://bmagpie.com/",
+        "https://www.bmagpie.com/"
+      ]
+    },
+    "hh-v2-efb1396e528f73b46f40": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.chinollo.com/",
+        "https://www.chinollo.com/locations-2"
+      ]
+    },
+    "hh-v2-de18bc20d1d5eddc3105": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.speedway.com/locations/CA/Agoura/5000-KANAN-RD"
+      ]
+    },
+    "hh-v2-1cca4133293eadcb92f1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a3f2b7fc95d60c1425a9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.nekterjuicebar.com/ll/US/CA/azusa/118-w-foothill-blvd"
+      ]
+    },
+    "hh-v2-a4787995903b67ed0fb1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.wendys.com/united-states/ca/pomona/3077-w-temple-ave"
+      ]
+    },
+    "hh-v2-eb37488bc2a9703ff107": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.springdumplings.com/"
+      ]
+    },
+    "hh-v2-e497d79f96b45d6386b8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1a9773947b5638bd1eac": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6e5da9a2879bf8272de6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bk.com/store-locator/store/restaurant_1115"
+      ]
+    },
+    "hh-v2-78c62c036cbe5bdd271b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5c61339b35aa3604588e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-e33f4138123de01e04dd": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/gardena/1755-w-artesia-blvd"
+      ]
+    },
+    "hh-v2-2f7309f6e9fbac9e2cf7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4f99f22ccef3d3156db3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-3d0afc29e4b3385eedd0": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-8edcc5d95451d902f428": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/bellflower/10148-rosecrans-ave"
+      ]
+    },
+    "hh-v2-519a55564dc28d8062de": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://ichibanyausa.com/pages/torrance-ca"
+      ]
+    },
+    "hh-v2-c452a4c61037ad08cf2b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4b639c37dbe260737c90": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://ogpepes.com/locations/alhambra/"
+      ]
+    },
+    "hh-v2-5220f08421f2e7574118": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://bobastory.com/"
+      ]
+    },
+    "hh-v2-815ba070e3035cc2a768": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-7efa88bd7233c098cf59": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://locations.dennys.com/CA/CITY-OF-COMMERCE/246826",
+        "https://locations.dennys.com/ca/city-of-commerce/246826"
+      ]
+    },
+    "hh-v2-393786884415bafe8561": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-59b784fade1cdfbaf8c5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/los-angeles/1900-hillhurst-st"
+      ]
+    },
+    "hh-v2-86eae69f45e08438a711": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-f6caa11b7b24549a3831": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.raffaelloristorante.com/"
+      ]
+    },
+    "hh-v2-68ad9eb399a838bb19f6": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.bbqstop.com/"
+      ]
+    },
+    "hh-v2-196418caf2a25b46e66a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-2e8a4e8b81a76f0728b8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/downey/9501-imperial-hwy"
+      ]
+    },
+    "hh-v2-b7e659da9a0f0847a236": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/24801.html"
+      ]
+    },
+    "hh-v2-fcc996c28234d25247c1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.goldburgerla.com/"
+      ]
+    },
+    "hh-v2-8b778601ad9595ee5e86": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://mongq-nr.com/"
+      ]
+    },
+    "hh-v2-19056263aa6af78db758": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b4407df1755c2d91fe43": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/903.html"
+      ]
+    },
+    "hh-v2-838b3f5e52d1b9590c61": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.sprouts.com/store/ca/glendora/s-grand-ave/"
+      ]
+    },
+    "hh-v2-dff6468f3eed578fa821": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://local.vons.com/ca/redondo-beach/4001-inglewood-ave.html"
+      ]
+    },
+    "hh-v2-5c5b03c6243f38e73130": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://ducks.foodjoyy.com/"
+      ]
+    },
+    "hh-v2-0c55f7352259f820612a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c2f38049b8d74db9313f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.dunkindonuts.com/en/ca/west-covina/1428-s-azusa-ave/355628"
+      ]
+    },
+    "hh-v2-e378f2559f9ee9cded30": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.deltaco.com/us/ca/hacienda-heights/1110-s-hacienda-blvd"
+      ]
+    },
+    "hh-v2-1e3e64edcc5e39378286": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-125b8d7c8d4060516275": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ec664786bffdd982cb43": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://philzcoffee.com/locations"
+      ]
+    },
+    "hh-v2-6bd17f1bfa79284b0342": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.papajohns.com/united-states/ca/90012/los-angeles/701-w-cesar-e-chavez-ave"
+      ]
+    },
+    "hh-v2-2f01bd61fad4dc9efe66": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.tacobell.com/ca/lakewood/2430-carson-st-.html"
+      ]
+    },
+    "hh-v2-af38d0a454c2c9c6b8a7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-10e60c186d6adf05c24c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-8302cc04bd73f2af1a12": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://natalieperuvianla.com/",
+        "https://natalieperuvianseafood.com/locations"
+      ]
+    },
+    "hh-v2-b490f9c253c58dc4f23b": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.chick-fil-a.com/locations/ca/monterey-park-market-place"
+      ]
+    },
+    "hh-v2-69bc676cd706955e0c10": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/15922/lankershim-magnolia-5166-a-lankershim-blvd-north-hollywood-ca-91601379"
+      ]
+    },
+    "hh-v2-a08739c10fccff771449": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/lynwood/11201-long-beach-blvd"
+      ]
+    },
+    "hh-v2-1259f1e48d068d943890": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5ca0771ccf1efe093c8d": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.aromascoffeeco.com/"
+      ]
+    },
+    "hh-v2-a6278da4591a6d150739": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.panerabread.com/ca/woodland-hills/6344-n-topanga-canyon-blvd.html"
+      ]
+    },
+    "hh-v2-9503bda64fea02a1d77b": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://gget.com/"
+      ]
+    },
+    "hh-v2-832d0c83a3334f0fc337": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.downtownjohnnys.com/"
+      ]
+    },
+    "hh-v2-37d624e1a49613616a30": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-83af3576796c6b839f86": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.doublzparamount.com/"
+      ]
+    },
+    "hh-v2-7bdfb7ffa48fc2651d13": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.chick-fil-a.com/locations/ca/whittier-blvd-rosemead"
+      ]
+    },
+    "hh-v2-323d15fe7f1c83fab461": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://miraclebakery.net/"
+      ]
+    },
+    "hh-v2-2326f6d52018140c49a5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1b69c36597ab3a5e704a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1eab2529d60c5d5738f2": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4f802bb981736328cf49": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-726768a93b10fd7c4304": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.universalstudioshollywood.com/web/en/us/things-to-do/dining/french-street-bistro"
+      ]
+    },
+    "hh-v2-a0724f4ccf0ef82b92a2": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/los-angeles/2134-w-sunset-blvd"
+      ]
+    },
+    "hh-v2-28b4d08a508e56235052": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-590b98b49e3e39a89448": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://charedefine.com/"
+      ]
+    },
+    "hh-v2-f2bdf5a95bebb5067196": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/carson/1195"
+      ]
+    },
+    "hh-v2-8f585b544be01a78c459": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/26508.html"
+      ]
+    },
+    "hh-v2-7333e2f34f44caa6acb5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.heychicken.us/"
+      ]
+    },
+    "hh-v2-16d74cbe5ddfb5054c54": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a50b71bf5f4f878869c4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/1015107/foothill-lynoak-517-east-foothill-blvd-pomona-ca-917671219-us"
+      ]
+    },
+    "hh-v2-ec41087688f4f28e3c82": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/rosemead/1328-n-san-gabriel-blvd-38041"
+      ]
+    },
+    "hh-v2-fcc884f53fc1f4663682": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bf20e5b4e3bcd9197dbb": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-3b8df0ea4e2a34d87324": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-3e7394a3afe84a41d4f3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/whittier/13019-imperial-highway-33149"
+      ]
+    },
+    "hh-v2-665a2707447928055c4a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ebcae147fc206b47e135": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.papajohns.com/united-states/ca/90248/gardena/1741-artesia-blvd"
+      ]
+    },
+    "hh-v2-5eb7c9db6c9b00356bf4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1b1c9326842cf2ef4303": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-63140a90c9b0bed6b4ea": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-27ea354f12fb500b931c": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.blvdsteak.com/"
+      ]
+    },
+    "hh-v2-55c58b393c0702f314f8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.blazepizza.com/locations/torrance/"
+      ]
+    },
+    "hh-v2-4caa4aabb111bc96d725": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/alhambra/1723-west-main-st-18283"
+      ]
+    },
+    "hh-v2-0df67fa9d679a1c5ab93": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-52a66a9dea02ca581602": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://cadonuts.com/"
+      ]
+    },
+    "hh-v2-a5e024dacd2d929158a9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/castaic/1228"
+      ]
+    },
+    "hh-v2-6dcf576836c02862c01c": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://pwrmarket.com/locations/1009/"
+      ]
+    },
+    "hh-v2-5db42e27bfe22fc9157d": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://www.barbrix.com/",
+        "https://www.barbrix.com/home"
+      ]
+    },
+    "hh-v2-0f5637bec2f02217aaa5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-878bc733b2905a606576": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ff8e985acf8226513503": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.kfc.com/ca/san-pedro/415-s-gaffey-street"
+      ]
+    },
+    "hh-v2-5ff67f277fdf3fcf6c3c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/covina/900-e-badillo-st"
+      ]
+    },
+    "hh-v2-572a671824bf030680d6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.in-n-out.com/74"
+      ]
+    },
+    "hh-v2-124e663e8dbcaaa5a3d6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bff2267bab751789a142": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.popeyes.com/store-locator/store/restaurant_82304"
+      ]
+    },
+    "hh-v2-1aca390bb5e5534698e6": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.alfred.la/"
+      ]
+    },
+    "hh-v2-8f2aabd74e5c4af5889d": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.amecipizzapastanorthridge.com/"
+      ]
+    },
+    "hh-v2-dd0c5a657a35a45b0c8a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.jerseymikes.com/20044/la-canada-ca"
+      ]
+    },
+    "hh-v2-278374bb71148910e7b4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-85e1dd2603164f7cdb5a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bk.com/store-locator/store/restaurant_1157"
+      ]
+    },
+    "hh-v2-e0cf856df06834c119f0": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.klatchcoffee.com/pages/redondo-beach"
+      ]
+    },
+    "hh-v2-6091f4f85d2be209c193": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.tiagladysmexicanrestaurant.com/"
+      ]
+    },
+    "hh-v2-cf409c9f559200427290": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bk.com/store-locator/store/restaurant_1211"
+      ]
+    },
+    "hh-v2-8f55813a0f13fb8180da": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-9bf47be66c86575ebf49": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.walmart.com/store/3133-la-puente-ca"
+      ]
+    },
+    "hh-v2-96a072f7557e9709d4c6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/10597/vons-la-verne-2832-1600-foothill-bl-la-verne-ca-917503434-us"
+      ]
+    },
+    "hh-v2-ec997cd778ed2f75ca9b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6c88ed7c5f92b20248ab": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://partea-nyc.com/locations",
+        "https://www.partea-nyc.com/locations/little-tokyo-los-angeles-ca"
+      ]
+    },
+    "hh-v2-22ebfee12a52ab72fb35": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-83bdce8357127a5b1acb": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.tacoselgavilan.com/"
+      ]
+    },
+    "hh-v2-ba2a5784d4867a4714cc": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://bearpitbbq.com/"
+      ]
+    },
+    "hh-v2-1a873d9864480264e9e0": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://moomoomia.com/"
+      ]
+    },
+    "hh-v2-b75188fb4f42a5e74e85": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://mamalutogo.com/"
+      ]
+    },
+    "hh-v2-25d3a2add199c7335546": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.xrisburgers.com/"
+      ]
+    },
+    "hh-v2-6cdf2d2d9200dac30dc4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/15561.html"
+      ]
+    },
+    "hh-v2-ae70ab673776d7b26ba7": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://shirinrestaurant.com/"
+      ]
+    },
+    "hh-v2-666d53644061e7fccf69": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://pizza.dominos.com/california/montebello/803-w-whittier-boulevard"
+      ]
+    },
+    "hh-v2-7832d6dee195c2a0c5c2": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/north-hills/9518-sepulveda-blvd"
+      ]
+    },
+    "hh-v2-300a9fb416f04b691853": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a22befff6297996f5d9a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://samosahouse.com/"
+      ]
+    },
+    "hh-v2-861184d4e0b8f1bc1630": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/sherman-oaks/14708-ventura-blvd"
+      ]
+    },
+    "hh-v2-3418095ddeb24c0f415e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.thestagecafe.com/"
+      ]
+    },
+    "hh-v2-40f58fd9b2abc5261b04": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/norwalk/10656-rosecrans-34753"
+      ]
+    },
+    "hh-v2-07055fa8f69dadeea923": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a03a49f33abb86fa1a60": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/pacoima/9716-1-2-woodman-ave-39630"
+      ]
+    },
+    "hh-v2-2674cf9aebb756ee97f9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-2166f21d56d1bf1066d5": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://urbanecafe.com/locations/"
+      ]
+    },
+    "hh-v2-a3afa0d84ae3d1facdde": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/1028237/glendale-montana-1400-glendale-blvd-los-angeles-ca-900262429-us"
+      ]
+    },
+    "hh-v2-4aa2caae08e2f4294f46": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-2d730b7f36aa1b16c70f": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.tacobell.com/ca/palmdale/102-west-palmdale-blvd.html"
+      ]
+    },
+    "hh-v2-02d656b0c2a208f0fcf8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5fca3f90148c25dbad0b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.olivegarden.com/locations/ca/arcadia/arcadia/1255"
+      ]
+    },
+    "hh-v2-f63b21a153bdbb744469": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/carson/2231"
+      ]
+    },
+    "hh-v2-157db57ae9b19fec97f6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a95fb9f7b3a0b9fd337e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://misssichuanpomona.com/"
+      ]
+    },
+    "hh-v2-5859b7594fe9f5a63128": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.stubbornmulealehouse.com/san-dimas.html"
+      ]
+    },
+    "hh-v2-2169067e1daf715b0aa4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.tacobell.com/ca/santa-clarita/23146-valencia-blvd.html"
+      ]
+    },
+    "hh-v2-ee498551f546f1fb3f63": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.jirongpekingduck.com/"
+      ]
+    },
+    "hh-v2-10ca74872950c8816d07": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-7285ff3220d6c5214caa": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-9fe37645af0fbf5a1dfe": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/12220/imperial-carmenita-13248-imperial-highway-santa-fe-springs-ca-9067048"
+      ]
+    },
+    "hh-v2-3e0b92c8906786643f24": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/south-gate/4070-tweedy-blvd"
+      ]
+    },
+    "hh-v2-0b17c20a4a52a359248c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ec1b4f1b9e0d5aa4764c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://honestabecider.com/"
+      ]
+    },
+    "hh-v2-77eb091ff22e04689adc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-568cfdd74623e72c3a82": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://tokyocentral.com/locations",
+        "https://tokyocentral.com/tpchtorrance"
+      ]
+    },
+    "hh-v2-e8d4d325559eeb9d8890": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/stevenson-ranch/24715-pico-canyon-rd"
+      ]
+    },
+    "hh-v2-1f51eacc812d6cc852de": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ad4e176dd1362a929096": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/sun-valley/7955-vineland-ave"
+      ]
+    },
+    "hh-v2-4dcba29fc4a192588534": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://kuesrestaurant.com/"
+      ]
+    },
+    "hh-v2-53f9b552f5a19d8a8ddc": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://danbi-la.com/"
+      ]
+    },
+    "hh-v2-64937a74545febcdadec": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://ilcapriccioonvermont.com/"
+      ]
+    },
+    "hh-v2-0a60244d78381a45f5c4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-56cb744dac8c0a3fc4e4": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.giamelas.com/"
+      ]
+    },
+    "hh-v2-f005569fe9eea378deef": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/sylmar/12902-foothill-blvd-39217"
+      ]
+    },
+    "hh-v2-97ef5d59ff07b77e83fb": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1038f18029e63ac33aa9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1f4d554063532906b9e1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c07227e25b7e2bacda97": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mysushila.com/"
+      ]
+    },
+    "hh-v2-f52a6ce490bae04daa35": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/25360.html"
+      ]
+    },
+    "hh-v2-f17d13e9013a355e2713": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.chuckecheese.com/us/ca/westhills/22940-van-owen-st."
+      ]
+    },
+    "hh-v2-26fdf853ba0ac204af0b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-338f16c6dd20175783bd": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-94db97d5183e6ebeb0d2": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://emlesnorthridge.com/"
+      ]
+    },
+    "hh-v2-e3d25c1055d568ef06d3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.trustedgut.com/"
+      ]
+    },
+    "hh-v2-211df7ab91f13222097f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/los-angeles/5880-w-manchester-ave-18867"
+      ]
+    },
+    "hh-v2-1f2a17ad9bad06f09273": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.thebollywoodbites.com/"
+      ]
+    },
+    "hh-v2-9141b0ad08195a88b118": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6710c79e21f1ea253626": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.lusgardensg.com/"
+      ]
+    },
+    "hh-v2-d014497c2e1b9fda3e6a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.wendys.com/united-states/ca/west-covina/2300-s-azusa-avenue"
+      ]
+    },
+    "hh-v2-f71787767b1bf518668d": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-287c147492dc86b0ebc5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-f9af917c0be4046857a3": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://paradisebiryanipointe.com/locations.php",
+        "https://www.laparadisebiryani.com/"
+      ]
+    },
+    "hh-v2-6d80dc5ccfea92c53ea2": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://gong-cha-usa.com/"
+      ]
+    },
+    "hh-v2-84982e01360044877e1d": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.cafedeleche.net/"
+      ]
+    },
+    "hh-v2-b8273221adeffdfc5b1b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.jumpinlobster.com/"
+      ]
+    },
+    "hh-v2-14ed66df5c3dda55ddd4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6ce183606d6f1d85af15": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/canyon-country/27222-whites-canyon-rd-13878"
+      ]
+    },
+    "hh-v2-186faea9bf538c14b4ee": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://stores.aldi.us/ca/inglewood/3330-w-century-blvd"
+      ]
+    },
+    "hh-v2-710ca2f829c420f0f698": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.barnrau.com/"
+      ]
+    },
+    "hh-v2-b06b15912f46afd71dbc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bobaguys.com/"
+      ]
+    },
+    "hh-v2-0c359bc0501c0a95e56f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a2c07c4ac07b3b984420": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.ralphs.com/stores/grocery/ca/culver-city/westside-walk/703/00086"
+      ]
+    },
+    "hh-v2-261d54191fab0601611c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.deltaco.com/us/ca/lancaster/1751-e-ave-j"
+      ]
+    },
+    "hh-v2-8884c95f06d1397e4ec5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/lawndale/923"
+      ]
+    },
+    "hh-v2-9a96f25d7efcd8621e29": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://pizza.dominos.com/california/sherman-oaks/4467-van-nuys-blvd"
+      ]
+    },
+    "hh-v2-0dd41abcb787b9f73b3c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-345f5e4467c511ed7695": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://donut-prince.web.app/"
+      ]
+    },
+    "hh-v2-36d4ff2804e1ca9199da": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-7ead275848c2bb5374e5": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://bluebottlecoffee.com/cafes/malibu"
+      ]
+    },
+    "hh-v2-53bd2a72d9b26db5178b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.peets.com/ll/US/CA/Marina-Del-Rey/4706-Lincoln-Blvd"
+      ]
+    },
+    "hh-v2-1f86919e1eaca3558e99": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-2cacbf5074a93c39ab68": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a3f65629040708ea7b2e": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.quartersheetspizza.com/"
+      ]
+    },
+    "hh-v2-652a7c4f3db083ab5aea": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/1017161/santa-anita-live-oak-5-w-live-oak-ave-arcadia-ca-91007-us"
+      ]
+    },
+    "hh-v2-c776c678c038f1078092": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://locations.traderjoes.com/ca/montrose/52/"
+      ]
+    },
+    "hh-v2-1f7a5f871c6e557ee362": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-d06a02b307736ac459d0": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.in-n-out.com/12"
+      ]
+    },
+    "hh-v2-f9a0a00fc4c2474fc865": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.deltaco.com/us/ca/carson/17504-avalon-blvd"
+      ]
+    },
+    "hh-v2-ab7f07ad3e5a1ce16590": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://foundation.cpp.edu/dining/restaurants-carls-jr.aspx"
+      ]
+    },
+    "hh-v2-ee7aead9471a5bf13ed0": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://restaurants.daveshotchicken.com/ca/rosemead/3642-rosemead-blvd.-1010",
+        "https://restaurants.daveshotchicken.com/ca/rosemead/hot-chicken-rosemead-blvd/"
+      ]
+    },
+    "hh-v2-2b9a9b73a52a7e0b715c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-3087bfad98324534eda9": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.pokesaladbarsouthpasadena.com/"
+      ]
+    },
+    "hh-v2-78dc98b61d692e90615c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-74cfc926e28b314f5de5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-0b51489843bc5a0e6e68": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-f816652a12e6e3a758c1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.tenkatoriusa.com/store-gardena"
+      ]
+    },
+    "hh-v2-107cbfc3d8e3a6aceb43": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.ruthschris.com/Restaurant-Locations/beverly-hills"
+      ]
+    },
+    "hh-v2-4b911b432726640dff5e": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/compton/1931-w-artesia-blvd"
+      ]
+    },
+    "hh-v2-8e16df5f0dd5a051e7b5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-41e0280ce4faee40866c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-56d052772a0581eeffb5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/torrance/2274"
+      ]
+    },
+    "hh-v2-4e938cb0aef3b9e25f51": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/1296.html"
+      ]
+    },
+    "hh-v2-f91f4a33d09fa7133eba": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://www.hermanitola.com/sawtelle"
+      ]
+    },
+    "hh-v2-ca724c2f8e69b7b49816": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://lilyscafe.com/"
+      ]
+    },
+    "hh-v2-175ec5143e266c155018": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-55e77f43a09bac95f0cb": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.nerisrestaurant.com/"
+      ]
+    },
+    "hh-v2-66c9f1d215280072c89e": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://thesidewalkgrill.com/"
+      ]
+    },
+    "hh-v2-a6d0f0064cd7254425ec": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bcbdf68c8141d515a10e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-13f6708628b79082e385": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6002f1359d1691a053dc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.wholefoodsmarket.com/stores/silverlake"
+      ]
+    },
+    "hh-v2-25c146b9522078174eca": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c2b64a28e052c31cb7a9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/23822.html"
+      ]
+    },
+    "hh-v2-2aa84cf13aed95818d9d": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://magpiessoftserve.com/"
+      ]
+    },
+    "hh-v2-0f8b59bc79b89d01b950": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-37992149326cd9b1bdf1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.theodysseyrestaurant.com/"
+      ]
+    },
+    "hh-v2-81205016fe4f1477acc2": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.palisociety.com/hotels/west-hollywood/dining-events"
+      ]
+    },
+    "hh-v2-97081e6d5a6c475a5f00": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://yondercoffee.com/"
+      ]
+    },
+    "hh-v2-e6d21eaa4e7c1d316512": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.yogurtland.com/locations/view/1358/riviera-place"
+      ]
+    },
+    "hh-v2-0da80e60882d42e890a5": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://jjsdonuts.com/"
+      ]
+    },
+    "hh-v2-672631cb0b7674525063": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://yimeisg.com/"
+      ]
+    },
+    "hh-v2-226ea89bba04e7ef1f8b": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.solidarityla.com/"
+      ]
+    },
+    "hh-v2-4ca8e8a32f6793885f07": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/4128.html"
+      ]
+    },
+    "hh-v2-d820e8d29e7d855a893e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://normsrestaurants.com/"
+      ]
+    },
+    "hh-v2-482371392025949d096c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6de173259ec5daa2267d": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.wonderbakery.com/"
+      ]
+    },
+    "hh-v2-a4140f7ad140ae3923c6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.hotelerwin.com/food-drink/barlo-kitchen/"
+      ]
+    },
+    "hh-v2-76717cb1726057bc2cd0": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.air-food.com/"
+      ]
+    },
+    "hh-v2-4a0aa8c094d6345b5583": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-88ecc99e6f641ff3ae51": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.totoyamasushi.com/"
+      ]
+    },
+    "hh-v2-b8d7bf8915219d27f6d5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://unitedseagull.com/"
+      ]
+    },
+    "hh-v2-726907265326724726ac": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.in-n-out.com/9"
+      ]
+    },
+    "hh-v2-0a096af52918931246b7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://roseparkroasters.com/"
+      ]
+    },
+    "hh-v2-23b45bb9a1cf6a099bd3": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.roundtablepizzachatsworth.com/"
+      ]
+    },
+    "hh-v2-b4984a6feb523433cbfd": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://luckybaldwins.com/old-town/"
+      ]
+    },
+    "hh-v2-b56ed3e727290cb63283": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://parisbaguette.com/"
+      ]
+    },
+    "hh-v2-a38b7e7b855f9322bf0c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.motoramen.com/"
+      ]
+    },
+    "hh-v2-9d1fcac8393bcb3eea0b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.cremecaramella.com/"
+      ]
+    },
+    "hh-v2-1d30fceb588948d14550": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-231ab28a4b73e5c1a653": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a746c0ce3e953289de72": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://pizza.dominos.com/california/azusa/734-n-azusa-ave"
+      ]
+    },
+    "hh-v2-3532e4994c399725d8f5": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://altadenabakery.com/"
+      ]
+    },
+    "hh-v2-3935c8538efebc2334bc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-19fe8c1ecb3ea20a8157": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-2d32f0d02090bf77b916": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-78d34e155dac8ade16c9": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.kfc.com/ca/baldwin-park/14200-ramona-boulevard"
+      ]
+    },
+    "hh-v2-f13f53639798332f2c21": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a8399afe37707e20bfd4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://rodeomexicangrill.com/"
+      ]
+    },
+    "hh-v2-0962921d34fb55e8e559": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-66361562d20e3056d287": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://parisbaguette.com/locations/ca/arcadia/7-las-tunas-drive/"
+      ]
+    },
+    "hh-v2-12567619a7df040b3d7a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5fe07fecc09d78b56f70": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-98f56b63ba2e6846ef76": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.in-n-out.com/344"
+      ]
+    },
+    "hh-v2-e29e525a2ccae0962a25": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ae9ecff6c7c755be597a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/pomona/2299"
+      ]
+    },
+    "hh-v2-f81540ca9bec01d36822": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.jerseymikes.com/20144/rosemead-ca"
+      ]
+    },
+    "hh-v2-7546e346e26c2450ff15": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.nyc-gyro.com/"
+      ]
+    },
+    "hh-v2-b383002cd40022714b84": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-09ae73fd6b45af2b8a53": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-82447de62a0c2f6fea53": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/commerce/5555-e-washington-blvd"
+      ]
+    },
+    "hh-v2-fa593a630e3edc0f9eb6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jamba.com/ca/gardena/1252-a-w-redondo-beach-blvd"
+      ]
+    },
+    "hh-v2-8ecc02d2852c807ad097": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5800d1eba4340ca536e9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/torrance/2205-sepulveda-blvd-33699"
+      ]
+    },
+    "hh-v2-16b75415eb31022fd6b3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6b867f9cd015c510dcdd": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/diamond-bar/141-s-diamond-bar-blvd"
+      ]
+    },
+    "hh-v2-3062b8d2ff2bbc5a181c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/24808.html"
+      ]
+    },
+    "hh-v2-4fb9cfedb03f445dbf1e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.kfc.com/ca/alhambra/1425-south-new"
+      ]
+    },
+    "hh-v2-5803def22fc41fa75830": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://kingchangla.com/"
+      ]
+    },
+    "hh-v2-06bd86993068a86f4f3e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-69ee7923652f0022b720": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.thefriendbar.com/"
+      ]
+    },
+    "hh-v2-bb6b7f39bd70ecb6859b": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/duarte/1225-e-huntington-dr"
+      ]
+    },
+    "hh-v2-96432493c2bd021edb61": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.wendys.com/united-states/ca/glendora/1325-s-lonehill-ave"
+      ]
+    },
+    "hh-v2-bef73c826ba19a8cd019": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a016d3d1ca176e75a843": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-3c88e5fb0dc93e76b6c4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c48c06a5c687271dee34": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://pizza.dominos.com/california/van-nuys/6805-sepulveda-blvd"
+      ]
+    },
+    "hh-v2-f4805748c4622c16c7b0": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://pizza.dominos.com/california/hacienda-heights/15908-halliburton-rd"
+      ]
+    },
+    "hh-v2-2213a5a8c790a7a4adce": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-244567cc9365377b469c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-38530ecf9fde4e85881f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-983a8d6ce71a30cfb6a5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/90552/northridge-fashion-center-9301-tampa-avenue-northridge-ca-913242503-us"
+      ]
+    },
+    "hh-v2-f032f251bdc4fe81d227": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/16268/artesia-flagler-redondo-bc-1904-artesia-blvd-redondo-beach-ca-902782908-us"
+      ]
+    },
+    "hh-v2-2f587cd7974730fb5394": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.kfc.com/ca/lakewood/4917-bellflower-blvd"
+      ]
+    },
+    "hh-v2-ac0ada641737a0bebeea": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bca9f1a700f6c59e8d45": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6779fa4bf8d38e67bb92": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.keewah.us/"
+      ]
+    },
+    "hh-v2-def3a6215967f9d64bc7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/west-covina/2400-s-azusa"
+      ]
+    },
+    "hh-v2-0f39ef734d8343398f4f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b1ed3dde6b3836ef9df6": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://us.campero.com/locations/lynwood"
+      ]
+    },
+    "hh-v2-616bbc7289f55535f694": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.yoshinoyaamerica.com/"
+      ]
+    },
+    "hh-v2-6f300e5bffe74678d7f4": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.tokyohausushi.com/"
+      ]
+    },
+    "hh-v2-8dfb641529f8ac65de96": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://aftersicecream.com/"
+      ]
+    },
+    "hh-v2-0b44d4239c1bd594520e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bdd8a2930042ac11752c": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://pppoptogo.com/"
+      ]
+    },
+    "hh-v2-8abaca6c69103b3b30af": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/18637.html"
+      ]
+    },
+    "hh-v2-82bac51634ffc04237e8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bk.com/store-locator/store/restaurant_2310"
+      ]
+    },
+    "hh-v2-757f76574335ddb5da79": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.wienerschnitzel.com/location/204-laurel-canyon-hartsook-north-hollywood-5135-laurel-canyon-bl-north-hollywood-ca-91607/"
+      ]
+    },
+    "hh-v2-076d9cc0804b9354400c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b6a85771c2e863a910c0": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/woodland-hills/20037-ventura-blvd"
+      ]
+    },
+    "hh-v2-a83cac7e0ebc65f94eff": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://www.titostacos.com/"
+      ]
+    },
+    "hh-v2-922950e3e2be08764481": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-79545cfd3dbd7d20fb76": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bucadibeppo.com/"
+      ]
+    },
+    "hh-v2-08c1d8c92452297df3e6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a17275f0bd49f97e95c0": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://mymidici.com/stores/california/sherman-oaks/sherman-oaks/"
+      ]
+    },
+    "hh-v2-35f83c57927ada304431": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://breadness.com/"
+      ]
+    },
+    "hh-v2-3beab337d39c749a278f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-9beab1ec7375e5adc899": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://local.albertsons.com/ca/valencia/23850-copperhill-dr.html"
+      ]
+    },
+    "hh-v2-0f54537dd28d55176511": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-7518f9d36fa3b3252d88": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/27365.html"
+      ]
+    },
+    "hh-v2-2f5bc1ca159b304f0bce": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ab733d28411635acfe5f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mixt.com/locations/silver-lake/"
+      ]
+    },
+    "hh-v2-663cc5d206ccafa88c5a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.charleys.com/locations/santa-anita-mall/"
+      ]
+    },
+    "hh-v2-0e26c415594794e05947": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-d1b682ff82c880952abc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-44c3a451dcef4edc91ce": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://uptownwhittierprovisions.com/"
+      ]
+    },
+    "hh-v2-1d65bbe7b28fb7f6773c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b5a052451bd86ac410d7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/1015273/pomona-temple-3423-pomona-boulevard-pomona-ca-917683237-us"
+      ]
+    },
+    "hh-v2-1adb84db619ce387608f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-f982d1737f3fc2a3bd0c": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://onohawaiianbbq.com/stores/rosemead/"
+      ]
+    },
+    "hh-v2-1db99f55e5dcdc828626": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b78cbf4ca7e027decb36": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.takumaramensushi.com/"
+      ]
+    },
+    "hh-v2-7ca7ec578fae1af83794": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a292783ecc03252d2fa9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-fac529492fd10a7e2063": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.baskinrobbins.com/ca/gardena/1699-artesia-blvd-337077-br"
+      ]
+    },
+    "hh-v2-92d4c45883163e0cc191": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-740b2f8e50728f9108cd": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://www.umayaramen.com/"
+      ]
+    },
+    "hh-v2-61da2f471b4907b1404f": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.wendys.com/united-states/ca/covina/970-e-badillo"
+      ]
+    },
+    "hh-v2-043245862850c116e5dc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5896fde36c101e780cf3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.panerabread.com/ca/torrance/2733-pacific-coast-highway.html"
+      ]
+    },
+    "hh-v2-514344c38c5ac2e7a920": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.wendys.com/united-states/ca/alhambra/245-south-atlantic"
+      ]
+    },
+    "hh-v2-5b0e42c9ab13b67aaa69": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.ralphs.com/stores/grocery/ca/los-angeles/third-street/703/00032"
+      ]
+    },
+    "hh-v2-8e7d8a05c312166200ba": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/huntington-park/2601-e-slauson-ave"
+      ]
+    },
+    "hh-v2-1810a2169c5ebc349c22": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-e882bcfeabba08e00d89": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/la-canada-flintridge/726"
+      ]
+    },
+    "hh-v2-69f02e91aa20af781163": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bk.com/store-locator/store/restaurant_6576"
+      ]
+    },
+    "hh-v2-c2a744f858d4c9966e08": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-42f703792f6aa6bf5109": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1ddfe1c90e6a2cc3bed1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-baa4d2edaddef8d19835": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.popeyes.com/store-locator/store/restaurant_86703"
+      ]
+    },
+    "hh-v2-b816d961a56ff1a75f8c": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.in-n-out.com/7"
+      ]
+    },
+    "hh-v2-c63bc8669183b5b72c9e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/8261/saticoy-louise-17272-saticoy-street-van-nuys-ca-914062103-us"
+      ]
+    },
+    "hh-v2-69ccbf52844589c483fc": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.forthewinla.com/locations"
+      ]
+    },
+    "hh-v2-1b014ec854e9bb3c4851": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-98e2936660fdabc8e2e9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.speedway.com/locations/CA/Northridge/19301-PARTHENIA-ST"
+      ]
+    },
+    "hh-v2-9b89d998374c5d7f7e20": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.panerabread.com/ca/la-verne/2315-foothill-boulevard.html"
+      ]
+    },
+    "hh-v2-cdc8bef411892901b0e1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.papajohns.com/united-states/ca/91345/mission-hills/10223-sepulveda"
+      ]
+    },
+    "hh-v2-f37db7be55f777bbaaf0": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/redondo-beach/2301-artesia-blvd"
+      ]
+    },
+    "hh-v2-052e3cdc6d6427077155": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6898ba1e485509d9af8c": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://clearmansrestaurants.com/restaurants/clearmans-galley/"
+      ]
+    },
+    "hh-v2-e06105f5c255bc208f90": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/35453.html"
+      ]
+    },
+    "hh-v2-1a98e9ce56f1c45bc302": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.traderjoes.com/ca/monrovia/112/"
+      ]
+    },
+    "hh-v2-67827d3cf8118fb2981b": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://paradisebuffetmontebello.com/"
+      ]
+    },
+    "hh-v2-d41a9b3a68d49f6e89e7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-70f9a639e9ca171c543b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.chinchikurin-usa.com/l-little-tokyo.html"
+      ]
+    },
+    "hh-v2-94a5768133db2732e716": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://openlastore.com/"
+      ]
+    },
+    "hh-v2-bec9260f500814bdc7cc": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.montereyhillrestaurant.com/montereyhill/"
+      ]
+    },
+    "hh-v2-8373c69705f6da75d5bf": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/28364.html"
+      ]
+    },
+    "hh-v2-34160ea867396fccc698": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-444b5ab88734b870ef0a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/norwalk/11353-firestone-blvd"
+      ]
+    },
+    "hh-v2-79b9bdccd27bf94ac663": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.tacobell.com/ca/north-hollywood/5958-lankershim-blvd.html"
+      ]
+    },
+    "hh-v2-bd7d323c9615f159a15a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/115369/mulholland-calabasas-23335-mulholland-drive-woodland-hills-ca-913642734"
+      ]
+    },
+    "hh-v2-abd7b4dc89d03305f699": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.traderjoes.com/ca/culver-city/36/"
+      ]
+    },
+    "hh-v2-19ab084eb431fd09a3ab": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-f004b793a89b373c7a9b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.tacobell.com/ca/pacoima/12786-van-nuys-blvd.html"
+      ]
+    },
+    "hh-v2-2f45895229c66309e817": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/8233/palmdale-blvd-3rd-280-east-palmdale-blvd-palmdale-ca-935504515-us"
+      ]
+    },
+    "hh-v2-a53476128acdec9682d9": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://valleygroundscoffee.com/"
+      ]
+    },
+    "hh-v2-3db464eb0fe6e162ec5a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.dunkindonuts.com/"
+      ]
+    },
+    "hh-v2-195de6f95bdac7e1ff53": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4966771b912f6b5760e3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-0af77d1850be92a8fad3": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6c2f8a2a874463f136bb": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://local.vons.com/ca/glendora/435-w-foothill-blvd.html",
+        "https://local.vons.com/ca/san-dimas-2125.html"
+      ]
+    },
+    "hh-v2-3e70293b0dfe4b948a45": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-08bea6909722a2900628": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-ba8f66f46af5c750a1e4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://pitfirepizza.com/"
+      ]
+    },
+    "hh-v2-66a94b0fd37b03795909": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.bpgroupusa.com/"
+      ]
+    },
+    "hh-v2-220242907e9722895643": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/canyon-country/18955-w-soledad-cyn-rd"
+      ]
+    },
+    "hh-v2-ba0a77e37f0e66479a0b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/8260/valley-view-alondra-15905-valley-view-avenue-santa-fe-springs-ca-90670"
+      ]
+    },
+    "hh-v2-256674d4b759bb2d701b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1ee0731c3d4fd85a6306": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-b8bcf0f960ac7b96aa60": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://foundation.cpp.edu/dining/restaurants-subway.aspx"
+      ]
+    },
+    "hh-v2-0a8d854b0a133211ef22": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-42422c6c46043ca28dbe": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://stores.aldi.us/ca/south-gate/5830-firestone-blvd"
+      ]
+    },
+    "hh-v2-0cc17fdcfe21a6c19f96": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-0ec1cee3e612ef45ad70": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-98d7d21122ef6e98a585": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-fbe3a9642f8869dccee5": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.baskinrobbins.com/ca/gardena/13424-crenshaw-blvd-360035-br"
+      ]
+    },
+    "hh-v2-a58ca1b2547fa947ec4c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-155a6b6d93b93be7709e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c0b4673a44a3410d9c39": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://locations.papajohns.com/united-states/ca/91352/sun-valley/8947-sunland-blvd"
+      ]
+    },
+    "hh-v2-b265ffeee3a4c4ba4a28": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5e3661b92fd7ad264905": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/torrance/21300-hawthorne-blvd"
+      ]
+    },
+    "hh-v2-526a87723c82c8a4e366": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.minminpiehouse.com/"
+      ]
+    },
+    "hh-v2-38e316b566cb329bf6a4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5b138539d5398106ec98": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.paiksnoodleus.com/"
+      ]
+    },
+    "hh-v2-f43c70bb2b44f03db420": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.popeyes.com/store-locator/store/restaurant_82333"
+      ]
+    },
+    "hh-v2-f66b0099870816d7fb8f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/9304/fallbrook-victory-22815-victory-blvd-a-west-hills-ca-913073953-us"
+      ]
+    },
+    "hh-v2-6b0c355614173d36b3bd": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.carouselrestaurant.com/"
+      ]
+    },
+    "hh-v2-20461c79d4d7484015cf": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c327349d019ef77ff61e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-435b0a041224dd856501": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-26b314b922119a9eec72": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.dennys.com/CA/LOS-ANGELES/246220"
+      ]
+    },
+    "hh-v2-1ffe39aa104ced5980c8": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/los-angeles/1077-broxton-ave"
+      ]
+    },
+    "hh-v2-0c8ba0d9cf87d0263b63": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-cf31a3d45b20ea689791": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/van-nuys/6847-van-nuys-blvd"
+      ]
+    },
+    "hh-v2-6e30f0f2347247928d63": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.antiguabread.com/"
+      ]
+    },
+    "hh-v2-9a79931eebe12fd17244": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://stores.aldi.us/ca/northridge/19350-w-nordhoff-way"
+      ]
+    },
+    "hh-v2-0621c2ac5bb8edf5ffea": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1bf4552495e813b8f662": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://thaibytrio.com/"
+      ]
+    },
+    "hh-v2-93d1c2c5b9c2c9dcf972": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.7-eleven.com/locations/ca/canyon-country/28529-sand-canyon-rd-39700"
+      ]
+    },
+    "hh-v2-f4dfe5bbea1e6cef5424": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/8666/pacific-coast-hwy-diamond-st-300-n-pacific-coast-highway-redondo-beach-ca-90277"
+      ]
+    },
+    "hh-v2-6a5325c56202eb6db744": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://teamaru.us/"
+      ]
+    },
+    "hh-v2-ed4c25c727423977a349": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://totoslechonca.com/"
+      ]
+    },
+    "hh-v2-3ef494d44c0ae1f43240": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-1ce585ef93b0cca2dfcd": {
+      "attempted": "2026-12-25",
+      "status": "verified menu items",
+      "evidence": [
+        "https://restaurants.subway.com/united-states/ca/inglewood/11916-aviation-boulevard"
+      ]
+    },
+    "hh-v2-2cfa7c9f8663056bdd5e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/1500.html"
+      ]
+    },
+    "hh-v2-735cf9439b8e8a2bcca2": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.songbirdcafela.com/"
+      ]
+    },
+    "hh-v2-968b0411f66e2539f3d9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://beetlehousela.com/"
+      ]
+    },
+    "hh-v2-1bfebf530a835098b038": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://szechwaninn.com/"
+      ]
+    },
+    "hh-v2-bfefe959fde36611ff15": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://itsbobatime.com/"
+      ]
+    },
+    "hh-v2-935c804377b6f5109975": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.jamba.com/ca/lawndale/15126-a-hawthorne-blvd"
+      ]
+    },
+    "hh-v2-864168f251f903712017": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.thesunsetrestaurant.com/"
+      ]
+    },
+    "hh-v2-86f9684ab6232bee468f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.hollywoodeatthatburger.com/"
+      ]
+    },
+    "hh-v2-32b742da871db6c26ac7": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-c7e1daf207e34f4e2f17": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://lobsterguys.com/"
+      ]
+    },
+    "hh-v2-abe0ca6a1c5fe4180513": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://locations.traderjoes.com/ca/culver-city/251/"
+      ]
+    },
+    "hh-v2-53c1ed4bbc827a09f37b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.traderjoes.com/ca/marina-del-rey/205/"
+      ]
+    },
+    "hh-v2-e80a0bfe0fd8c44dca64": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.carlsjr.com/ca/montrose/2030-montrose-avenue"
+      ]
+    },
+    "hh-v2-16edc34d77ae2b00d9d9": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-a8edb34340c40b699896": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://asakumariceshermanoaks.com/"
+      ]
+    },
+    "hh-v2-4332e9bec33a63f9af24": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.jerseymikes.com/20294/burbank-ca"
+      ]
+    },
+    "hh-v2-548f41f54026335cf688": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-d08e759e52b058a05df8": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/10692.html"
+      ]
+    },
+    "hh-v2-0e6987bb723104201506": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-31ba588530cec9285869": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.pandaexpress.com/locations/ca/south-pasadena/194"
+      ]
+    },
+    "hh-v2-423a7c2971b46aad64e4": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bd4fa54e07983833c368": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://rokcoffeeandtea.com/"
+      ]
+    },
+    "hh-v2-66ae17940664b2b8d5e8": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://noodlestusa.com/",
+        "https://noodlestusa.com/locations/"
+      ]
+    },
+    "hh-v2-290f9860d21b739d9e6e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-cbd62fff0d7b2c895afa": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://www.spinthebottlewines.com/"
+      ]
+    },
+    "hh-v2-19ddc9d9ba35c452345e": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.ladolcevitabeverlyhills.com/"
+      ]
+    },
+    "hh-v2-2698c2f9bf29b530b1b0": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-bbbc6ce046d972f85127": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.churchs.com/ca/pomona/500-e-holt-avenue"
+      ]
+    },
+    "hh-v2-99f603eece2ff3b9e901": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-21afe69b96796f8d1c6a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4c715545c0d53a10f30a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://locations.kfc.com/ca/compton/103-north-central-avenue/"
+      ]
+    },
+    "hh-v2-f9f77bc0a1360e967424": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.momofuku.com/restaurants/super-peach"
+      ]
+    },
+    "hh-v2-a6c16d11a8688dd6ef85": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-03778c25262ebd48a19e": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-fdd1ab1d52c765f3d488": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.tacobell.com/ca/gardena/1301-w-artesia-blvd.html"
+      ]
+    },
+    "hh-v2-c63c980b28a14677d7e2": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-d5169ad0e2e552305ed8": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.tacobell.com/ca/newhall/24712-w-pico-canyon-rd.html"
+      ]
+    },
+    "hh-v2-c3a7aa452c90b57ca4b1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6626019eed27d4e3fe67": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-5f431a34bfc7e022fe4f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/13835/sepulveda-anza-torrance-4437-sepulveda-bl-torrance-ca-905052200-us"
+      ]
+    },
+    "hh-v2-550e23a01460d2d00148": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://restaurants.ihop.com/en-us/ca/alhambra/breakfast-701-s-fremont-ave-742"
+      ]
+    },
+    "hh-v2-5b4f8ced0147f690ea51": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/1871.html"
+      ]
+    },
+    "hh-v2-61601f7f44dfb88a510b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.gingergrass.com/"
+      ]
+    },
+    "hh-v2-2611a372b5d4c743ef85": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-730d6a3a1b89214c7d8f": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/1009982/chatsworth-zelzah-17901-chatsworth-street-granada-hills-ca-913445606"
+      ]
+    },
+    "hh-v2-6b6eaa46ac8a2c009588": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.lassens.com/"
+      ]
+    },
+    "hh-v2-d1fb80b7aab110ccd04a": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-58bd064d1f4a3782d5ce": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-074487082ca49e4ef9e1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-e6e384cf5f9331789a3d": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://phoragela.com/locations/west-hollywood/"
+      ]
+    },
+    "hh-v2-23b1232e52ce981a70d5": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://santamonicabrewworks.com/",
+        "https://www.santamonicabrewworks.com/"
+      ]
+    },
+    "hh-v2-d08dfc4837d58d140341": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.starbucks.com/store-locator/store/17685/burbank-van-nuys-14431-burbank-blvd-van-nuys-ca-914014825-us"
+      ]
+    },
+    "hh-v2-72e441e8e58f0f3dd7c6": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-4edecec30d9d192ea8d1": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-9dc059d7350dda59d363": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.mcdonalds.com/us/en-us/location/25643.html"
+      ]
+    },
+    "hh-v2-539ec34140257f1d137c": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.tacosvillacorona.net/"
+      ]
+    },
+    "hh-v2-b1b01497775567fad33b": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": [
+        "https://www.thebutchersdaughter.com/"
+      ]
+    },
+    "hh-v2-f5a33c3e5a3bed87e051": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.georgiaslounge.com/"
+      ]
+    },
+    "hh-v2-0382de2b7fcc15b15406": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
+    },
+    "hh-v2-6a53690e401dd2797fec": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://yucakela.com/"
+      ]
+    },
+    "hh-v2-f41f3bdb7ca87c7a95f6": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.chipotle.com/ca/west-covina/427-plaza-dr"
+      ]
+    },
+    "hh-v2-7c705f05693fe6eef22e": {
+      "attempted": "2026-12-25",
+      "status": "no unambiguous food prices",
+      "evidence": [
+        "https://www.canarumbarla.com/"
+      ]
+    },
+    "hh-v2-0b1f5d6937801464fbf4": {
+      "attempted": "2026-12-25",
+      "status": "shared brand menu requires branch review",
+      "evidence": [
+        "https://locations.jackinthebox.com/us/ca/long-beach/5601-pacific-coast-hwy"
+      ]
+    },
+    "hh-v2-0709e46a8cc15a26e0ce": {
+      "attempted": "2026-12-25",
+      "status": "website not confirmed",
+      "evidence": []
     }
   },
   "sources": {
@@ -535075,9 +538316,9 @@
       "status": "ok",
       "checked": "2026-12-25",
       "pages": 7,
-      "linked": 7,
-      "websiteHints": 7,
-      "cursor": 54,
+      "linked": 8,
+      "websiteHints": 8,
+      "cursor": 60,
       "totalLinks": 526,
       "more": true
     },
