@@ -3,7 +3,7 @@
   "teams": {
     "chargers": {
       "apiId": 17,
-      "checkedAt": "2026-12-26T00:18:28Z",
+      "checkedAt": "2026-12-26T06:20:21Z",
       "last": {
         "date": "2026-12-18T01:15:00Z",
         "day": "2026-12-17",
@@ -26,18 +26,18 @@
         "state": "scheduled"
       },
       "record": {
-        "checkedAt": "2026-12-26T00:18:28Z",
+        "checkedAt": "2026-12-26T06:20:21Z",
         "lastFinalId": 1392424,
         "losses": 12,
         "season": 2026,
         "ties": 0,
         "wins": 2
       },
-      "recordAttemptAt": "2026-12-26T00:18:28Z"
+      "recordAttemptAt": "2026-12-26T06:20:21Z"
     },
     "clippers": {
       "apiId": 13,
-      "checkedAt": "2026-12-26T00:18:28Z",
+      "checkedAt": "2026-12-26T06:20:21Z",
       "last": {
         "date": "2026-12-24T03:30:00Z",
         "day": "2026-12-23",
@@ -60,18 +60,18 @@
         "state": "scheduled"
       },
       "record": {
-        "checkedAt": "2026-12-26T00:18:28Z",
+        "checkedAt": "2026-12-26T06:20:21Z",
         "lastFinalId": 21718349,
         "losses": 23,
         "season": 2026,
         "ties": 0,
         "wins": 6
       },
-      "recordAttemptAt": "2026-12-26T00:18:28Z"
+      "recordAttemptAt": "2026-12-26T06:20:21Z"
     },
     "dodgers": {
       "apiId": 14,
-      "checkedAt": "2026-12-26T00:18:28Z",
+      "checkedAt": "2026-12-26T06:20:21Z",
       "last": {
         "date": "2026-10-16T00:00:00Z",
         "day": "2026-10-15",
@@ -86,40 +86,30 @@
       "live": null,
       "next": null,
       "record": {
-        "checkedAt": "2026-12-26T00:18:28Z",
+        "checkedAt": "2026-12-26T06:20:21Z",
         "lastFinalId": 15467424,
         "losses": 62,
         "season": 2026,
         "ties": 0,
         "wins": 100
       },
-      "recordAttemptAt": "2026-12-26T00:18:28Z"
+      "recordAttemptAt": "2026-12-26T06:20:21Z"
     },
     "lakers": {
       "apiId": 14,
-      "checkedAt": "2026-12-26T00:18:28Z",
+      "checkedAt": "2026-12-26T06:20:21Z",
       "last": {
-        "date": "2026-12-24T03:00:00Z",
-        "day": "2026-12-23",
-        "home": true,
-        "id": 21718347,
-        "opponent": "Denver Nuggets",
-        "opponentAbbr": "DEN",
-        "opponentScore": 132,
-        "score": 110,
-        "state": "final"
-      },
-      "live": {
         "date": "2026-12-25T22:00:00Z",
         "day": "2026-12-25",
         "home": true,
         "id": 21717866,
         "opponent": "Philadelphia 76ers",
         "opponentAbbr": "PHI",
-        "opponentScore": 102,
-        "score": 90,
-        "state": "in_progress"
+        "opponentScore": 126,
+        "score": 104,
+        "state": "final"
       },
+      "live": null,
       "next": {
         "date": "2026-12-28T02:00:00Z",
         "day": "2026-12-27",
@@ -130,48 +120,48 @@
         "state": "scheduled"
       },
       "record": {
-        "checkedAt": "2026-12-26T00:18:28Z",
-        "lastFinalId": 21718347,
-        "losses": 7,
+        "checkedAt": "2026-12-26T06:20:21Z",
+        "lastFinalId": 21717866,
+        "losses": 8,
         "season": 2026,
         "ties": 0,
         "wins": 23
       },
-      "recordAttemptAt": "2026-12-26T00:18:28Z"
+      "recordAttemptAt": "2026-12-26T06:20:21Z"
     },
     "rams": {
       "apiId": 32,
-      "checkedAt": "2026-12-26T00:18:28Z",
+      "checkedAt": "2026-12-26T06:20:21Z",
       "last": {
-        "date": "2026-12-20T21:25:00Z",
-        "day": "2026-12-20",
-        "home": true,
-        "id": 1392437,
-        "opponent": "Dallas Cowboys",
-        "opponentAbbr": "DAL",
-        "opponentScore": 23,
-        "score": 30,
-        "state": "final"
-      },
-      "live": null,
-      "next": {
         "date": "2026-12-26T01:15:00Z",
         "day": "2026-12-25",
         "home": false,
         "id": 1392443,
         "opponent": "Seattle Seahawks",
         "opponentAbbr": "SEA",
+        "opponentScore": 20,
+        "score": 13,
+        "state": "final"
+      },
+      "live": null,
+      "next": {
+        "date": "2027-01-03T18:00:00Z",
+        "day": "2027-01-03",
+        "home": false,
+        "id": 1392459,
+        "opponent": "Tampa Bay Buccaneers",
+        "opponentAbbr": "TB",
         "state": "scheduled"
       },
       "record": {
-        "checkedAt": "2026-12-26T00:18:28Z",
-        "lastFinalId": 1392437,
-        "losses": 6,
+        "checkedAt": "2026-12-26T06:20:21Z",
+        "lastFinalId": 1392443,
+        "losses": 7,
         "season": 2026,
         "ties": 0,
         "wins": 8
       },
-      "recordAttemptAt": "2026-12-26T00:18:28Z"
+      "recordAttemptAt": "2026-12-26T06:20:21Z"
     }
   }
 }
