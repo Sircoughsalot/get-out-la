@@ -61,12 +61,12 @@
     },
     "Dine LA": {
       "updated": "2026-12-26",
-      "lastAttempt": "2026-12-26T11:16:44.537194+00:00",
+      "lastAttempt": "2026-12-26T17:51:13.872604+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 29,
-      "websiteHints": 29,
-      "cursor": 336,
+      "linked": 35,
+      "websiteHints": 35,
+      "cursor": 364,
       "totalLinks": 526,
       "more": true
     },
@@ -1501,12 +1501,18 @@
       "area": "San Gabriel",
       "city": "San Gabriel",
       "address": "864 COMMERCIAL AVE, SAN GABRIEL, CA 91776",
-      "url": "",
+      "url": "https://www.ogopogobrewing.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-fdec282d255c2881b57d"
+      "priority": 7,
+      "id": "hh-v2-fdec282d255c2881b57d",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Montesquieu",
@@ -1619,7 +1625,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-af45764bb56f30b54e29"
+      "id": "hh-v2-af45764bb56f30b54e29",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Antelope Valley Winery",
@@ -3659,13 +3670,19 @@
       "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1219 N MAIN ST, LOS ANGELES, CA 90012",
-      "url": "",
+      "url": "https://www.homagebrewing.com/locations",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-3544de5e2d95a98c784c"
+      "priority": 7,
+      "id": "hh-v2-3544de5e2d95a98c784c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Reunion Wine",
@@ -4977,7 +4994,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-edaaf71fecf8cc0adf80"
+      "id": "hh-v2-edaaf71fecf8cc0adf80",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bluestone Lane",
@@ -5390,7 +5412,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-d290c09a1eac1b194ddf"
+      "id": "hh-v2-d290c09a1eac1b194ddf",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hq Gastropub",
@@ -6669,7 +6696,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-885ba37624dd36fef66f"
+      "id": "hh-v2-885ba37624dd36fef66f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "World Market",
@@ -7290,7 +7322,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-d0fdf1bbb5259cafb958"
+      "id": "hh-v2-d0fdf1bbb5259cafb958",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Perry'S Cafe And Beach Rentals",
@@ -8161,7 +8198,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-05b0ba7763186ea2da33"
+      "id": "hh-v2-05b0ba7763186ea2da33",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Panzanella",
@@ -8243,7 +8285,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-1c4d25187007f17b4e2f"
+      "id": "hh-v2-1c4d25187007f17b4e2f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Gardena Bowling Center",
@@ -8672,7 +8719,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-f8bbc72e85b0b6be8494"
+      "id": "hh-v2-f8bbc72e85b0b6be8494",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Another Broken Egg Cafe",
@@ -9191,7 +9243,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-fb505214465d16c26c64"
+      "id": "hh-v2-fb505214465d16c26c64",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pastina",
@@ -10032,8 +10089,11 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-4999153306c4ff9dcf8c"
+      "priority": 6,
+      "id": "hh-v2-4999153306c4ff9dcf8c",
+      "websiteHints": [
+        "https://www.northitalia.com/locations/topanga-ca/"
+      ]
     },
     {
       "name": "Mis Burritos Restaurant",
@@ -11799,7 +11859,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-3be3ae6081aba77f0421"
+      "id": "hh-v2-3be3ae6081aba77f0421",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Vietnoodlebar",
@@ -12571,7 +12636,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-07db946ec330976440a1"
+      "id": "hh-v2-07db946ec330976440a1",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Wine Crush The",
@@ -12931,7 +13001,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-217eb05b7df332355090"
+      "id": "hh-v2-217eb05b7df332355090",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pasta Roma",
@@ -14051,7 +14126,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-2ca38dd3a33ae8dc6625"
+      "id": "hh-v2-2ca38dd3a33ae8dc6625",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Wood & Salt Tavern",
@@ -14796,7 +14876,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-363f48611e8884dcfdb3"
+      "id": "hh-v2-363f48611e8884dcfdb3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "La Bella Pinseria Romana",
@@ -15620,7 +15705,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-372a35a75bb924aa0dca"
+      "id": "hh-v2-372a35a75bb924aa0dca",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Saint And Sinners",
@@ -15820,7 +15910,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-9495d25c23cac7535be0"
+      "id": "hh-v2-9495d25c23cac7535be0",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Jewel",
@@ -16018,7 +16113,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-89e2befff408634fbe09"
+      "id": "hh-v2-89e2befff408634fbe09",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Forty Niner Shops Inc",
@@ -16537,13 +16637,19 @@
       "area": "Northridge",
       "city": "Northridge",
       "address": "18434 DEVONSHIRE ST, NORTHRIDGE, CA 91325",
-      "url": "",
+      "url": "https://www.shikdoraknorthridge.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-420d726c428c015493c9"
+      "priority": 7,
+      "id": "hh-v2-420d726c428c015493c9",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Sushi One",
@@ -16803,7 +16909,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-c5f49bf6fa27c3224508"
+      "id": "hh-v2-c5f49bf6fa27c3224508",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Green Room Billiards",
@@ -17929,7 +18040,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-dab2fbd177cb350f8f78"
+      "id": "hh-v2-dab2fbd177cb350f8f78",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Organico",
@@ -17999,7 +18115,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-f6e0bef5e292ce4d5378"
+      "id": "hh-v2-f6e0bef5e292ce4d5378",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Yar On The Lake",
@@ -18059,7 +18180,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-a104cafa9007d5532cd2"
+      "id": "hh-v2-a104cafa9007d5532cd2",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Wingstop",
@@ -18504,7 +18630,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-d839352fa698243fe872"
+      "id": "hh-v2-d839352fa698243fe872",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hail Mary Pizza",
@@ -19288,7 +19419,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-045436c0d8a1be8a5f91"
+      "id": "hh-v2-045436c0d8a1be8a5f91",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "La Sirenita",
@@ -20593,7 +20729,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-50b5e566137a649979dc"
+      "id": "hh-v2-50b5e566137a649979dc",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Casa Nostra",
@@ -23212,7 +23353,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-2ced3fc3b31659014390"
+      "id": "hh-v2-2ced3fc3b31659014390",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Tartine",
@@ -23649,7 +23795,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-4937f393fa323f3c7cbb"
+      "id": "hh-v2-4937f393fa323f3c7cbb",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pescaderia El Pescador Restaurant",
@@ -24872,7 +25023,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-435efe0dea2d216f388b"
+      "id": "hh-v2-435efe0dea2d216f388b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "3Rd Street Wine Shop",
@@ -25354,20 +25510,31 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-76dbb7adb6bd5b5d81c0"
+      "id": "hh-v2-76dbb7adb6bd5b5d81c0",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Florentine Gardens",
       "area": "Hollywood",
       "city": "Los Angeles",
       "address": "5951 HOLLYWOOD BLVD, LOS ANGELES, CA 90028",
-      "url": "",
+      "url": "https://www.florentinegardensla.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-7a1a7155caa99d9d228a"
+      "priority": 7,
+      "id": "hh-v2-7a1a7155caa99d9d228a",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "El Oasis Fisheria",
@@ -28236,7 +28403,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-72898daedd622804d4d5"
+      "id": "hh-v2-72898daedd622804d4d5",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Farmers Market Bars",
@@ -28405,7 +28577,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-ba13b11ec3989d15e1bb"
+      "id": "hh-v2-ba13b11ec3989d15e1bb",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Sushi Enya",
@@ -28515,7 +28692,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-79a4b4139a536b231025"
+      "id": "hh-v2-79a4b4139a536b231025",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Tacos Los Desvelados",
@@ -29293,7 +29475,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-36ca91224f8cce5f5692"
+      "id": "hh-v2-36ca91224f8cce5f5692",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Courtyard Santa Monica",
@@ -29597,7 +29784,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-a348727e799a1f7b7386"
+      "id": "hh-v2-a348727e799a1f7b7386",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Redline Sushi",
@@ -29994,7 +30186,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-bfd2b2670b8560bb66be"
+      "id": "hh-v2-bfd2b2670b8560bb66be",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Candlewood Country Club",
@@ -30824,7 +31021,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-986da4683acb028a05cd"
+      "id": "hh-v2-986da4683acb028a05cd",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bellanca Hotel",
@@ -30836,7 +31038,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-a223f6d0b5b1206f2f89"
+      "id": "hh-v2-a223f6d0b5b1206f2f89",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Vos Pupusas",
@@ -33982,7 +34189,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-67ff1d7718953243a297"
+      "id": "hh-v2-67ff1d7718953243a297",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "F&J Bakery Partamian Bakery",
@@ -34241,7 +34453,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-a55b2b48b309d90ac6a1"
+      "id": "hh-v2-a55b2b48b309d90ac6a1",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Broad Street Oyster Co.",
@@ -34871,7 +35088,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-cd0ae896b3df4296b057"
+      "id": "hh-v2-cd0ae896b3df4296b057",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "I Luv Sushi",
@@ -35076,7 +35298,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-7ba4bcc782f940bf1162"
+      "id": "hh-v2-7ba4bcc782f940bf1162",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Harvye'S Cafe",
@@ -35095,12 +35322,18 @@
       "area": "Hermosa Beach",
       "city": "Hermosa Beach",
       "address": "1048 HERMOSA AVE, HERMOSA BEACH, CA 90254",
-      "url": "",
+      "url": "https://www.drivesouthbay.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-aa986d25534971f9568b"
+      "priority": 7,
+      "id": "hh-v2-aa986d25534971f9568b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "The Crabby Crab",
@@ -35180,7 +35413,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-b916c88879d4d73c0f90"
+      "id": "hh-v2-b916c88879d4d73c0f90",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Chipotle Mexican Grill",
@@ -36217,7 +36455,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-71157d1e45fdd46c298b"
+      "id": "hh-v2-71157d1e45fdd46c298b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Mr Luckys Billiards",
@@ -37477,7 +37720,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-313444f2f59983af3cd3"
+      "id": "hh-v2-313444f2f59983af3cd3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Miyako Japanese Restaurant",
@@ -38311,7 +38559,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-7c980c5da73cc850a9a8"
+      "id": "hh-v2-7c980c5da73cc850a9a8",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Larry Flynts Lucky Lady Casino",
@@ -41442,7 +41695,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-231446cd646e4aba38b1"
+      "id": "hh-v2-231446cd646e4aba38b1",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Old Town Junction Kitchen & Bar The",
@@ -42004,7 +42262,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-b5ede0b103bed9808605"
+      "id": "hh-v2-b5ede0b103bed9808605",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hartland'S",
@@ -43800,13 +44063,19 @@
       "area": "Culver City",
       "city": "Culver City",
       "address": "4130 SEPULVEDA BLVD STE G, CULVER CITY, CA 90230",
-      "url": "",
+      "url": "https://dinahscomfortkitchen.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-07549d51827d486b3615"
+      "priority": 7,
+      "id": "hh-v2-07549d51827d486b3615",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bon Vivant Market & Cafe",
@@ -44647,7 +44916,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-b48a7089edfb9f761a16"
+      "id": "hh-v2-b48a7089edfb9f761a16",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Sushi Beluga",
@@ -44899,7 +45173,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-5214edb0fb26bb333350"
+      "id": "hh-v2-5214edb0fb26bb333350",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Dennys Restaurant 1669",
@@ -45676,7 +45955,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-9efafd833d8f1a289426"
+      "id": "hh-v2-9efafd833d8f1a289426",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Buns And Dums",
@@ -45779,7 +46063,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-f7a76ab9791945672fb2"
+      "id": "hh-v2-f7a76ab9791945672fb2",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Holiday Inn Palmdale Lancaster",
@@ -46877,7 +47166,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-0ab6c4cd28f3714733bf"
+      "id": "hh-v2-0ab6c4cd28f3714733bf",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Tonys Pizza",
@@ -46957,7 +47251,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-cdb329582062652c47ec"
+      "id": "hh-v2-cdb329582062652c47ec",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Wingstop Newhall",
@@ -47352,7 +47651,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-bda13b40688e0b78499c"
+      "id": "hh-v2-bda13b40688e0b78499c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bamboo Inn",
@@ -49579,12 +49883,18 @@
       "area": "Montebello",
       "city": "Montebello",
       "address": "104 S 10TH ST, MONTEBELLO, CA 90640",
-      "url": "",
+      "url": "https://www.montebelloballroom.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-f42ba9395b8bf3209a58"
+      "priority": 7,
+      "id": "hh-v2-f42ba9395b8bf3209a58",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Gah In Karaoke",
@@ -49646,7 +49956,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-a7567ca8308cb266b592"
+      "id": "hh-v2-a7567ca8308cb266b592",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "New York Pizzeria",
@@ -50117,7 +50432,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-1032d53c3a10b37ba050"
+      "id": "hh-v2-1032d53c3a10b37ba050",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "La Casita Olvera",
@@ -51217,7 +51537,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-ed2f8611062bda253769"
+      "id": "hh-v2-ed2f8611062bda253769",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Makomae Japanese Cuisine",
@@ -53429,7 +53754,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-d2682b88a730e8ea9bc3"
+      "id": "hh-v2-d2682b88a730e8ea9bc3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Good Clean Fun",
@@ -54838,7 +55168,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-b795d7beb949ed295011"
+      "id": "hh-v2-b795d7beb949ed295011",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hyatt Place Glendale/ Los Angeles",
@@ -55286,7 +55621,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-4856cd2867ffabd155f0"
+      "id": "hh-v2-4856cd2867ffabd155f0",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "King Cole Pizza",
@@ -56636,7 +56976,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-9356a1d73f5758b1df23"
+      "id": "hh-v2-9356a1d73f5758b1df23",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Las Islitas Restaurant",
@@ -57814,7 +58159,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-b7f301c4a32361cc947c"
+      "id": "hh-v2-b7f301c4a32361cc947c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Burger Lounge",
@@ -59575,7 +59925,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-a225c5ae07d403cc8c27"
+      "id": "hh-v2-a225c5ae07d403cc8c27",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Musso & Frank Grill",
@@ -60204,7 +60559,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-8e5fafdb833291591eed"
+      "id": "hh-v2-8e5fafdb833291591eed",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bevmo!",
@@ -60963,7 +61323,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-31d223c3e689b2786b59"
+      "id": "hh-v2-31d223c3e689b2786b59",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "El Amanecer Salvadoreno",
@@ -61176,7 +61541,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-08a2617e15edc5b3cfa5"
+      "id": "hh-v2-08a2617e15edc5b3cfa5",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Lobster Trap The",
@@ -61342,7 +61712,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-73087eebb137f78a1e9b"
+      "id": "hh-v2-73087eebb137f78a1e9b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Los Amores De Julia",
@@ -61536,7 +61911,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-46b3b668f64dfc80d2c3"
+      "id": "hh-v2-46b3b668f64dfc80d2c3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Patrick Molloy'S",
@@ -62286,7 +62666,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-d823d374bd7c58a4d58e"
+      "id": "hh-v2-d823d374bd7c58a4d58e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Blue Ribbon Sushi",
@@ -62316,7 +62701,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-d3c2052cd00acc336a2b"
+      "id": "hh-v2-d3c2052cd00acc336a2b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Cara Hotel",
@@ -63024,7 +63414,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-3f61cc68cc1210abd4fc"
+      "id": "hh-v2-3f61cc68cc1210abd4fc",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "R Place",
@@ -64195,7 +64590,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-13ce406da85f5289b52a"
+      "id": "hh-v2-13ce406da85f5289b52a",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "El Azteca Taqueria",
@@ -65107,7 +65507,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-3bb6d157a88115e3cef1"
+      "id": "hh-v2-3bb6d157a88115e3cef1",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Jjukku Jjukku & Bbq Restaurant",
@@ -66575,13 +66980,19 @@
       "area": "El Segundo",
       "city": "El Segundo",
       "address": "150 S PACIFIC COAST HWY UNIT G, EL SEGUNDO, CA 90245",
-      "url": "",
+      "url": "https://elpolloinkaelsegundo.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-971b612ca94f8183dccb"
+      "priority": 7,
+      "id": "hh-v2-971b612ca94f8183dccb",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Magnolia Grille The",
@@ -66907,7 +67318,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-2825a2d514d50949d204"
+      "id": "hh-v2-2825a2d514d50949d204",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Amaravathi Express",
@@ -68777,7 +69193,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-aca75c31a16ad635ef47"
+      "id": "hh-v2-aca75c31a16ad635ef47",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Sushi Song",
@@ -69392,7 +69813,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-4a3e8a7267836abacb7e"
+      "id": "hh-v2-4a3e8a7267836abacb7e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Butcher'S Daughter The",
@@ -69515,7 +69941,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-2a6d5228247a7bbb9767"
+      "id": "hh-v2-2a6d5228247a7bbb9767",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Mammas Brick Oven Pizza",
@@ -69624,7 +70055,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-ae887ea4af93e0de83be"
+      "id": "hh-v2-ae887ea4af93e0de83be",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Brite Spot Tacos Y Mariscos",
@@ -69714,7 +70150,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-0699d2de7db362f03c13"
+      "id": "hh-v2-0699d2de7db362f03c13",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "All Roads",
@@ -70363,7 +70804,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-d45e6411bf7aab188f10"
+      "id": "hh-v2-d45e6411bf7aab188f10",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Museum Of Latin American Art",
@@ -70449,7 +70895,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-0c40e1eb148f6fdd65a8"
+      "id": "hh-v2-0c40e1eb148f6fdd65a8",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Project Eleven Eleven",
@@ -71643,7 +72094,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-2d1397ba4fba1b9a50d7"
+      "id": "hh-v2-2d1397ba4fba1b9a50d7",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "La Loggia Ristorante",
@@ -72767,7 +73223,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-e2dff3ad914d4b94efd3"
+      "id": "hh-v2-e2dff3ad914d4b94efd3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "El Jacalito #2",
@@ -74929,7 +75390,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-419d3a36460e9a6fa418"
+      "id": "hh-v2-419d3a36460e9a6fa418",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Cacao Mexicatessen",
@@ -77323,7 +77789,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-b93b10ae27a47ff5391c"
+      "id": "hh-v2-b93b10ae27a47ff5391c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Doughroom The",
@@ -77703,17 +78174,23 @@
       "area": "Culver City",
       "city": "Culver City",
       "address": "3850 MAIN ST STE A, CULVER CITY, CA 90232",
-      "url": "",
+      "url": "https://piccalillila.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
+      "priority": 7,
       "id": "hh-v2-e704b065c7f4a25ad112",
       "websiteAttempt": {
-        "attempted": "2026-12-25",
-        "status": "no corroborated official website",
-        "hints": []
-      }
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.piccalillila.com/"
+        ]
+      },
+      "websiteHints": [
+        "https://www.piccalillila.com/"
+      ]
     },
     {
       "name": "Sushi Tama",
@@ -80105,7 +80582,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-20f186cb88e74fd903be"
+      "id": "hh-v2-20f186cb88e74fd903be",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Saloon Osaka",
@@ -81956,11 +82438,15 @@
       "url": "https://www.perlerestaurant.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-96541c39f28099336551",
-      "osm": "node/1120019116"
+      "osm": "node/1120019116",
+      "websiteHints": [
+        "https://www.perlerestaurant.com/"
+      ]
     },
     {
       "name": "Wienerschnitzel",
@@ -81984,7 +82470,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-b033150de113f26f4e3f"
+      "id": "hh-v2-b033150de113f26f4e3f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "V Wine Room",
@@ -82184,13 +82675,19 @@
       "area": "Koreatown",
       "city": "Los Angeles",
       "address": "601 S WESTERN AVE, LOS ANGELES, CA 90005",
-      "url": "",
+      "url": "https://www.mamalion.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-cc15342c87fd3a8dc0ad"
+      "priority": 7,
+      "id": "hh-v2-cc15342c87fd3a8dc0ad",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Underground Pub & Grill",
@@ -82384,7 +82881,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-86546cdf8f01891606b0"
+      "id": "hh-v2-86546cdf8f01891606b0",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Great Indian Kitchen",
@@ -83776,8 +84278,11 @@
         "abc",
         "county"
       ],
-      "priority": 5,
-      "id": "hh-v2-f825dacd421a40f32208"
+      "priority": 6,
+      "id": "hh-v2-f825dacd421a40f32208",
+      "websiteHints": [
+        "https://www.northitalia.com/locations/torrance-ca-del-amo/"
+      ]
     },
     {
       "name": "Tower 12",
@@ -83937,7 +84442,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-31ab51b9e38d3ca2a15a"
+      "id": "hh-v2-31ab51b9e38d3ca2a15a",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Haji Sushi",
@@ -84255,7 +84765,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-567a8837e920ee9ade13"
+      "id": "hh-v2-567a8837e920ee9ade13",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Szechuan Restaurant",
@@ -84434,7 +84949,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-c1c18292cdca4b8c828f"
+      "id": "hh-v2-c1c18292cdca4b8c828f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Chilis Grill & Bar",
@@ -85777,7 +86297,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-e26dfc68a8b7a14250e4"
+      "id": "hh-v2-e26dfc68a8b7a14250e4",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Cafe Cancun",
@@ -85813,7 +86338,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-4bc8a9cd71c2f41b6feb"
+      "id": "hh-v2-4bc8a9cd71c2f41b6feb",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Thirsty Cow Korean Bbq",
@@ -86199,7 +86729,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-7a07962e1a25527d17f7"
+      "id": "hh-v2-7a07962e1a25527d17f7",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hotel Dena",
@@ -86787,7 +87322,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-b138339ad8bd0b4f7a5a"
+      "id": "hh-v2-b138339ad8bd0b4f7a5a",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Mariscos Los Toxicos Llc",
@@ -87022,7 +87562,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-f60d14282aeb0193188c"
+      "id": "hh-v2-f60d14282aeb0193188c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Yangmani Rowland Heights",
@@ -88992,13 +89537,19 @@
       "area": "Los Feliz",
       "city": "Los Angeles",
       "address": "2064 HILLHURST AVE, LOS ANGELES, CA 90027",
-      "url": "",
+      "url": "https://civico2064.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-4120d6b79e227caf7103"
+      "priority": 7,
+      "id": "hh-v2-4120d6b79e227caf7103",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Rigos Place",
@@ -89598,7 +90149,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-ff304665b13029e94e17"
+      "id": "hh-v2-ff304665b13029e94e17",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Alphabet Bar & Grill",
@@ -90798,7 +91354,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-8c41bcccea7f2b7f46b8"
+      "id": "hh-v2-8c41bcccea7f2b7f46b8",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Milagro Cafe",
@@ -92161,7 +92722,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-90fff308a1fa92cb2ab2"
+      "id": "hh-v2-90fff308a1fa92cb2ab2",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Blaze Pizza",
@@ -93343,7 +93909,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-4dc850126a168930e5ac"
+      "id": "hh-v2-4dc850126a168930e5ac",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "$3.99 Pizza Co. #3",
@@ -94151,7 +94722,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-2e27df7384a7dd78a1fa"
+      "id": "hh-v2-2e27df7384a7dd78a1fa",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Golden Corral Buffet & Grill",
@@ -94721,7 +95297,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-6ed274b5774b5481b36b"
+      "id": "hh-v2-6ed274b5774b5481b36b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Tio Pepe Restaurant",
@@ -94809,13 +95390,19 @@
       "area": "Beverly Hills",
       "city": "Beverly Hills",
       "address": "9850 WILSHIRE BLVD, BEVERLY HILLS, CA 90210",
-      "url": "",
+      "url": "https://waldorfastoriabeverlyhills.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-16f096131fd215374b40"
+      "priority": 7,
+      "id": "hh-v2-16f096131fd215374b40",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Arcadia Garden Cafe",
@@ -94954,7 +95541,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-fdd761a442470cde57d0"
+      "id": "hh-v2-fdd761a442470cde57d0",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Residence Inn By Marriott",
@@ -95571,12 +96163,23 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "700 WILSHIRE BLVD, SANTA MONICA, CA 90401",
-      "url": "",
+      "url": "https://www.properhotel.com/santa-monica/restaurants-bars/palma/?gad_source=1&gad_campaignid=24369279018&gbraid=0AAAABB1bRlQz-H0mZ_kXiPg9bJ1XT3_nX&gclid=CjwKCAiAq5rYBhB-EiwAhj1Rdk7QW1s2qGlwEuBphs1ejmH",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-bda3fbc806675674dea2"
+      "priority": 7,
+      "id": "hh-v2-bda3fbc806675674dea2",
+      "websiteHints": [
+        "https://www.properhotel.com/santa-monica/restaurants-bars/palma/?gad_source=1&gad_campaignid=24369279018&gbraid=0AAAABB1bRlQz-H0mZ_kXiPg9bJ1XT3_nX&gclid=CjwKCAiAq5rYBhB-EiwAhj1Rdk7QW1s2qGlwEuBphs1ejmH"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.properhotel.com/santa-monica/restaurants-bars/palma/?gad_source=1&gad_campaignid=24369279018&gbraid=0AAAABB1bRlQz-H0mZ_kXiPg9bJ1XT3_nX&gclid=CjwKCAiAq5rYBhB-EiwAhj1Rdk7QW1s2qGlwEuBphs1ejmH"
+        ]
+      }
     },
     {
       "name": "Los Chorros Restaurant",
@@ -95732,7 +96335,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-d4ca0f2b17709e7be27a"
+      "id": "hh-v2-d4ca0f2b17709e7be27a",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Shaherzad Restaurant",
@@ -95964,7 +96572,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-3d8d04277ae9721c05ce"
+      "id": "hh-v2-3d8d04277ae9721c05ce",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Casa Dani",
@@ -96611,7 +97224,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-46ac09348e46684d4a45"
+      "id": "hh-v2-46ac09348e46684d4a45",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Silverlake Ramen",
@@ -96920,7 +97538,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-913a3bf097dcdb8fc73b"
+      "id": "hh-v2-913a3bf097dcdb8fc73b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Glendale Express Hotel",
@@ -97604,7 +98227,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-3599dfbb2277bd8ee1f4"
+      "id": "hh-v2-3599dfbb2277bd8ee1f4",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Gnarwhal Coffee",
@@ -98563,7 +99191,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-4ebe287d412753982e50"
+      "id": "hh-v2-4ebe287d412753982e50",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Las Casitas Grill Restaurant",
@@ -99826,7 +100459,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-484f9081523df7b5a0e3"
+      "id": "hh-v2-484f9081523df7b5a0e3",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Ripples",
@@ -100286,7 +100924,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-c8ee509eac1c4e9f54ab"
+      "id": "hh-v2-c8ee509eac1c4e9f54ab",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Morrison",
@@ -101424,7 +102067,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-7e521af19ed5a891d9dd"
+      "id": "hh-v2-7e521af19ed5a891d9dd",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Willowbrook Restaurant",
@@ -102150,7 +102798,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-834f3c521a258a1c71fa"
+      "id": "hh-v2-834f3c521a258a1c71fa",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Maggies Blue Rose",
@@ -102423,7 +103076,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-b8552a21743555952a5e"
+      "id": "hh-v2-b8552a21743555952a5e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "El Tenampa Restaurant Bar",
@@ -102959,7 +103617,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-8a9d15ec3909c2426d83"
+      "id": "hh-v2-8a9d15ec3909c2426d83",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Vegas Seafood Buffet",
@@ -104182,13 +104845,19 @@
       "area": "West Covina",
       "city": "West Covina",
       "address": "1557 E AMAR RD STE D & E, WEST COVINA, CA 91792",
-      "url": "",
+      "url": "https://tantawanthaikitchen.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-39ecbcd4c63af91b4437"
+      "priority": 7,
+      "id": "hh-v2-39ecbcd4c63af91b4437",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Brooklyn Bar",
@@ -104700,7 +105369,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-76d7f55127f31fbd0acc"
+      "id": "hh-v2-76d7f55127f31fbd0acc",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Iconix Fitness",
@@ -105103,13 +105777,19 @@
       "area": "Gardena",
       "city": "Gardena",
       "address": "1610 W REDONDO BEACH BLVD, GARDENA, CA 90247",
-      "url": "",
+      "url": "https://www.akanechaya.com/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-6eba3d94e99b8601cdb9"
+      "priority": 7,
+      "id": "hh-v2-6eba3d94e99b8601cdb9",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Chatsworth Hotel",
@@ -107959,7 +108639,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-bc208a4ea24702996e89"
+      "id": "hh-v2-bc208a4ea24702996e89",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Old Towne Pub Llc",
@@ -112606,7 +113291,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-8cdce17dc2232504836c"
+      "id": "hh-v2-8cdce17dc2232504836c",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pho So 1 Restaurant",
@@ -114817,12 +115507,18 @@
       "area": "Downtown LA / Chinatown",
       "city": "Los Angeles",
       "address": "1027 ALPINE STREET, LOS ANGELES, CA 90012",
-      "url": "",
+      "url": "https://babybistrola.com/",
       "sources": [
-        "abc"
+        "abc",
+        "official-website-v4"
       ],
-      "priority": 3,
-      "id": "hh-v2-2c3f821ea346a7d13f6e"
+      "priority": 7,
+      "id": "hh-v2-2c3f821ea346a7d13f6e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Lum-Ka-Naad Thai Cuisine",
@@ -115850,7 +116546,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-3a18fb961f03166f4b0f"
+      "id": "hh-v2-3a18fb961f03166f4b0f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Mariscos Choix",
@@ -115932,7 +116633,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-87b2b33b4c893b105faf"
+      "id": "hh-v2-87b2b33b4c893b105faf",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Kura Revolving Sushi Bar",
@@ -117673,7 +118379,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-2242f76c9a730f95322e"
+      "id": "hh-v2-2242f76c9a730f95322e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "The Civic",
@@ -118169,7 +118880,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-2266ce792db20abb9757"
+      "id": "hh-v2-2266ce792db20abb9757",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Cluck & Smash Usa Inc.",
@@ -119219,7 +119935,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-bd9bb01787541e370c3e"
+      "id": "hh-v2-bd9bb01787541e370c3e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Dennys Restaurant 1736",
@@ -119289,7 +120010,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-1ab55cf1a43e908516f2"
+      "id": "hh-v2-1ab55cf1a43e908516f2",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Vanguard",
@@ -119387,7 +120113,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-741601b1ad8318e27e38"
+      "id": "hh-v2-741601b1ad8318e27e38",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Wiltern Theatre",
@@ -119918,7 +120649,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-a01731ff5873253c7fea"
+      "id": "hh-v2-a01731ff5873253c7fea",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Chaya Venice",
@@ -120051,7 +120787,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-b162259e6894c245db51"
+      "id": "hh-v2-b162259e6894c245db51",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Stovepiper Inc The",
@@ -120275,7 +121016,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-688f706ccfd257be71bb"
+      "id": "hh-v2-688f706ccfd257be71bb",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Buffalo Wild Wings",
@@ -120733,7 +121479,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-b5d5d006bedba30a1012"
+      "id": "hh-v2-b5d5d006bedba30a1012",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Buffalo Wild Wings",
@@ -121383,7 +122134,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-70c74d1b6dc14c52108e"
+      "id": "hh-v2-70c74d1b6dc14c52108e",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Golden Pig 1971",
@@ -124169,7 +124925,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-7e698d4e44d09a4d833d"
+      "id": "hh-v2-7e698d4e44d09a4d833d",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Yong Moon Lu",
@@ -124588,7 +125349,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-72c17698e4ba6dd6ec12"
+      "id": "hh-v2-72c17698e4ba6dd6ec12",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Cali Sports Bar",
@@ -124957,7 +125723,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-429991b5b1ccad13a8e6"
+      "id": "hh-v2-429991b5b1ccad13a8e6",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Matsuri Restaurant",
@@ -125228,7 +125999,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-4187ee51d05a35256644"
+      "id": "hh-v2-4187ee51d05a35256644",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Ansley",
@@ -125493,7 +126269,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-0c5259536ac972f05722"
+      "id": "hh-v2-0c5259536ac972f05722",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Little Mexico Seafood Inc",
@@ -126694,7 +127475,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-57546856f20032c4b966"
+      "id": "hh-v2-57546856f20032c4b966",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bazaar Lounge",
@@ -127075,7 +127861,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-b291d24095e684341145"
+      "id": "hh-v2-b291d24095e684341145",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Genghis Cohen",
@@ -127644,7 +128435,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-aa305c9a3a6fd466ed50"
+      "id": "hh-v2-aa305c9a3a6fd466ed50",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Brunswick West Covina Lanes",
@@ -128093,7 +128889,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-a4d2e5eb8e1fbbf02ef9"
+      "id": "hh-v2-a4d2e5eb8e1fbbf02ef9",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Silver Fox The",
@@ -128141,7 +128942,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-40c318e08e45c3ad153f"
+      "id": "hh-v2-40c318e08e45c3ad153f",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Ford'S Filling Station & La Times",
@@ -129298,7 +130104,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-bf0708cac848e0c70fed"
+      "id": "hh-v2-bf0708cac848e0c70fed",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Sol",
@@ -129416,7 +130227,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-c7b3df07a592f0c7af46"
+      "id": "hh-v2-c7b3df07a592f0c7af46",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hooters",
@@ -129874,7 +130690,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-21f30db5c423757523e9"
+      "id": "hh-v2-21f30db5c423757523e9",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hofs Hut Restaurant",
@@ -129898,7 +130719,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-6e5ef98a2553bebfcf64"
+      "id": "hh-v2-6e5ef98a2553bebfcf64",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Hofs Hut Restaurant",
@@ -130445,7 +131271,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-95501d23196c719a351b"
+      "id": "hh-v2-95501d23196c719a351b",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pizza Hut",
@@ -130754,7 +131585,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-f7136eff0ae4b0ed4f24"
+      "id": "hh-v2-f7136eff0ae4b0ed4f24",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bar Marmont",
@@ -130843,13 +131679,25 @@
       "area": "Beverly Hills",
       "city": "Beverly Hills",
       "address": "9595 WILSHIRE BLVD, BEVERLY HILLS, CA 90212",
-      "url": "",
+      "url": "https://ocean-prime.com/locations-menus/beverly-hills/",
       "sources": [
         "abc",
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 5,
-      "id": "hh-v2-a544c94a9eee698b68d9"
+      "priority": 7,
+      "id": "hh-v2-a544c94a9eee698b68d9",
+      "websiteHints": [
+        "https://ocean-prime.com/locations-menus/beverly-hills/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://ocean-prime.com/locations-menus/beverly-hills/"
+        ]
+      }
     },
     {
       "name": "Madres Brunch",
@@ -131366,7 +132214,12 @@
         "abc"
       ],
       "priority": 3,
-      "id": "hh-v2-148171885956ab6decfd"
+      "id": "hh-v2-148171885956ab6decfd",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Buffalo Wild Wings",
@@ -133240,7 +134093,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-f700143845da18bc72b6"
+      "id": "hh-v2-f700143845da18bc72b6",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Kim Tar Seafood Restaurant",
@@ -133337,7 +134195,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-7472cc157d64fddcf2c6"
+      "id": "hh-v2-7472cc157d64fddcf2c6",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Pho Vina",
@@ -133740,7 +134603,12 @@
         "county"
       ],
       "priority": 5,
-      "id": "hh-v2-be629d449586425186ce"
+      "id": "hh-v2-be629d449586425186ce",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "La Traviata Restaurant Bar Lounge",
@@ -133957,7 +134825,12 @@
         "abc"
       ],
       "priority": 5,
-      "id": "hh-v2-2583ad87316ce15400d8"
+      "id": "hh-v2-2583ad87316ce15400d8",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Le Pain Quotiden",
@@ -134540,7 +135413,12 @@
         "county"
       ],
       "priority": 3,
-      "id": "hh-v2-aa045b76749dff0f7527"
+      "id": "hh-v2-aa045b76749dff0f7527",
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": []
+      }
     },
     {
       "name": "Bacari W 3Rd",
@@ -152901,8 +153779,18 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-f4cd9a84acd6eff1267f"
+      "priority": 6,
+      "id": "hh-v2-f4cd9a84acd6eff1267f",
+      "websiteHints": [
+        "https://www.pingbistrorowland.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.pingbistrorowland.com/"
+        ]
+      }
     },
     {
       "name": "Jon And Vinny'S Italian",
@@ -158969,12 +159857,23 @@
       "area": "San Gabriel",
       "city": "San Gabriel",
       "address": "303 E VALLEY BLVD, SAN GABRIEL, CA 91776",
-      "url": "",
+      "url": "https://omaniku.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-ae2e1201b96036fca719"
+      "priority": 7,
+      "id": "hh-v2-ae2e1201b96036fca719",
+      "websiteHints": [
+        "https://omaniku.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://omaniku.com/"
+        ]
+      }
     },
     {
       "name": "Biergarten",
@@ -161403,12 +162302,24 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "2732 MAIN ST, SANTA MONICA, CA 90405",
-      "url": "",
+      "url": "https://www.pasjoli.com/",
       "sources": [
-        "county"
+        "county",
+        "district",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-ea0e1e09a6c43673617f"
+      "priority": 7,
+      "id": "hh-v2-ea0e1e09a6c43673617f",
+      "websiteHints": [
+        "https://www.pasjoli.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pasjoli.com/"
+        ]
+      }
     },
     {
       "name": "Mercado",
@@ -170612,8 +171523,11 @@
       "sources": [
         "county"
       ],
-      "priority": 1,
-      "id": "hh-v2-99adc89b636caa613adb"
+      "priority": 6,
+      "id": "hh-v2-99adc89b636caa613adb",
+      "websiteHints": [
+        "https://www.perchla.com/"
+      ]
     },
     {
       "name": "Primo Burgers #12",
@@ -217010,7 +217924,8 @@
       "address": "2025 PACIFIC AVE, VENICE, CA 90291",
       "url": "",
       "sources": [
-        "county"
+        "county",
+        "district"
       ],
       "priority": 6,
       "id": "hh-v2-fc381ba559ce9316f67d",
@@ -365160,12 +366075,23 @@
       "area": "Gardena",
       "city": "Gardena",
       "address": "18212 S WESTERN AVE, GARDENA, CA 90248",
-      "url": "",
+      "url": "https://oh-banzai.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-f5b40b0583e3259b81a3"
+      "priority": 7,
+      "id": "hh-v2-f5b40b0583e3259b81a3",
+      "websiteHints": [
+        "https://oh-banzai.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://oh-banzai.com/"
+        ]
+      }
     },
     {
       "name": "Gindaco Highball",
@@ -391861,12 +392787,23 @@
       "area": "Santa Monica",
       "city": "Santa Monica",
       "address": "2127 LINCOLN BLVD, SANTA MONICA, CA 90405",
-      "url": "",
+      "url": "https://www.piccolosantamonica.com/",
       "sources": [
-        "county"
+        "county",
+        "official-website-v4"
       ],
-      "priority": 1,
-      "id": "hh-v2-2867d06c2a1f53fe4ef1"
+      "priority": 7,
+      "id": "hh-v2-2867d06c2a1f53fe4ef1",
+      "websiteHints": [
+        "https://www.piccolosantamonica.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.piccolosantamonica.com/"
+        ]
+      }
     },
     {
       "name": "Alfalfa",
@@ -439193,11 +440130,15 @@
       "address": "5732 Melrose Avenue, Los Angeles, CA 90038",
       "url": "https://www.osteriamamma.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-834a51338678c7386392",
-      "osm": "node/13315599238"
+      "osm": "node/13315599238",
+      "websiteHints": [
+        "https://www.osteriamamma.com/"
+      ]
     },
     {
       "name": "Saparai Di 786 Degrees",
@@ -445324,6 +446265,163 @@
         "status": "no corroborated official website",
         "hints": [
           "https://www.omnihotels.com/hotels/los-angeles-california-plaza/dining/noe-restaurant"
+        ]
+      }
+    },
+    {
+      "name": "Odyssey",
+      "area": "Granada Hills",
+      "city": "Granada Hills",
+      "address": "15600 Odyssey Dr., Granada Hills, CA 91344",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-2adf8a43081139c65d31",
+      "websiteHints": [
+        "https://www.theodysseyrestaurant.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.theodysseyrestaurant.com/"
+        ]
+      }
+    },
+    {
+      "name": "Openaire",
+      "area": "Koreatown",
+      "city": "Los Angeles",
+      "address": "3515 Wilshire Blvd 2nd Floor, Los Angeles, CA 90010",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-0a96bb220182aa140fc7",
+      "websiteHints": [
+        "https://www.thelinehotel.com/los-angeles/restaurants-bars/openaire/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.thelinehotel.com/los-angeles/restaurants-bars/openaire/"
+        ]
+      }
+    },
+    {
+      "name": "Pasta | Bar",
+      "area": "Encino",
+      "city": "Encino",
+      "address": "16101 Ventura Blvd #255, Encino, CA 91436",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-ab9f367b3f8485cc16a2",
+      "websiteHints": [
+        "https://www.pastabarencino.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.pastabarencino.com/"
+        ]
+      }
+    },
+    {
+      "name": "Paul Martin's American Grill - Westlake Village",
+      "area": "Westlake Village",
+      "city": "Westlake Village",
+      "address": "100 South Westlake Blvd., Westlake Village, CA 91362",
+      "url": "https://paulmartinsamericangrill.com/locations/westlake-village-restaurant/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-97a5beba6d41af17a769",
+      "websiteHints": [
+        "https://paulmartinsamericangrill.com/locations/westlake-village-restaurant/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://paulmartinsamericangrill.com/locations/westlake-village-restaurant/"
+        ]
+      }
+    },
+    {
+      "name": "Perch LA",
+      "area": "Downtown LA",
+      "city": "Los Angeles",
+      "address": "448 S. Hill St., Los Angeles, CA 90013",
+      "url": "https://www.perchla.com/",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-ee949e3dcbe5a1e0eecb",
+      "websiteHints": [
+        "https://www.perchla.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.perchla.com/"
+        ]
+      }
+    },
+    {
+      "name": "Piccolo Ristorante - Santa Monica",
+      "area": "Santa Monica",
+      "city": "Santa Monica",
+      "address": "2127 Lincoln Blvd., Santa Monica, CA 90405",
+      "url": "",
+      "sources": [
+        "district"
+      ],
+      "priority": 5,
+      "id": "hh-v2-6c1fca136cd21cd6bc93",
+      "websiteHints": [
+        "https://www.piccolosantamonica.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "no corroborated official website",
+        "hints": [
+          "https://www.piccolosantamonica.com/"
+        ]
+      }
+    },
+    {
+      "name": "Pizzana - Brentwood",
+      "area": "Brentwood",
+      "city": "Los Angeles",
+      "address": "11712 San Vicente Blvd., Los Angeles, CA 90049",
+      "url": "https://pizzana.com/pages/locations",
+      "sources": [
+        "district",
+        "official-website-v4"
+      ],
+      "priority": 7,
+      "id": "hh-v2-e4214e509e77ee976dac",
+      "websiteHints": [
+        "https://www.pizzana.com/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-26",
+        "status": "corroborated official website",
+        "hints": [
+          "https://www.pizzana.com/"
         ]
       }
     }

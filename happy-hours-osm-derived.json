@@ -7923,11 +7923,15 @@
       "url": "https://www.perlerestaurant.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-96541c39f28099336551",
-      "osm": "node/1120019116"
+      "osm": "node/1120019116",
+      "websiteHints": [
+        "https://www.perlerestaurant.com/"
+      ]
     },
     {
       "name": "Underground Pub & Grill",
@@ -26898,11 +26902,15 @@
       "address": "5732 Melrose Avenue, Los Angeles, CA 90038",
       "url": "https://www.osteriamamma.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-834a51338678c7386392",
-      "osm": "node/13315599238"
+      "osm": "node/13315599238",
+      "websiteHints": [
+        "https://www.osteriamamma.com/"
+      ]
     },
     {
       "name": "Saparai Di 786 Degrees",
