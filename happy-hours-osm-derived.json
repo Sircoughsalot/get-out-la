@@ -2285,7 +2285,11 @@
       "note": "Confirm holiday and location-specific changes with the venue.",
       "verificationMethod": "official HTML",
       "osm": "node/6231546697",
-      "city": "Redondo Beach"
+      "city": "Redondo Beach",
+      "menuCheck": {
+        "attempted": "2026-12-25",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "leads": [
@@ -7949,11 +7953,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-6f4dff93a523af9ed3e4",
-      "osm": "node/4696871751"
+      "osm": "node/4696871751",
+      "websiteHints": [
+        "https://www.marmaladecafe.com/"
+      ]
     },
     {
       "name": "Schmitty'S Bar",
@@ -10163,11 +10171,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-2b01d637c1b86b18e884",
-      "osm": "node/5282642760"
+      "osm": "node/5282642760",
+      "websiteHints": [
+        "https://www.mastrosrestaurants.com/location/mastros-steakhouse-beverly-hills/"
+      ]
     },
     {
       "name": "California Pizza Kitchen",
@@ -23295,11 +23307,15 @@
       "address": "1725 Naud Street, Los Angeles, CA 90012",
       "url": "https://www.majordomo.la/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-fdf4f0488fa9f20bbc11",
-      "osm": "node/6835891609"
+      "osm": "node/6835891609",
+      "websiteHints": [
+        "https://www.majordomo.la/"
+      ]
     },
     {
       "name": "First Draft Taproom & Kitchen",
@@ -23607,11 +23623,15 @@
       "address": "29 East Holly Street, Pasadena, CA 91103",
       "url": "https://www.japaneserestaurantpasadena.com/",
       "sources": [
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-e99b7df27eca0bf6a21e",
-      "osm": "node/7427926685"
+      "osm": "node/7427926685",
+      "websiteHints": [
+        "https://www.themamamsushi.com/"
+      ]
     },
     {
       "name": "Janejira Thai Bistro",
