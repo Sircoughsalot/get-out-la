@@ -21551,6 +21551,161 @@
         "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-60d80dbbdef905d27f78",
+      "name": "Stk",
+      "area": "Canoga Park",
+      "address": "6600 TOPANGA CANYON BLVD STE 1230, CANOGA PARK, CA 91303",
+      "url": "https://stksteakhouse.com/en-us/location/topanga/",
+      "windows": [
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "14:30",
+          "end": "17:30"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:30",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "23:00"
+        }
+      ],
+      "menuUrl": "https://stksteakhouse.com/en-us/location/topanga/",
+      "sourceUrl": "https://stksteakhouse.com/en-us/location/topanga/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Canoga Park",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-6a2c77f7e827c3725a33",
+      "name": "Casa Chida",
+      "area": "Atwater Village",
+      "address": "2500 RIVERSIDE DR, LOS ANGELES, CA 90039",
+      "url": "https://www.casachidala.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://www.casachidala.com/happyhour",
+      "sourceUrl": "https://www.casachidala.com/happyhour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-27",
+        "sourceUrl": "https://www.casachidala.com/happyhour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Chida Margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          },
+          {
+            "name": "Hibiscus Margarita",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Chida Old Fashioned",
+            "kind": "cocktail",
+            "priceCents": 1300
+          },
+          {
+            "name": "Draft Beer",
+            "kind": "beer",
+            "priceCents": 600
+          },
+          {
+            "name": "Chicken Tinga Quesadilla",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "Chida Ceviche",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Chida Wings",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Carnitas Sliders",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Taquito Dorado",
+            "kind": "food",
+            "priceCents": 800
+          },
+          {
+            "name": "Chida Nachos",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "Chiles",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "Tostada Mexicana",
+            "kind": "food",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "confirmed"
+      }
     }
   ],
   "excludedLocations": [

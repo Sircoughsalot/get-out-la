@@ -2,40 +2,28 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 21,
-  "websiteResolutionTotal": 3728,
-  "targetedCandidateChecks": 11,
+  "websitesResolved": 29,
+  "websiteResolutionTotal": 3908,
+  "targetedCandidateChecks": 19,
   "generatedAt": "2026-12-27",
-  "trackedLocations": 386,
-  "eligibleLocations": 362,
-  "newLocations": 1,
-  "rechecked": 162,
-  "candidateChecks": 24,
-  "candidatePool": 34864,
-  "withoutWebsite": 32255,
-  "withWebsite": 2609,
+  "trackedLocations": 388,
+  "eligibleLocations": 364,
+  "newLocations": 2,
+  "rechecked": 0,
+  "candidateChecks": 29,
+  "candidatePool": 34869,
+  "withoutWebsite": 32231,
+  "withWebsite": 2638,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "schedule reconfirmed": 69,
-    "website/address not corroborated": 10,
-    "official website missing; review": 18,
-    "possible schedule change; review": 11,
-    "robots unavailable or restricted": 8,
-    "OCR ambiguous; manual review": 15,
-    "venue check failed: InvalidURL": 2,
-    "no explicit recurring happy-hour schedule": 28,
-    "conflicting or multiple schedules": 9,
-    "conflicting linked schedules; review": 1,
-    "HTTP 403": 3,
-    "partial schedule match; review": 7,
-    "HTTP 500": 1,
-    "schedule confirmed": 1,
-    "empty or unsupported page": 1,
-    "regional address needs review": 1,
-    "PDF schedule not unambiguously extracted": 1
+    "OCR ambiguous; manual review": 9,
+    "no explicit recurring happy-hour schedule": 15,
+    "schedule confirmed": 2,
+    "PDF schedule not unambiguously extracted": 1,
+    "conflicting or multiple schedules": 2
   },
   "sourceRuns": {
     "Chain: Fogo de Chão": {
@@ -347,16 +335,16 @@
       "lastFailure": "2026-12-27",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
+      "status": "retry tomorrow"
     },
     "Dine LA": {
       "updated": "2026-12-27",
-      "lastAttempt": "2026-12-27T11:28:01.384381+00:00",
+      "lastAttempt": "2026-12-27T18:14:59.131485+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 40,
-      "websiteHints": 40,
-      "cursor": 420,
+      "linked": 30,
+      "websiteHints": 30,
+      "cursor": 448,
       "totalLinks": 526,
       "more": true,
       "status": "partial; more next run"
@@ -410,11 +398,11 @@
     },
     "Arcadia": {
       "candidates": 349,
-      "hasWebsite": 46,
+      "hasWebsite": 47,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 303,
-      "candidateChecked": 46,
+      "awaitingWebsite": 302,
+      "candidateChecked": 47,
       "review": 0
     },
     "Arleta": {
@@ -446,11 +434,11 @@
     },
     "Atwater Village": {
       "candidates": 126,
-      "hasWebsite": 20,
-      "tracked": 6,
-      "eligible": 5,
-      "awaitingWebsite": 106,
-      "candidateChecked": 18,
+      "hasWebsite": 21,
+      "tracked": 7,
+      "eligible": 6,
+      "awaitingWebsite": 105,
+      "candidateChecked": 19,
       "review": 1
     },
     "Avalon": {
@@ -526,12 +514,12 @@
       "review": 0
     },
     "Beverly Hills": {
-      "candidates": 335,
-      "hasWebsite": 47,
+      "candidates": 336,
+      "hasWebsite": 48,
       "tracked": 5,
       "eligible": 5,
       "awaitingWebsite": 288,
-      "candidateChecked": 45,
+      "candidateChecked": 46,
       "review": 0
     },
     "Big Pines": {
@@ -590,20 +578,20 @@
     },
     "Calabasas": {
       "candidates": 92,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 84,
-      "candidateChecked": 8,
+      "awaitingWebsite": 83,
+      "candidateChecked": 9,
       "review": 0
     },
     "Canoga Park": {
       "candidates": 264,
-      "hasWebsite": 11,
-      "tracked": 2,
-      "eligible": 2,
-      "awaitingWebsite": 253,
-      "candidateChecked": 11,
+      "hasWebsite": 14,
+      "tracked": 3,
+      "eligible": 3,
+      "awaitingWebsite": 250,
+      "candidateChecked": 14,
       "review": 0
     },
     "Canyon Country": {
@@ -913,21 +901,21 @@
       "review": 0
     },
     "Downtown LA": {
-      "candidates": 912,
-      "hasWebsite": 66,
+      "candidates": 913,
+      "hasWebsite": 67,
       "tracked": 19,
       "eligible": 18,
       "awaitingWebsite": 846,
-      "candidateChecked": 63,
+      "candidateChecked": 64,
       "review": 1
     },
     "Downtown LA / Chinatown": {
       "candidates": 409,
-      "hasWebsite": 99,
+      "hasWebsite": 100,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 310,
-      "candidateChecked": 97,
+      "awaitingWebsite": 309,
+      "candidateChecked": 98,
       "review": 0
     },
     "Downtown Lancaster": {
@@ -1094,11 +1082,11 @@
     },
     "Gardena": {
       "candidates": 427,
-      "hasWebsite": 14,
+      "hasWebsite": 16,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 413,
-      "candidateChecked": 14,
+      "awaitingWebsite": 411,
+      "candidateChecked": 16,
       "review": 0
     },
     "Glassell Park": {
@@ -1112,11 +1100,11 @@
     },
     "Glendale": {
       "candidates": 700,
-      "hasWebsite": 39,
+      "hasWebsite": 40,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 661,
-      "candidateChecked": 37,
+      "awaitingWebsite": 660,
+      "candidateChecked": 38,
       "review": 0
     },
     "Glendora": {
@@ -1219,12 +1207,12 @@
       "review": 0
     },
     "Hermosa Beach": {
-      "candidates": 153,
-      "hasWebsite": 24,
+      "candidates": 154,
+      "hasWebsite": 25,
       "tracked": 2,
       "eligible": 2,
       "awaitingWebsite": 129,
-      "candidateChecked": 23,
+      "candidateChecked": 24,
       "review": 0
     },
     "Highland Park": {
@@ -1246,12 +1234,12 @@
       "review": 0
     },
     "Hollywood": {
-      "candidates": 487,
-      "hasWebsite": 49,
+      "candidates": 488,
+      "hasWebsite": 50,
       "tracked": 4,
       "eligible": 4,
       "awaitingWebsite": 438,
-      "candidateChecked": 49,
+      "candidateChecked": 50,
       "review": 0
     },
     "Huntington Park": {
@@ -1283,11 +1271,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 332,
-      "candidateChecked": 8,
+      "awaitingWebsite": 331,
+      "candidateChecked": 9,
       "review": 0
     },
     "Irwindale": {
@@ -1301,11 +1289,11 @@
     },
     "Koreatown": {
       "candidates": 645,
-      "hasWebsite": 53,
+      "hasWebsite": 54,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 592,
-      "candidateChecked": 53,
+      "awaitingWebsite": 591,
+      "candidateChecked": 54,
       "review": 0
     },
     "La Canada": {
@@ -1373,11 +1361,11 @@
     },
     "La Verne": {
       "candidates": 141,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 137,
-      "candidateChecked": 4,
+      "awaitingWebsite": 136,
+      "candidateChecked": 5,
       "review": 0
     },
     "Lake Balboa": {
@@ -1544,20 +1532,20 @@
     },
     "Los Angeles": {
       "candidates": 4988,
-      "hasWebsite": 291,
+      "hasWebsite": 292,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 4697,
-      "candidateChecked": 289,
+      "awaitingWebsite": 4696,
+      "candidateChecked": 290,
       "review": 0
     },
     "Los Feliz": {
       "candidates": 300,
-      "hasWebsite": 65,
+      "hasWebsite": 67,
       "tracked": 8,
       "eligible": 7,
-      "awaitingWebsite": 235,
-      "candidateChecked": 63,
+      "awaitingWebsite": 233,
+      "candidateChecked": 65,
       "review": 1
     },
     "Lynwood": {
@@ -1769,11 +1757,11 @@
     },
     "North Hollywood": {
       "candidates": 532,
-      "hasWebsite": 32,
+      "hasWebsite": 33,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 500,
-      "candidateChecked": 32,
+      "awaitingWebsite": 499,
+      "candidateChecked": 33,
       "review": 0
     },
     "NorthTorrance": {
@@ -2255,11 +2243,11 @@
     },
     "Sherman Oaks": {
       "candidates": 332,
-      "hasWebsite": 30,
+      "hasWebsite": 32,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 302,
-      "candidateChecked": 29,
+      "awaitingWebsite": 300,
+      "candidateChecked": 31,
       "review": 0
     },
     "Shermans Oaks": {
@@ -2381,11 +2369,11 @@
     },
     "Studio City": {
       "candidates": 278,
-      "hasWebsite": 24,
+      "hasWebsite": 25,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 254,
-      "candidateChecked": 23,
+      "awaitingWebsite": 253,
+      "candidateChecked": 24,
       "review": 0
     },
     "Sun Valley": {
@@ -2480,11 +2468,11 @@
     },
     "Torrance": {
       "candidates": 794,
-      "hasWebsite": 25,
+      "hasWebsite": 26,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 769,
-      "candidateChecked": 25,
+      "awaitingWebsite": 768,
+      "candidateChecked": 26,
       "review": 0
     },
     "Torrance Beach": {
@@ -2560,11 +2548,11 @@
       "review": 0
     },
     "Venice": {
-      "candidates": 238,
+      "candidates": 239,
       "hasWebsite": 28,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 210,
+      "awaitingWebsite": 211,
       "candidateChecked": 28,
       "review": 0
     },
@@ -2723,11 +2711,11 @@
     },
     "Westwood": {
       "candidates": 180,
-      "hasWebsite": 20,
+      "hasWebsite": 23,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 160,
-      "candidateChecked": 19,
+      "awaitingWebsite": 157,
+      "candidateChecked": 22,
       "review": 0
     },
     "Whittier": {
@@ -2786,11 +2774,11 @@
     },
     "Woodland Hills": {
       "candidates": 315,
-      "hasWebsite": 21,
+      "hasWebsite": 22,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 294,
-      "candidateChecked": 19,
+      "awaitingWebsite": 293,
+      "candidateChecked": 20,
       "review": 0
     },
     "Wrightwood": {
@@ -31147,19 +31135,341 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://www.marriott.com/en-us/hotels/laxjw-jw-marriott-los-angeles-la-live/dining/"
+    },
+    {
+      "id": "hh-v2-8a5a12e252258caef782",
+      "name": "Torigoya",
+      "area": "Downtown LA / Chinatown",
+      "url": "https://torigoyala.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://torigoyala.com/"
+    },
+    {
+      "id": "hh-v2-a5c745aa4414662bcc7d",
+      "name": "Bowl Thai Grill",
+      "area": "Gardena",
+      "url": "https://www.bowlthaigrill.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.bowlthaigrill.com/"
+    },
+    {
+      "id": "hh-v2-60d80dbbdef905d27f78",
+      "name": "Stk",
+      "area": "Canoga Park",
+      "url": "https://stksteakhouse.com/en-us/location/topanga/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://stksteakhouse.com/en-us/location/topanga/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-90bcde000fbd2b658e04",
+      "name": "Shibuya",
+      "area": "Calabasas",
+      "url": "https://shibuyacalabasas.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://shibuyacalabasas.com/"
+    },
+    {
+      "id": "hh-v2-c342bf32996fbf758c2e",
+      "name": "Intuit Dome",
+      "area": "Inglewood",
+      "url": "https://intuitdome.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://intuitdome.com/"
+    },
+    {
+      "id": "hh-v2-4e664970ebaa89311c5e",
+      "name": "Steak & Whisky",
+      "area": "Hermosa Beach",
+      "url": "https://www.steakandwhisky.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.steakandwhisky.com/"
+    },
+    {
+      "id": "hh-v2-0876fa2f56eb5f073d0c",
+      "name": "Bcd Tofu House",
+      "area": "Koreatown",
+      "url": "https://www.bcdtofuhouse.com/locations",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.bcdtofuhouse.com/locations"
+    },
+    {
+      "id": "hh-v2-3cb17e10ae91a827ae9e",
+      "name": "Sushi Kisen",
+      "area": "Arcadia",
+      "url": "https://sushikisen.com/",
+      "attempted": "2026-12-27",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://sushikisen.com/"
+    },
+    {
+      "id": "hh-v2-294a82a905fbf61f53f2",
+      "name": "Mi Cocina Mexican Grill",
+      "area": "La Verne",
+      "url": "https://micocinamexicangrill.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://micocinamexicangrill.com/"
+    },
+    {
+      "id": "hh-v2-aa143c957a3bf1c6058f",
+      "name": "Violet",
+      "area": "Westwood",
+      "url": "https://www.violetla.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.violetla.com/"
+    },
+    {
+      "id": "hh-v2-973629c65c8594e823c1",
+      "name": "Whisky Hotel",
+      "area": "Hollywood",
+      "url": "https://www.whiskyhotel.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.whiskyhotel.com/"
+    },
+    {
+      "id": "hh-v2-3548bcfdb6783965761b",
+      "name": "La Vie Lounge",
+      "area": "North Hollywood",
+      "url": "https://lavielounge.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://lavielounge.com/"
+    },
+    {
+      "id": "hh-v2-80292a6fb40538d6d373",
+      "name": "Jinya Ramen Bar",
+      "area": "Studio City",
+      "url": "https://www.jinyaramenbar.com/locations/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.jinyaramenbar.com/locations/"
+    },
+    {
+      "id": "hh-v2-6a2c77f7e827c3725a33",
+      "name": "Casa Chida",
+      "area": "Atwater Village",
+      "url": "https://www.casachidala.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.casachidala.com/happyhour",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-d4299f338fb5baf41438",
+      "name": "Sushi Note Omakase",
+      "area": "Beverly Hills",
+      "url": "https://www.sushinoteomakase.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.sushinoteomakase.com/"
+    },
+    {
+      "id": "hh-v2-ae504bf89623deed7fe7",
+      "name": "Mori Teppan Grill",
+      "area": "Glendale",
+      "url": "https://www.moriteppangrill.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.moriteppangrill.com/"
+    },
+    {
+      "id": "hh-v2-6295e91a2b42e16021ca",
+      "name": "Panini Kabob Grill",
+      "area": "Woodland Hills",
+      "url": "https://paninikabobgrill.com/locations/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://paninikabobgrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-f152f722e7b2a191749f",
+      "name": "Bistro Beaux",
+      "area": "Torrance",
+      "url": "https://bistrobeaux.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bistrobeaux.com/"
+    },
+    {
+      "id": "hh-v2-11c7c0e268434c6483db",
+      "name": "Sushi Tama",
+      "area": "Los Angeles",
+      "url": "https://www.sushitama-la.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.sushitama-la.com/"
+    },
+    {
+      "id": "hh-v2-a88892f1b8ce87a40f46",
+      "name": "Sogo Roll Bar",
+      "area": "Los Feliz",
+      "url": "https://www.sogorollbar.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.sogorollbar.com/"
+    },
+    {
+      "id": "hh-v2-a8f4de0a124ea640548b",
+      "name": "Wooga Sullungtang",
+      "area": "Gardena",
+      "url": "https://woogasullungtang.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://woogasullungtang.com/"
+    },
+    {
+      "id": "hh-v2-be0caa216ab459a822f0",
+      "name": "Corn N Crab",
+      "area": "Canoga Park",
+      "url": "https://cornncrab.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://cornncrab.com/"
+    },
+    {
+      "id": "hh-v2-af4330562e1ace1ff770",
+      "name": "Kurrypinch",
+      "area": "Los Feliz",
+      "url": "https://kurrypinch.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://kurrypinch.com/"
+    },
+    {
+      "id": "hh-v2-28c1bf550c601f9bc6d6",
+      "name": "Sumi Sushi",
+      "area": "Sherman Oaks",
+      "url": "https://sumisushila.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sumisushila.com/"
+    },
+    {
+      "id": "hh-v2-e00a230442f46c6939d5",
+      "name": "SUGARFISH | Downtown LA",
+      "area": "Downtown LA",
+      "url": "https://sugarfishsushi.com/locations/dtla/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sugarfishsushi.com/locations/dtla/"
+    },
+    {
+      "id": "hh-v2-dae22cca585721306e98",
+      "name": "Stonefire Grill",
+      "area": "Canoga Park",
+      "url": "https://www.stonefiregrill.com/locations/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.stonefiregrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-bf5bd0534a30a3fbb532",
+      "name": "Stk",
+      "area": "Westwood",
+      "url": "https://stksteakhouse.com/en-us/location/los-angeles/",
+      "attempted": "2026-12-27",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://stksteakhouse.com/en-us/location/los-angeles/"
+    },
+    {
+      "id": "hh-v2-be789b53ee12f09762da",
+      "name": "Sushi Note",
+      "area": "Sherman Oaks",
+      "url": "https://www.sushinotela.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.sushinotela.com/"
+    },
+    {
+      "id": "hh-v2-ed118c3a658deff1ce2a",
+      "name": "Stk Steakhouse",
+      "area": "Westwood",
+      "url": "https://stksteakhouse.com/en-us/location/los-angeles/",
+      "attempted": "2026-12-27",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://stksteakhouse.com/en-us/location/los-angeles/"
     }
   ],
-  "candidateCheckTotal": 2542,
+  "candidateCheckTotal": 2571,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
-  "locationsWithPrices": 124,
+  "locationsWithPrices": 125,
   "locationsWithUnpricedItemsOnly": 14,
-  "verifiedPricedItems": 919,
-  "menuChecks": 80,
-  "menuChecksTotal": 369,
-  "locationsWithDeals": 138,
-  "verifiedDealItems": 1243,
+  "verifiedPricedItems": 931,
+  "menuChecks": 2,
+  "menuChecksTotal": 371,
+  "locationsWithDeals": 139,
+  "verifiedDealItems": 1255,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 80
+    "menu missing, ambiguous, or inaccessible": 1,
+    "confirmed": 1
   }
 }
