@@ -19,8 +19,8 @@
       ],
       "menuUrl": "https://www.wildcrustla.com/",
       "sourceUrl": "https://www.wildcrustla.com/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -51,8 +51,8 @@
       ],
       "menuUrl": "https://casacordoba.com/",
       "sourceUrl": "https://casacordoba.com/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -164,8 +164,8 @@
       ],
       "menuUrl": "https://www.plantarestaurants.com/los-angeles-location/",
       "sourceUrl": "https://www.plantarestaurants.com/los-angeles-location/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -4845,11 +4845,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a0ce728ed43a217c8702",
-      "osm": "way/314518864"
+      "osm": "way/314518864",
+      "websiteHints": [
+        "https://simpangasia.com/"
+      ]
     },
     {
       "name": "Kalaveras",
@@ -6704,11 +6708,15 @@
       "url": "https://www.sichuanimpressions.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-13071de729d38c9b8c36",
-      "osm": "node/13508138577"
+      "osm": "node/13508138577",
+      "websiteHints": [
+        "https://www.sichuanimpressions.com/"
+      ]
     },
     {
       "name": "The Raymond 1886",
@@ -12759,11 +12767,15 @@
       "url": "https://www.sausal.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-76eb62ade2cf74ce7603",
-      "osm": "node/7574352426"
+      "osm": "node/7574352426",
+      "websiteHints": [
+        "https://www.sausal.com/"
+      ]
     },
     {
       "name": "Tacos El Gavilan",
@@ -14595,11 +14607,15 @@
       "url": "https://www.palisociety.com/hotels/culver-city/dining/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-82ca35cb834985a5aa8e",
-      "osm": "node/6329581293"
+      "osm": "node/6329581293",
+      "websiteHints": [
+        "https://www.simonetterestaurant.com/"
+      ]
     },
     {
       "name": "Acai Grill",
@@ -14693,11 +14709,15 @@
       "url": "https://seabuttersushi.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-3ec1d3f4cc2446e6a6a5",
-      "osm": "node/9230973890"
+      "osm": "node/9230973890",
+      "websiteHints": [
+        "https://www.seabutterla.com/"
+      ]
     },
     {
       "name": "Adana Restaurant",
@@ -15876,11 +15896,15 @@
       "url": "https://www.sanpedrofish.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-0b124d2b351734f0d8d9",
-      "osm": "node/12105267516"
+      "osm": "node/12105267516",
+      "websiteHints": [
+        "https://www.sanpedrofish.com/"
+      ]
     },
     {
       "name": "Yamashiro",

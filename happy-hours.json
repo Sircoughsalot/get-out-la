@@ -1,7 +1,7 @@
 {
   "timezone": "America/Los_Angeles",
-  "verified": "2026-12-26",
-  "generatedAt": "2026-12-26",
+  "verified": "2026-12-27",
+  "generatedAt": "2026-12-27",
   "venues": [
     {
       "id": "hh-01",
@@ -26,10 +26,10 @@
       "deal": "Location-specific happy-hour menu.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://kalaveras.com/silver-lake/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -58,10 +58,10 @@
       "deal": "Happy-hour food and drink menu.",
       "note": "21+ venue.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.theblackcatla.com/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -128,10 +128,10 @@
         "2026-12-25",
         "2027-01-01"
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eatwithbacari.com/silverlake",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "brandName": "Bacari",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -217,10 +217,10 @@
       "deal": "Seasonal Mexican small plates; see current happy-hour menu.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.atilosangeles.com/location/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -285,6 +285,11 @@
             "priceCents": 1200
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.encantola.com/bar-menu"
       }
     },
     {
@@ -312,10 +317,10 @@
       "deal": "Happy-hour drink specials; check current pricing.",
       "note": "21+.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://theroostcocktails.com/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -526,6 +531,12 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.tabularasabar.com/"
       }
     },
     {
@@ -591,7 +602,12 @@
       "note": "Late-night window Tue–Fri, as published on the home page; contact page lists earlier general hours, so verify the late session.",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://elarcolincolnheights.com/"
+      }
     },
     {
       "id": "hh-15",
@@ -710,6 +726,11 @@
             "priceCents": 1000
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.perchla.com/menu-aperitif"
       }
     },
     {
@@ -1247,6 +1268,12 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.thehenryrestaurant.com/locations/the-henry-west-hollywood/"
       }
     },
     {
@@ -1304,10 +1331,10 @@
       "deal": "Wine bar happy-hour menu.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://christianswinebarandrestaurant.com/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -1353,6 +1380,11 @@
             "note": "Exclusions apply"
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.fiestacantina.com/"
       }
     },
     {
@@ -1378,10 +1410,10 @@
       "deal": "$13 cocktails and wine by the glass; three tapas for $26.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lezinque.com/century-city",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -1428,10 +1460,10 @@
       "deal": "$13 cocktails and wine by the glass; three tapas for $26.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lezinque.com/west-hollywood",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -1571,7 +1603,7 @@
       "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17",
+      "checked": "2026-12-27",
       "specials": {
         "status": "verified",
         "checked": "2026-12-17",
@@ -1598,7 +1630,10 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "menu missing, ambiguous, or inaccessible"
-      }
+      },
+      "sourceUrl": "https://www.bludsosbbq.com/happyhour",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v4"
     },
     {
       "id": "hh-35",
@@ -1623,7 +1658,7 @@
       "deal": "$6 select appetizers, $9 loaded fries or nachos, $2 off select beverages.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-17",
+      "checked": "2026-12-27",
       "specials": {
         "status": "verified",
         "checked": "2026-12-17",
@@ -1650,7 +1685,10 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "menu missing, ambiguous, or inaccessible"
-      }
+      },
+      "sourceUrl": "https://www.bludsosbbq.com/happyhour",
+      "verificationMethod": "official HTML",
+      "sourceType": "official-v4"
     },
     {
       "id": "hh-36",
@@ -1683,7 +1721,12 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-17",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://nickelmine.com/los-angeles-sawtelle-the-nickel-mine-happy-hours-specials"
+      }
     },
     {
       "id": "hh-37",
@@ -1740,6 +1783,11 @@
             "discountPercent": 50
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.dinerantonette.com/contact"
       }
     },
     {
@@ -1837,6 +1885,11 @@
             "priceCents": 900
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.marinapasadena.com/location/marina/"
       }
     },
     {
@@ -1906,10 +1959,10 @@
       "deal": "$3 fish taco or chicken slider, $7 beers, $9 wine and cocktails.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.laureltavern.com/",
       "verificationMethod": "official HTML",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -1971,7 +2024,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -2125,7 +2178,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -2433,7 +2486,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -2587,7 +2640,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -2741,7 +2794,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -2895,7 +2948,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3049,7 +3102,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3203,7 +3256,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3357,7 +3410,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3511,7 +3564,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3665,7 +3718,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3819,7 +3872,7 @@
       "deal": "Appetizer and drink specials.",
       "note": "See venue menu for details.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.islandsrestaurants.com/los-angeles/",
       "sourceType": "official",
       "specials": {
@@ -3973,7 +4026,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4102,7 +4155,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4231,7 +4284,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4360,7 +4413,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4489,7 +4542,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4618,7 +4671,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4747,7 +4800,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -4876,7 +4929,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -5005,7 +5058,7 @@
       "deal": "Cantina food and drink specials from $4.",
       "note": "Cantina only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.eltorito.com/special/happy-hour/",
       "sourceType": "official",
       "specials": {
@@ -5134,9 +5187,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/cerritos-189.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5166,9 +5219,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/pasadena-18.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5198,9 +5251,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/canoga-park-170.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5230,9 +5283,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/valencia-198.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5262,9 +5315,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/los-angeles-92.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5294,9 +5347,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/redondo-beach-3.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5326,9 +5379,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/beverly-hills-1.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5358,9 +5411,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/glendale-141.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5390,9 +5443,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/sherman-oaks-44.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5422,9 +5475,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/marina-del-rey-2.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5485,9 +5538,9 @@
       "deal": "Select small plates and drinks.",
       "note": "Bar area only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://locations.thecheesecakefactory.com/ca/santa-monica-186.html",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5535,6 +5588,12 @@
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://lazydogrestaurants.com/pages/los-angeles-ca-la-live"
       }
     },
     {
@@ -5571,9 +5630,9 @@
       "deal": "Food and drink deals from $4.",
       "note": "Select areas only; location-specific hours.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lazydogrestaurants.com/pages/cerritos-ca",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5614,9 +5673,9 @@
       "deal": "Food and drink deals from $4.",
       "note": "Select areas only; location-specific hours.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lazydogrestaurants.com/pages/downey-ca",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5657,9 +5716,9 @@
       "deal": "Food and drink deals from $4.",
       "note": "Select areas only; location-specific hours.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lazydogrestaurants.com/pages/west-covina-ca",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5700,9 +5759,9 @@
       "deal": "Food and drink deals from $4.",
       "note": "Select areas only; location-specific hours.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lazydogrestaurants.com/pages/torrance-ca",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -5749,9 +5808,9 @@
       "deal": "Food and drink deals from $4.",
       "note": "Select areas only; location-specific hours.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://lazydogrestaurants.com/pages/valencia-ca",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -7054,7 +7113,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://kalaveras.com/montebello/",
       "sourceType": "official",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://kalaveras.com/montebello/"
+      }
     },
     {
       "id": "hh-kalaveras-northridge",
@@ -7082,7 +7146,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://kalaveras.com/northridge/",
       "sourceType": "official",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://kalaveras.com/northridge/"
+      }
     },
     {
       "id": "hh-kalaveras-redondo-beach",
@@ -7110,7 +7179,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://kalaveras.com/redondo-beach/",
       "sourceType": "official",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://kalaveras.com/redondo-beach/"
+      }
     },
     {
       "id": "hh-bj-s-restaurant-brewhouse-downey",
@@ -7202,7 +7276,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
       "sourceType": "local-directory",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.hotelfigueroa.com/bars-restaurants/bar-magnolia/"
+      }
     },
     {
       "id": "hh-bossa-nova-brazilian-cuisine",
@@ -7289,7 +7368,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
       "sourceType": "local-directory",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://damianrestaurants.com/damian/"
+      }
     },
     {
       "id": "hh-district-on-the-bloc",
@@ -7414,7 +7498,12 @@
       "checked": "2026-12-20",
       "sourceUrl": "https://downtownla.com/explore/dining-and-drinks/happy-hour-finder",
       "sourceType": "local-directory",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.librarybarla.com/"
+      }
     },
     {
       "id": "hh-moonlark-s-dinette",
@@ -7989,6 +8078,12 @@
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://latraviata301.com/long-beach-mario-s-la-traviata-restaurant-food-menu"
       }
     },
     {
@@ -8050,7 +8145,12 @@
       "note": "",
       "closedDates": [],
       "checked": "2026-12-20",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://kalaveras.com/san-pedro/"
+      }
     },
     {
       "id": "hh-kalaveras-long-beach",
@@ -8060,7 +8160,7 @@
       "url": "https://kalaveras.com/long-beach/",
       "menuUrl": "https://kalaveras.com/long-beach/",
       "sourceUrl": "https://kalaveras.com/long-beach/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "windows": [
         {
           "days": [
@@ -8077,7 +8177,7 @@
       "deal": "Location-specific happy-hour menu.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "verificationMethod": "official HTML",
       "specials": {
         "status": "verified",
@@ -8137,6 +8237,12 @@
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
+      },
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.lunettasm.com/restaurant_menus/"
       }
     },
     {
@@ -8147,7 +8253,7 @@
       "url": "https://www.ajavineyards.com/visit",
       "menuUrl": "https://www.ajavineyards.com/visit",
       "sourceUrl": "https://www.ajavineyards.com/visit",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "windows": [
         {
           "days": [
@@ -8162,7 +8268,7 @@
       "deal": "$5 off flights and select wines.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "verificationMethod": "official HTML",
       "specials": {
         "status": "verified",
@@ -8207,7 +8313,12 @@
       "note": "Location is closed Monday; official location schedule used.",
       "closedDates": [],
       "checked": "2026-12-20",
-      "activeEligible": false
+      "activeEligible": false,
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.redorestaurant.com/santa-monica"
+      }
     },
     {
       "id": "hh-sirena-at-the-georgian",
@@ -8332,9 +8443,9 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.northitalia.com/locations/santa-monica-ca/?menu=happy-hour",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -8471,7 +8582,8 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-north-es",
@@ -8498,9 +8610,9 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.northitalia.com/locations/el-segundo-the-point-ca/",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -8637,7 +8749,8 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-north-torrance",
@@ -8664,9 +8777,9 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.northitalia.com/locations/torrance-ca-del-amo/?menu=happy-hour",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -8803,7 +8916,8 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-north-topanga",
@@ -8830,9 +8944,9 @@
       "closedDates": [
         "2026-12-25"
       ],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.northitalia.com/locations/topanga-ca/",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "specials": {
         "status": "verified",
         "checked": "2026-12-20",
@@ -8969,7 +9083,8 @@
       "menuCheck": {
         "attempted": "2026-12-20",
         "status": "confirmed"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-high-low",
@@ -8994,13 +9109,14 @@
       "deal": "Happy-hour specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://thehighlowbar.com/",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-tam",
@@ -9204,13 +9320,14 @@
       "deal": "Happy-hour food and drinks.",
       "note": "Bar only.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.ruthschris.com/happy-hour/ca/pasadena-restaurant/7334",
-      "sourceType": "official-website",
+      "sourceType": "official-v4",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
-      }
+      },
+      "verificationMethod": "official HTML"
     },
     {
       "id": "hh-v2-seed-brookside",
@@ -9274,9 +9391,9 @@
       "deal": "Happy-hour Japanese food and drinks.",
       "note": "Additional late-night happy hour; confirm closing time with venue.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.kabukirestaurants.com/location/kabuki-restaurants-pasadena/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9306,9 +9423,9 @@
       "deal": "Happy-hour menu.",
       "note": "Dine-in only; holiday hours may differ.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://finneyscrafthouse.com/locations/burbank/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9338,9 +9455,9 @@
       "deal": "Happy-hour menu.",
       "note": "Dine-in only; holiday hours may differ.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://finneyscrafthouse.com/locations/porter-ranch/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9370,9 +9487,9 @@
       "deal": "Happy-hour menu.",
       "note": "Dine-in only; holiday hours may differ.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://finneyscrafthouse.com/locations/stevenson-ranch/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9402,9 +9519,9 @@
       "deal": "Happy-hour menu.",
       "note": "Dine-in only; holiday hours may differ.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://finneyscrafthouse.com/locations/claremont/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9436,9 +9553,9 @@
       "deal": "Happy-hour food and drink menu.",
       "note": "21+ venue.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://ginrummybar.com/venice-gin-rummy-happy-hours-specials",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "specials": {
         "status": "verified",
@@ -9729,6 +9846,11 @@
             ]
           }
         ]
+      },
+      "scheduleReview": {
+        "checked": "2026-12-27",
+        "reason": "The published happy-hour schedule needs reconfirmation.",
+        "sourceUrl": "https://www.bambooclublb.com/happy-hour-1"
       }
     },
     {
@@ -9756,9 +9878,9 @@
       "deal": "Margaritas, cocktails, beer, wine and food specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://zarapecocinacantina.com/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9790,9 +9912,9 @@
       "deal": "Margaritas, cocktails, beer, wine and food specials.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://zarapecocinacantina.com/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "menuCheck": {
         "attempted": "2026-12-26",
@@ -9870,10 +9992,10 @@
       "deal": "Discounted bar drinks and snacks.",
       "note": "",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.thederwolfpasadena.com/",
-      "sourceType": "official-v2",
-      "verificationMethod": "official HTML",
+      "sourceType": "official-v4",
+      "verificationMethod": "official structured menu",
       "menuCheck": {
         "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
@@ -10199,9 +10321,9 @@
       "deal": "Happy-hour food and drinks.",
       "note": "Closed weekends.",
       "closedDates": [],
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "sourceUrl": "https://www.engineco.com/",
-      "sourceType": "official-v2",
+      "sourceType": "official-v4",
       "verificationMethod": "official HTML",
       "specials": {
         "status": "verified",
@@ -10395,7 +10517,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Granville",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10429,7 +10551,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Granville",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10469,7 +10591,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Granville",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10503,7 +10625,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Granville",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10537,7 +10659,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Granville",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10757,7 +10879,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Eureka!",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10810,7 +10932,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Eureka!",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10863,7 +10985,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Eureka!",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10896,7 +11018,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Eureka!",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10929,7 +11051,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10963,7 +11085,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -10997,7 +11119,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -11037,7 +11159,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -11077,7 +11199,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -11117,7 +11239,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Bacari",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -11509,7 +11631,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Sushi Roku",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -11909,7 +12031,7 @@
       "note": "Check with venue for holiday exceptions.",
       "verificationMethod": "manual official location/menu review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12018,7 +12140,7 @@
       "note": "Check with venue for holiday exceptions.",
       "verificationMethod": "manual official location/menu review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12061,7 +12183,7 @@
       "note": "Check with venue for holiday exceptions.",
       "verificationMethod": "manual official location/menu review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12108,7 +12230,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Wood Ranch",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12147,7 +12269,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Wood Ranch",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12186,7 +12308,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Wood Ranch",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12225,7 +12347,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Wood Ranch",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12272,7 +12394,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Wood Ranch",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12308,7 +12430,7 @@
       "verificationMethod": "manual official location/menu review",
       "brandName": "Morton’s The Steakhouse",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12475,7 +12597,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -12588,7 +12710,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -13084,7 +13206,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -13168,7 +13290,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -13203,7 +13325,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -13302,7 +13424,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -13381,7 +13503,7 @@
       "closedDates": [],
       "verificationMethod": "manual review",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -16792,8 +16914,8 @@
       ],
       "menuUrl": "https://www.wildcrustla.com/",
       "sourceUrl": "https://www.wildcrustla.com/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -16824,8 +16946,8 @@
       ],
       "menuUrl": "https://casacordoba.com/",
       "sourceUrl": "https://casacordoba.com/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -16937,8 +17059,8 @@
       ],
       "menuUrl": "https://www.plantarestaurants.com/los-angeles-location/",
       "sourceUrl": "https://www.plantarestaurants.com/los-angeles-location/",
-      "sourceType": "official-v2",
-      "checked": "2026-12-20",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
       "closedDates": [],
       "deal": "Happy-hour specials.",
       "note": "Confirm holiday and location-specific changes with the venue.",
@@ -17106,7 +17228,7 @@
       "brandName": "Fogo de Chão",
       "city": "West Covina",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17139,7 +17261,7 @@
       "brandName": "Fogo de Chão",
       "city": "Woodland Hills",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17173,7 +17295,7 @@
       "osm": "node/5231582613",
       "city": "Montrose",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17207,7 +17329,7 @@
       "brandName": "Bacari",
       "city": "Beverly Hills",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17262,7 +17384,7 @@
       "brandName": "Eureka!",
       "city": "Cerritos",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17295,7 +17417,7 @@
       "brandName": "Fogo de Chão",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17329,7 +17451,7 @@
       "brandName": "Fogo de Chão",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17467,7 +17589,7 @@
       "osm": "node/7574352426",
       "city": "El Segundo",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17501,7 +17623,7 @@
       "osm": "way/412295052",
       "city": "Torrance",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17601,7 +17723,7 @@
       "verificationMethod": "official structured menu",
       "city": "Northridge",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17645,7 +17767,7 @@
       "verificationMethod": "official HTML",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17681,7 +17803,7 @@
       "osm": "node/10064726203",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17715,7 +17837,7 @@
       "osm": "node/13965472471",
       "city": "Sherman Oaks",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17879,7 +18001,7 @@
       "verificationMethod": "official HTML",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -17913,7 +18035,7 @@
       "osm": "node/6622856060",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18176,7 +18298,7 @@
       "osm": "node/6835921793",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18210,7 +18332,7 @@
       "osm": "node/13341842066",
       "city": "Monterey Park",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18244,7 +18366,7 @@
       "osm": "node/13897094774",
       "city": "Long Beach",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18580,7 +18702,7 @@
       "verificationMethod": "official HTML",
       "city": "Burbank",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18613,7 +18735,7 @@
       "verificationMethod": "official structured menu",
       "city": "Venice",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18647,7 +18769,7 @@
       "osm": "node/589123058",
       "city": "South Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18765,7 +18887,7 @@
       "verificationMethod": "official HTML",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18799,7 +18921,7 @@
       "osm": "node/9947878289",
       "city": "Arcadia",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18886,7 +19008,7 @@
       "osm": "node/902322538",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18925,7 +19047,7 @@
       "verificationMethod": "official HTML",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18959,7 +19081,7 @@
       "osm": "node/9380969774",
       "city": "Monterey Park",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -18993,7 +19115,7 @@
       "verificationMethod": "official HTML",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19023,7 +19145,7 @@
       "osm": "way/397816611",
       "city": "Long Beach",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19059,7 +19181,7 @@
       "osm": "node/12241005173",
       "city": "Burbank",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19093,7 +19215,7 @@
       "osm": "node/3479569280",
       "city": "Arcadia",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19128,7 +19250,7 @@
       "verificationMethod": "official HTML",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19164,7 +19286,7 @@
       "osm": "node/13115718822",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19197,7 +19319,7 @@
       "verificationMethod": "official HTML",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19229,7 +19351,7 @@
       "verificationMethod": "official HTML",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19269,7 +19391,7 @@
       "verificationMethod": "official HTML",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19303,7 +19425,7 @@
       "osm": "node/5167064027",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19339,7 +19461,7 @@
       "osm": "node/6107947447",
       "city": "Santa Monica",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19373,7 +19495,7 @@
       "osm": "node/14253590778",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19406,7 +19528,7 @@
       "osm": "node/6296928948",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19442,7 +19564,7 @@
       "osm": "node/5211100936",
       "city": "West Hollywood",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19484,7 +19606,7 @@
       "osm": "node/7387109285",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19564,7 +19686,7 @@
       "osm": "node/4092055892",
       "city": "Los Angeles",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -19594,7 +19716,7 @@
       "osm": "node/4588406497",
       "city": "Pasadena",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -20524,7 +20646,7 @@
       "verificationMethod": "official HTML",
       "city": "Northridge",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -20568,7 +20690,7 @@
       "verificationMethod": "official HTML",
       "city": "Downey",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -20622,7 +20744,7 @@
       "verificationMethod": "official HTML",
       "city": "Studio City",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -20657,7 +20779,7 @@
       "verificationMethod": "official HTML",
       "city": "El Segundo",
       "menuCheck": {
-        "attempted": "2026-12-24",
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -21392,6 +21514,41 @@
       "city": "Marina Del Rey",
       "menuCheck": {
         "attempted": "2026-12-26",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-f8669c07cf522a88fa64",
+      "name": "Settecento",
+      "area": "Los Angeles",
+      "address": "700 W 5TH ST, LOS ANGELES, CA 90071",
+      "url": "https://www.settecentodtla.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.settecentodtla.com/menus/",
+      "sourceUrl": "https://www.settecentodtla.com/menus/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-27",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     }
