@@ -27,7 +27,7 @@
       "verificationMethod": "official HTML",
       "osm": "node/13124016847",
       "menuCheck": {
-        "attempted": "2026-12-23",
+        "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -59,7 +59,7 @@
       "verificationMethod": "official HTML",
       "osm": "node/13653823690",
       "menuCheck": {
-        "attempted": "2026-12-23",
+        "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -99,7 +99,7 @@
       "verificationMethod": "official HTML",
       "osm": "way/461862619",
       "menuCheck": {
-        "attempted": "2026-12-23",
+        "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -139,7 +139,7 @@
       "verificationMethod": "official HTML",
       "osm": "way/1264391993",
       "menuCheck": {
-        "attempted": "2026-12-23",
+        "attempted": "2026-12-26",
         "status": "menu missing, ambiguous, or inaccessible"
       }
     },
@@ -3312,11 +3312,15 @@
       "sources": [
         "abc",
         "county",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-06180de61504085154ac",
-      "osm": "node/13712356101"
+      "osm": "node/13712356101",
+      "websiteHints": [
+        "https://www.eatryla.com/"
+      ]
     },
     {
       "name": "Tahntawan Thai Kitchen",

@@ -21197,6 +21197,203 @@
         "attempted": "2026-12-26",
         "status": "confirmed"
       }
+    },
+    {
+      "id": "hh-v2-7c1fc00e7405dc4ad0c4",
+      "name": "Boardners Llc",
+      "area": "Hollywood",
+      "address": "1652 N CHEROKEE AVE, LOS ANGELES, CA 90028",
+      "url": "https://boardners.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "17:00",
+          "end": "20:00"
+        }
+      ],
+      "menuUrl": "https://boardners.com/menu/",
+      "sourceUrl": "https://boardners.com/menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-26",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-26",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-a0cce875da31757d0000",
+      "name": "Tavern On Brand",
+      "area": "Glendale",
+      "address": "208 N BRAND BLVD, GLENDALE, CA 91203",
+      "url": "https://www.tavernonbrand.com/contact",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:30",
+          "end": "15:30"
+        }
+      ],
+      "menuUrl": "https://www.tavernonbrand.com/menu",
+      "sourceUrl": "https://www.tavernonbrand.com/menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-26",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Glendale",
+      "menuCheck": {
+        "attempted": "2026-12-26",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-7859047851531c0f89a0",
+      "name": "Rockn Fish",
+      "area": "Manhattan Beach",
+      "address": "120 MANHATTAN BEACH BLVD, MANHATTAN BEACH, CA 90266",
+      "url": "https://www.rocknfish.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://www.rocknfish.com/",
+      "sourceUrl": "https://www.rocknfish.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-26",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Manhattan Beach",
+      "menuCheck": {
+        "attempted": "2026-12-26",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-284a057ca5e15296f130",
+      "name": "Salt",
+      "area": "Marina Del Rey",
+      "address": "13534 BALI WAY, MARINA DEL REY, CA 90292",
+      "url": "https://www.saltmdr.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "14:00",
+          "end": "18:30"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:30"
+        }
+      ],
+      "menuUrl": "https://www.saltmdr.com/menu",
+      "sourceUrl": "https://www.saltmdr.com/menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-26",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Marina Del Rey",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-26",
+        "sourceUrl": "https://www.saltmdr.com/menu",
+        "method": "combined official menus",
+        "items": [
+          {
+            "name": "ALL LOUNGE FOOD",
+            "kind": "food",
+            "discountPercent": 20
+          },
+          {
+            "name": "ALL LOUNGE DRINKS",
+            "kind": "drink",
+            "discountCents": 200
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-26",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-ef8faeb730540d65dc58",
+      "name": "Planta",
+      "area": "Marina Del Rey",
+      "address": "4625 ADMIRALTY WAY STE 104, MARINA DEL REY, CA 90292",
+      "url": "https://www.plantarestaurants.com/los-angeles-location/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.plantarestaurants.com/los-angeles-location/",
+      "sourceUrl": "https://www.plantarestaurants.com/los-angeles-location/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-26",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Marina Del Rey",
+      "menuCheck": {
+        "attempted": "2026-12-26",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "excludedLocations": [
