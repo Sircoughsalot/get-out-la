@@ -3,7 +3,7 @@
   "teams": {
     "chargers": {
       "apiId": 17,
-      "checkedAt": "2026-12-27T14:56:34Z",
+      "checkedAt": "2026-12-27T19:36:06Z",
       "last": {
         "date": "2026-12-18T01:15:00Z",
         "day": "2026-12-17",
@@ -15,14 +15,24 @@
         "score": 21,
         "state": "final"
       },
-      "live": null,
-      "next": {
+      "live": {
         "date": "2026-12-27T18:00:00Z",
         "day": "2026-12-27",
         "home": false,
         "id": 1392448,
         "opponent": "Miami Dolphins",
         "opponentAbbr": "MIA",
+        "opponentScore": 7,
+        "score": 12,
+        "state": "in_progress"
+      },
+      "next": {
+        "date": "2027-01-03T01:00:00Z",
+        "day": "2027-01-02",
+        "home": true,
+        "id": 1392458,
+        "opponent": "Kansas City Chiefs",
+        "opponentAbbr": "KC",
         "state": "scheduled"
       },
       "record": {
@@ -37,7 +47,7 @@
     },
     "clippers": {
       "apiId": 13,
-      "checkedAt": "2026-12-27T14:56:34Z",
+      "checkedAt": "2026-12-27T19:36:06Z",
       "last": {
         "date": "2026-12-27T03:30:00Z",
         "day": "2026-12-26",
@@ -71,7 +81,7 @@
     },
     "dodgers": {
       "apiId": 14,
-      "checkedAt": "2026-12-27T14:56:34Z",
+      "checkedAt": "2026-12-27T19:36:06Z",
       "last": {
         "date": "2026-10-16T00:00:00Z",
         "day": "2026-10-15",
@@ -97,7 +107,7 @@
     },
     "lakers": {
       "apiId": 14,
-      "checkedAt": "2026-12-27T14:56:34Z",
+      "checkedAt": "2026-12-27T19:36:06Z",
       "last": {
         "date": "2026-12-25T22:00:00Z",
         "day": "2026-12-25",
@@ -131,7 +141,7 @@
     },
     "rams": {
       "apiId": 32,
-      "checkedAt": "2026-12-27T14:56:34Z",
+      "checkedAt": "2026-12-27T19:36:06Z",
       "last": {
         "date": "2026-12-26T01:15:00Z",
         "day": "2026-12-25",
