@@ -21706,6 +21706,424 @@
         "attempted": "2026-12-27",
         "status": "confirmed"
       }
+    },
+    {
+      "id": "hh-v2-6ad1263877a6c09385c7",
+      "name": "The Proper Restaurant & Bar",
+      "area": "La Canada Flintridge",
+      "address": "464 FOOTHILL BLVD, LA CANADA FLINTRIDGE, CA 91011",
+      "url": "https://www.properrestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.properrestaurant.com/menu/happy-hour/",
+      "sourceUrl": "https://www.properrestaurant.com/menu/happy-hour/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "La Canada Flintridge",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-27",
+        "sourceUrl": "https://www.properrestaurant.com/menu/happy-hour/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "WELL DRINKS",
+            "kind": "cocktail",
+            "priceCents": 1100
+          },
+          {
+            "name": "HOUSEMADE SANGRIA",
+            "kind": "wine",
+            "priceCents": 1200
+          },
+          {
+            "name": "made with red or white wine",
+            "kind": "wine",
+            "priceCents": 1200
+          },
+          {
+            "name": "BEE’S KNEES",
+            "kind": "beer",
+            "priceCents": 1200
+          },
+          {
+            "name": "OLD FASHIONED",
+            "kind": "cocktail",
+            "priceCents": 1200
+          },
+          {
+            "name": "and a draft beer or house wine",
+            "kind": "drink",
+            "priceCents": 2500
+          },
+          {
+            "name": "crispy bacon",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "HOUSE MADE CHIPS & GUACAMOLE",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "BEER BATTERED ONION RINGS",
+            "kind": "beer",
+            "priceCents": 1200
+          },
+          {
+            "name": "PARMESAN TRUFFLE FRIES",
+            "kind": "food",
+            "priceCents": 1200
+          },
+          {
+            "name": "CAULIFLOWER NACHOS",
+            "kind": "food",
+            "priceCents": 1000
+          },
+          {
+            "name": "chips and salsa",
+            "kind": "food",
+            "priceCents": 1300
+          },
+          {
+            "name": "CAULIFLOWER HUMMUS",
+            "kind": "food",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-b850a36a822a710d3be1",
+      "name": "Greek Bistro",
+      "area": "Glendale",
+      "address": "135 N ARTSAKH AVE, GLENDALE, CA 91206",
+      "url": "https://greekbistro.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "14:30",
+          "end": "17:30"
+        }
+      ],
+      "menuUrl": "https://greekbistro.com/specials/",
+      "sourceUrl": "https://greekbistro.com/specials/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official structured menu",
+      "city": "Glendale",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-bafdc99270c07d83e7f9",
+      "name": "John Sparr Tavern",
+      "area": "Glendale",
+      "address": "3437 OCEAN VIEW BLVD, GLENDALE, CA 91208",
+      "url": "https://www.johnsparrtavern.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:30",
+          "end": "17:30"
+        }
+      ],
+      "menuUrl": "https://www.johnsparrtavern.com/",
+      "sourceUrl": "https://www.johnsparrtavern.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Glendale",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-02aef460101ba9867ad0",
+      "name": "Vito Restaurant",
+      "area": "Santa Monica",
+      "address": "2807 OCEAN PARK BLVD, SANTA MONICA, CA 90405",
+      "url": "https://vitorestaurant.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:30",
+          "end": "14:15"
+        }
+      ],
+      "menuUrl": "https://vitorestaurant.com/food-menu",
+      "sourceUrl": "https://vitorestaurant.com/food-menu",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Monica",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-77222074b66ee08a54ab",
+      "name": "The Cat and Fiddle",
+      "area": "Los Angeles",
+      "address": "742 N Highland Ave, Los Angeles, CA 90038",
+      "url": "https://thecatandfiddle.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "16:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://thecatandfiddle.com/",
+      "sourceUrl": "https://thecatandfiddle.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-c20e434b07a32a86c5ee",
+      "name": "Cat And Fiddle",
+      "area": "Los Angeles",
+      "address": "742 N HIGHLAND AVE, LOS ANGELES, CA 90038",
+      "url": "https://thecatandfiddle.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "12:00",
+          "end": "16:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "16:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://thecatandfiddle.com/",
+      "sourceUrl": "https://thecatandfiddle.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-cd6fb79199ff03f394fe",
+      "name": "The Night We Met",
+      "area": "Los Angeles",
+      "address": "788 S LA BREA AVE, LOS ANGELES, CA 90036",
+      "url": "https://www.thenightwemetla.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://www.thenightwemetla.com/happyhour",
+      "sourceUrl": "https://www.thenightwemetla.com/happyhour",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-de938edb4063f61f97b9",
+      "name": "The Ivy",
+      "area": "Los Angeles",
+      "address": "113 N ROBERTSON BLVD, LOS ANGELES, CA 90048",
+      "url": "https://theivy.com/",
+      "windows": [
+        {
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "start": "15:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://theivy.com/menus/",
+      "sourceUrl": "https://theivy.com/menus/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-27",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-27",
+        "sourceUrl": "https://theivy.com/menus/",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "Onion Rings or Fries",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Guac & Chips",
+            "kind": "food",
+            "priceCents": 900
+          },
+          {
+            "name": "Chicken Tostada",
+            "kind": "food",
+            "priceCents": 1400
+          },
+          {
+            "name": "Shore Cheeseburger",
+            "kind": "food",
+            "priceCents": 1600
+          },
+          {
+            "name": "Black Pepper Shrimp",
+            "kind": "food",
+            "priceCents": 1800
+          },
+          {
+            "name": "Lunch Special",
+            "kind": "food",
+            "priceCents": 3900
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-27",
+        "status": "confirmed"
+      }
     }
   ],
   "excludedLocations": [

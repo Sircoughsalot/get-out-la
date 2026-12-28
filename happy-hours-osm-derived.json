@@ -6726,11 +6726,15 @@
       "url": "https://theraymond1886.com/",
       "sources": [
         "abc",
+        "district",
         "osm"
       ],
       "priority": 5,
       "id": "hh-v2-c89498c382325b27fbdf",
-      "osm": "node/7490660085"
+      "osm": "node/7490660085",
+      "websiteHints": [
+        "https://www.theraymond.com/"
+      ]
     },
     {
       "name": "Gloria'S Cafe",
@@ -12655,11 +12659,15 @@
       "url": "https://thebottleinnhermosa.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-a6fed47f038535ee60d3",
-      "osm": "node/13246784703"
+      "osm": "node/13246784703",
+      "websiteHints": [
+        "https://thebottleinnhermosa.com/"
+      ]
     },
     {
       "name": "Denny'S #6370",
@@ -13157,11 +13165,15 @@
       "url": "https://www.thederbyarcadia.com/",
       "sources": [
         "county",
+        "district",
         "osm"
       ],
-      "priority": 4,
+      "priority": 5,
       "id": "hh-v2-ce4e5822d80b78c09b25",
-      "osm": "node/13440871583"
+      "osm": "node/13440871583",
+      "websiteHints": [
+        "https://www.thederbyarcadia.com/"
+      ]
     },
     {
       "name": "Sur Restaurant",
@@ -15266,11 +15278,23 @@
       "url": "https://sugarfishsushi.com/",
       "sources": [
         "county",
+        "district",
+        "official-website-v4",
         "osm"
       ],
-      "priority": 4,
+      "priority": 7,
       "id": "hh-v2-0322beb5bc76bf90e6f2",
-      "osm": "node/1584090340"
+      "osm": "node/1584090340",
+      "websiteHints": [
+        "https://sugarfishsushi.com/locations/dtla/"
+      ],
+      "websiteAttempt": {
+        "attempted": "2026-12-27",
+        "status": "corroborated official website",
+        "hints": [
+          "https://sugarfishsushi.com/locations/dtla/"
+        ]
+      }
     },
     {
       "name": "Spu Moni",

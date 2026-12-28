@@ -2,28 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 29,
-  "websiteResolutionTotal": 3908,
-  "targetedCandidateChecks": 19,
+  "websitesResolved": 26,
+  "websiteResolutionTotal": 4087,
+  "targetedCandidateChecks": 13,
   "generatedAt": "2026-12-27",
-  "trackedLocations": 388,
-  "eligibleLocations": 364,
-  "newLocations": 2,
+  "trackedLocations": 396,
+  "eligibleLocations": 372,
+  "newLocations": 8,
   "rechecked": 0,
-  "candidateChecks": 29,
-  "candidatePool": 34869,
-  "withoutWebsite": 32231,
-  "withWebsite": 2638,
+  "candidateChecks": 26,
+  "candidatePool": 34872,
+  "withoutWebsite": 32209,
+  "withWebsite": 2663,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "OCR ambiguous; manual review": 9,
-    "no explicit recurring happy-hour schedule": 15,
-    "schedule confirmed": 2,
-    "PDF schedule not unambiguously extracted": 1,
-    "conflicting or multiple schedules": 2
+    "no explicit recurring happy-hour schedule": 11,
+    "OCR ambiguous; manual review": 6,
+    "schedule confirmed": 8,
+    "conflicting or multiple schedules": 1
   },
   "sourceRuns": {
     "Chain: Fogo de Chão": {
@@ -339,12 +338,12 @@
     },
     "Dine LA": {
       "updated": "2026-12-27",
-      "lastAttempt": "2026-12-27T18:14:59.131485+00:00",
+      "lastAttempt": "2026-12-28T00:18:27.018596+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 30,
-      "websiteHints": 30,
-      "cursor": 448,
+      "linked": 46,
+      "websiteHints": 46,
+      "cursor": 476,
       "totalLinks": 526,
       "more": true,
       "status": "partial; more next run"
@@ -398,11 +397,11 @@
     },
     "Arcadia": {
       "candidates": 349,
-      "hasWebsite": 47,
+      "hasWebsite": 48,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 302,
-      "candidateChecked": 47,
+      "awaitingWebsite": 301,
+      "candidateChecked": 48,
       "review": 0
     },
     "Arleta": {
@@ -514,12 +513,12 @@
       "review": 0
     },
     "Beverly Hills": {
-      "candidates": 336,
-      "hasWebsite": 48,
+      "candidates": 337,
+      "hasWebsite": 49,
       "tracked": 5,
       "eligible": 5,
       "awaitingWebsite": 288,
-      "candidateChecked": 46,
+      "candidateChecked": 47,
       "review": 0
     },
     "Big Pines": {
@@ -551,11 +550,11 @@
     },
     "Brentwood": {
       "candidates": 124,
-      "hasWebsite": 4,
+      "hasWebsite": 6,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 120,
-      "candidateChecked": 4,
+      "awaitingWebsite": 118,
+      "candidateChecked": 6,
       "review": 0
     },
     "Burbank": {
@@ -901,11 +900,11 @@
       "review": 0
     },
     "Downtown LA": {
-      "candidates": 913,
+      "candidates": 912,
       "hasWebsite": 67,
       "tracked": 19,
       "eligible": 18,
-      "awaitingWebsite": 846,
+      "awaitingWebsite": 845,
       "candidateChecked": 64,
       "review": 1
     },
@@ -1100,11 +1099,11 @@
     },
     "Glendale": {
       "candidates": 700,
-      "hasWebsite": 40,
-      "tracked": 5,
-      "eligible": 5,
-      "awaitingWebsite": 660,
-      "candidateChecked": 38,
+      "hasWebsite": 43,
+      "tracked": 7,
+      "eligible": 7,
+      "awaitingWebsite": 657,
+      "candidateChecked": 41,
       "review": 0
     },
     "Glendora": {
@@ -1289,11 +1288,11 @@
     },
     "Koreatown": {
       "candidates": 645,
-      "hasWebsite": 54,
+      "hasWebsite": 55,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 591,
-      "candidateChecked": 54,
+      "awaitingWebsite": 590,
+      "candidateChecked": 55,
       "review": 0
     },
     "La Canada": {
@@ -1307,11 +1306,11 @@
     },
     "La Canada Flintridge": {
       "candidates": 86,
-      "hasWebsite": 3,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 83,
-      "candidateChecked": 3,
+      "hasWebsite": 4,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 82,
+      "candidateChecked": 4,
       "review": 0
     },
     "La Crescenta": {
@@ -1531,21 +1530,21 @@
       "review": 0
     },
     "Los Angeles": {
-      "candidates": 4988,
-      "hasWebsite": 292,
-      "tracked": 6,
-      "eligible": 6,
-      "awaitingWebsite": 4696,
-      "candidateChecked": 290,
+      "candidates": 4990,
+      "hasWebsite": 297,
+      "tracked": 10,
+      "eligible": 10,
+      "awaitingWebsite": 4693,
+      "candidateChecked": 295,
       "review": 0
     },
     "Los Feliz": {
       "candidates": 300,
-      "hasWebsite": 67,
+      "hasWebsite": 68,
       "tracked": 8,
       "eligible": 7,
-      "awaitingWebsite": 233,
-      "candidateChecked": 65,
+      "awaitingWebsite": 232,
+      "candidateChecked": 66,
       "review": 1
     },
     "Lynwood": {
@@ -1567,12 +1566,12 @@
       "review": 0
     },
     "Manhattan Beach": {
-      "candidates": 216,
-      "hasWebsite": 22,
+      "candidates": 217,
+      "hasWebsite": 24,
       "tracked": 7,
       "eligible": 7,
-      "awaitingWebsite": 194,
-      "candidateChecked": 20,
+      "awaitingWebsite": 193,
+      "candidateChecked": 22,
       "review": 0
     },
     "Mar Vista": {
@@ -2207,11 +2206,11 @@
     },
     "Santa Monica": {
       "candidates": 697,
-      "hasWebsite": 88,
-      "tracked": 38,
-      "eligible": 35,
-      "awaitingWebsite": 609,
-      "candidateChecked": 83,
+      "hasWebsite": 89,
+      "tracked": 39,
+      "eligible": 36,
+      "awaitingWebsite": 608,
+      "candidateChecked": 84,
       "review": 3
     },
     "Saugus": {
@@ -2243,11 +2242,11 @@
     },
     "Sherman Oaks": {
       "candidates": 332,
-      "hasWebsite": 32,
+      "hasWebsite": 33,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 300,
-      "candidateChecked": 31,
+      "awaitingWebsite": 299,
+      "candidateChecked": 32,
       "review": 0
     },
     "Shermans Oaks": {
@@ -2369,11 +2368,11 @@
     },
     "Studio City": {
       "candidates": 278,
-      "hasWebsite": 25,
+      "hasWebsite": 27,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 253,
-      "candidateChecked": 24,
+      "awaitingWebsite": 251,
+      "candidateChecked": 26,
       "review": 0
     },
     "Sun Valley": {
@@ -2450,11 +2449,11 @@
     },
     "Toluca Lake": {
       "candidates": 31,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 22,
-      "candidateChecked": 9,
+      "awaitingWebsite": 21,
+      "candidateChecked": 10,
       "review": 0
     },
     "Topanga": {
@@ -2513,11 +2512,11 @@
     },
     "Valencia": {
       "candidates": 178,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 176,
-      "candidateChecked": 2,
+      "awaitingWebsite": 175,
+      "candidateChecked": 3,
       "review": 0
     },
     "Valley Village": {
@@ -2540,11 +2539,11 @@
     },
     "Van Nuys": {
       "candidates": 409,
-      "hasWebsite": 18,
+      "hasWebsite": 19,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 391,
-      "candidateChecked": 18,
+      "awaitingWebsite": 390,
+      "candidateChecked": 19,
       "review": 0
     },
     "Venice": {
@@ -2774,11 +2773,11 @@
     },
     "Woodland Hills": {
       "candidates": 315,
-      "hasWebsite": 22,
+      "hasWebsite": 23,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 293,
-      "candidateChecked": 20,
+      "awaitingWebsite": 292,
+      "candidateChecked": 21,
       "review": 0
     },
     "Wrightwood": {
@@ -31456,20 +31455,314 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://stksteakhouse.com/en-us/location/los-angeles/"
+    },
+    {
+      "id": "hh-v2-fcf37128c6024341d114",
+      "name": "La Nueva Fogata",
+      "area": "Van Nuys",
+      "url": "https://lanuevafogatavannuys.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://lanuevafogatavannuys.com/"
+    },
+    {
+      "id": "hh-v2-0bf207baf0ce0117473b",
+      "name": "Namsan",
+      "area": "Koreatown",
+      "url": "https://namsanla.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://namsanla.com/"
+    },
+    {
+      "id": "hh-v2-9a7d151aff1a3404c051",
+      "name": "Wing Hop Fung",
+      "area": "Arcadia",
+      "url": "https://winghopfung.com/pages/store-locations",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://winghopfung.com/pages/store-locations"
+    },
+    {
+      "id": "hh-v2-6ad1263877a6c09385c7",
+      "name": "The Proper Restaurant & Bar",
+      "area": "La Canada Flintridge",
+      "url": "https://www.properrestaurant.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.properrestaurant.com/menu/happy-hour/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-428a4e2c83c27e8b95a7",
+      "name": "Teleferic",
+      "area": "Brentwood",
+      "url": "https://www.telefericbarcelona.com/los-angeles",
+      "attempted": "2026-12-27",
+      "status": "conflicting or multiple schedules",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.telefericbarcelona.com/the-social-hour"
+    },
+    {
+      "id": "hh-v2-a1b4fefb1aaea02d5d73",
+      "name": "Vivian'S Millennium Cafe",
+      "area": "Studio City",
+      "url": "https://viviansmillenniumcafe.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://viviansmillenniumcafe.com/"
+    },
+    {
+      "id": "hh-v2-2713ccbe7ba9e424ade4",
+      "name": "The Bar",
+      "area": "Glendale",
+      "url": "https://www.thebar.sb/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thebar.sb/"
+    },
+    {
+      "id": "hh-v2-793992fefc1bf49e32d9",
+      "name": "Shalimar Cuisine Of India",
+      "area": "Woodland Hills",
+      "url": "https://www.shalimarcuisineofindia.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.shalimarcuisineofindia.com/"
+    },
+    {
+      "id": "hh-v2-bc732462673c801604f1",
+      "name": "Yunomi Handroll",
+      "area": "Toluca Lake",
+      "url": "https://yunomihandroll.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://yunomihandroll.com/"
+    },
+    {
+      "id": "hh-v2-b160b5ef5613ef31bfa1",
+      "name": "Casa Pasilla",
+      "area": "Valencia",
+      "url": "https://www.casapasilla.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.casapasilla.com/"
+    },
+    {
+      "id": "hh-v2-bcb08be10ab9e57be8d9",
+      "name": "Loupiotte Kitchen",
+      "area": "Los Feliz",
+      "url": "https://www.loupiottekitchen.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.loupiottekitchen.com/"
+    },
+    {
+      "id": "hh-v2-481ab2ae1ad93bc4a429",
+      "name": "The Arthur J",
+      "area": "Manhattan Beach",
+      "url": "https://www.thearthurj.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.thearthurj.com/"
+    },
+    {
+      "id": "hh-v2-a5a6a05363b6dd8503b7",
+      "name": "The Bar Handrolls By Seabutter",
+      "area": "Studio City",
+      "url": "https://www.thebar.sb/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thebar.sb/"
+    },
+    {
+      "id": "hh-v2-5a39e67dc3e301f17be5",
+      "name": "THE Blvd Restaurant",
+      "area": "Beverly Hills",
+      "url": "https://www.theblvdrestaurant.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.theblvdrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-478ff73c9fb66a05e1ed",
+      "name": "The Hart and The Hunter",
+      "area": "Los Angeles",
+      "url": "https://www.thehartandthehunter.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thehartandthehunter.com/"
+    },
+    {
+      "id": "hh-v2-b850a36a822a710d3be1",
+      "name": "Greek Bistro",
+      "area": "Glendale",
+      "url": "https://greekbistro.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://greekbistro.com/specials/",
+      "method": "official structured menu"
+    },
+    {
+      "id": "hh-v2-98c06d4e79ea69f4d17e",
+      "name": "Culture Brewing",
+      "area": "Manhattan Beach",
+      "url": "https://culturebrewing.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://culturebrewing.com/"
+    },
+    {
+      "id": "hh-v2-bafdc99270c07d83e7f9",
+      "name": "John Sparr Tavern",
+      "area": "Glendale",
+      "url": "https://www.johnsparrtavern.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.johnsparrtavern.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-418ae232b60cdc3f962b",
+      "name": "Stanley'S",
+      "area": "Sherman Oaks",
+      "url": "https://stanleysshermanoaks.com/",
+      "attempted": "2026-12-27",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://stanleysshermanoaks.com/"
+    },
+    {
+      "id": "hh-v2-a048d233856b0e17dc73",
+      "name": "The Factory Kitchen",
+      "area": "Downtown LA",
+      "url": "https://thefactorykitchen.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://thefactorykitchen.com/"
+    },
+    {
+      "id": "hh-v2-02aef460101ba9867ad0",
+      "name": "Vito Restaurant",
+      "area": "Santa Monica",
+      "url": "https://vitorestaurant.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://vitorestaurant.com/food-menu",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-bc2f1b7eb8775d49e6d7",
+      "name": "Coral Tree Cafe",
+      "area": "Brentwood",
+      "url": "https://www.coraltreecafe.com/",
+      "attempted": "2026-12-27",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.coraltreecafe.com/"
+    },
+    {
+      "id": "hh-v2-77222074b66ee08a54ab",
+      "name": "The Cat and Fiddle",
+      "area": "Los Angeles",
+      "url": "https://thecatandfiddle.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://thecatandfiddle.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-c20e434b07a32a86c5ee",
+      "name": "Cat And Fiddle",
+      "area": "Los Angeles",
+      "url": "https://thecatandfiddle.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://thecatandfiddle.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-cd6fb79199ff03f394fe",
+      "name": "The Night We Met",
+      "area": "Los Angeles",
+      "url": "https://www.thenightwemetla.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.thenightwemetla.com/happyhour",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-de938edb4063f61f97b9",
+      "name": "The Ivy",
+      "area": "Los Angeles",
+      "url": "https://theivy.com/",
+      "attempted": "2026-12-27",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://theivy.com/menus/",
+      "method": "official HTML"
     }
   ],
-  "candidateCheckTotal": 2571,
+  "candidateCheckTotal": 2597,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
-  "locationsWithPrices": 125,
+  "locationsWithPrices": 127,
   "locationsWithUnpricedItemsOnly": 14,
-  "verifiedPricedItems": 931,
-  "menuChecks": 2,
-  "menuChecksTotal": 371,
-  "locationsWithDeals": 139,
-  "verifiedDealItems": 1255,
+  "verifiedPricedItems": 950,
+  "menuChecks": 8,
+  "menuChecksTotal": 379,
+  "locationsWithDeals": 141,
+  "verifiedDealItems": 1274,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 1,
-    "confirmed": 1
+    "menu missing, ambiguous, or inaccessible": 6,
+    "confirmed": 2
   }
 }
