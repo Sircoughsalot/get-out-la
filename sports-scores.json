@@ -3,7 +3,7 @@
   "teams": {
     "chargers": {
       "apiId": 17,
-      "checkedAt": "2026-12-27T23:15:37Z",
+      "checkedAt": "2026-12-28T02:57:52Z",
       "last": {
         "date": "2026-12-27T18:00:00Z",
         "day": "2026-12-27",
@@ -37,7 +37,7 @@
     },
     "clippers": {
       "apiId": 13,
-      "checkedAt": "2026-12-27T23:15:37Z",
+      "checkedAt": "2026-12-28T02:57:52Z",
       "last": {
         "date": "2026-12-27T03:30:00Z",
         "day": "2026-12-26",
@@ -49,14 +49,24 @@
         "score": 100,
         "state": "final"
       },
-      "live": null,
-      "next": {
+      "live": {
         "date": "2026-12-28T02:00:00Z",
         "day": "2026-12-27",
         "home": true,
         "id": 21718374,
         "opponent": "Philadelphia 76ers",
         "opponentAbbr": "PHI",
+        "opponentScore": 55,
+        "score": 51,
+        "state": "in_progress"
+      },
+      "next": {
+        "date": "2026-12-30T00:00:00Z",
+        "day": "2026-12-29",
+        "home": false,
+        "id": 21718383,
+        "opponent": "Indiana Pacers",
+        "opponentAbbr": "IND",
         "state": "scheduled"
       },
       "record": {
@@ -71,7 +81,7 @@
     },
     "dodgers": {
       "apiId": 14,
-      "checkedAt": "2026-12-27T23:15:37Z",
+      "checkedAt": "2026-12-28T02:57:52Z",
       "last": {
         "date": "2026-10-16T00:00:00Z",
         "day": "2026-10-15",
@@ -97,7 +107,7 @@
     },
     "lakers": {
       "apiId": 14,
-      "checkedAt": "2026-12-27T23:15:37Z",
+      "checkedAt": "2026-12-28T02:57:52Z",
       "last": {
         "date": "2026-12-25T22:00:00Z",
         "day": "2026-12-25",
@@ -109,14 +119,24 @@
         "score": 104,
         "state": "final"
       },
-      "live": null,
-      "next": {
+      "live": {
         "date": "2026-12-28T02:00:00Z",
         "day": "2026-12-27",
         "home": true,
         "id": 21718375,
         "opponent": "Memphis Grizzlies",
         "opponentAbbr": "MEM",
+        "opponentScore": 45,
+        "score": 37,
+        "state": "in_progress"
+      },
+      "next": {
+        "date": "2026-12-30T03:30:00Z",
+        "day": "2026-12-29",
+        "home": true,
+        "id": 21718389,
+        "opponent": "Houston Rockets",
+        "opponentAbbr": "HOU",
         "state": "scheduled"
       },
       "record": {
@@ -131,7 +151,7 @@
     },
     "rams": {
       "apiId": 32,
-      "checkedAt": "2026-12-27T23:15:37Z",
+      "checkedAt": "2026-12-28T02:57:52Z",
       "last": {
         "date": "2026-12-26T01:15:00Z",
         "day": "2026-12-25",
