@@ -2,72 +2,29 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 30,
-  "websiteResolutionTotal": 4267,
-  "targetedCandidateChecks": 15,
+  "websitesResolved": 28,
+  "websiteResolutionTotal": 4445,
+  "targetedCandidateChecks": 18,
   "generatedAt": "2026-12-28",
-  "trackedLocations": 401,
-  "eligibleLocations": 363,
-  "newLocations": 5,
-  "rechecked": 139,
-  "candidateChecks": 31,
-  "candidatePool": 34886,
-  "withoutWebsite": 32193,
-  "withWebsite": 2693,
+  "trackedLocations": 403,
+  "eligibleLocations": 365,
+  "newLocations": 2,
+  "rechecked": 0,
+  "candidateChecks": 28,
+  "candidatePool": 34888,
+  "withoutWebsite": 32167,
+  "withWebsite": 2721,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "no explicit recurring happy-hour schedule": 30,
-    "HTTP 403": 1,
-    "robots unavailable or restricted": 6,
-    "website/address not corroborated": 6,
-    "OCR ambiguous; manual review": 14,
-    "partial schedule match; review": 1,
-    "PDF schedule not unambiguously extracted": 3,
-    "schedule reconfirmed": 86,
-    "conflicting or multiple schedules": 6,
-    "schedule confirmed": 5,
-    "venue check failed: InvalidURL": 1,
-    "official website missing; review": 1,
-    "possible schedule change; review": 9,
-    "branch-specific schedule not explicitly confirmed; review": 1
+    "no explicit recurring happy-hour schedule": 16,
+    "OCR ambiguous; manual review": 6,
+    "schedule confirmed": 2,
+    "PDF schedule not unambiguously extracted": 4
   },
   "sourceRuns": {
-    "Chain: Fogo de Chão": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:42:24.205142+00:00",
-      "version": 4,
-      "pages": 8,
-      "linked": 7,
-      "totalLinks": 7,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
-    },
-    "Visit Pasadena (Old Pasadena replacement)": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:42:45.202414+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 0,
-      "totalLinks": 0,
-      "more": false,
-      "status": "no corroborated links"
-    },
-    "abc": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:42:47.989645+00:00",
-      "version": 4,
-      "records": 129417,
-      "malformedLines": 1,
-      "leads": 10741,
-      "status": "refreshed"
-    },
     "county": {
       "updated": "2026-12-21",
       "lastAttempt": "2026-12-22T03:26:12.672621+00:00",
@@ -86,174 +43,6 @@
       "addresslessWebsiteHints": 10,
       "leads": 2003,
       "status": "cached"
-    },
-    "Downtown LA Happy Hour Finder": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:42:50.084580+00:00",
-      "version": 4,
-      "pages": 3,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 0,
-      "totalLinks": 2,
-      "more": false,
-      "status": "no corroborated links"
-    },
-    "Visit Long Beach dining": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:42:56.543831+00:00",
-      "version": 4,
-      "pages": 15,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 0,
-      "totalLinks": 14,
-      "more": false,
-      "status": "no corroborated links"
-    },
-    "Downtown Culver City": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:43:22.588396+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 0,
-      "totalLinks": 0,
-      "more": false,
-      "status": "no corroborated links"
-    },
-    "Chain: Granville": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:43:24.860118+00:00",
-      "version": 4,
-      "pages": 2,
-      "linked": 0,
-      "totalLinks": 1,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "no corroborated links"
-    },
-    "Chain: Barney’s Beanery": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:43:26.915878+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 0,
-      "totalLinks": 0,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "no corroborated links"
-    },
-    "Chain: Eureka!": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:43:29.979775+00:00",
-      "version": 4,
-      "pages": 5,
-      "linked": 4,
-      "totalLinks": 4,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
-    },
-    "Chain: Yard House": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:43:36.915604+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 0,
-      "totalLinks": 8,
-      "cursor": 0,
-      "more": false,
-      "failed": 8,
-      "status": "no corroborated links"
-    },
-    "Chain: Black Angus": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:19.844669+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 0,
-      "totalLinks": 0,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "no corroborated links"
-    },
-    "Chain: P.F. Chang’s": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:21.627573+00:00",
-      "version": 4,
-      "pages": 11,
-      "linked": 4,
-      "totalLinks": 5,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
-    },
-    "Chain: Morton’s The Steakhouse": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:35.923703+00:00",
-      "version": 4,
-      "pages": 1,
-      "linked": 1,
-      "totalLinks": 1,
-      "cursor": 0,
-      "more": false,
-      "failed": 1,
-      "status": "refreshed"
-    },
-    "Chain: Fleming’s Prime Steakhouse": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:39.232643+00:00",
-      "version": 4,
-      "pages": 4,
-      "linked": 3,
-      "totalLinks": 3,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
-    },
-    "Chain: Sushi Roku": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:45.160754+00:00",
-      "version": 4,
-      "pages": 9,
-      "linked": 9,
-      "totalLinks": 3,
-      "cursor": 0,
-      "more": false,
-      "failed": 1,
-      "status": "refreshed"
-    },
-    "Chain: Katsuya": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:45:53.935573+00:00",
-      "version": 4,
-      "pages": 5,
-      "linked": 0,
-      "totalLinks": 2,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "no corroborated links"
-    },
-    "Chain: Wood Ranch": {
-      "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:46:34.807761+00:00",
-      "version": 4,
-      "pages": 25,
-      "linked": 23,
-      "totalLinks": 8,
-      "cursor": 0,
-      "more": false,
-      "failed": 0,
-      "status": "refreshed"
     },
     "Chain: Bacari": {
       "updated": "2026-12-22",
@@ -339,22 +128,223 @@
       "more": false,
       "status": "cached"
     },
+    "Chain: Fogo de Chão": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:42:24.205142+00:00",
+      "version": 4,
+      "pages": 8,
+      "linked": 7,
+      "totalLinks": 7,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Visit Pasadena (Old Pasadena replacement)": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:42:45.202414+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false,
+      "status": "cached"
+    },
+    "abc": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:42:47.989645+00:00",
+      "version": 4,
+      "records": 129417,
+      "malformedLines": 1,
+      "leads": 10741,
+      "status": "cached"
+    },
+    "Downtown LA Happy Hour Finder": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:42:50.084580+00:00",
+      "version": 4,
+      "pages": 3,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 2,
+      "more": false,
+      "status": "cached"
+    },
+    "Visit Long Beach dining": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:42:56.543831+00:00",
+      "version": 4,
+      "pages": 15,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 14,
+      "more": false,
+      "status": "cached"
+    },
+    "Downtown Culver City": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:43:22.588396+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 0,
+      "more": false,
+      "status": "cached"
+    },
+    "Chain: Granville": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:43:24.860118+00:00",
+      "version": 4,
+      "pages": 2,
+      "linked": 0,
+      "totalLinks": 1,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Barney’s Beanery": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:43:26.915878+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Eureka!": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:43:29.979775+00:00",
+      "version": 4,
+      "pages": 5,
+      "linked": 4,
+      "totalLinks": 4,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Yard House": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:43:36.915604+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 8,
+      "cursor": 0,
+      "more": false,
+      "failed": 8,
+      "status": "cached"
+    },
+    "Chain: Black Angus": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:19.844669+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 0,
+      "totalLinks": 0,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: P.F. Chang’s": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:21.627573+00:00",
+      "version": 4,
+      "pages": 11,
+      "linked": 4,
+      "totalLinks": 5,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Morton’s The Steakhouse": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:35.923703+00:00",
+      "version": 4,
+      "pages": 1,
+      "linked": 1,
+      "totalLinks": 1,
+      "cursor": 0,
+      "more": false,
+      "failed": 1,
+      "status": "cached"
+    },
+    "Chain: Fleming’s Prime Steakhouse": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:39.232643+00:00",
+      "version": 4,
+      "pages": 4,
+      "linked": 3,
+      "totalLinks": 3,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Sushi Roku": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:45.160754+00:00",
+      "version": 4,
+      "pages": 9,
+      "linked": 9,
+      "totalLinks": 3,
+      "cursor": 0,
+      "more": false,
+      "failed": 1,
+      "status": "cached"
+    },
+    "Chain: Katsuya": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:45:53.935573+00:00",
+      "version": 4,
+      "pages": 5,
+      "linked": 0,
+      "totalLinks": 2,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
+    "Chain: Wood Ranch": {
+      "updated": "2026-12-28",
+      "lastAttempt": "2026-12-28T13:46:34.807761+00:00",
+      "version": 4,
+      "pages": 25,
+      "linked": 23,
+      "totalLinks": 8,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "cached"
+    },
     "Chain: California Pizza Kitchen": {
       "lastAttempt": "2026-12-28T13:46:53.551748+00:00",
       "lastFailure": "2026-12-28",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
+      "status": "retry tomorrow"
     },
     "Dine LA": {
       "updated": "2026-12-28",
-      "lastAttempt": "2026-12-28T13:46:54.164148+00:00",
+      "lastAttempt": "2026-12-29T03:13:33.599671+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 35,
-      "websiteHints": 35,
-      "cursor": 504,
-      "totalLinks": 526,
+      "linked": 29,
+      "websiteHints": 29,
+      "cursor": 532,
+      "totalLinks": 533,
       "more": true,
       "status": "partial; more next run"
     }
@@ -407,11 +397,11 @@
     },
     "Arcadia": {
       "candidates": 350,
-      "hasWebsite": 48,
+      "hasWebsite": 49,
       "tracked": 4,
       "eligible": 4,
-      "awaitingWebsite": 302,
-      "candidateChecked": 45,
+      "awaitingWebsite": 301,
+      "candidateChecked": 46,
       "review": 0
     },
     "Arleta": {
@@ -560,11 +550,11 @@
     },
     "Brentwood": {
       "candidates": 124,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 118,
-      "candidateChecked": 6,
+      "awaitingWebsite": 117,
+      "candidateChecked": 7,
       "review": 0
     },
     "Burbank": {
@@ -830,11 +820,11 @@
     },
     "Culver City": {
       "candidates": 384,
-      "hasWebsite": 26,
+      "hasWebsite": 27,
       "tracked": 6,
       "eligible": 5,
-      "awaitingWebsite": 358,
-      "candidateChecked": 25,
+      "awaitingWebsite": 357,
+      "candidateChecked": 26,
       "review": 1
     },
     "Delthome": {
@@ -911,11 +901,11 @@
     },
     "Downtown LA": {
       "candidates": 912,
-      "hasWebsite": 69,
+      "hasWebsite": 70,
       "tracked": 20,
       "eligible": 17,
-      "awaitingWebsite": 843,
-      "candidateChecked": 63,
+      "awaitingWebsite": 842,
+      "candidateChecked": 64,
       "review": 3
     },
     "Downtown LA / Chinatown": {
@@ -1109,20 +1099,20 @@
     },
     "Glendale": {
       "candidates": 700,
-      "hasWebsite": 45,
+      "hasWebsite": 46,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 655,
-      "candidateChecked": 43,
+      "awaitingWebsite": 654,
+      "candidateChecked": 44,
       "review": 0
     },
     "Glendora": {
       "candidates": 199,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 195,
-      "candidateChecked": 4,
+      "awaitingWebsite": 194,
+      "candidateChecked": 5,
       "review": 0
     },
     "Gorman": {
@@ -1226,11 +1216,11 @@
     },
     "Highland Park": {
       "candidates": 171,
-      "hasWebsite": 20,
+      "hasWebsite": 21,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 151,
-      "candidateChecked": 19,
+      "awaitingWebsite": 150,
+      "candidateChecked": 20,
       "review": 0
     },
     "Historic Cultural": {
@@ -1244,11 +1234,11 @@
     },
     "Hollywood": {
       "candidates": 488,
-      "hasWebsite": 50,
-      "tracked": 4,
-      "eligible": 4,
-      "awaitingWebsite": 438,
-      "candidateChecked": 50,
+      "hasWebsite": 52,
+      "tracked": 5,
+      "eligible": 5,
+      "awaitingWebsite": 436,
+      "candidateChecked": 52,
       "review": 0
     },
     "Huntington Park": {
@@ -1298,11 +1288,11 @@
     },
     "Koreatown": {
       "candidates": 645,
-      "hasWebsite": 57,
+      "hasWebsite": 58,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 588,
-      "candidateChecked": 56,
+      "awaitingWebsite": 587,
+      "candidateChecked": 57,
       "review": 0
     },
     "La Canada": {
@@ -1424,11 +1414,11 @@
     },
     "Lakewood": {
       "candidates": 256,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 248,
-      "candidateChecked": 8,
+      "awaitingWebsite": 247,
+      "candidateChecked": 9,
       "review": 0
     },
     "Lancaster": {
@@ -1576,12 +1566,12 @@
       "review": 0
     },
     "Manhattan Beach": {
-      "candidates": 217,
-      "hasWebsite": 24,
+      "candidates": 218,
+      "hasWebsite": 27,
       "tracked": 7,
       "eligible": 6,
-      "awaitingWebsite": 193,
-      "candidateChecked": 22,
+      "awaitingWebsite": 191,
+      "candidateChecked": 25,
       "review": 1
     },
     "Mar Vista": {
@@ -1802,11 +1792,11 @@
     },
     "Northridge": {
       "candidates": 388,
-      "hasWebsite": 17,
+      "hasWebsite": 18,
       "tracked": 5,
       "eligible": 4,
-      "awaitingWebsite": 371,
-      "candidateChecked": 14,
+      "awaitingWebsite": 370,
+      "candidateChecked": 15,
       "review": 1
     },
     "Northridge East": {
@@ -2072,11 +2062,11 @@
     },
     "Redondo Beach": {
       "candidates": 392,
-      "hasWebsite": 16,
+      "hasWebsite": 19,
       "tracked": 8,
       "eligible": 7,
-      "awaitingWebsite": 376,
-      "candidateChecked": 16,
+      "awaitingWebsite": 373,
+      "candidateChecked": 19,
       "review": 1
     },
     "Reseda": {
@@ -2108,11 +2098,11 @@
     },
     "Rolling Hills Estates": {
       "candidates": 56,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 54,
-      "candidateChecked": 2,
+      "awaitingWebsite": 53,
+      "candidateChecked": 3,
       "review": 0
     },
     "Rosemead": {
@@ -2215,12 +2205,12 @@
       "review": 0
     },
     "Santa Monica": {
-      "candidates": 697,
-      "hasWebsite": 89,
-      "tracked": 39,
-      "eligible": 35,
-      "awaitingWebsite": 608,
-      "candidateChecked": 78,
+      "candidates": 698,
+      "hasWebsite": 91,
+      "tracked": 40,
+      "eligible": 36,
+      "awaitingWebsite": 607,
+      "candidateChecked": 80,
       "review": 4
     },
     "Saugus": {
@@ -2252,11 +2242,11 @@
     },
     "Sherman Oaks": {
       "candidates": 332,
-      "hasWebsite": 33,
+      "hasWebsite": 34,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 299,
-      "candidateChecked": 31,
+      "awaitingWebsite": 298,
+      "candidateChecked": 32,
       "review": 0
     },
     "Shermans Oaks": {
@@ -2387,11 +2377,11 @@
     },
     "Sun Valley": {
       "candidates": 88,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 85,
-      "candidateChecked": 3,
+      "awaitingWebsite": 84,
+      "candidateChecked": 4,
       "review": 0
     },
     "Sunland": {
@@ -2477,11 +2467,11 @@
     },
     "Torrance": {
       "candidates": 794,
-      "hasWebsite": 26,
+      "hasWebsite": 27,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 768,
-      "candidateChecked": 25,
+      "awaitingWebsite": 767,
+      "candidateChecked": 26,
       "review": 0
     },
     "Torrance Beach": {
@@ -2558,11 +2548,11 @@
     },
     "Venice": {
       "candidates": 239,
-      "hasWebsite": 29,
+      "hasWebsite": 30,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 210,
-      "candidateChecked": 27,
+      "awaitingWebsite": 209,
+      "candidateChecked": 28,
       "review": 0
     },
     "Venice Beach": {
@@ -2711,20 +2701,20 @@
     },
     "Westlake Village": {
       "candidates": 87,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 84,
-      "candidateChecked": 2,
+      "awaitingWebsite": 83,
+      "candidateChecked": 3,
       "review": 0
     },
     "Westwood": {
       "candidates": 180,
-      "hasWebsite": 23,
+      "hasWebsite": 24,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 157,
-      "candidateChecked": 22,
+      "awaitingWebsite": 156,
+      "candidateChecked": 23,
       "review": 0
     },
     "Whittier": {
@@ -2783,11 +2773,11 @@
     },
     "Woodland Hills": {
       "candidates": 315,
-      "hasWebsite": 23,
+      "hasWebsite": 24,
       "tracked": 5,
       "eligible": 4,
-      "awaitingWebsite": 292,
-      "candidateChecked": 20,
+      "awaitingWebsite": 291,
+      "candidateChecked": 21,
       "review": 1
     },
     "Wrightwood": {
@@ -33017,21 +33007,329 @@
       "retryDays": 7,
       "source": "https://www.eatwithbacari.com/playa-del-rey",
       "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-1a125472881d3fd7f557",
+      "name": "Kitchen Sooda",
+      "area": "Koreatown",
+      "url": "https://www.kitchensooda.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.kitchensooda.com/"
+    },
+    {
+      "id": "hh-v2-d7ac71d972c83e8ba1f8",
+      "name": "Nirvana",
+      "area": "Arcadia",
+      "url": "https://nirvanaarcadia.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://nirvanaarcadia.com/"
+    },
+    {
+      "id": "hh-v2-c7a42e6cedc15fcf9b93",
+      "name": "Frolic Room",
+      "area": "Hollywood",
+      "url": "https://frolicroomla.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://frolicroomla.com/"
+    },
+    {
+      "id": "hh-v2-4ff15a017e21bd5d763b",
+      "name": "Anaba Sushi",
+      "area": "Glendora",
+      "url": "https://www.anabasushiglendora.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.anabasushiglendora.com/"
+    },
+    {
+      "id": "hh-v2-df52ba9990fdd21f0b31",
+      "name": "New Mandarin Terrace Llc",
+      "area": "Sun Valley",
+      "url": "https://newmandarinterrace.com/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://newmandarinterrace.com/"
+    },
+    {
+      "id": "hh-v2-ba365f20d1f5d0d09aa7",
+      "name": "Hanoo Kalbi",
+      "area": "Northridge",
+      "url": "https://hanookalbi.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://hanookalbi.com/"
+    },
+    {
+      "id": "hh-v2-cbf254e0be3f53d63fee",
+      "name": "Prime Pizza",
+      "area": "Woodland Hills",
+      "url": "https://primepizza.com/locations",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://primepizza.com/locations"
+    },
+    {
+      "id": "hh-v2-8e84283163302aeca7a0",
+      "name": "Taproom Pizza",
+      "area": "Culver City",
+      "url": "https://taproompizza.com/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://taproompizza.com/"
+    },
+    {
+      "id": "hh-v2-45dadbb48513bc6dc25e",
+      "name": "Hotel Angeleno",
+      "area": "Brentwood",
+      "url": "https://www.westrestaurantla.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.westrestaurantla.com/"
+    },
+    {
+      "id": "hh-v2-8114c5b8490d4a59b235",
+      "name": "Super Mex",
+      "area": "Lakewood",
+      "url": "https://supermex.com/locations/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://supermex.com/locations/"
+    },
+    {
+      "id": "hh-v2-d94118484a953751fce1",
+      "name": "Yi Cha",
+      "area": "Highland Park",
+      "url": "https://www.yicha-la.com/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.yicha-la.com/"
+    },
+    {
+      "id": "hh-v2-7bb2eb50263e22a2c2be",
+      "name": "zinc@shade",
+      "area": "Manhattan Beach",
+      "url": "https://mb.shadehotel.com/eat-drink/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://mb.shadehotel.com/eat-drink/"
+    },
+    {
+      "id": "hh-v2-220110846ef3e05a33b5",
+      "name": "Ginza Sushi",
+      "area": "Torrance",
+      "url": "https://www.ginzasushitorrance.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.ginzasushitorrance.com/"
+    },
+    {
+      "id": "hh-v2-a60321c2703ac16c3b2c",
+      "name": "Terra Mia Woodfire Kitchen",
+      "area": "Rolling Hills Estates",
+      "url": "https://terramiawoodfirekitchen.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://terramiawoodfirekitchen.com/"
+    },
+    {
+      "id": "hh-v2-04ea2efe6ab08a0333ce",
+      "name": "Wades Wines",
+      "area": "Westlake Village",
+      "url": "https://wadeswines.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://wadeswines.com/"
+    },
+    {
+      "id": "hh-v2-2c5242b0481110511107",
+      "name": "Sushi Chitose",
+      "area": "Redondo Beach",
+      "url": "https://sushichitose.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sushichitose.com/"
+    },
+    {
+      "id": "hh-v2-d629942d97a7e6d62fe2",
+      "name": "Zero Lounge",
+      "area": "Hollywood",
+      "url": "https://zeroloungela.com/",
+      "attempted": "2026-12-28",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://zeroloungela.com/menu/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-d9a3d17924dc17345e35",
+      "name": "Le Pain Quotidien",
+      "area": "Manhattan Beach",
+      "url": "https://www.lepainquotidien.com/us/en/stores",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.lepainquotidien.com/us/en/stores"
+    },
+    {
+      "id": "hh-v2-11bcad451d8877ee48da",
+      "name": "Nick The Greek",
+      "area": "Westwood",
+      "url": "https://www.nickthegreek.com/find-a-location/",
+      "attempted": "2026-12-28",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.nickthegreek.com/find-a-location/"
+    },
+    {
+      "id": "hh-v2-e57ea635290e0705e88c",
+      "name": "Crab Avenue",
+      "area": "Glendale",
+      "url": "https://www.crabavenue.com/contact-us",
+      "attempted": "2026-12-28",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.crabavenue.com/contact-us"
+    },
+    {
+      "id": "hh-v2-3db262d92250a0893f4c",
+      "name": "Bamboo Thai Bistro Llc",
+      "area": "Redondo Beach",
+      "url": "https://bamboothaibistro.com/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bamboothaibistro.com/"
+    },
+    {
+      "id": "hh-v2-e167e3cf15d7995edaba",
+      "name": "Nawa Thai",
+      "area": "Manhattan Beach",
+      "url": "https://nawathai.com/",
+      "attempted": "2026-12-28",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://nawathai.com/"
+    },
+    {
+      "id": "hh-v2-4a31571bd88384a77df3",
+      "name": "Chronic Tacos",
+      "area": "Redondo Beach",
+      "url": "https://www.chronictacos.com/us-locations",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.chronictacos.com/us-locations"
+    },
+    {
+      "id": "hh-v2-8eaf09c2eba51c0231c9",
+      "name": "The Firehouse",
+      "area": "Venice",
+      "url": "https://thefirehousevenice.com/",
+      "attempted": "2026-12-28",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://thefirehousevenice.com/"
+    },
+    {
+      "id": "hh-v2-56dd5ffa387f0fb88971",
+      "name": "Boneyard Bistro",
+      "area": "Sherman Oaks",
+      "url": "https://www.boneyardbistro.com/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.boneyardbistro.com/"
+    },
+    {
+      "id": "hh-v2-0c95e557f1aac68e8fe5",
+      "name": "Zaya",
+      "area": "Downtown LA",
+      "url": "https://zaya.la/",
+      "attempted": "2026-12-28",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://zaya.la/"
+    },
+    {
+      "id": "hh-v2-b1256d676f4304134824",
+      "name": "Water Grill Santa Monica",
+      "area": "Santa Monica",
+      "url": "https://www.watergrill.com/sm",
+      "attempted": "2026-12-28",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.watergrill.com/sm"
+    },
+    {
+      "id": "hh-v2-b6a6ee398a75e5a96c17",
+      "name": "West Side Oyster Club",
+      "area": "Santa Monica",
+      "url": "https://www.westsideoysterclub.com/",
+      "attempted": "2026-12-28",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.westsideoysterclub.com/",
+      "method": "official HTML"
     }
   ],
-  "candidateCheckTotal": 2573,
+  "candidateCheckTotal": 2601,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
-  "locationsWithPrices": 129,
+  "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
-  "verifiedPricedItems": 988,
-  "menuChecks": 52,
-  "menuChecksTotal": 384,
-  "locationsWithDeals": 143,
-  "verifiedDealItems": 1312,
+  "verifiedPricedItems": 995,
+  "menuChecks": 2,
+  "menuChecksTotal": 386,
+  "locationsWithDeals": 145,
+  "verifiedDealItems": 1319,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 48,
-    "confirmed": 3,
-    "conflicting menus; review": 1
+    "confirmed": 2
   }
 }

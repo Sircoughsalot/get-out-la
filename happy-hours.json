@@ -22588,6 +22588,124 @@
         "attempted": "2026-12-28",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-d629942d97a7e6d62fe2",
+      "name": "Zero Lounge",
+      "area": "Hollywood",
+      "address": "1710 N HUDSON AVE, LOS ANGELES, CA 90028",
+      "url": "https://zeroloungela.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "19:00",
+          "end": "22:00"
+        }
+      ],
+      "menuUrl": "https://zeroloungela.com/menu/",
+      "sourceUrl": "https://zeroloungela.com/menu/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-28",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Los Angeles",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-28",
+        "sourceUrl": "https://zeroloungela.com/menu/",
+        "method": "combined official menus",
+        "items": [
+          {
+            "name": "Wine",
+            "kind": "wine",
+            "priceCents": 700
+          },
+          {
+            "name": "Well Drinks",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Aperol Spritz",
+            "kind": "cocktail",
+            "priceCents": 900
+          },
+          {
+            "name": "Margarita",
+            "kind": "cocktail",
+            "priceCents": 1000
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-28",
+        "status": "confirmed"
+      }
+    },
+    {
+      "id": "hh-v2-b6a6ee398a75e5a96c17",
+      "name": "West Side Oyster Club",
+      "area": "Santa Monica",
+      "address": "1355 OCEAN AVE, SANTA MONICA, CA 90401",
+      "url": "https://www.westsideoysterclub.com/",
+      "windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "12:00",
+          "end": "17:00"
+        }
+      ],
+      "menuUrl": "https://www.westsideoysterclub.com/",
+      "sourceUrl": "https://www.westsideoysterclub.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-28",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Monica",
+      "specials": {
+        "status": "verified",
+        "checked": "2026-12-28",
+        "sourceUrl": "https://www.westsideoysterclub.com/happy-hour",
+        "method": "official HTML",
+        "items": [
+          {
+            "name": "TO DRINK",
+            "kind": "drink",
+            "priceCents": 1300
+          },
+          {
+            "name": "MARGARITA",
+            "kind": "cocktail",
+            "priceCents": 800
+          },
+          {
+            "name": "Oyster Club House Lager",
+            "kind": "food",
+            "priceCents": 500
+          }
+        ]
+      },
+      "menuCheck": {
+        "attempted": "2026-12-28",
+        "status": "confirmed"
+      }
     }
   ],
   "excludedLocations": [
