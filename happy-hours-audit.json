@@ -2,27 +2,32 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 22,
-  "websiteResolutionTotal": 4802,
-  "targetedCandidateChecks": 17,
-  "generatedAt": "2026-12-29",
-  "trackedLocations": 404,
-  "eligibleLocations": 355,
-  "newLocations": 1,
-  "rechecked": 0,
-  "candidateChecks": 22,
+  "websitesResolved": 17,
+  "websiteResolutionTotal": 4981,
+  "targetedCandidateChecks": 12,
+  "generatedAt": "2026-12-30",
+  "trackedLocations": 406,
+  "eligibleLocations": 356,
+  "newLocations": 2,
+  "rechecked": 10,
+  "candidateChecks": 20,
   "candidatePool": 34885,
-  "withoutWebsite": 32124,
-  "withWebsite": 2761,
+  "withoutWebsite": 32107,
+  "withWebsite": 2778,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "no explicit recurring happy-hour schedule": 13,
+    "schedule reconfirmed": 9,
+    "conflicting or multiple schedules": 1,
+    "venue check failed: InvalidURL": 2,
+    "no explicit recurring happy-hour schedule": 7,
+    "PDF schedule not unambiguously extracted": 1,
     "OCR ambiguous; manual review": 6,
-    "PDF schedule not unambiguously extracted": 2,
-    "schedule confirmed": 1
+    "schedule confirmed": 2,
+    "conflicting linked schedules; review": 1,
+    "HTTP 500": 1
   },
   "sourceRuns": {
     "county": {
@@ -257,14 +262,33 @@
       "failed": 0,
       "status": "cached"
     },
-    "Chain: Bacari": {
+    "Chain: California Pizza Kitchen": {
+      "lastAttempt": "2026-12-30T12:18:34.650513+00:00",
+      "lastFailure": "2026-12-30",
+      "version": 4,
+      "detail": "PageError: official locator unavailable",
+      "status": "unavailable"
+    },
+    "Dine LA": {
       "updated": "2026-12-29",
-      "lastAttempt": "2026-12-30T01:37:41.210492+00:00",
+      "lastAttempt": "2026-12-29T13:10:45.940424+00:00",
+      "version": 4,
+      "pages": 2,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 0,
+      "totalLinks": 533,
+      "more": false,
+      "status": "cached"
+    },
+    "Chain: Bacari": {
+      "updated": "2026-12-30",
+      "lastAttempt": "2026-12-30T12:18:35.280272+00:00",
       "version": 4,
       "pages": 25,
-      "linked": 17,
+      "linked": 16,
       "totalLinks": 25,
-      "cursor": 16,
+      "cursor": 24,
       "more": true,
       "failed": 0,
       "status": "partial; more next run"
@@ -279,7 +303,7 @@
       "cursor": 0,
       "totalLinks": 51,
       "more": false,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Visit Santa Monica business specials": {
       "updated": "2026-12-29",
@@ -291,7 +315,7 @@
       "cursor": 0,
       "totalLinks": 28,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Visit West Hollywood": {
       "updated": "2026-12-29",
@@ -303,7 +327,7 @@
       "cursor": 0,
       "totalLinks": 27,
       "more": false,
-      "status": "no corroborated links"
+      "status": "cached"
     },
     "Discover Los Angeles dining": {
       "updated": "2026-12-29",
@@ -315,38 +339,19 @@
       "cursor": 0,
       "totalLinks": 25,
       "more": false,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Hollywood Partnership dining": {
-      "updated": "2026-12-29",
-      "lastAttempt": "2026-12-30T01:40:06.628833+00:00",
+      "updated": "2026-12-30",
+      "lastAttempt": "2026-12-30T12:18:53.834805+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 1,
-      "websiteHints": 1,
-      "cursor": 56,
+      "linked": 2,
+      "websiteHints": 2,
+      "cursor": 84,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
-    },
-    "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-29T13:10:45.304817+00:00",
-      "lastFailure": "2026-12-29",
-      "version": 4,
-      "detail": "PageError: official locator unavailable",
-      "status": "retry tomorrow"
-    },
-    "Dine LA": {
-      "updated": "2026-12-29",
-      "lastAttempt": "2026-12-29T13:10:45.940424+00:00",
-      "version": 4,
-      "pages": 2,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 0,
-      "totalLinks": 533,
-      "more": false,
-      "status": "cached"
     }
   },
   "neighborhoods": {
@@ -563,7 +568,7 @@
       "tracked": 15,
       "eligible": 15,
       "awaitingWebsite": 492,
-      "candidateChecked": 107,
+      "candidateChecked": 106,
       "review": 0
     },
     "Burkbank": {
@@ -721,11 +726,11 @@
     },
     "City Of Industry": {
       "candidates": 72,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 70,
-      "candidateChecked": 2,
+      "awaitingWebsite": 69,
+      "candidateChecked": 3,
       "review": 0
     },
     "Claremont": {
@@ -1234,11 +1239,11 @@
     },
     "Hollywood": {
       "candidates": 488,
-      "hasWebsite": 56,
+      "hasWebsite": 60,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 432,
-      "candidateChecked": 56,
+      "awaitingWebsite": 428,
+      "candidateChecked": 60,
       "review": 0
     },
     "Huntington Park": {
@@ -1288,11 +1293,11 @@
     },
     "Koreatown": {
       "candidates": 645,
-      "hasWebsite": 62,
+      "hasWebsite": 64,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 583,
-      "candidateChecked": 61,
+      "awaitingWebsite": 581,
+      "candidateChecked": 63,
       "review": 0
     },
     "La Canada": {
@@ -1535,7 +1540,7 @@
       "tracked": 11,
       "eligible": 11,
       "awaitingWebsite": 4691,
-      "candidateChecked": 293,
+      "candidateChecked": 292,
       "review": 0
     },
     "Los Feliz": {
@@ -1544,7 +1549,7 @@
       "tracked": 8,
       "eligible": 7,
       "awaitingWebsite": 231,
-      "candidateChecked": 66,
+      "candidateChecked": 65,
       "review": 1
     },
     "Lynwood": {
@@ -1706,7 +1711,7 @@
       "tracked": 4,
       "eligible": 4,
       "awaitingWebsite": 222,
-      "candidateChecked": 35,
+      "candidateChecked": 34,
       "review": 0
     },
     "Montrose": {
@@ -1837,11 +1842,11 @@
     },
     "Norwalk": {
       "candidates": 239,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 236,
-      "candidateChecked": 2,
+      "awaitingWebsite": 235,
+      "candidateChecked": 3,
       "review": 0
     },
     "Ocean Park": {
@@ -2062,11 +2067,11 @@
     },
     "Redondo Beach": {
       "candidates": 392,
-      "hasWebsite": 24,
+      "hasWebsite": 27,
       "tracked": 8,
       "eligible": 7,
-      "awaitingWebsite": 368,
-      "candidateChecked": 23,
+      "awaitingWebsite": 365,
+      "candidateChecked": 26,
       "review": 1
     },
     "Reseda": {
@@ -2152,11 +2157,11 @@
     },
     "San Fernando": {
       "candidates": 148,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 141,
-      "candidateChecked": 7,
+      "awaitingWebsite": 140,
+      "candidateChecked": 8,
       "review": 0
     },
     "San Gabriel": {
@@ -2210,7 +2215,7 @@
       "tracked": 40,
       "eligible": 35,
       "awaitingWebsite": 607,
-      "candidateChecked": 78,
+      "candidateChecked": 77,
       "review": 5
     },
     "Saugus": {
@@ -2246,7 +2251,7 @@
       "tracked": 11,
       "eligible": 11,
       "awaitingWebsite": 297,
-      "candidateChecked": 32,
+      "candidateChecked": 31,
       "review": 0
     },
     "Shermans Oaks": {
@@ -2323,11 +2328,11 @@
     },
     "South Pasadena": {
       "candidates": 107,
-      "hasWebsite": 22,
+      "hasWebsite": 23,
       "tracked": 2,
       "eligible": 1,
-      "awaitingWebsite": 85,
-      "candidateChecked": 21,
+      "awaitingWebsite": 84,
+      "candidateChecked": 22,
       "review": 1
     },
     "Southeast Los Angeles": {
@@ -2417,7 +2422,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 121,
-      "candidateChecked": 10,
+      "candidateChecked": 9,
       "review": 0
     },
     "Temple City": {
@@ -2467,11 +2472,11 @@
     },
     "Torrance": {
       "candidates": 794,
-      "hasWebsite": 32,
+      "hasWebsite": 34,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 762,
-      "candidateChecked": 31,
+      "awaitingWebsite": 760,
+      "candidateChecked": 33,
       "review": 0
     },
     "Torrance Beach": {
@@ -2507,7 +2512,7 @@
       "tracked": 1,
       "eligible": 1,
       "awaitingWebsite": 154,
-      "candidateChecked": 10,
+      "candidateChecked": 9,
       "review": 0
     },
     "Valencia": {
@@ -2656,10 +2661,10 @@
     },
     "West Hollywood": {
       "candidates": 464,
-      "hasWebsite": 108,
-      "tracked": 25,
-      "eligible": 22,
-      "awaitingWebsite": 356,
+      "hasWebsite": 109,
+      "tracked": 26,
+      "eligible": 23,
+      "awaitingWebsite": 355,
       "candidateChecked": 96,
       "review": 3
     },
@@ -2694,10 +2699,10 @@
       "candidates": 361,
       "hasWebsite": 17,
       "tracked": 4,
-      "eligible": 4,
+      "eligible": 3,
       "awaitingWebsite": 344,
-      "candidateChecked": 15,
-      "review": 0
+      "candidateChecked": 14,
+      "review": 1
     },
     "Westlake Village": {
       "candidates": 87,
@@ -2719,11 +2724,11 @@
     },
     "Whittier": {
       "candidates": 469,
-      "hasWebsite": 3,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 466,
-      "candidateChecked": 3,
+      "hasWebsite": 4,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 465,
+      "candidateChecked": 4,
       "review": 0
     },
     "Wilmington": {
@@ -10585,7 +10590,7 @@
       "name": "K's Bistro by Kanpai",
       "area": "Westchester",
       "url": "https://kanpai-sushi.net/",
-      "attempted": "2026-12-27",
+      "attempted": "2026-12-30",
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
@@ -17652,7 +17657,7 @@
       "name": "Ootoro",
       "area": "Downtown LA / Chinatown",
       "url": "https://www.ootorosushi.com/online_order.php?store=3",
-      "attempted": "2026-12-27",
+      "attempted": "2026-12-30",
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
@@ -25188,7 +25193,7 @@
       "name": "Sorriso Ristorante & Bar",
       "area": "Pasadena",
       "url": "https://www.sorrisopasadena.com/",
-      "attempted": "2026-12-27",
+      "attempted": "2026-12-30",
       "status": "HTTP 500",
       "candidate": true,
       "retryDays": 3
@@ -27749,10 +27754,10 @@
       "name": "Tabu Shabu",
       "area": "Tarzana",
       "url": "https://tabushabu.com/locations/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://tabushabu.com/menu/",
       "method": "official HTML"
     },
@@ -27794,10 +27799,10 @@
       "name": "Brew Kitchen Bar",
       "area": "Monterey Park",
       "url": "https://www.brewkitchenbar.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://images.squarespace-cdn.com/content/v1/59933e396f4ca3fd4d1f48e9/fb9e11ac-acb8-43b2-8668-db08ae389332/HAPPY+HOUR+MENU+11+12.jpg",
       "method": "OCR two-pass match"
     },
@@ -27850,10 +27855,10 @@
       "name": "Untamed Spirits",
       "area": "Los Feliz",
       "url": "https://www.untamedspiritsla.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.untamedspiritsla.com/happy-hour",
       "method": "official HTML"
     },
@@ -28005,10 +28010,10 @@
       "name": "Bower Surf Club",
       "area": "Santa Monica",
       "url": "https://www.bowersurfclub.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.bowersurfclub.com/",
       "method": "official HTML"
     },
@@ -28127,10 +28132,10 @@
       "name": "Central Kitchen",
       "area": "University Park / West Adams",
       "url": "https://centralkitchenla.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://centralkitchenla.com/",
       "method": "official HTML"
     },
@@ -28205,12 +28210,11 @@
       "name": "Caravan Cantina",
       "area": "Westchester",
       "url": "https://www.thehoteljune.com/west-los-angeles/caravan-cantina/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
-      "source": "https://www.thehoteljune.com/west-los-angeles/caravan-cantina/",
-      "method": "official structured menu"
+      "attempted": "2026-12-30",
+      "status": "conflicting or multiple schedules",
+      "candidate": false,
+      "retryDays": 7,
+      "source": "https://www.thehoteljune.com/west-los-angeles/caravan-cantina/menus/"
     },
     {
       "id": "hh-v2-34435d6d80dc5b1c2bc8",
@@ -28250,10 +28254,10 @@
       "name": "Casita",
       "area": "Sherman Oaks",
       "url": "https://www.casitarestaurant.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.casitarestaurant.com/_files/ugd/8e9700_55f0534a0f164a028ccf91c208cb0451.pdf",
       "method": "PDF text"
     },
@@ -28537,10 +28541,10 @@
       "name": "Darling By Sean Brock",
       "area": "West Hollywood",
       "url": "https://www.darling.la/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.darling.la/menu/happy-hour",
       "method": "official HTML"
     },
@@ -28560,10 +28564,10 @@
       "name": "The Smoke House",
       "area": "Burbank",
       "url": "https://www.smokehouse1946.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.smokehouse1946.com/specials",
       "method": "official HTML"
     },
@@ -28583,10 +28587,10 @@
       "name": "Descanso Restaurant",
       "area": "Los Angeles",
       "url": "https://www.descansorestaurantla.com/",
-      "attempted": "2026-12-23",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-30",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.descansorestaurantla.com/happyhour",
       "method": "official HTML"
     },
@@ -34217,20 +34221,208 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://trademarkbrewing.com/"
+    },
+    {
+      "id": "hh-v2-7d2bf41cdd3196ca7157",
+      "name": "Sandeomi Hamjipark",
+      "area": "Koreatown",
+      "url": "https://www.sandeomihamjipark.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.sandeomihamjipark.com/"
+    },
+    {
+      "id": "hh-v2-960f61b2285974e512b2",
+      "name": "Romanaccia",
+      "area": "Hollywood",
+      "url": "https://romanaccia.com/",
+      "attempted": "2026-12-30",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://romanaccia.com/"
+    },
+    {
+      "id": "hh-v2-4f80ed22e5e65f4947b5",
+      "name": "Nc Peking Duck",
+      "area": "City Of Industry",
+      "url": "https://www.ncpekingduck.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.ncpekingduck.com/"
+    },
+    {
+      "id": "hh-v2-a51df9adc70628993504",
+      "name": "James Restaurant",
+      "area": "San Fernando",
+      "url": "https://www.jamesrestaurant.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.jamesrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-637f1ebfeb5e4768b262",
+      "name": "Cellador Ales",
+      "area": "Torrance",
+      "url": "https://www.celladorales.com/contact-2/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.celladorales.com/contact-2/"
+    },
+    {
+      "id": "hh-v2-ac1460d8a7d6b369b932",
+      "name": "Locale 90",
+      "area": "Redondo Beach",
+      "url": "https://locale90.com/contact-us/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://locale90.com/contact-us/"
+    },
+    {
+      "id": "hh-v2-9b76a128e887abe157d4",
+      "name": "Bulgogi Hut",
+      "area": "Koreatown",
+      "url": "https://bulgogihut.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://bulgogihut.com/"
+    },
+    {
+      "id": "hh-v2-922ce377c180f1b7a574",
+      "name": "California Grill",
+      "area": "Whittier",
+      "url": "https://californiagrill.com/",
+      "attempted": "2026-12-30",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://californiagrill.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-3b7f586c4d7d307d630d",
+      "name": "Norwalk Taco Factory",
+      "area": "Norwalk",
+      "url": "https://norwalktacofactory.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://norwalktacofactory.com/"
+    },
+    {
+      "id": "hh-v2-9630fe468bfe9a157a17",
+      "name": "Sushi Stop",
+      "area": "Hollywood",
+      "url": "https://sushistop.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sushistop.com/"
+    },
+    {
+      "id": "hh-v2-7015f26252f6c1b4f85c",
+      "name": "Absolution Brewing Company",
+      "area": "Torrance",
+      "url": "https://www.absolutionbrewingcompany.com/contact",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.absolutionbrewingcompany.com/contact"
+    },
+    {
+      "id": "hh-v2-c3779f4cc490c8f9d673",
+      "name": "Select Beer Store",
+      "area": "Redondo Beach",
+      "url": "https://www.selectbeerstore.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.selectbeerstore.com/"
+    },
+    {
+      "id": "hh-v2-74b3d475963f26d86716",
+      "name": "Mission Wines",
+      "area": "South Pasadena",
+      "url": "https://missionwines.com/blog/about/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://missionwines.com/blog/about/"
+    },
+    {
+      "id": "hh-v2-a4859fa509a0c9a3527c",
+      "name": "Magic Castle Hotel",
+      "area": "Hollywood",
+      "url": "https://magiccastlehotel.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://magiccastlehotel.com/"
+    },
+    {
+      "id": "hh-v2-efb5bd724587bae4ea89",
+      "name": "El Tarasco",
+      "area": "Redondo Beach",
+      "url": "https://eltarascoredondobeach.com/",
+      "attempted": "2026-12-30",
+      "status": "conflicting linked schedules; review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://eltarascoredondobeach.com/"
+    },
+    {
+      "id": "hh-v2-e76aa3fd827ede5f97ff",
+      "name": "Hui Tou Xiang",
+      "area": "Hollywood",
+      "url": "https://www.huitouxiang.com/visit-us",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.huitouxiang.com/visit-us"
+    },
+    {
+      "id": "hh-v2-0f2064f8add1eeaf473f",
+      "name": "Micky'S West Hollywood",
+      "area": "West Hollywood",
+      "url": "https://mickys.com/",
+      "attempted": "2026-12-30",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://mickys.com/happy-hour/5-happy-hour/",
+      "method": "official HTML"
     }
   ],
-  "candidateCheckTotal": 2629,
+  "candidateCheckTotal": 2636,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
   "verifiedPricedItems": 995,
-  "menuChecks": 36,
-  "menuChecksTotal": 387,
+  "menuChecks": 85,
+  "menuChecksTotal": 389,
   "locationsWithDeals": 145,
   "verifiedDealItems": 1307,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 32,
-    "official website unavailable": 4
+    "menu missing, ambiguous, or inaccessible": 85
   }
 }
