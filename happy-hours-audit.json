@@ -2,32 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 17,
-  "websiteResolutionTotal": 4981,
-  "targetedCandidateChecks": 12,
+  "websitesResolved": 15,
+  "websiteResolutionTotal": 5161,
+  "targetedCandidateChecks": 11,
   "generatedAt": "2026-12-30",
-  "trackedLocations": 406,
-  "eligibleLocations": 356,
-  "newLocations": 2,
-  "rechecked": 10,
-  "candidateChecks": 20,
+  "trackedLocations": 407,
+  "eligibleLocations": 357,
+  "newLocations": 1,
+  "rechecked": 0,
+  "candidateChecks": 15,
   "candidatePool": 34885,
-  "withoutWebsite": 32107,
-  "withWebsite": 2778,
+  "withoutWebsite": 32092,
+  "withWebsite": 2793,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "schedule reconfirmed": 9,
-    "conflicting or multiple schedules": 1,
-    "venue check failed: InvalidURL": 2,
-    "no explicit recurring happy-hour schedule": 7,
-    "PDF schedule not unambiguously extracted": 1,
-    "OCR ambiguous; manual review": 6,
-    "schedule confirmed": 2,
-    "conflicting linked schedules; review": 1,
-    "HTTP 500": 1
+    "no explicit recurring happy-hour schedule": 8,
+    "OCR ambiguous; manual review": 5,
+    "schedule confirmed": 1,
+    "conflicting linked schedules; review": 1
   },
   "sourceRuns": {
     "county": {
@@ -262,13 +257,6 @@
       "failed": 0,
       "status": "cached"
     },
-    "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-30T12:18:34.650513+00:00",
-      "lastFailure": "2026-12-30",
-      "version": 4,
-      "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
-    },
     "Dine LA": {
       "updated": "2026-12-29",
       "lastAttempt": "2026-12-29T13:10:45.940424+00:00",
@@ -280,18 +268,6 @@
       "totalLinks": 533,
       "more": false,
       "status": "cached"
-    },
-    "Chain: Bacari": {
-      "updated": "2026-12-30",
-      "lastAttempt": "2026-12-30T12:18:35.280272+00:00",
-      "version": 4,
-      "pages": 25,
-      "linked": 16,
-      "totalLinks": 25,
-      "cursor": 24,
-      "more": true,
-      "failed": 0,
-      "status": "partial; more next run"
     },
     "Santa Monica Travel & Tourism Happy Hour Guide": {
       "updated": "2026-12-29",
@@ -341,14 +317,33 @@
       "more": false,
       "status": "cached"
     },
+    "Chain: California Pizza Kitchen": {
+      "lastAttempt": "2026-12-30T12:18:34.650513+00:00",
+      "lastFailure": "2026-12-30",
+      "version": 4,
+      "detail": "PageError: official locator unavailable",
+      "status": "retry tomorrow"
+    },
+    "Chain: Bacari": {
+      "updated": "2026-12-30",
+      "lastAttempt": "2026-12-30T19:55:50.343445+00:00",
+      "version": 4,
+      "pages": 4,
+      "linked": 2,
+      "totalLinks": 25,
+      "cursor": 0,
+      "more": false,
+      "failed": 0,
+      "status": "refreshed"
+    },
     "Hollywood Partnership dining": {
       "updated": "2026-12-30",
-      "lastAttempt": "2026-12-30T12:18:53.834805+00:00",
+      "lastAttempt": "2026-12-30T19:55:56.027201+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 2,
-      "websiteHints": 2,
-      "cursor": 84,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 112,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
@@ -456,11 +451,11 @@
     },
     "Azusa": {
       "candidates": 177,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 173,
-      "candidateChecked": 4,
+      "awaitingWebsite": 172,
+      "candidateChecked": 5,
       "review": 0
     },
     "Baldwin Hills": {
@@ -1293,11 +1288,11 @@
     },
     "Koreatown": {
       "candidates": 645,
-      "hasWebsite": 64,
+      "hasWebsite": 66,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 581,
-      "candidateChecked": 63,
+      "awaitingWebsite": 579,
+      "candidateChecked": 65,
       "review": 0
     },
     "La Canada": {
@@ -2157,11 +2152,11 @@
     },
     "San Fernando": {
       "candidates": 148,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 140,
-      "candidateChecked": 8,
+      "awaitingWebsite": 139,
+      "candidateChecked": 9,
       "review": 0
     },
     "San Gabriel": {
@@ -2310,11 +2305,11 @@
     },
     "South Gate": {
       "candidates": 250,
-      "hasWebsite": 2,
+      "hasWebsite": 3,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 248,
-      "candidateChecked": 2,
+      "awaitingWebsite": 247,
+      "candidateChecked": 3,
       "review": 0
     },
     "South Los Angeles": {
@@ -2472,11 +2467,11 @@
     },
     "Torrance": {
       "candidates": 794,
-      "hasWebsite": 34,
+      "hasWebsite": 41,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 760,
-      "candidateChecked": 33,
+      "awaitingWebsite": 753,
+      "candidateChecked": 40,
       "review": 0
     },
     "Torrance Beach": {
@@ -2553,11 +2548,11 @@
     },
     "Venice": {
       "candidates": 239,
-      "hasWebsite": 31,
-      "tracked": 8,
-      "eligible": 6,
-      "awaitingWebsite": 208,
-      "candidateChecked": 29,
+      "hasWebsite": 33,
+      "tracked": 9,
+      "eligible": 7,
+      "awaitingWebsite": 206,
+      "candidateChecked": 31,
       "review": 2
     },
     "Venice Beach": {
@@ -2724,11 +2719,11 @@
     },
     "Whittier": {
       "candidates": 469,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 465,
-      "candidateChecked": 4,
+      "awaitingWebsite": 464,
+      "candidateChecked": 5,
       "review": 0
     },
     "Wilmington": {
@@ -34410,19 +34405,185 @@
       "retryDays": 45,
       "source": "https://mickys.com/happy-hour/5-happy-hour/",
       "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-edbe844376ebe2020f4b",
+      "name": "Fei Xiang Gong",
+      "area": "Koreatown",
+      "url": "https://feixianggong.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://feixianggong.com/"
+    },
+    {
+      "id": "hh-v2-9b3128fb1f19c9bbc39d",
+      "name": "Di Roma Cucina",
+      "area": "Torrance",
+      "url": "https://www.diromacucina.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.diromacucina.com/"
+    },
+    {
+      "id": "hh-v2-7dc8fa14b0999031e216",
+      "name": "Venice Beach Wines",
+      "area": "Venice",
+      "url": "https://venicebeachwines.com/",
+      "attempted": "2026-12-30",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://venicebeachwines.com/pages/happy-hour",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-edef8d81379ba3ab979f",
+      "name": "Senor Esparza Tacos",
+      "area": "Azusa",
+      "url": "https://senoresparzatacos.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://senoresparzatacos.com/"
+    },
+    {
+      "id": "hh-v2-a8e7b4c877b274168192",
+      "name": "Shadow Grove Brewing",
+      "area": "San Fernando",
+      "url": "https://www.shadowgrovebrewing.com/",
+      "attempted": "2026-12-30",
+      "status": "conflicting linked schedules; review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.shadowgrovebrewing.com/"
+    },
+    {
+      "id": "hh-v2-f7df05f172f92bc479a4",
+      "name": "Joonghwaru",
+      "area": "Koreatown",
+      "url": "https://www.joonghwarula.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.joonghwarula.com/"
+    },
+    {
+      "id": "hh-v2-b7b77738dbeab79d78a1",
+      "name": "Pesto Italian Restaurant",
+      "area": "Torrance",
+      "url": "https://pestoitalianrestaurant.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://pestoitalianrestaurant.com/"
+    },
+    {
+      "id": "hh-v2-c895486c837ca1c32f74",
+      "name": "Tajrish Kabob",
+      "area": "Venice",
+      "url": "https://tajrishkabob.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://tajrishkabob.com/"
+    },
+    {
+      "id": "hh-v2-8bf7602954992d55adf2",
+      "name": "Kazan Bbq",
+      "area": "South Gate",
+      "url": "https://www.kazanbbq.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.kazanbbq.com/"
+    },
+    {
+      "id": "hh-v2-92b481f1b702f44e629e",
+      "name": "Original Roadhouse Grill",
+      "area": "Whittier",
+      "url": "https://originalroadhousegrill.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://originalroadhousegrill.com/"
+    },
+    {
+      "id": "hh-v2-c2056831eea0235d447f",
+      "name": "Burger City Grill",
+      "area": "Torrance",
+      "url": "https://burgercitygrill.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://burgercitygrill.com/"
+    },
+    {
+      "id": "hh-v2-ceea49e70ee348c0c854",
+      "name": "Prime Pizza",
+      "area": "Torrance",
+      "url": "https://primepizza.com/locations",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://primepizza.com/locations"
+    },
+    {
+      "id": "hh-v2-d13c2120f5e4975fde93",
+      "name": "Okane Umi",
+      "area": "Torrance",
+      "url": "https://okaneumi.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://okaneumi.com/"
+    },
+    {
+      "id": "hh-v2-e57656a3bdf9f4ef6e45",
+      "name": "My Havana Vieja",
+      "area": "Torrance",
+      "url": "https://www.myhavanavieja.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.myhavanavieja.com/"
+    },
+    {
+      "id": "hh-v2-e8804fa9c89e81a89ff6",
+      "name": "Castle Rock Winery",
+      "area": "Torrance",
+      "url": "https://castlerockwinery.com/contact",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://castlerockwinery.com/contact"
     }
   ],
-  "candidateCheckTotal": 2636,
+  "candidateCheckTotal": 2651,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
   "verifiedPricedItems": 995,
-  "menuChecks": 85,
-  "menuChecksTotal": 389,
+  "menuChecks": 1,
+  "menuChecksTotal": 390,
   "locationsWithDeals": 145,
   "verifiedDealItems": 1307,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 85
+    "menu missing, ambiguous, or inaccessible": 1
   }
 }
