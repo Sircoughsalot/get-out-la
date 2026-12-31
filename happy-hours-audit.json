@@ -2,27 +2,26 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 15,
-  "websiteResolutionTotal": 5161,
-  "targetedCandidateChecks": 11,
+  "websitesResolved": 13,
+  "websiteResolutionTotal": 5340,
+  "targetedCandidateChecks": 1,
   "generatedAt": "2026-12-30",
-  "trackedLocations": 407,
-  "eligibleLocations": 357,
+  "trackedLocations": 408,
+  "eligibleLocations": 358,
   "newLocations": 1,
   "rechecked": 0,
-  "candidateChecks": 15,
+  "candidateChecks": 13,
   "candidatePool": 34885,
-  "withoutWebsite": 32092,
-  "withWebsite": 2793,
+  "withoutWebsite": 32079,
+  "withWebsite": 2806,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "no explicit recurring happy-hour schedule": 8,
-    "OCR ambiguous; manual review": 5,
-    "schedule confirmed": 1,
-    "conflicting linked schedules; review": 1
+    "OCR ambiguous; manual review": 7,
+    "no explicit recurring happy-hour schedule": 5,
+    "schedule confirmed": 1
   },
   "sourceRuns": {
     "county": {
@@ -334,16 +333,16 @@
       "cursor": 0,
       "more": false,
       "failed": 0,
-      "status": "refreshed"
+      "status": "cached"
     },
     "Hollywood Partnership dining": {
       "updated": "2026-12-30",
-      "lastAttempt": "2026-12-30T19:55:56.027201+00:00",
+      "lastAttempt": "2026-12-31T01:19:59.562365+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 112,
+      "linked": 1,
+      "websiteHints": 1,
+      "cursor": 140,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
@@ -361,11 +360,11 @@
     },
     "Agoura Hills": {
       "candidates": 84,
-      "hasWebsite": 10,
+      "hasWebsite": 12,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 74,
-      "candidateChecked": 10,
+      "awaitingWebsite": 72,
+      "candidateChecked": 12,
       "review": 0
     },
     "Agua Dulce": {
@@ -442,11 +441,11 @@
     },
     "Avalon": {
       "candidates": 87,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 80,
-      "candidateChecked": 7,
+      "awaitingWebsite": 79,
+      "candidateChecked": 8,
       "review": 0
     },
     "Azusa": {
@@ -793,11 +792,11 @@
     },
     "Covina": {
       "candidates": 245,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 239,
-      "candidateChecked": 6,
+      "awaitingWebsite": 238,
+      "candidateChecked": 7,
       "review": 0
     },
     "Crenshaw": {
@@ -1270,11 +1269,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 10,
+      "hasWebsite": 11,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 330,
-      "candidateChecked": 10,
+      "awaitingWebsite": 329,
+      "candidateChecked": 11,
       "review": 0
     },
     "Irwindale": {
@@ -1531,11 +1530,11 @@
     },
     "Los Angeles": {
       "candidates": 4990,
-      "hasWebsite": 299,
+      "hasWebsite": 300,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 4691,
-      "candidateChecked": 292,
+      "awaitingWebsite": 4690,
+      "candidateChecked": 293,
       "review": 0
     },
     "Los Feliz": {
@@ -1558,11 +1557,11 @@
     },
     "Malibu": {
       "candidates": 102,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 93,
-      "candidateChecked": 9,
+      "awaitingWebsite": 92,
+      "candidateChecked": 10,
       "review": 0
     },
     "Manhattan Beach": {
@@ -1693,11 +1692,11 @@
     },
     "Montebello": {
       "candidates": 234,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 1,
       "eligible": 0,
-      "awaitingWebsite": 228,
-      "candidateChecked": 5,
+      "awaitingWebsite": 227,
+      "candidateChecked": 6,
       "review": 1
     },
     "Monterey Park": {
@@ -1711,11 +1710,11 @@
     },
     "Montrose": {
       "candidates": 65,
-      "hasWebsite": 10,
-      "tracked": 2,
-      "eligible": 2,
-      "awaitingWebsite": 55,
-      "candidateChecked": 8,
+      "hasWebsite": 12,
+      "tracked": 3,
+      "eligible": 3,
+      "awaitingWebsite": 53,
+      "candidateChecked": 10,
       "review": 0
     },
     "Mount Olympus": {
@@ -1972,11 +1971,11 @@
     },
     "Pico Rivera": {
       "candidates": 208,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 204,
-      "candidateChecked": 4,
+      "awaitingWebsite": 203,
+      "candidateChecked": 5,
       "review": 0
     },
     "Playa Del Rey": {
@@ -2323,11 +2322,11 @@
     },
     "South Pasadena": {
       "candidates": 107,
-      "hasWebsite": 23,
+      "hasWebsite": 24,
       "tracked": 2,
       "eligible": 1,
-      "awaitingWebsite": 84,
-      "candidateChecked": 22,
+      "awaitingWebsite": 83,
+      "candidateChecked": 23,
       "review": 1
     },
     "Southeast Los Angeles": {
@@ -2467,11 +2466,11 @@
     },
     "Torrance": {
       "candidates": 794,
-      "hasWebsite": 41,
+      "hasWebsite": 42,
       "tracked": 6,
       "eligible": 6,
-      "awaitingWebsite": 753,
-      "candidateChecked": 40,
+      "awaitingWebsite": 752,
+      "candidateChecked": 41,
       "review": 0
     },
     "Torrance Beach": {
@@ -34571,16 +34570,160 @@
       "candidate": true,
       "retryDays": 45,
       "source": "https://castlerockwinery.com/contact"
+    },
+    {
+      "id": "hh-v2-f3baee918f33f84ca5d1",
+      "name": "Bluestem Hotel",
+      "area": "Torrance",
+      "url": "https://www.bluestemhotel.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.bluestemhotel.com/"
+    },
+    {
+      "id": "hh-v2-bd489594046b517f59f4",
+      "name": "Catalina Island Golf Course",
+      "area": "Avalon",
+      "url": "https://www.catalinaislandgolfcourse.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.catalinaislandgolfcourse.com/"
+    },
+    {
+      "id": "hh-v2-53e54e1125ac5485e7d8",
+      "name": "Full Circle Kitchen And Sound",
+      "area": "Covina",
+      "url": "https://fullcirclekitchenandsound.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://fullcirclekitchenandsound.com/"
+    },
+    {
+      "id": "hh-v2-1326619823f46fb85474",
+      "name": "Thai Plate Restaurant",
+      "area": "Inglewood",
+      "url": "https://thaiplaterestaurant.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://thaiplaterestaurant.com/"
+    },
+    {
+      "id": "hh-v2-909d8ba08d4d083a76b7",
+      "name": "Rafi Lounge",
+      "area": "Malibu",
+      "url": "https://www.rafilounge.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.rafilounge.com/"
+    },
+    {
+      "id": "hh-v2-6f2708aeb2d1f4acefdc",
+      "name": "Angry Horse Brewing",
+      "area": "Montebello",
+      "url": "https://angryhorsebrewing.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://angryhorsebrewing.com/"
+    },
+    {
+      "id": "hh-v2-90486766089bd28bc6cc",
+      "name": "Aqui Es Texcoco",
+      "area": "Pico Rivera",
+      "url": "https://www.aquiestexcoco.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.aquiestexcoco.com/"
+    },
+    {
+      "id": "hh-v2-f6789ad1cf9e2ddbb612",
+      "name": "Lal Mirch Agoura Hills",
+      "area": "Agoura Hills",
+      "url": "https://lalmirchagourahills.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://lalmirchagourahills.com/"
+    },
+    {
+      "id": "hh-v2-7ea60f7def55d81c24c0",
+      "name": "Bristol Farms",
+      "area": "South Pasadena",
+      "url": "https://www.bristolfarms.com/stores",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.bristolfarms.com/stores"
+    },
+    {
+      "id": "hh-v2-2e2cd139b2f9069c676b",
+      "name": "Montrose Bowl",
+      "area": "Montrose",
+      "url": "https://montrosebowl.com/",
+      "attempted": "2026-12-30",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://montrosebowl.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-0d6b57543345eb452131",
+      "name": "Barbara'S At The Brewery",
+      "area": "Los Angeles",
+      "url": "https://www.barbarasatthebrewery.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.barbarasatthebrewery.com/"
+    },
+    {
+      "id": "hh-v2-fc532f5c7e2b1cdf9bdd",
+      "name": "Maral Cuisine",
+      "area": "Agoura Hills",
+      "url": "https://www.maralcuisine.com/",
+      "attempted": "2026-12-30",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.maralcuisine.com/"
+    },
+    {
+      "id": "hh-v2-563e0683285d107305ce",
+      "name": "Valeu Espetos",
+      "area": "Montrose",
+      "url": "https://valeuespetos.com/",
+      "attempted": "2026-12-30",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://valeuespetos.com/"
     }
   ],
-  "candidateCheckTotal": 2651,
+  "candidateCheckTotal": 2664,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
   "verifiedPricedItems": 995,
   "menuChecks": 1,
-  "menuChecksTotal": 390,
+  "menuChecksTotal": 391,
   "locationsWithDeals": 145,
   "verifiedDealItems": 1307,
   "menuResults": {
