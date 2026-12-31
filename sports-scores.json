@@ -3,7 +3,7 @@
   "teams": {
     "chargers": {
       "apiId": 17,
-      "checkedAt": "2026-12-31T17:56:43Z",
+      "checkedAt": "2026-12-31T23:24:40Z",
       "last": {
         "date": "2026-12-27T18:00:00Z",
         "day": "2026-12-27",
@@ -37,41 +37,41 @@
     },
     "clippers": {
       "apiId": 13,
-      "checkedAt": "2026-12-31T17:56:43Z",
+      "checkedAt": "2026-12-31T23:24:40Z",
       "last": {
-        "date": "2026-12-30T00:00:00Z",
-        "day": "2026-12-29",
-        "home": false,
-        "id": 21718383,
-        "opponent": "Indiana Pacers",
-        "opponentAbbr": "IND",
-        "opponentScore": 120,
-        "score": 118,
-        "state": "final"
-      },
-      "live": null,
-      "next": {
         "date": "2026-12-31T20:00:00Z",
         "day": "2026-12-31",
         "home": false,
         "id": 21718399,
         "opponent": "Cleveland Cavaliers",
         "opponentAbbr": "CLE",
+        "opponentScore": 135,
+        "score": 123,
+        "state": "final"
+      },
+      "live": null,
+      "next": {
+        "date": "2027-01-02T00:30:00Z",
+        "day": "2027-01-01",
+        "home": false,
+        "id": 21718409,
+        "opponent": "Toronto Raptors",
+        "opponentAbbr": "TOR",
         "state": "scheduled"
       },
       "record": {
-        "checkedAt": "2026-12-31T17:56:43Z",
-        "lastFinalId": 21718383,
-        "losses": 26,
+        "checkedAt": "2026-12-31T23:24:40Z",
+        "lastFinalId": 21718399,
+        "losses": 27,
         "season": 2026,
         "ties": 0,
         "wins": 6
       },
-      "recordAttemptAt": "2026-12-31T17:56:43Z"
+      "recordAttemptAt": "2026-12-31T23:24:40Z"
     },
     "dodgers": {
       "apiId": 14,
-      "checkedAt": "2026-12-31T17:56:43Z",
+      "checkedAt": "2026-12-31T23:24:40Z",
       "last": {
         "date": "2026-10-16T00:00:00Z",
         "day": "2026-10-15",
@@ -97,7 +97,7 @@
     },
     "lakers": {
       "apiId": 14,
-      "checkedAt": "2026-12-31T17:56:43Z",
+      "checkedAt": "2026-12-31T23:24:40Z",
       "last": {
         "date": "2026-12-30T03:30:00Z",
         "day": "2026-12-29",
@@ -131,7 +131,7 @@
     },
     "rams": {
       "apiId": 32,
-      "checkedAt": "2026-12-31T17:56:43Z",
+      "checkedAt": "2026-12-31T23:24:40Z",
       "last": {
         "date": "2026-12-26T01:15:00Z",
         "day": "2026-12-25",
