@@ -2,26 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 13,
-  "websiteResolutionTotal": 5340,
-  "targetedCandidateChecks": 1,
-  "generatedAt": "2026-12-30",
+  "websitesResolved": 15,
+  "websiteResolutionTotal": 5517,
+  "targetedCandidateChecks": 0,
+  "generatedAt": "2026-12-31",
   "trackedLocations": 408,
   "eligibleLocations": 358,
-  "newLocations": 1,
-  "rechecked": 0,
-  "candidateChecks": 13,
+  "newLocations": 0,
+  "rechecked": 5,
+  "candidateChecks": 16,
   "candidatePool": 34885,
-  "withoutWebsite": 32079,
-  "withWebsite": 2806,
+  "withoutWebsite": 32064,
+  "withWebsite": 2821,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "OCR ambiguous; manual review": 7,
-    "no explicit recurring happy-hour schedule": 5,
-    "schedule confirmed": 1
+    "schedule reconfirmed": 5,
+    "OCR ambiguous; manual review": 6,
+    "no explicit recurring happy-hour schedule": 9,
+    "venue check failed: InvalidURL": 1
   },
   "sourceRuns": {
     "county": {
@@ -44,16 +45,16 @@
       "status": "cached"
     },
     "Visit Burbank": {
-      "updated": "2026-12-24",
-      "lastAttempt": "2026-12-25T00:48:20.000283+00:00",
+      "updated": "2026-12-31",
+      "lastAttempt": "2026-12-31T12:44:22.039617+00:00",
       "version": 4,
-      "pages": 14,
-      "linked": 7,
-      "websiteHints": 7,
-      "cursor": 0,
+      "pages": 17,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 16,
       "totalLinks": 229,
-      "more": false,
-      "status": "cached"
+      "more": true,
+      "status": "partial; more next run"
     },
     "Chain: Fogo de Chão": {
       "updated": "2026-12-28",
@@ -317,11 +318,11 @@
       "status": "cached"
     },
     "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-30T12:18:34.650513+00:00",
-      "lastFailure": "2026-12-30",
+      "lastAttempt": "2026-12-31T12:44:57.609071+00:00",
+      "lastFailure": "2026-12-31",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "retry tomorrow"
+      "status": "unavailable"
     },
     "Chain: Bacari": {
       "updated": "2026-12-30",
@@ -336,13 +337,13 @@
       "status": "cached"
     },
     "Hollywood Partnership dining": {
-      "updated": "2026-12-30",
-      "lastAttempt": "2026-12-31T01:19:59.562365+00:00",
+      "updated": "2026-12-31",
+      "lastAttempt": "2026-12-31T12:44:58.010435+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 1,
-      "websiteHints": 1,
-      "cursor": 140,
+      "linked": 3,
+      "websiteHints": 3,
+      "cursor": 168,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
@@ -414,11 +415,11 @@
     },
     "Artesia": {
       "candidates": 199,
-      "hasWebsite": 10,
+      "hasWebsite": 11,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 189,
-      "candidateChecked": 10,
+      "awaitingWebsite": 188,
+      "candidateChecked": 11,
       "review": 0
     },
     "Arts District": {
@@ -432,11 +433,11 @@
     },
     "Atwater Village": {
       "candidates": 126,
-      "hasWebsite": 22,
+      "hasWebsite": 23,
       "tracked": 7,
       "eligible": 6,
-      "awaitingWebsite": 104,
-      "candidateChecked": 20,
+      "awaitingWebsite": 103,
+      "candidateChecked": 21,
       "review": 1
     },
     "Avalon": {
@@ -513,11 +514,11 @@
     },
     "Beverly Hills": {
       "candidates": 337,
-      "hasWebsite": 50,
+      "hasWebsite": 51,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 287,
-      "candidateChecked": 47,
+      "awaitingWebsite": 286,
+      "candidateChecked": 48,
       "review": 0
     },
     "Big Pines": {
@@ -549,11 +550,11 @@
     },
     "Brentwood": {
       "candidates": 124,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 117,
-      "candidateChecked": 7,
+      "awaitingWebsite": 116,
+      "candidateChecked": 8,
       "review": 0
     },
     "Burbank": {
@@ -666,11 +667,11 @@
     },
     "Cerritos": {
       "candidates": 250,
-      "hasWebsite": 6,
+      "hasWebsite": 7,
       "tracked": 6,
       "eligible": 5,
-      "awaitingWebsite": 244,
-      "candidateChecked": 4,
+      "awaitingWebsite": 243,
+      "candidateChecked": 5,
       "review": 1
     },
     "Charter Oak": {
@@ -720,11 +721,11 @@
     },
     "City Of Industry": {
       "candidates": 72,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 69,
-      "candidateChecked": 3,
+      "awaitingWebsite": 68,
+      "candidateChecked": 4,
       "review": 0
     },
     "Claremont": {
@@ -792,11 +793,11 @@
     },
     "Covina": {
       "candidates": 245,
-      "hasWebsite": 7,
+      "hasWebsite": 8,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 238,
-      "candidateChecked": 7,
+      "awaitingWebsite": 237,
+      "candidateChecked": 8,
       "review": 0
     },
     "Crenshaw": {
@@ -850,7 +851,7 @@
       "tracked": 3,
       "eligible": 3,
       "awaitingWebsite": 393,
-      "candidateChecked": 13,
+      "candidateChecked": 12,
       "review": 0
     },
     "Downtown": {
@@ -900,10 +901,10 @@
     },
     "Downtown LA": {
       "candidates": 912,
-      "hasWebsite": 71,
+      "hasWebsite": 72,
       "tracked": 20,
       "eligible": 15,
-      "awaitingWebsite": 841,
+      "awaitingWebsite": 840,
       "candidateChecked": 65,
       "review": 5
     },
@@ -1039,7 +1040,7 @@
       "tracked": 6,
       "eligible": 5,
       "awaitingWebsite": 229,
-      "candidateChecked": 15,
+      "candidateChecked": 14,
       "review": 1
     },
     "El Sereno": {
@@ -1359,11 +1360,11 @@
     },
     "La Verne": {
       "candidates": 141,
-      "hasWebsite": 5,
+      "hasWebsite": 6,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 136,
-      "candidateChecked": 5,
+      "awaitingWebsite": 135,
+      "candidateChecked": 6,
       "review": 0
     },
     "Lake Balboa": {
@@ -1413,11 +1414,11 @@
     },
     "Lakewood": {
       "candidates": 256,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 247,
-      "candidateChecked": 9,
+      "awaitingWebsite": 246,
+      "candidateChecked": 10,
       "review": 0
     },
     "Lancaster": {
@@ -1530,11 +1531,11 @@
     },
     "Los Angeles": {
       "candidates": 4990,
-      "hasWebsite": 300,
+      "hasWebsite": 301,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 4690,
-      "candidateChecked": 293,
+      "awaitingWebsite": 4689,
+      "candidateChecked": 294,
       "review": 0
     },
     "Los Feliz": {
@@ -1795,7 +1796,7 @@
       "tracked": 5,
       "eligible": 4,
       "awaitingWebsite": 368,
-      "candidateChecked": 17,
+      "candidateChecked": 16,
       "review": 1
     },
     "Northridge East": {
@@ -2124,11 +2125,11 @@
     },
     "Rowland Heights": {
       "candidates": 261,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 253,
-      "candidateChecked": 8,
+      "awaitingWebsite": 252,
+      "candidateChecked": 9,
       "review": 0
     },
     "Royal Canyon": {
@@ -2151,11 +2152,11 @@
     },
     "San Fernando": {
       "candidates": 148,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 139,
-      "candidateChecked": 9,
+      "awaitingWebsite": 138,
+      "candidateChecked": 10,
       "review": 0
     },
     "San Gabriel": {
@@ -2205,11 +2206,11 @@
     },
     "Santa Monica": {
       "candidates": 698,
-      "hasWebsite": 91,
+      "hasWebsite": 92,
       "tracked": 40,
       "eligible": 35,
-      "awaitingWebsite": 607,
-      "candidateChecked": 77,
+      "awaitingWebsite": 606,
+      "candidateChecked": 78,
       "review": 5
     },
     "Saugus": {
@@ -2371,7 +2372,7 @@
       "tracked": 4,
       "eligible": 3,
       "awaitingWebsite": 249,
-      "candidateChecked": 30,
+      "candidateChecked": 29,
       "review": 1
     },
     "Sun Valley": {
@@ -2700,11 +2701,11 @@
     },
     "Westlake Village": {
       "candidates": 87,
-      "hasWebsite": 4,
+      "hasWebsite": 5,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 83,
-      "candidateChecked": 3,
+      "awaitingWebsite": 82,
+      "candidateChecked": 4,
       "review": 0
     },
     "Westwood": {
@@ -25911,7 +25912,7 @@
       "name": "Porta Via",
       "area": "Pasadena",
       "url": "https://www.portaviafoods.com/",
-      "attempted": "2026-12-28",
+      "attempted": "2026-12-31",
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
@@ -28637,10 +28638,10 @@
       "name": "Ay Mi Pa Northridge",
       "area": "Northridge",
       "url": "https://aymipa.com/contact-us/",
-      "attempted": "2026-12-24",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-31",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://aymipa.com/happy-hour/",
       "method": "official HTML"
     },
@@ -28693,10 +28694,10 @@
       "name": "Gaucho Grill",
       "area": "Downey",
       "url": "https://www.gauchogrill.com/",
-      "attempted": "2026-12-24",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-31",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.gauchogrill.com/",
       "method": "official HTML"
     },
@@ -28936,10 +28937,10 @@
       "name": "The Last Canteen",
       "area": "Studio City",
       "url": "https://www.thelastcanteen.com/",
-      "attempted": "2026-12-24",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-31",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://www.thelastcanteen.com/",
       "method": "official HTML"
     },
@@ -29212,10 +29213,10 @@
       "name": "Jaime Taqueria",
       "area": "El Segundo",
       "url": "https://jaimetaqueria.com/",
-      "attempted": "2026-12-24",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-31",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://jaimetaqueria.com/",
       "method": "official HTML"
     },
@@ -29279,10 +29280,10 @@
       "name": "Hojokban",
       "area": "Downtown LA",
       "url": "https://hojokban.com/los-angeles/home",
-      "attempted": "2026-12-24",
-      "status": "schedule confirmed",
-      "candidate": true,
-      "retryDays": 45,
+      "attempted": "2026-12-31",
+      "status": "schedule reconfirmed",
+      "candidate": false,
+      "retryDays": 7,
       "source": "https://hojokban.com/los-angeles/menus",
       "method": "official HTML"
     },
@@ -34714,19 +34715,186 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://valeuespetos.com/"
+    },
+    {
+      "id": "hh-v2-d66d07827fcb4f8d217a",
+      "name": "Podi Dosa",
+      "area": "Artesia",
+      "url": "https://podidosa.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://podidosa.com/"
+    },
+    {
+      "id": "hh-v2-7ae6b2f9506e4006006f",
+      "name": "Sushi Yuen",
+      "area": "City Of Industry",
+      "url": "https://sushiyuen.com/contact.html",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://sushiyuen.com/contact.html"
+    },
+    {
+      "id": "hh-v2-56ef84e513e2ff607a71",
+      "name": "Scoops On Tap",
+      "area": "Covina",
+      "url": "https://www.scoopsontap.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.scoopsontap.com/"
+    },
+    {
+      "id": "hh-v2-cb41904d699cd6d8b486",
+      "name": "Haven Haus Cafe",
+      "area": "La Verne",
+      "url": "https://www.havenhauscafe.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.havenhauscafe.com/"
+    },
+    {
+      "id": "hh-v2-84564f7e8cf45a2eb1ee",
+      "name": "Yong Moon Lu",
+      "area": "Rowland Heights",
+      "url": "https://www.yongmoonlu.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.yongmoonlu.com/"
+    },
+    {
+      "id": "hh-v2-ea4d443fa5528b418ad0",
+      "name": "Rad Packaging",
+      "area": "San Fernando",
+      "url": "https://radpackaging.com/contact/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://radpackaging.com/contact/"
+    },
+    {
+      "id": "hh-v2-7ff496ae8088da1f8ebf",
+      "name": "Burger Lounge",
+      "area": "Brentwood",
+      "url": "https://www.burgerlounge.com/locations",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.burgerlounge.com/locations"
+    },
+    {
+      "id": "hh-v2-24bc8c96a53d6882da19",
+      "name": "Stonefire Grill",
+      "area": "Lakewood",
+      "url": "https://www.stonefiregrill.com/locations/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.stonefiregrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-8d3e1892fb311a4e6d18",
+      "name": "Tsuki Ramen",
+      "area": "Westlake Village",
+      "url": "https://www.tsukiramen.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.tsukiramen.com/"
+    },
+    {
+      "id": "hh-v2-52d1ecb6c78bc3d1bac0",
+      "name": "E Baldi",
+      "area": "Beverly Hills",
+      "url": "https://ebaldi.com/contact",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://ebaldi.com/contact"
+    },
+    {
+      "id": "hh-v2-e118f13051b9a909d852",
+      "name": "Islands",
+      "area": "Cerritos",
+      "url": "https://www.islandsrestaurants.com/los-angeles/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.islandsrestaurants.com/los-angeles/"
+    },
+    {
+      "id": "hh-v2-627890cebfed05ec3b12",
+      "name": "Silverlake Wine",
+      "area": "Atwater Village",
+      "url": "https://silverlakewine.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://silverlakewine.com/"
+    },
+    {
+      "id": "hh-v2-0dd53b3c17134cd8a040",
+      "name": "Hotel Koxie",
+      "area": "Los Angeles",
+      "url": "https://www.hotelkoxie.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.hotelkoxie.com/"
+    },
+    {
+      "id": "hh-v2-2f37fd70f4b1ee89098b",
+      "name": "Rhythm Room La",
+      "area": "Downtown LA",
+      "url": "https://www.rhythmroomla.com/about",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.rhythmroomla.com/about"
+    },
+    {
+      "id": "hh-v2-20454d324bb335d7c25d",
+      "name": "The Albright",
+      "area": "Santa Monica",
+      "url": "https://www.thealbright.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.thealbright.com/"
     }
   ],
-  "candidateCheckTotal": 2664,
+  "candidateCheckTotal": 2674,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
   "verifiedPricedItems": 995,
-  "menuChecks": 1,
+  "menuChecks": 44,
   "menuChecksTotal": 391,
   "locationsWithDeals": 145,
   "verifiedDealItems": 1307,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 1
+    "menu missing, ambiguous, or inaccessible": 42,
+    "confirmed": 1,
+    "conflicting menus; review": 1
   }
 }
