@@ -2,27 +2,27 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 15,
-  "websiteResolutionTotal": 5517,
+  "websitesResolved": 14,
+  "websiteResolutionTotal": 5696,
   "targetedCandidateChecks": 0,
   "generatedAt": "2026-12-31",
-  "trackedLocations": 408,
-  "eligibleLocations": 358,
-  "newLocations": 0,
-  "rechecked": 5,
-  "candidateChecks": 16,
+  "trackedLocations": 410,
+  "eligibleLocations": 360,
+  "newLocations": 2,
+  "rechecked": 0,
+  "candidateChecks": 14,
   "candidatePool": 34885,
-  "withoutWebsite": 32064,
-  "withWebsite": 2821,
+  "withoutWebsite": 32050,
+  "withWebsite": 2835,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "schedule reconfirmed": 5,
-    "OCR ambiguous; manual review": 6,
-    "no explicit recurring happy-hour schedule": 9,
-    "venue check failed: InvalidURL": 1
+    "OCR ambiguous; manual review": 3,
+    "no explicit recurring happy-hour schedule": 7,
+    "schedule confirmed": 2,
+    "PDF schedule not unambiguously extracted": 2
   },
   "sourceRuns": {
     "county": {
@@ -43,18 +43,6 @@
       "addresslessWebsiteHints": 10,
       "leads": 2003,
       "status": "cached"
-    },
-    "Visit Burbank": {
-      "updated": "2026-12-31",
-      "lastAttempt": "2026-12-31T12:44:22.039617+00:00",
-      "version": 4,
-      "pages": 17,
-      "linked": 0,
-      "websiteHints": 0,
-      "cursor": 16,
-      "totalLinks": 229,
-      "more": true,
-      "status": "partial; more next run"
     },
     "Chain: Fogo de Chão": {
       "updated": "2026-12-28",
@@ -317,13 +305,6 @@
       "more": false,
       "status": "cached"
     },
-    "Chain: California Pizza Kitchen": {
-      "lastAttempt": "2026-12-31T12:44:57.609071+00:00",
-      "lastFailure": "2026-12-31",
-      "version": 4,
-      "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
-    },
     "Chain: Bacari": {
       "updated": "2026-12-30",
       "lastAttempt": "2026-12-30T19:55:50.343445+00:00",
@@ -336,14 +317,33 @@
       "failed": 0,
       "status": "cached"
     },
+    "Visit Burbank": {
+      "updated": "2026-12-31",
+      "lastAttempt": "2027-01-01T01:41:04.941322+00:00",
+      "version": 4,
+      "pages": 17,
+      "linked": 0,
+      "websiteHints": 0,
+      "cursor": 32,
+      "totalLinks": 229,
+      "more": true,
+      "status": "partial; more next run"
+    },
+    "Chain: California Pizza Kitchen": {
+      "lastAttempt": "2026-12-31T12:44:57.609071+00:00",
+      "lastFailure": "2026-12-31",
+      "version": 4,
+      "detail": "PageError: official locator unavailable",
+      "status": "retry tomorrow"
+    },
     "Hollywood Partnership dining": {
       "updated": "2026-12-31",
-      "lastAttempt": "2026-12-31T12:44:58.010435+00:00",
+      "lastAttempt": "2027-01-01T01:41:41.002126+00:00",
       "version": 4,
       "pages": 29,
-      "linked": 3,
-      "websiteHints": 3,
-      "cursor": 168,
+      "linked": 2,
+      "websiteHints": 2,
+      "cursor": 196,
       "totalLinks": 224,
       "more": true,
       "status": "partial; more next run"
@@ -550,11 +550,11 @@
     },
     "Brentwood": {
       "candidates": 124,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 116,
-      "candidateChecked": 8,
+      "awaitingWebsite": 115,
+      "candidateChecked": 9,
       "review": 0
     },
     "Burbank": {
@@ -793,11 +793,11 @@
     },
     "Covina": {
       "candidates": 245,
-      "hasWebsite": 8,
+      "hasWebsite": 9,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 237,
-      "candidateChecked": 8,
+      "awaitingWebsite": 236,
+      "candidateChecked": 9,
       "review": 0
     },
     "Crenshaw": {
@@ -847,11 +847,11 @@
     },
     "Downey": {
       "candidates": 406,
-      "hasWebsite": 13,
+      "hasWebsite": 14,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 393,
-      "candidateChecked": 12,
+      "awaitingWebsite": 392,
+      "candidateChecked": 13,
       "review": 0
     },
     "Downtown": {
@@ -901,11 +901,11 @@
     },
     "Downtown LA": {
       "candidates": 912,
-      "hasWebsite": 72,
+      "hasWebsite": 73,
       "tracked": 20,
       "eligible": 15,
-      "awaitingWebsite": 840,
-      "candidateChecked": 65,
+      "awaitingWebsite": 839,
+      "candidateChecked": 66,
       "review": 5
     },
     "Downtown LA / Chinatown": {
@@ -1108,11 +1108,11 @@
     },
     "Glendora": {
       "candidates": 199,
-      "hasWebsite": 5,
+      "hasWebsite": 7,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 194,
-      "candidateChecked": 5,
+      "awaitingWebsite": 192,
+      "candidateChecked": 7,
       "review": 0
     },
     "Gorman": {
@@ -1270,11 +1270,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 11,
+      "hasWebsite": 12,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 329,
-      "candidateChecked": 11,
+      "awaitingWebsite": 328,
+      "candidateChecked": 12,
       "review": 0
     },
     "Irwindale": {
@@ -1360,11 +1360,11 @@
     },
     "La Verne": {
       "candidates": 141,
-      "hasWebsite": 6,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 135,
-      "candidateChecked": 6,
+      "hasWebsite": 7,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 134,
+      "candidateChecked": 7,
       "review": 0
     },
     "Lake Balboa": {
@@ -1513,11 +1513,11 @@
     },
     "Long Beach": {
       "candidates": 598,
-      "hasWebsite": 92,
+      "hasWebsite": 93,
       "tracked": 15,
       "eligible": 13,
-      "awaitingWebsite": 506,
-      "candidateChecked": 87,
+      "awaitingWebsite": 505,
+      "candidateChecked": 88,
       "review": 2
     },
     "Long Beqch": {
@@ -1585,11 +1585,11 @@
     },
     "Marina Del Rey": {
       "candidates": 153,
-      "hasWebsite": 16,
+      "hasWebsite": 17,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 137,
-      "candidateChecked": 14,
+      "awaitingWebsite": 136,
+      "candidateChecked": 15,
       "review": 0
     },
     "Marina del Rey": {
@@ -1711,11 +1711,11 @@
     },
     "Montrose": {
       "candidates": 65,
-      "hasWebsite": 12,
+      "hasWebsite": 13,
       "tracked": 3,
       "eligible": 3,
-      "awaitingWebsite": 53,
-      "candidateChecked": 10,
+      "awaitingWebsite": 52,
+      "candidateChecked": 11,
       "review": 0
     },
     "Mount Olympus": {
@@ -2188,11 +2188,11 @@
     },
     "Santa Clarita": {
       "candidates": 499,
-      "hasWebsite": 20,
-      "tracked": 0,
-      "eligible": 0,
-      "awaitingWebsite": 479,
-      "candidateChecked": 20,
+      "hasWebsite": 21,
+      "tracked": 1,
+      "eligible": 1,
+      "awaitingWebsite": 478,
+      "candidateChecked": 21,
       "review": 0
     },
     "Santa Fe Springs": {
@@ -2305,11 +2305,11 @@
     },
     "South Gate": {
       "candidates": 250,
-      "hasWebsite": 3,
+      "hasWebsite": 4,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 247,
-      "candidateChecked": 3,
+      "awaitingWebsite": 246,
+      "candidateChecked": 4,
       "review": 0
     },
     "South Los Angeles": {
@@ -2710,11 +2710,11 @@
     },
     "Westwood": {
       "candidates": 180,
-      "hasWebsite": 25,
+      "hasWebsite": 26,
       "tracked": 2,
       "eligible": 2,
-      "awaitingWebsite": 155,
-      "candidateChecked": 24,
+      "awaitingWebsite": 154,
+      "candidateChecked": 25,
       "review": 0
     },
     "Whittier": {
@@ -34880,21 +34880,175 @@
       "candidate": true,
       "retryDays": 14,
       "source": "https://www.thealbright.com/"
+    },
+    {
+      "id": "hh-v2-76fd3991c2f613117e76",
+      "name": "Broncos Mexican Grill",
+      "area": "Covina",
+      "url": "https://broncosmexicangrill.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://broncosmexicangrill.com/"
+    },
+    {
+      "id": "hh-v2-bc66166414efe6ba9895",
+      "name": "Glendora Country Club",
+      "area": "Glendora",
+      "url": "https://www.glendoracountryclub.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.glendoracountryclub.com/"
+    },
+    {
+      "id": "hh-v2-68981fdaee28f3689fd8",
+      "name": "Drobe Stogies",
+      "area": "Inglewood",
+      "url": "https://drobestogies.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://drobestogies.com/"
+    },
+    {
+      "id": "hh-v2-fa71085914e60ecfad7f",
+      "name": "Pizza Barn",
+      "area": "La Verne",
+      "url": "https://pizzabarnlaverne.com/",
+      "attempted": "2026-12-31",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://pizzabarnlaverne.com/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-98611deb23a63000c10d",
+      "name": "Route 66 Classic Grill",
+      "area": "Santa Clarita",
+      "url": "https://route66classicgrill.com/",
+      "attempted": "2026-12-31",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://route66classicgrill.com/specials",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-ef7fadfd8a5916d59203",
+      "name": "Tacos El Unico",
+      "area": "South Gate",
+      "url": "https://tacoselunico.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://tacoselunico.com/"
+    },
+    {
+      "id": "hh-v2-a001fe4473aa8fa15dde",
+      "name": "La Sushi Co",
+      "area": "Brentwood",
+      "url": "https://lasushico.com/",
+      "attempted": "2026-12-31",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://lasushico.com/"
+    },
+    {
+      "id": "hh-v2-c5bdfff544581d693573",
+      "name": "Hibachi Papi",
+      "area": "Westwood",
+      "url": "https://hibachipapi.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://hibachipapi.com/"
+    },
+    {
+      "id": "hh-v2-9eb2d99e3642c4a8d153",
+      "name": "El Pescador",
+      "area": "Downey",
+      "url": "https://www.elpescadordowney.com/",
+      "attempted": "2026-12-31",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.elpescadordowney.com/"
+    },
+    {
+      "id": "hh-v2-ea531700f1250d1e7d50",
+      "name": "Cracking Crab",
+      "area": "Montrose",
+      "url": "https://crackingcrabmontrose.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://crackingcrabmontrose.com/"
+    },
+    {
+      "id": "hh-v2-4feb3894f0af688e9e91",
+      "name": "Panini Kabob Grill",
+      "area": "Marina Del Rey",
+      "url": "https://paninikabobgrill.com/locations/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://paninikabobgrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-1fac7e5d0cfa41cfa615",
+      "name": "Greenfield Churrascaria",
+      "area": "Long Beach",
+      "url": "https://www.greenfieldchurrascaria.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.greenfieldchurrascaria.com/"
+    },
+    {
+      "id": "hh-v2-3869bd9ec3b5a2fddbfb",
+      "name": "Tom'S Watch Bar",
+      "area": "Downtown LA",
+      "url": "https://tomswatchbar.com/",
+      "attempted": "2026-12-31",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://tomswatchbar.com/"
+    },
+    {
+      "id": "hh-v2-c48f74dca2200a43a459",
+      "name": "Peppertree Cafe",
+      "area": "Glendora",
+      "url": "https://www.peppertreecafeglendora.com/",
+      "attempted": "2026-12-31",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.peppertreecafeglendora.com/"
     }
   ],
-  "candidateCheckTotal": 2674,
+  "candidateCheckTotal": 2688,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
   "locationsWithPrices": 131,
   "locationsWithUnpricedItemsOnly": 14,
   "verifiedPricedItems": 995,
-  "menuChecks": 44,
-  "menuChecksTotal": 391,
+  "menuChecks": 2,
+  "menuChecksTotal": 393,
   "locationsWithDeals": 145,
   "verifiedDealItems": 1307,
   "menuResults": {
-    "menu missing, ambiguous, or inaccessible": 42,
-    "confirmed": 1,
-    "conflicting menus; review": 1
+    "menu missing, ambiguous, or inaccessible": 2
   }
 }

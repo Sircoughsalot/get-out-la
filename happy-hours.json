@@ -22931,6 +22931,76 @@
         "attempted": "2026-12-30",
         "status": "menu missing, ambiguous, or inaccessible"
       }
+    },
+    {
+      "id": "hh-v2-fa71085914e60ecfad7f",
+      "name": "Pizza Barn",
+      "area": "La Verne",
+      "address": "2021 FOOTHILL BLVD, LA VERNE, CA 91750",
+      "url": "https://pizzabarnlaverne.com/",
+      "windows": [
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "12:00",
+          "end": "17:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "15:00",
+          "end": "19:00"
+        }
+      ],
+      "menuUrl": "https://pizzabarnlaverne.com/",
+      "sourceUrl": "https://pizzabarnlaverne.com/",
+      "sourceType": "official-v4",
+      "checked": "2026-12-31",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "La Verne",
+      "menuCheck": {
+        "attempted": "2026-12-31",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
+    },
+    {
+      "id": "hh-v2-98611deb23a63000c10d",
+      "name": "Route 66 Classic Grill",
+      "area": "Santa Clarita",
+      "address": "18730 SOLEDAD CANYON RD, SANTA CLARITA, CA 91351",
+      "url": "https://route66classicgrill.com/",
+      "windows": [
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "18:00"
+        }
+      ],
+      "menuUrl": "https://route66classicgrill.com/specials",
+      "sourceUrl": "https://route66classicgrill.com/specials",
+      "sourceType": "official-v4",
+      "checked": "2026-12-31",
+      "closedDates": [],
+      "deal": "Happy-hour specials.",
+      "note": "Confirm holiday and location-specific changes with the venue.",
+      "verificationMethod": "official HTML",
+      "city": "Santa Clarita",
+      "menuCheck": {
+        "attempted": "2026-12-31",
+        "status": "menu missing, ambiguous, or inaccessible"
+      }
     }
   ],
   "excludedLocations": [
