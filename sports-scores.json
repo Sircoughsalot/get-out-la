@@ -3,7 +3,7 @@
   "teams": {
     "chargers": {
       "apiId": 17,
-      "checkedAt": "2027-01-01T20:27:11Z",
+      "checkedAt": "2027-01-02T01:32:00Z",
       "last": {
         "date": "2026-12-27T18:00:00Z",
         "day": "2026-12-27",
@@ -37,7 +37,7 @@
     },
     "clippers": {
       "apiId": 13,
-      "checkedAt": "2027-01-01T20:27:11Z",
+      "checkedAt": "2027-01-02T01:32:00Z",
       "last": {
         "date": "2026-12-31T20:00:00Z",
         "day": "2026-12-31",
@@ -49,14 +49,24 @@
         "score": 123,
         "state": "final"
       },
-      "live": null,
-      "next": {
+      "live": {
         "date": "2027-01-02T00:30:00Z",
         "day": "2027-01-01",
         "home": false,
         "id": 21718409,
         "opponent": "Toronto Raptors",
         "opponentAbbr": "TOR",
+        "opponentScore": 49,
+        "score": 44,
+        "state": "in_progress"
+      },
+      "next": {
+        "date": "2027-01-04T00:00:00Z",
+        "day": "2027-01-03",
+        "home": false,
+        "id": 21718429,
+        "opponent": "Washington Wizards",
+        "opponentAbbr": "WAS",
         "state": "scheduled"
       },
       "record": {
@@ -71,7 +81,7 @@
     },
     "dodgers": {
       "apiId": 14,
-      "checkedAt": "2027-01-01T20:27:11Z",
+      "checkedAt": "2027-01-02T01:32:00Z",
       "last": {
         "date": "2026-10-16T00:00:00Z",
         "day": "2026-10-15",
@@ -85,11 +95,11 @@
       },
       "live": null,
       "next": null,
-      "recordAttemptAt": "2027-01-01T20:27:11Z"
+      "recordAttemptAt": "2027-01-02T01:32:00Z"
     },
     "lakers": {
       "apiId": 14,
-      "checkedAt": "2027-01-01T20:27:11Z",
+      "checkedAt": "2027-01-02T01:32:00Z",
       "last": {
         "date": "2027-01-01T01:00:00Z",
         "day": "2026-12-31",
@@ -123,7 +133,7 @@
     },
     "rams": {
       "apiId": 32,
-      "checkedAt": "2027-01-01T20:27:11Z",
+      "checkedAt": "2027-01-02T01:32:00Z",
       "last": {
         "date": "2026-12-26T01:15:00Z",
         "day": "2026-12-25",
