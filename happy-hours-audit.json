@@ -2,30 +2,28 @@
   "schema": 2,
   "ingesterVersion": 4,
   "websiteResolutionChecks": 180,
-  "websitesResolved": 14,
-  "websiteResolutionTotal": 5874,
-  "targetedCandidateChecks": 1,
+  "websitesResolved": 13,
+  "websiteResolutionTotal": 6054,
+  "targetedCandidateChecks": 2,
   "generatedAt": "2027-01-01",
-  "trackedLocations": 412,
-  "eligibleLocations": 362,
-  "newLocations": 2,
-  "rechecked": 7,
-  "candidateChecks": 15,
+  "trackedLocations": 413,
+  "eligibleLocations": 363,
+  "newLocations": 1,
+  "rechecked": 0,
+  "candidateChecks": 13,
   "candidatePool": 34885,
-  "withoutWebsite": 32036,
-  "withWebsite": 2849,
+  "withoutWebsite": 32023,
+  "withWebsite": 2862,
   "searchRequests": 0,
   "moderatedLeads": 0,
   "moderatedOverrides": 0,
   "knownClosedLocations": 9,
   "results": {
-    "schedule reconfirmed": 7,
     "no explicit recurring happy-hour schedule": 7,
-    "OCR ambiguous; manual review": 3,
-    "PDF schedule not unambiguously extracted": 1,
-    "schedule confirmed": 2,
-    "HTTP 500": 1,
-    "venue check failed: InvalidURL": 1
+    "PDF schedule not unambiguously extracted": 2,
+    "OCR ambiguous; manual review": 2,
+    "schedule confirmed": 1,
+    "conflicting linked schedules; review": 1
   },
   "sourceRuns": {
     "county": {
@@ -325,16 +323,16 @@
       "lastFailure": "2027-01-01",
       "version": 4,
       "detail": "PageError: official locator unavailable",
-      "status": "unavailable"
+      "status": "retry tomorrow"
     },
     "Visit Burbank": {
       "updated": "2027-01-01",
-      "lastAttempt": "2027-01-01T13:13:22.971790+00:00",
+      "lastAttempt": "2027-01-02T01:41:43.839476+00:00",
       "version": 4,
       "pages": 17,
       "linked": 0,
       "websiteHints": 0,
-      "cursor": 48,
+      "cursor": 64,
       "totalLinks": 229,
       "more": true,
       "status": "partial; more next run"
@@ -349,7 +347,7 @@
       "cursor": 0,
       "totalLinks": 224,
       "more": false,
-      "status": "refreshed"
+      "status": "cached"
     }
   },
   "neighborhoods": {
@@ -517,11 +515,11 @@
     },
     "Beverly Hills": {
       "candidates": 337,
-      "hasWebsite": 51,
+      "hasWebsite": 52,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 286,
-      "candidateChecked": 48,
+      "awaitingWebsite": 285,
+      "candidateChecked": 49,
       "review": 0
     },
     "Big Pines": {
@@ -562,11 +560,11 @@
     },
     "Burbank": {
       "candidates": 607,
-      "hasWebsite": 115,
+      "hasWebsite": 116,
       "tracked": 15,
       "eligible": 15,
-      "awaitingWebsite": 492,
-      "candidateChecked": 106,
+      "awaitingWebsite": 491,
+      "candidateChecked": 107,
       "review": 0
     },
     "Burkbank": {
@@ -670,11 +668,11 @@
     },
     "Cerritos": {
       "candidates": 250,
-      "hasWebsite": 9,
+      "hasWebsite": 10,
       "tracked": 6,
       "eligible": 5,
-      "awaitingWebsite": 241,
-      "candidateChecked": 7,
+      "awaitingWebsite": 240,
+      "candidateChecked": 8,
       "review": 1
     },
     "Charter Oak": {
@@ -1102,11 +1100,11 @@
     },
     "Glendale": {
       "candidates": 699,
-      "hasWebsite": 47,
+      "hasWebsite": 48,
       "tracked": 8,
       "eligible": 8,
-      "awaitingWebsite": 652,
-      "candidateChecked": 44,
+      "awaitingWebsite": 651,
+      "candidateChecked": 45,
       "review": 0
     },
     "Glendora": {
@@ -1273,11 +1271,11 @@
     },
     "Inglewood": {
       "candidates": 340,
-      "hasWebsite": 13,
+      "hasWebsite": 14,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 327,
-      "candidateChecked": 13,
+      "awaitingWebsite": 326,
+      "candidateChecked": 14,
       "review": 0
     },
     "Irwindale": {
@@ -1534,11 +1532,11 @@
     },
     "Los Angeles": {
       "candidates": 4990,
-      "hasWebsite": 302,
+      "hasWebsite": 305,
       "tracked": 11,
       "eligible": 11,
-      "awaitingWebsite": 4688,
-      "candidateChecked": 295,
+      "awaitingWebsite": 4685,
+      "candidateChecked": 298,
       "review": 0
     },
     "Los Feliz": {
@@ -1588,11 +1586,11 @@
     },
     "Marina Del Rey": {
       "candidates": 153,
-      "hasWebsite": 17,
+      "hasWebsite": 19,
       "tracked": 5,
       "eligible": 5,
-      "awaitingWebsite": 136,
-      "candidateChecked": 15,
+      "awaitingWebsite": 134,
+      "candidateChecked": 17,
       "review": 0
     },
     "Marina del Rey": {
@@ -1894,11 +1892,11 @@
     },
     "Palmdale": {
       "candidates": 434,
-      "hasWebsite": 10,
+      "hasWebsite": 11,
       "tracked": 0,
       "eligible": 0,
-      "awaitingWebsite": 424,
-      "candidateChecked": 10,
+      "awaitingWebsite": 423,
+      "candidateChecked": 11,
       "review": 0
     },
     "Palms": {
@@ -2659,11 +2657,11 @@
     },
     "West Hollywood": {
       "candidates": 464,
-      "hasWebsite": 110,
-      "tracked": 26,
-      "eligible": 23,
-      "awaitingWebsite": 354,
-      "candidateChecked": 97,
+      "hasWebsite": 111,
+      "tracked": 27,
+      "eligible": 24,
+      "awaitingWebsite": 353,
+      "candidateChecked": 98,
       "review": 3
     },
     "West LA": {
@@ -2722,11 +2720,11 @@
     },
     "Whittier": {
       "candidates": 469,
-      "hasWebsite": 5,
+      "hasWebsite": 6,
       "tracked": 1,
       "eligible": 1,
-      "awaitingWebsite": 464,
-      "candidateChecked": 5,
+      "awaitingWebsite": 463,
+      "candidateChecked": 6,
       "review": 0
     },
     "Wilmington": {
@@ -35194,22 +35192,165 @@
       "status": "venue check failed: InvalidURL",
       "candidate": true,
       "retryDays": 3
+    },
+    {
+      "id": "hh-v2-e0b58f7f08d9cc8b67a5",
+      "name": "Panini Kabob Grill",
+      "area": "Inglewood",
+      "url": "https://paninikabobgrill.com/locations/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://paninikabobgrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-2a4237c8a057575ec81f",
+      "name": "Mountain Mike'S Pizza",
+      "area": "Palmdale",
+      "url": "https://www.mountainmikespizza.com/locations/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.mountainmikespizza.com/locations/"
+    },
+    {
+      "id": "hh-v2-147bdc32603733912768",
+      "name": "Phlight",
+      "area": "Whittier",
+      "url": "https://www.phlightwhittier.com/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.phlightwhittier.com/"
+    },
+    {
+      "id": "hh-v2-bbbc3b9d9aeee068adb2",
+      "name": "Steak 48",
+      "area": "Beverly Hills",
+      "url": "https://www.steak48.com/",
+      "attempted": "2027-01-01",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.steak48.com/"
+    },
+    {
+      "id": "hh-v2-54b6dd5872eb745779b0",
+      "name": "Panini Kabob Grill",
+      "area": "Cerritos",
+      "url": "https://paninikabobgrill.com/locations/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://paninikabobgrill.com/locations/"
+    },
+    {
+      "id": "hh-v2-200b57428cf0ae043e29",
+      "name": "Paapaiii Bbq",
+      "area": "Glendale",
+      "url": "https://paapaiiibbq.com/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://paapaiiibbq.com/"
+    },
+    {
+      "id": "hh-v2-de99719ac422d6ee3148",
+      "name": "Le Pain Quotidien",
+      "area": "Marina Del Rey",
+      "url": "https://www.lepainquotidien.com/us/en/stores",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.lepainquotidien.com/us/en/stores"
+    },
+    {
+      "id": "hh-v2-16f3d909147afa681fc6",
+      "name": "Cameo Beverly Hills",
+      "area": "Los Angeles",
+      "url": "https://www.cameobeverlyhills.com/",
+      "attempted": "2027-01-01",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.cameobeverlyhills.com/"
+    },
+    {
+      "id": "hh-v2-8ff5d67235476b525a10",
+      "name": "Republik Coffee",
+      "area": "Burbank",
+      "url": "https://republikcoffee.com/",
+      "attempted": "2027-01-01",
+      "status": "PDF schedule not unambiguously extracted",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://republikcoffee.com/"
+    },
+    {
+      "id": "hh-v2-51e6ca1ac4660e8005d8",
+      "name": "Whisky A Go Go",
+      "area": "West Hollywood",
+      "url": "https://www.whiskyagogo.com/about/",
+      "attempted": "2027-01-01",
+      "status": "schedule confirmed",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.whiskyagogo.com/happy-hour/",
+      "method": "official HTML"
+    },
+    {
+      "id": "hh-v2-eb8e140c78d61ae69aef",
+      "name": "Pho Mdr",
+      "area": "Marina Del Rey",
+      "url": "https://www.phomdr.com/",
+      "attempted": "2027-01-01",
+      "status": "no explicit recurring happy-hour schedule",
+      "candidate": true,
+      "retryDays": 45,
+      "source": "https://www.phomdr.com/"
+    },
+    {
+      "id": "hh-v2-16fa548ad66495e0a6de",
+      "name": "Pawn Shop",
+      "area": "Los Angeles",
+      "url": "https://www.pawnshopla.com/",
+      "attempted": "2027-01-01",
+      "status": "OCR ambiguous; manual review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://www.pawnshopla.com/"
+    },
+    {
+      "id": "hh-v2-1a6d3e823238e6a37fab",
+      "name": "The Edmon",
+      "area": "Los Angeles",
+      "url": "https://theedmon.com/",
+      "attempted": "2027-01-01",
+      "status": "conflicting linked schedules; review",
+      "candidate": true,
+      "retryDays": 14,
+      "source": "https://theedmon.com/"
     }
   ],
-  "candidateCheckTotal": 2695,
+  "candidateCheckTotal": 2708,
   "osmAttribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
   "menuSearchRequests": 0,
-  "locationsWithPrices": 133,
+  "locationsWithPrices": 134,
   "locationsWithUnpricedItemsOnly": 14,
-  "verifiedPricedItems": 1000,
-  "menuChecks": 60,
-  "menuChecksTotal": 395,
-  "locationsWithDeals": 147,
-  "verifiedDealItems": 1312,
+  "verifiedPricedItems": 1002,
+  "menuChecks": 62,
+  "menuChecksTotal": 396,
+  "locationsWithDeals": 148,
+  "verifiedDealItems": 1314,
   "menuResults": {
-    "confirmed": 14,
-    "menu missing, ambiguous, or inaccessible": 38,
-    "conflicting menus; review": 1,
-    "official website unavailable": 7
+    "confirmed": 1,
+    "official website unavailable": 10,
+    "menu missing, ambiguous, or inaccessible": 51
   }
 }
